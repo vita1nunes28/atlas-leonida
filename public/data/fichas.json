@@ -1,5 +1,440 @@
 [
  {
+  "id": "heist-assalto-ao-aeroporto-de-vice-city",
+  "titulo": "Assalto ao Aeroporto de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto a uma organização criminosa liderada por Kordell Grant instalada no aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant , whose operations involve Vice City International Airport .",
+  "passos": [
+   "Infiltre-se na organização de Kordell Grant.",
+   "Colete informações.",
+   "Execute o roubo no aeroporto."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T09:03:22+00:00",
+  "atualizado": "2026-11-28T12:50:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-11-28T12:50:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-banco-sinfrontera",
+  "titulo": "Roubo ao Banco Sinfrontera",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Roubo a banco de grande porte onde o cartel lava dinheiro, realizado pela equipe de Raul Bautista.",
+  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
+  "passos": [
+   "Recrute-se com Raul Bautista",
+   "Participe das operações da equipe",
+   "Execute o assalto ao banco"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco usado para lavagem de dinheiro de cartel"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-28T04:52:55+00:00",
+  "atualizado": "2026-11-28T12:50:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-toros-carbonizado",
+  "titulo": "Pegassi Toros Carbonizado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "SUV de alto desempenho disponível no Capítulo 2 que pode ser registrado gratuitamente caso o benefício do Moses ainda não tenha sido utilizado.",
+  "resumo_original": "SUV inspirado na Lamborghini Urus, e a submetralhadora lendária W-10 Chromium logo no Capítulo 2.",
+  "passos": [
+   "Infiltre-se na casa da gangue pelos fundos para evitar detecção.",
+   "Colete as recompensas e a arma lendária no local.",
+   "Saia da casa e dirija-se ao veículo.",
+   "Registre o veículo no Moses (gratuito se for o primeiro uso, caso contrário custa $8.950)."
+  ],
+  "locais": [
+   {
+    "nome": "Casa da Gangue",
+    "onde": "Mapa do jogo",
+    "detalhe": "Infiltração pelos fundos recomendada para evitar inimigos."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 20950,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AMUGcVcyE2g",
+    "autor": "Ceccoti",
+    "titulo": "10 CARROS RAROS E SECRETOS NO GTA 6 (LOCALIZAÇÃO + COMO PEGAR) 💰",
+    "video_id": "AMUGcVcyE2g",
+    "imagem": "https://i.ytimg.com/vi/AMUGcVcyE2g/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=T889PDF9Qsk",
+    "autor": "Max Vianna",
+    "titulo": "NÃO PERCA A LAMBORGHINI URUS GRÁTIS + ARMA LENDÁRIA NO CAPÍTULO 2 - GTA 6",
+    "video_id": "T889PDF9Qsk",
+    "imagem": "https://i.ytimg.com/vi/T889PDF9Qsk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T00:50:17+00:00",
+  "atualizado": "2026-11-28T12:50:23+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-w-10-chromium",
+  "titulo": "W-10 Chromium",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Submetralhadora lendária equipada com silenciador, encontrada na casa da gangue durante o Capítulo 2.",
+  "resumo_original": "submetralhadora lendária W-10 Chromium logo no Capítulo 2.",
+  "passos": [
+   "Entre na casa da gangue pelos fundos.",
+   "Localize a arma no interior do imóvel conforme indicado no tutorial."
+  ],
+  "locais": [
+   {
+    "nome": "Casa da Gangue",
+    "onde": "Mapa do jogo",
+    "detalhe": "Interior da casa, acessível pelos fundos."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se refere a um conteúdo de GTA 6, jogo que ainda não foi lançado. As informações sobre mecânicas específicas, nomes de itens e missões podem ser especulativas ou baseadas em material não oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=T889PDF9Qsk",
+    "autor": "Max Vianna",
+    "titulo": "NÃO PERCA A LAMBORGHINI URUS GRÁTIS + ARMA LENDÁRIA NO CAPÍTULO 2 - GTA 6",
+    "video_id": "T889PDF9Qsk",
+    "imagem": "https://i.ytimg.com/vi/T889PDF9Qsk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T12:50:23+00:00",
+  "atualizado": "2026-11-28T12:50:23+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-esqueleto-de-monstro-marinho",
+  "titulo": "Esqueleto de Monstro Marinho",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um enorme esqueleto de criatura marinha repousa no fundo do oceano de Leonida.",
+  "resumo_original": "A giant sea monster skeleton on the ocean floor.",
+  "passos": [
+   "Mergulhe nas áreas profundas do oceano de Leonida para localizar os restos mortais."
+  ],
+  "locais": [
+   {
+    "nome": "Fundo do Oceano",
+    "onde": "Leonida",
+    "detalhe": "Localizado no leito marinho, visível conforme mostrado na capa do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma montagem especulativa de Easter Eggs; não há confirmação de que este conteúdo esteja presente no jogo real GTA VI.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VqEkFUA5lAU",
+    "autor": "ZacCoxTV",
+    "titulo": "GTA 6 - 30 UNDERWATER Easter Eggs & Secrets!",
+    "video_id": "VqEkFUA5lAU",
+    "imagem": "https://i.ytimg.com/vi/VqEkFUA5lAU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T12:46:08+00:00",
+  "atualizado": "2026-11-28T12:46:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-aviao-da-segunda-guerra-mundial",
+  "titulo": "Avião da Segunda Guerra Mundial",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um avião da era da Segunda Guerra Mundial naufragado encontrado debaixo d'água.",
+  "resumo_original": "A sunken WWII plane.",
+  "passos": [
+   "Explore as profundezas oceânicas para encontrar os destroços do avião."
+  ],
+  "locais": [
+   {
+    "nome": "Destroços Submersos",
+    "onde": "Leonida",
+    "detalhe": "Avião militar caído no fundo do oceano."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é parte de uma lista de Easter Eggs de um canal de especulação; a existência real no jogo não é verificada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VqEkFUA5lAU",
+    "autor": "ZacCoxTV",
+    "titulo": "GTA 6 - 30 UNDERWATER Easter Eggs & Secrets!",
+    "video_id": "VqEkFUA5lAU",
+    "imagem": "https://i.ytimg.com/vi/VqEkFUA5lAU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T12:46:08+00:00",
+  "atualizado": "2026-11-28T12:46:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-instalacoes-de-pesquisa-subaquatica",
+  "titulo": "Instalações de Pesquisa Subaquática",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Quatro locais de pesquisa científica espalhados pelo oceano de Leonida.",
+  "resumo_original": "Four research sites across Leonida.",
+  "passos": [
+   "Busque por bases submarinas, incluindo uma próxima a uma cratera de meteoro e outras com desenhos misteriosos."
+  ],
+  "locais": [
+   {
+    "nome": "Instalações de Pesquisa",
+    "onde": "Leonida",
+    "detalhe": "Inclui locais próximos a crateras e áreas ao norte."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de natureza especulativa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VqEkFUA5lAU",
+    "autor": "ZacCoxTV",
+    "titulo": "GTA 6 - 30 UNDERWATER Easter Eggs & Secrets!",
+    "video_id": "VqEkFUA5lAU",
+    "imagem": "https://i.ytimg.com/vi/VqEkFUA5lAU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T12:46:08+00:00",
+  "atualizado": "2026-11-28T12:46:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-navios-piratas-e-naufragios",
+  "titulo": "Navios Piratas e Naufrágios",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um agrupamento de navios piratas e diversos outros naufrágios históricos no fundo do mar.",
+  "resumo_original": "A cluster of four pirate ships shares the seafloor.",
+  "passos": [
+   "Navegue pelas áreas designadas para encontrar grupos de navios piratas e cargas submersas."
+  ],
+  "locais": [
+   {
+    "nome": "Sítios de Naufrágios",
+    "onde": "Leonida",
+    "detalhe": "Grupo de quatro navios piratas e outros veículos diversos."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de natureza especulativa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VqEkFUA5lAU",
+    "autor": "ZacCoxTV",
+    "titulo": "GTA 6 - 30 UNDERWATER Easter Eggs & Secrets!",
+    "video_id": "VqEkFUA5lAU",
+    "imagem": "https://i.ytimg.com/vi/VqEkFUA5lAU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T12:46:08+00:00",
+  "atualizado": "2026-11-28T12:46:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-coleta-de-carros-de-destaque",
+  "titulo": "Coleta de Carros de Destaque",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O jogo possui 280 veículos de destaque divididos em 25 conjuntos. Utilize ferramentas de roubo e registro para adicioná-los à sua coleção.",
+  "resumo_original": "GTA 6 has 280 standout vehicles in 25 sets.",
+  "passos": [
+   "Escaneie com o app WAiNK para verificar acesso, rastreador, valor de venda e custo de registro.",
+   "Use o Slim Jim ou quebre a janela para carros trancados. Use o Key Cloner (Capítulo 3) para abrir veículos.",
+   "Registre carros sem rastreador com Moses (Capítulo 2, primeiro gratuito) ou use o Pay 'n' Spray (Capítulo 3).",
+   "Evite trocar peças únicas em oficinas de modificação pois não podem ser restauradas."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo afirma tratar de 187 carros, mas a descrição contradiz citando 280. Além disso, GTA 6 ainda não foi lançado, tornando as localizações e mecânicas citadas especulativas ou baseadas em boatos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nPO8XZjCbgI",
+    "autor": "PlayWithMuteeb",
+    "titulo": "GTA 6: Every Legendary Car + Location (All 187 Standout Cars)",
+    "video_id": "nPO8XZjCbgI",
+    "imagem": "https://i.ytimg.com/vi/nPO8XZjCbgI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T12:45:53+00:00",
+  "atualizado": "2026-11-28T12:45:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-revistas-livros-e-hqs",
+  "titulo": "Colecionáveis: Revistas, Livros e HQs",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 27 itens colecionáveis do tipo revista, livro e HQ espalhados por Leonida.",
+  "resumo_original": "Find all 27 Magazines, Books & Comics collectibles in GTA 6.",
+  "passos": [
+   "Vá até a casa do Jason em Key Lento para encontrar os primeiros itens.",
+   "Explore Port Gellhorn para localizar o item 'Trigger Happy'.",
+   "Procure pelo item 'Law & Litigation in Leonida' na região de Hamlet.",
+   "Colete os 27 itens espalhados pelo mapa conforme os timestamps indicados no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Casa do Jason",
+    "onde": "Key Lento",
+    "detalhe": "Local inicial para alguns itens."
+   },
+   {
+    "nome": "Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local onde se encontra a revista Trigger Happy."
+   },
+   {
+    "nome": "Hamlet",
+    "onde": "Leonida",
+    "detalhe": "Local onde se encontra o livro Law & Litigation in Leonida."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oiExDpXsap8",
+    "autor": "Golden Wombat ",
+    "titulo": "All 27 Magazines, Books & Comics Locations | GTA 6",
+    "video_id": "oiExDpXsap8",
+    "imagem": "https://i.ytimg.com/vi/oiExDpXsap8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T12:45:33+00:00",
+  "atualizado": "2026-11-28T12:45:33+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "farm-suposto-glitch-de-duplicacao-de-dinheiro",
   "titulo": "Suposto glitch de duplicação de dinheiro",
   "categoria": "farm",
@@ -304,84 +739,6 @@
   "status": "confirmado"
  },
  {
-  "id": "heist-assalto-ao-aeroporto-de-vice-city",
-  "titulo": "Assalto ao Aeroporto de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Assalto a uma organização criminosa liderada por Kordell Grant instalada no aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant , whose operations involve Vice City International Airport .",
-  "passos": [
-   "Infiltre-se na organização de Kordell Grant.",
-   "Colete informações.",
-   "Execute o roubo no aeroporto."
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-25T09:03:22+00:00",
-  "atualizado": "2026-11-28T04:52:55+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-11-28T04:52:55+00:00",
-  "status": "retido"
- },
- {
   "id": "farm-trafico-de-drogas-nos-leonida-keys",
   "titulo": "Tráfico de Drogas nos Leonida Keys",
   "categoria": "farm",
@@ -419,44 +776,6 @@
   "criado": "2026-11-24T08:59:57+00:00",
   "atualizado": "2026-11-28T04:52:55+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-roubo-ao-banco-sinfrontera",
-  "titulo": "Roubo ao Banco Sinfrontera",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Roubo a um banco utilizado para lavagem de dinheiro de um cartel de drogas.",
-  "resumo_original": "Robbery of Sinfrontera National Bank where money belonging to a drug cartel is being laundered.",
-  "passos": [
-   "Recrutar Raul Bautista para o serviço",
-   "Infiltrar-se e realizar o roubo no banco"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-28T04:52:55+00:00",
-  "atualizado": "2026-11-28T04:52:55+00:00",
-  "status": "retido"
  },
  {
   "id": "heist-assalto-ao-cofre-do-banco-metodo-yasmani",
@@ -1172,43 +1491,6 @@
   "dificuldade": 1,
   "tempo": "",
   "ganho": 15550,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre um jogo não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=AMUGcVcyE2g",
-    "autor": "Ceccoti",
-    "titulo": "10 CARROS RAROS E SECRETOS NO GTA 6 (LOCALIZAÇÃO + COMO PEGAR) 💰",
-    "video_id": "AMUGcVcyE2g",
-    "imagem": "https://i.ytimg.com/vi/AMUGcVcyE2g/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T00:50:17+00:00",
-  "atualizado": "2026-11-28T00:50:17+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-pegassi-toros-carbonizado",
-  "titulo": "Pegassi Toros Carbonizado",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "SUV esportivo raro, equivalente ao Lamborghini Urus, com valor de venda de $20.950.",
-  "resumo_original": "Pegassi Toros Carbonizado / Lamborghini Urus ($20.950)",
-  "passos": [
-   "Localize o veículo seguindo as coordenadas do vídeo no timestamp 2:13."
-  ],
-  "locais": [
-   {
-    "nome": "Não especificado",
-    "onde": "Leonida",
-    "detalhe": "Localização apresentada no vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 20950,
   "spoiler": false,
   "confianca": "baixa",
   "alerta": "Conteúdo especulativo sobre um jogo não lançado.",
