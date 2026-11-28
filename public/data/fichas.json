@@ -1,44 +1,5 @@
 [
  {
-  "id": "heist-assalto-ao-aeroporto-de-vice-city",
-  "titulo": "Assalto ao Aeroporto de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Assalto a uma organização criminosa liderada por Kordell Grant instalada no aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant , whose operations involve Vice City International Airport .",
-  "passos": [
-   "Infiltre-se na organização de Kordell Grant.",
-   "Colete informações.",
-   "Execute o roubo no aeroporto."
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-25T09:03:22+00:00",
-  "atualizado": "2026-11-28T12:50:46+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-coleta-no-grassrivers-visitor-center",
   "titulo": "Coleta no Grassrivers Visitor Center",
   "categoria": "heist",
@@ -74,6 +35,249 @@
    }
   ],
   "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-11-28T16:37:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
+  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
+  "passos": [
+   "Ser recrutado pelo criminoso Raul Bautista",
+   "Planejar a operação com a equipe",
+   "Executar o assalto ao banco Sinfrontera"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-11-28T16:37:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional",
+  "titulo": "Assalto ao Aeroporto Internacional",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Roubo a uma organização criminosa liderada por Kordell Grant operando no aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltre-se na organização de Kordell Grant",
+   "Reúna informações sobre a operação",
+   "Execute o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T04:59:08+00:00",
+  "atualizado": "2026-11-28T16:37:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-trabalho-para-brian-heder",
+  "titulo": "Trabalho para Brian Heder",
+  "categoria": "farm",
+  "regiao": "Leonida Keys",
+  "resumo": "Realizar contrabando de drogas e cobrança de dívidas para Brian Heder.",
+  "resumo_original": "Assist with drug trafficking and collecting money owed by Brian's associates.",
+  "passos": [
+   "Contate Brian Heder em sua marina",
+   "Realize entregas de drogas",
+   "Colete pagamentos de associados"
+  ],
+  "locais": [
+   {
+    "nome": "Brian's Boat Works & Marina",
+    "onde": "Leonida Keys",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-28T16:37:59+00:00",
+  "atualizado": "2026-11-28T16:37:59+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-cartao-colecionavel-delights-dancers-starlet-motel",
+  "titulo": "Cartão Colecionável Delights Dancers (Starlet Motel)",
+  "categoria": "col",
+  "regiao": "Port Gellhorn",
+  "resumo": "Um cartão colecionável missável localizado no banheiro do escritório do Starlet Motel.",
+  "resumo_original": "Missable collectible card located in the Starlet Motel office bathroom.",
+  "passos": [
+   "Durante o Capítulo 2, vá até o escritório do Starlet Motel em Port Gellhorn.",
+   "Entre no banheiro e colete o cartão antes de iniciar a missão 'Checking Out'.",
+   "Atenção: o local torna-se inacessível após a missão."
+  ],
+  "locais": [
+   {
+    "nome": "Starlet Motel",
+    "onde": "Port Gellhorn",
+    "detalhe": "Dentro do banheiro do escritório do motel."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qVyOgMMg1Ts",
+    "autor": "Ellie",
+    "titulo": "Missable card in GTA 6: the Starlet Motel bathroom #gta6",
+    "video_id": "qVyOgMMg1Ts",
+    "imagem": "https://i.ytimg.com/vi/qVyOgMMg1Ts/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T16:37:52+00:00",
+  "atualizado": "2026-11-28T16:37:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartas-colecionaveis-de-luta-livre-backyard-wrestling",
+  "titulo": "Cartas Colecionáveis de Luta Livre (Backyard Wrestling)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 12 cartas colecionáveis da série 'Backyard Wrestling' espalhadas pelo jogo para serem encontradas.",
+  "resumo_original": "There are a total of 12 Backyard Wrestling collectible cards to find.",
+  "passos": [
+   "Procure pela carta J.D. Wild (0:00)",
+   "Procure pela carta Chico Bonez (0:31)",
+   "Procure pela carta Danny McLean (1:02)",
+   "Procure pela carta L. Heavy (1:32)",
+   "Procure pela carta Cherry O' Glade (2:15)",
+   "Procure pela carta Judas Sterling (2:41)",
+   "Procure pela carta Katie K (3:32)",
+   "Procure pela carta Axl Hughes (4:44)",
+   "Procure pela carta Shovel (5:13)",
+   "Procure pela carta Blood Smith (5:44)",
+   "Procure pela carta Luke X (6:16)",
+   "Procure pela carta Chrissy DeAngelo (6:46)"
+  ],
+  "locais": [
+   {
+    "nome": "Diversos",
+    "onde": "Mundo aberto",
+    "detalhe": "As 12 cartas estão espalhadas em locais específicos ao redor do mapa conforme indicado pelos tempos do vídeo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Aprox. 7 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Zh7chbIzNKw",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Backyard Wrestling - All Collectible Cards Locations Guide",
+    "video_id": "Zh7chbIzNKw",
+    "imagem": "https://i.ytimg.com/vi/Zh7chbIzNKw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T16:37:49+00:00",
+  "atualizado": "2026-11-28T16:37:49+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-de-vice-city",
+  "titulo": "Assalto ao Aeroporto de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto a uma organização criminosa liderada por Kordell Grant instalada no aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant , whose operations involve Vice City International Airport .",
+  "passos": [
+   "Infiltre-se na organização de Kordell Grant.",
+   "Colete informações.",
+   "Execute o roubo no aeroporto."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T09:03:22+00:00",
   "atualizado": "2026-11-28T12:50:46+00:00",
   "status": "retido"
  },
@@ -1725,45 +1929,6 @@
   ],
   "criado": "2026-11-28T00:50:03+00:00",
   "atualizado": "2026-11-28T00:50:03+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
-  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
-  "passos": [
-   "Ser recrutado pelo criminoso Raul Bautista",
-   "Planejar a operação com a equipe",
-   "Executar o assalto ao banco Sinfrontera"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 3",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-11-27T20:46:13+00:00",
   "status": "retido"
  },
  {
@@ -3688,45 +3853,6 @@
   ],
   "criado": "2026-11-27T08:55:03+00:00",
   "atualizado": "2026-11-27T08:55:03+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional",
-  "titulo": "Assalto ao Aeroporto Internacional",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Roubo a uma organização criminosa liderada por Kordell Grant operando no aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltre-se na organização de Kordell Grant",
-   "Reúna informações sobre a operação",
-   "Execute o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-25T04:59:08+00:00",
-  "atualizado": "2026-11-27T04:58:38+00:00",
   "status": "retido"
  },
  {
