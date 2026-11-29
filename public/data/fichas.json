@@ -1,5 +1,492 @@
 [
  {
+  "id": "car-carro-estilo-toretto",
+  "titulo": "Carro Estilo Toretto",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo vermelho clássico semelhante ao carro do personagem Toretto, presente no jogo.",
+  "resumo_original": "LOCALIZAÇÃO EXATA DO CARRO DO TORETTO NO GTA 6!",
+  "passos": [
+   "Explore o mapa para localizar o veículo em garagens ou garagens de casas no estilo americano presentes no jogo."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem residencial",
+    "onde": "",
+    "detalhe": "O veículo é exibido dentro de uma garagem de uma residência suburbana."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo especulativo ou possivelmente modificado, utilizando o nome de um personagem de franquia externa (Velozes e Furiosos) para atrair cliques. Não há confirmação oficial de que este carro seja um 'easter egg' planejado ou presente na versão final do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SkAL0uWP_LI",
+    "autor": "VALDY MOBILE",
+    "titulo": "🚗 LOCALIZAÇÃO EXATA DO CARRO DO TORETTO NO GTA 6! 🔥 O CARRO MAIS LENDÁRIO! #gta6",
+    "video_id": "SkAL0uWP_LI",
+    "imagem": "https://i.ytimg.com/vi/SkAL0uWP_LI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T08:44:12+00:00",
+  "atualizado": "2026-11-29T08:44:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-dundreary",
+  "titulo": "Carro Dundreary",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo localizado dentro de uma garagem durante a missão denominada 'Sal'.",
+  "resumo_original": "Encontrar Carro Raro GTA VI - Missão Sal - Dundreary",
+  "passos": [
+   "Inicie a missão 'Sal'",
+   "Dirija-se à garagem indicada",
+   "Localize o veículo Dundreary estacionado no interior"
+  ],
+  "locais": [
+   {
+    "nome": "Garagem da Missão Sal",
+    "onde": "Interior de um ambiente de garagem",
+    "detalhe": "O veículo está estacionado no fundo da garagem"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de uma especulação ou conteúdo de pré-lançamento/fan-made, não confirmando a existência real desta missão ou modelo de carro no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8GLKa56--wI",
+    "autor": "Clacks",
+    "titulo": "Encontrar Carro Raro GTA VI - Missão Sal - Dundreary",
+    "video_id": "8GLKa56--wI",
+    "imagem": "https://i.ytimg.com/vi/8GLKa56--wI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T08:44:08+00:00",
+  "atualizado": "2026-11-29T08:44:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-do-cartel-cartel-heist",
+  "titulo": "Roubo do Cartel (Cartel Heist)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Missão principal do Capítulo 3. Siga este guia para obter o pagamento máximo de 11 milhões e salvar a personagem Nicole.",
+  "resumo_original": "Complete the Cartel Heist perfectly to get the maximum $11 million payout and save Nicole from dying in Chapter 3.",
+  "passos": [
+   "Complete as 4 missões de preparação: Company Property, Safe Word, The Missing Link e Hidden Charges.",
+   "Reúna os reféns conforme instruído.",
+   "Evite o erro do elevador de Raul e abra o portão de segurança.",
+   "Posicione Jason no telhado.",
+   "Realize o minijogo de abertura do cofre com perfeição.",
+   "Colete o valor máximo de 11 milhões."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 11000000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "O vídeo faz alegações sobre o conteúdo de GTA 6 que ainda não foi lançado oficialmente ou confirmado pela Rockstar Games. Pode tratar-se de conteúdo especulativo ou modificado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0zkiPTVjyX0",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 Cartel Heist Guide – Perfect Run, Save Nicole & Get $11 Million Max Money",
+    "video_id": "0zkiPTVjyX0",
+    "imagem": "https://i.ytimg.com/vi/0zkiPTVjyX0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PdZyY65hBmY",
+    "autor": "Jay Dunna ",
+    "titulo": "How to Do The PERFECT CARTEL HEIST in GTA 6 ($10M+ & Save Everyone)",
+    "video_id": "PdZyY65hBmY",
+    "imagem": "https://i.ytimg.com/vi/PdZyY65hBmY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Omo7AhcJshI",
+    "autor": "Spawn Szn",
+    "titulo": "GTA 6 Cartel Heist: How to Get All $10,000,000 & Save Nicole (Chapter 3)",
+    "video_id": "Omo7AhcJshI",
+    "imagem": "https://i.ytimg.com/vi/Omo7AhcJshI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-27T04:58:03+00:00",
+  "atualizado": "2026-11-29T08:44:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-interrogar-monty",
+  "titulo": "Interrogar Monty",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Possível método para aumentar o tempo disponível dentro do cofre.",
+  "resumo_original": "Fully interrogating Monty helps your vault time.",
+  "passos": [
+   "Realizar o interrogatório completo de Monty durante a progressão do capítulo."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "A eficácia de interrogar Monty para o tempo do cofre ainda não foi confirmada por fontes definitivas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Omo7AhcJshI",
+    "autor": "Spawn Szn",
+    "titulo": "GTA 6 Cartel Heist: How to Get All $10,000,000 & Save Nicole (Chapter 3)",
+    "video_id": "Omo7AhcJshI",
+    "imagem": "https://i.ytimg.com/vi/Omo7AhcJshI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T08:44:04+00:00",
+  "atualizado": "2026-11-29T08:44:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-sala-secreta-de-tallaloko",
+  "titulo": "Sala Secreta de Tallaloko",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma sala secreta que recompensa o jogador com dinheiro e um item único.",
+  "resumo_original": "Unlock the Tallaloko secret room ($67,200 + unique knife).",
+  "passos": [
+   "Localize a sala secreta em Tallaloko",
+   "Insira o código de quatro estátuas para abrir"
+  ],
+  "locais": [
+   {
+    "nome": "Tallaloko Ritual Room",
+    "onde": "Tallaloko",
+    "detalhe": "Sala secreta com código de quatro estátuas"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 67200,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma compilação de especulações e easter eggs; não há confirmação oficial de que esses locais existem no jogo final, tratando-se de conteúdo provavelmente criado por fãs ou modders.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=w3hsPMW1dbc",
+    "autor": "Zancudo",
+    "titulo": "15 Secret Locations Rockstar Hid On The GTA 6 Map",
+    "video_id": "w3hsPMW1dbc",
+    "imagem": "https://i.ytimg.com/vi/w3hsPMW1dbc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T08:43:57+00:00",
+  "atualizado": "2026-11-29T08:43:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-com-supressor-no-navio-espiao",
+  "titulo": "Pistola com Supressor no Navio Espião",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização de uma arma silenciada secreta.",
+  "resumo_original": "Secret Suppressed Pistol Location — Assassin Nipper .38 (Derelict Spy Vessel, Permit Keys).",
+  "passos": [
+   "Vá até o navio espião abandonado",
+   "Obtenha a pistola Nipper .38"
+  ],
+  "locais": [
+   {
+    "nome": "Derelict Spy Vessel",
+    "onde": "Permit Keys",
+    "detalhe": "Navio espião abandonado"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em vídeos de terceiros que frequentemente utilizam mods ou conteúdo falso sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=w3hsPMW1dbc",
+    "autor": "Zancudo",
+    "titulo": "15 Secret Locations Rockstar Hid On The GTA 6 Map",
+    "video_id": "w3hsPMW1dbc",
+    "imagem": "https://i.ytimg.com/vi/w3hsPMW1dbc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T08:43:57+00:00",
+  "atualizado": "2026-11-29T08:43:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-tanque-escondido-no-bunker",
+  "titulo": "Tanque Escondido no Bunker",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um mini tanque oculto em um bunker secreto.",
+  "resumo_original": "How to Get Tank From a Secret Bunker.",
+  "passos": [
+   "Localize o bunker de Russo",
+   "Obtenha o tanque escondido no local"
+  ],
+  "locais": [
+   {
+    "nome": "Russo's Bunkers",
+    "onde": "",
+    "detalhe": "Bunker secreto com tanque"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação não verificada; a maioria desses vídeos utiliza mods para criar a ilusão de locais secretos em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=w3hsPMW1dbc",
+    "autor": "Zancudo",
+    "titulo": "15 Secret Locations Rockstar Hid On The GTA 6 Map",
+    "video_id": "w3hsPMW1dbc",
+    "imagem": "https://i.ytimg.com/vi/w3hsPMW1dbc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T08:43:57+00:00",
+  "atualizado": "2026-11-29T08:43:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-easter-egg-alienigena-e-laboratorio-subterraneo",
+  "titulo": "Easter Egg: Alienígena e Laboratório Subterrâneo",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização de um laboratório secreto subterrâneo onde é possível encontrar um alienígena.",
+  "resumo_original": "Found a hidden underground lab in GTA 6 where you can unlock a secret alien friend!",
+  "passos": [
+   "Acesse o laboratório através de uma escotilha no telhado.",
+   "Insira o código do teclado numérico.",
+   "Resolva o quebra-cabeça de quatro botões.",
+   "Encontre a cápsula de leite antes que o gás tóxico preencha a sala."
+  ],
+  "locais": [
+   {
+    "nome": "Laboratório Subterrâneo",
+    "onde": "Local desconhecido",
+    "detalhe": "Acesso via escotilha no telhado"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é de natureza sensacionalista típica de clickbait. O GTA VI ainda não foi lançado e o conteúdo mostrado não é oficial ou verificado, tratando-se de especulação ou montagem.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wUhyRhiztUw",
+    "autor": "GTA 6 WORLD",
+    "titulo": "GTA 6 Secret Underground Alien Location! (Step-by-Step) 👽",
+    "video_id": "wUhyRhiztUw",
+    "imagem": "https://i.ytimg.com/vi/wUhyRhiztUw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T08:43:52+00:00",
+  "atualizado": "2026-11-29T08:43:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-golden-suppressed-ar",
+  "titulo": "Golden Suppressed AR",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização da arma lendária Golden Suppressed AR.",
+  "resumo_original": "LEGENDARY GOLDEN SUPPRESSED AR location guide in GTA 6",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo fornecido possui apenas o título e hashtags, sem conteúdo visual ou descritivo que confirme a localização ou a existência da arma no jogo. O conteúdo é considerado clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IR1E2Zi-SkA",
+    "autor": "Scrambled Faz",
+    "titulo": "LEGENDARY GOLDEN SUPPRESSED AR location guide in GTA 6",
+    "video_id": "IR1E2Zi-SkA",
+    "imagem": "https://i.ytimg.com/vi/IR1E2Zi-SkA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T08:43:48+00:00",
+  "atualizado": "2026-11-29T08:43:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-localizacao-de-arma-dourada-1",
+  "titulo": "Localização de Arma Dourada #1",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma arma com acabamento dourado encontrada em uma maleta dentro de um ambiente fechado.",
+  "resumo_original": "Gold gun location in a closed room.",
+  "passos": [
+   "Explore o interior do edifício mostrado no vídeo para localizar a maleta aberta sobre um contêiner militar."
+  ],
+  "locais": [
+   {
+    "nome": "Interior de edifício",
+    "onde": "Local não identificado",
+    "detalhe": "Dentro de uma sala com estantes metálicas e caixas de madeira."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um compilado que não mostra o mapa, as coordenadas ou nomes das localizações. Trata-se de uma especulação ou conteúdo de clickbait, já que o GTA 6 ainda não foi lançado para confirmar essas localizações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mDtEWdaGp0c",
+    "autor": "JayWayyGaming",
+    "titulo": "3 Secret Gold Gun Locations in GTA 6",
+    "video_id": "mDtEWdaGp0c",
+    "imagem": "https://i.ytimg.com/vi/mDtEWdaGp0c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T08:43:29+00:00",
+  "atualizado": "2026-11-29T08:43:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartas-colecionaveis-key-lento",
+  "titulo": "Cartas Colecionáveis: Key Lento",
+  "categoria": "col",
+  "regiao": "Leonida Keys",
+  "resumo": "Cartas colecionáveis localizadas na região de Key Lento.",
+  "resumo_original": "Key Lento collectible card spots",
+  "passos": [
+   "Busque pelas cartas Santiago Lopez, Marquise Bernard e Lupin de Juarez na região",
+   "Visite o Rusty Anchor para encontrar Aimie",
+   "Visite o Wonder Whale para encontrar Wokester",
+   "Suba na torre de rádio para encontrar Thelma",
+   "Vá até a ilha de barco para encontrar a carta Drake"
+  ],
+  "locais": [
+   {
+    "nome": "Rusty Anchor",
+    "onde": "Key Lento",
+    "detalhe": "Carta Aimie"
+   },
+   {
+    "nome": "Wonder Whale",
+    "onde": "Key Lento",
+    "detalhe": "Carta Wokester"
+   },
+   {
+    "nome": "Torre de Rádio",
+    "onde": "Key Lento",
+    "detalhe": "Carta Thelma"
+   },
+   {
+    "nome": "Ilha",
+    "onde": "Key Lento",
+    "detalhe": "Carta Drake (acessível de barco)"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nw5aDHlBwl4",
+    "autor": "GTA 6 Daily",
+    "titulo": "GTA 6 Collectible Card Locations: Port Gellhorn & Key Lento (Map Guide)",
+    "video_id": "nw5aDHlBwl4",
+    "imagem": "https://i.ytimg.com/vi/nw5aDHlBwl4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=07MBdK7fPsc",
+    "autor": "JustGamingFella",
+    "titulo": "Gta 6 All KEY LENTO Collectable Card Locations #1",
+    "video_id": "07MBdK7fPsc",
+    "imagem": "https://i.ytimg.com/vi/07MBdK7fPsc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T04:52:12+00:00",
+  "atualizado": "2026-11-29T08:43:22+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-tatuagens-de-revista",
+  "titulo": "Colecionáveis: Tatuagens de Revista",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 17 revistas espalhadas pelo mundo que desbloqueiam designs de tatuagens exclusivos.",
+  "resumo_original": "There are a total of 17 Magazine Tattoos to find in Grand Theft Auto VI (GTA 6). Collecting a Magazine Tattoos will either unlock a tattoo design for you to use.",
+  "passos": [
+   "Localize a revista no mapa (consulte os carimbos de tempo do vídeo para cada uma das 17 localizações).",
+   "Colete a revista para desbloquear o design da tatuagem correspondente."
+  ],
+  "locais": [
+   {
+    "nome": "17 Localizações de Revistas",
+    "onde": "Variados pontos pelo mapa",
+    "detalhe": "Inclui: The Freedom Raft, Backyard Wrestler Belt, Humanatee & Seductive Mermaid, Vice City Monster Sculpture, Men From Mars, Tee'd Off Dino, The Bridge to Enlightenment, Home Sweet Home, Circles of Hell Skull, Glide or Die Hovercraft, The Tower Tarot, Even Death Can't Part Us, Graffiti Point, Fairyland Forest Gnome, Zombie Deer, Wandering Cowboy / Cowgirl, Beached Cargo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pOj4RmTvZQU",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - All Magazine Tattoos Locations Guide (Unlock More Tattoos)",
+    "video_id": "pOj4RmTvZQU",
+    "imagem": "https://i.ytimg.com/vi/pOj4RmTvZQU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T08:43:16+00:00",
+  "atualizado": "2026-11-29T08:43:16+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "gun-armas-de-melee-brancas",
   "titulo": "Armas de Melee (Brancas)",
   "categoria": "gun",
@@ -2887,62 +3374,6 @@
   "status": "retido"
  },
  {
-  "id": "col-cartas-colecionaveis-key-lento",
-  "titulo": "Cartas Colecionáveis: Key Lento",
-  "categoria": "col",
-  "regiao": "Leonida Keys",
-  "resumo": "Cartas colecionáveis localizadas na região de Key Lento.",
-  "resumo_original": "Key Lento collectible card spots",
-  "passos": [
-   "Busque pelas cartas Santiago Lopez, Marquise Bernard e Lupin de Juarez na região",
-   "Visite o Rusty Anchor para encontrar Aimie",
-   "Visite o Wonder Whale para encontrar Wokester",
-   "Suba na torre de rádio para encontrar Thelma",
-   "Vá até a ilha de barco para encontrar a carta Drake"
-  ],
-  "locais": [
-   {
-    "nome": "Rusty Anchor",
-    "onde": "Key Lento",
-    "detalhe": "Carta Aimie"
-   },
-   {
-    "nome": "Wonder Whale",
-    "onde": "Key Lento",
-    "detalhe": "Carta Wokester"
-   },
-   {
-    "nome": "Torre de Rádio",
-    "onde": "Key Lento",
-    "detalhe": "Carta Thelma"
-   },
-   {
-    "nome": "Ilha",
-    "onde": "Key Lento",
-    "detalhe": "Carta Drake (acessível de barco)"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=nw5aDHlBwl4",
-    "autor": "GTA 6 Daily",
-    "titulo": "GTA 6 Collectible Card Locations: Port Gellhorn & Key Lento (Map Guide)",
-    "video_id": "nw5aDHlBwl4",
-    "imagem": "https://i.ytimg.com/vi/nw5aDHlBwl4/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T04:52:12+00:00",
-  "atualizado": "2026-11-28T04:52:12+00:00",
-  "status": "confirmado"
- },
- {
   "id": "farm-venda-de-cartas-colecionaveis",
   "titulo": "Venda de Cartas Colecionáveis",
   "categoria": "farm",
@@ -4223,50 +4654,6 @@
   ],
   "criado": "2026-11-25T13:05:13+00:00",
   "atualizado": "2026-11-27T12:56:42+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-do-cartel-cartel-heist",
-  "titulo": "Roubo do Cartel (Cartel Heist)",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Missão principal do Capítulo 3. Siga este guia para obter o pagamento máximo de 11 milhões e salvar a personagem Nicole.",
-  "resumo_original": "Complete the Cartel Heist perfectly to get the maximum $11 million payout and save Nicole from dying in Chapter 3.",
-  "passos": [
-   "Complete as 4 missões de preparação: Company Property, Safe Word, The Missing Link e Hidden Charges.",
-   "Reúna os reféns conforme instruído.",
-   "Evite o erro do elevador de Raul e abra o portão de segurança.",
-   "Posicione Jason no telhado.",
-   "Realize o minijogo de abertura do cofre com perfeição.",
-   "Colete o valor máximo de 11 milhões."
-  ],
-  "locais": [],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 11000000,
-  "spoiler": true,
-  "confianca": "baixa",
-  "alerta": "O vídeo faz alegações sobre o conteúdo de GTA 6 que ainda não foi lançado oficialmente ou confirmado pela Rockstar Games. Pode tratar-se de conteúdo especulativo ou modificado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0zkiPTVjyX0",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 Cartel Heist Guide – Perfect Run, Save Nicole & Get $11 Million Max Money",
-    "video_id": "0zkiPTVjyX0",
-    "imagem": "https://i.ytimg.com/vi/0zkiPTVjyX0/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=PdZyY65hBmY",
-    "autor": "Jay Dunna ",
-    "titulo": "How to Do The PERFECT CARTEL HEIST in GTA 6 ($10M+ & Save Everyone)",
-    "video_id": "PdZyY65hBmY",
-    "imagem": "https://i.ytimg.com/vi/PdZyY65hBmY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-27T04:58:03+00:00",
-  "atualizado": "2026-11-27T12:56:36+00:00",
   "status": "retido"
  },
  {
