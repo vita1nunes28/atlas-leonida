@@ -1,5 +1,1271 @@
 [
  {
+  "id": "gun-armas-de-gta-vi",
+  "titulo": "Armas de GTA VI",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lista completa de armamentos dividida por categorias, confirmada para o estado de Leonida.",
+  "resumo_original": "The following table lists weapons appearing in Grand Theft Auto VI.",
+  "passos": [
+   "Consulte a lista de classificações: Melee, Pistols, Revolvers, Shotguns, SMGs, Assault rifles, Tactical rifles, Sniper rifles, Machine guns, Launchers e Thrown."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:28+00:00",
+  "atualizado": "2026-11-29T20:52:09+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-bugatti-divo-gratuita",
+  "titulo": "Bugatti Divo gratuita",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo alega ensinar como obter uma Bugatti Divo de 1 milhão de dólares em uma garagem secreta no GTA 6.",
+  "resumo_original": "Descubra como conseguir uma Bugatti Divo de 1 milhão de dólares dentro de uma garagem secreta no GTA 6.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O GTA 6 ainda não foi lançado. O vídeo trata-se de um conteúdo especulativo ou clickbait, visto que não há gameplay real do jogo disponível para validar tal localização.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4mFJyHLtlYk",
+    "autor": "GaropabaBR",
+    "titulo": "COMO PEGAR UMA BUGATTI DE $1.000.000 GRÁTIS NO GTA 6! 🤯#gta6 #gta6tips",
+    "video_id": "4mFJyHLtlYk",
+    "imagem": "https://i.ytimg.com/vi/4mFJyHLtlYk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:49:43+00:00",
+  "atualizado": "2026-11-29T20:49:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-do-paul-walker",
+  "titulo": "Carro do Paul Walker",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Veículo icônico escondido em uma garagem, requer entrega para NPC específico.",
+  "resumo_original": "O carro do Paul Walker (Velozes e Furiosos): garagem em Vespucci Island; leve pro Moses no capítulo 2, que o primeiro registro sai de graça",
+  "passos": [
+   "Vá até a garagem em Vespucci Island.",
+   "Pegue o veículo.",
+   "Leve até o personagem Moses durante o capítulo 2 para registrar gratuitamente."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem em Vespucci Island",
+    "onde": "Vespucci Island",
+    "detalhe": "Local de guarda do veículo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "10 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte menciona a existência, mas trata-se de um conteúdo visual não detalhado textualmente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xU3VMbon1PU",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 Chapter 2 COMPLETE WALKTHROUGH (All Missions & Missables)",
+    "video_id": "xU3VMbon1PU",
+    "imagem": "https://i.ytimg.com/vi/xU3VMbon1PU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3fxKJtgxwL0",
+    "autor": "Astron TV",
+    "titulo": "GTA 6: 5 carros raros de graça e onde achar #Shorts #gta6 #gta #dicas",
+    "video_id": "3fxKJtgxwL0",
+    "imagem": "https://i.ytimg.com/vi/3fxKJtgxwL0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T08:55:05+00:00",
+  "atualizado": "2026-11-29T20:49:29+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-supercarro-de-oncinha",
+  "titulo": "Supercarro de Oncinha",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Supercarro com estampa de oncinha localizado em uma mansão privada.",
+  "resumo_original": "Supercarro de oncinha: mansão em Starfish Island (vai a pé e pula o muro)",
+  "passos": [
+   "Vá até Starfish Island.",
+   "Dirija-se à mansão.",
+   "Entre a pé e pule o muro para acessar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Starfish Island",
+    "onde": "Starfish Island",
+    "detalhe": "Dentro da propriedade, acessível pulando o muro."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um Short de procedência duvidosa sobre um jogo ainda não lançado com tais detalhes específicos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3fxKJtgxwL0",
+    "autor": "Astron TV",
+    "titulo": "GTA 6: 5 carros raros de graça e onde achar #Shorts #gta6 #gta #dicas",
+    "video_id": "3fxKJtgxwL0",
+    "imagem": "https://i.ytimg.com/vi/3fxKJtgxwL0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:49:29+00:00",
+  "atualizado": "2026-11-29T20:49:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-supercarro-de-ouro-crimson-palms",
+  "titulo": "Supercarro de Ouro (Crimson Palms)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Supercarro dourado estacionado sob a sacada. O veículo possui rastreador e não freia.",
+  "resumo_original": "Supercarro de ouro: sob a sacada do Crimson Palms, Washington Beach (tem rastreador avançado, então não freia!)",
+  "passos": [
+   "Vá até Washington Beach.",
+   "Localize o Crimson Palms.",
+   "Encontre o carro sob a sacada."
+  ],
+  "locais": [
+   {
+    "nome": "Crimson Palms",
+    "onde": "Washington Beach",
+    "detalhe": "Sob a sacada do local."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "1 minuto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação de procedência duvidosa; mecânica de 'não freia' indica possível erro de tradução ou especulação de jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3fxKJtgxwL0",
+    "autor": "Astron TV",
+    "titulo": "GTA 6: 5 carros raros de graça e onde achar #Shorts #gta6 #gta #dicas",
+    "video_id": "3fxKJtgxwL0",
+    "imagem": "https://i.ytimg.com/vi/3fxKJtgxwL0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:49:29+00:00",
+  "atualizado": "2026-11-29T20:49:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-supercarro-roxo",
+  "titulo": "Supercarro Roxo",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Supercarro roxo localizado dentro de um contêiner.",
+  "resumo_original": "Supercarro roxo: contêiner do Chatfield Storage, Waxman Island",
+  "passos": [
+   "Vá até Waxman Island.",
+   "Localize o Chatfield Storage.",
+   "Abra o contêiner indicado."
+  ],
+  "locais": [
+   {
+    "nome": "Chatfield Storage",
+    "onde": "Waxman Island",
+    "detalhe": "Dentro de um dos contêineres."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo não possui confirmação oficial em guias estabelecidos de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3fxKJtgxwL0",
+    "autor": "Astron TV",
+    "titulo": "GTA 6: 5 carros raros de graça e onde achar #Shorts #gta6 #gta #dicas",
+    "video_id": "3fxKJtgxwL0",
+    "imagem": "https://i.ytimg.com/vi/3fxKJtgxwL0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:49:29+00:00",
+  "atualizado": "2026-11-29T20:49:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-cheetah-1010",
+  "titulo": "Cheetah 1010",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo desbloqueado através de caça aos murais e código de acesso.",
+  "resumo_original": "Cheetah 1010: fotografa os 5 murais do 1010, vai ao depósito no sul de Salton e digita o código 1010",
+  "passos": [
+   "Fotografe os 5 murais marcados como '1010'.",
+   "Vá ao depósito no sul de Salton.",
+   "Digite o código '1010' no terminal."
+  ],
+  "locais": [
+   {
+    "nome": "Depósito em Salton",
+    "onde": "Sul de Salton",
+    "detalhe": "Local onde se digita o código."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "15 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo ou baseado em mods/clickbait de redes sociais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3fxKJtgxwL0",
+    "autor": "Astron TV",
+    "titulo": "GTA 6: 5 carros raros de graça e onde achar #Shorts #gta6 #gta #dicas",
+    "video_id": "3fxKJtgxwL0",
+    "imagem": "https://i.ytimg.com/vi/3fxKJtgxwL0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:49:29+00:00",
+  "atualizado": "2026-11-29T20:49:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-de-caminhao-blindado",
+  "titulo": "Roubo de Caminhão Blindado",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para realizar o assalto a caminhões blindados garantindo o lucro específico.",
+  "resumo_original": "Armoured truck hold-up ($21,600)",
+  "passos": [
+   "Siga o caminhão e aguarde o momento oportuno.",
+   "Utilize uma bomba adesiva no veículo.",
+   "Realize a abordagem para coletar o valor de $21.600."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 21600,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bcBLntak24g",
+    "autor": "BennyCentral",
+    "titulo": "GTA 6 - 50 HUGE Robbery Tips You NEED to Know (Banks, Vaults & Stores)",
+    "video_id": "bcBLntak24g",
+    "imagem": "https://i.ytimg.com/vi/bcBLntak24g/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:49:15+00:00",
+  "atualizado": "2026-11-29T20:49:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-a-loja-de-emprestimos-payday-loan",
+  "titulo": "Roubo a Loja de Empréstimos (Payday Loan)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Assalto a lojas de empréstimo focando no valor de ganho mencionado.",
+  "resumo_original": "Payday loan store robbery ($17,460)",
+  "passos": [
+   "Entre no estabelecimento.",
+   "Neutralize a segurança ou ameace os funcionários.",
+   "Colete o montante de $17.460."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 17460,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bcBLntak24g",
+    "autor": "BennyCentral",
+    "titulo": "GTA 6 - 50 HUGE Robbery Tips You NEED to Know (Banks, Vaults & Stores)",
+    "video_id": "bcBLntak24g",
+    "imagem": "https://i.ytimg.com/vi/bcBLntak24g/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:49:15+00:00",
+  "atualizado": "2026-11-29T20:49:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-ao-cofre-do-banco-safe-only",
+  "titulo": "Assalto ao Cofre do Banco (Safe-Only)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método otimizado para roubar apenas o cofre do banco sem passar por todas as etapas de um assalto completo.",
+  "resumo_original": "The safe-only bank run ($80,000+)",
+  "passos": [
+   "Obtenha o código do cofre através do computador de segurança.",
+   "Acesse a área do cofre.",
+   "Realize a abertura para obter pelo menos $80.000."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 80000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bcBLntak24g",
+    "autor": "BennyCentral",
+    "titulo": "GTA 6 - 50 HUGE Robbery Tips You NEED to Know (Banks, Vaults & Stores)",
+    "video_id": "bcBLntak24g",
+    "imagem": "https://i.ytimg.com/vi/bcBLntak24g/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:49:15+00:00",
+  "atualizado": "2026-11-29T20:49:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-completo-ao-cofre-full-sweep",
+  "titulo": "Assalto Completo ao Cofre (Full Sweep)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "O método de assalto mais lucrativo em cofres de bancos.",
+  "resumo_original": "The full sweep ($150,000+)",
+  "passos": [
+   "Entre pelos fundos do banco.",
+   "Priorize a coleta das notas marcadas.",
+   "Utilize uma única explosão controlada no cofre.",
+   "Evite alarmes (salve o jogo antes se possível) para garantir o ganho superior a $150.000."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 150000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bcBLntak24g",
+    "autor": "BennyCentral",
+    "titulo": "GTA 6 - 50 HUGE Robbery Tips You NEED to Know (Banks, Vaults & Stores)",
+    "video_id": "bcBLntak24g",
+    "imagem": "https://i.ytimg.com/vi/bcBLntak24g/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:49:15+00:00",
+  "atualizado": "2026-11-29T20:49:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-bugatti-secreto",
+  "titulo": "Bugatti Secreto",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo especial desbloqueado ao encontrar 10 tags espalhadas pelo mapa.",
+  "resumo_original": "How to Get the Secret Bugatti in GTA 6 (All 10 Tag Locations FULL TUTORIAL)",
+  "passos": [
+   "Encontre as 10 tags espalhadas pelo mapa de Leonida."
+  ],
+  "locais": [
+   {
+    "nome": "Locais das 10 Tags",
+    "onde": "Mapa de Leonida",
+    "detalhe": "O vídeo promete mostrar todos os 10 locais das pichações."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um 'Shorts' promocional que não mostra o conteúdo real, apenas promete o tutorial no título sem evidências visuais claras no texto fornecido.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Iv2rbERXbTg",
+    "autor": "Six Stars Deep",
+    "titulo": "How to Get the Secret Bugatti in GTA 6 (All 10 Tag Locations FULL TUTORIAL) #gta6 #shorts",
+    "video_id": "Iv2rbERXbTg",
+    "imagem": "https://i.ytimg.com/vi/Iv2rbERXbTg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:49:03+00:00",
+  "atualizado": "2026-11-29T20:49:03+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-espingarda-hellspawn-hellspawn-shotgun",
+  "titulo": "Espingarda Hellspawn (Hellspawn Shotgun)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma suposta arma especial chamada Hellspawn Shotgun que pode ser obtida em uma localidade secreta que remete ao \"inferno\".",
+  "resumo_original": "Hellspawn Shotgun in a secret hell location.",
+  "passos": [
+   "O vídeo não demonstra o método de obtenção nem a localização exata da arma."
+  ],
+  "locais": [
+   {
+    "nome": "Localização secreta (Hell)",
+    "onde": "",
+    "detalhe": "O vídeo não fornece detalhes geográficos ou visuais suficientes para identificar o local no mapa."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é altamente especulativo, utiliza imagens que parecem ser de mods ou montagens (de outros jogos ou edições) e não apresenta nenhuma evidência real de gameplay de GTA VI, já que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4KyC0dSoQ0w",
+    "autor": "Whoh",
+    "titulo": "GTA 6 Secret Location takes you straight to HELL..",
+    "video_id": "4KyC0dSoQ0w",
+    "imagem": "https://i.ytimg.com/vi/4KyC0dSoQ0w/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:48:55+00:00",
+  "atualizado": "2026-11-29T20:48:55+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-laboratorio-submerso-sunken-lab",
+  "titulo": "Laboratório Submerso (Sunken Lab)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um laboratório subaquático secreto contendo um meteorito brilhante e registros de áudio sobre um bilionário chamado Burg.",
+  "resumo_original": "Secret sunken lab near Little Hardin Island hides a glowing meteorite and creepy chats about a billionaire named Burg.",
+  "passos": [
+   "Navegue até as proximidades de Little Hardin Island.",
+   "Mergulhe até encontrar a estrutura do laboratório.",
+   "Acesse o interior nadando por baixo da base da estrutura."
+  ],
+  "locais": [
+   {
+    "nome": "Laboratório Submerso",
+    "onde": "Próximo a Little Hardin Island",
+    "detalhe": "Estrutura subaquática com acesso pela parte inferior"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "5 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Fiqi4bxQQiI",
+    "autor": "Viceprint",
+    "titulo": "The CREEPIEST Place Under the Water in GTA 6! (Secret Lab)",
+    "video_id": "Fiqi4bxQQiI",
+    "imagem": "https://i.ytimg.com/vi/Fiqi4bxQQiI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:48:20+00:00",
+  "atualizado": "2026-11-29T20:48:20+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-localizacoes-de-supercarros-secretos",
+  "titulo": "Localizações de Supercarros Secretos",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo alega conter 5 localizações de veículos raros, como Lamborghini Urus dourado, Aventador dourado e Ferrari F8 Tributo, além de itens colecionáveis.",
+  "resumo_original": "5 locations where you can find rare and expensive vehicles, including a golden Lamborghini Urus, a golden Aventador, a Ferrari F8 Tributo and more!",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "5 Locais Secretos",
+    "onde": "Não especificado",
+    "detalhe": "O vídeo menciona a existência de 5 locais não revelados na descrição."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é genérico, não apresenta imagens reais de gameplay do jogo e o jogo GTA 6 ainda não foi lançado para que tais locais existam ou sejam verificáveis.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PPQfRz6i4Sw",
+    "autor": "Gatorbait",
+    "titulo": "5 SECRET CAR LOCATIONS in GTA 6! 🏎️ #GTA6 #GTAVI #GTA6Cars #GTA6Secrets #Supercars #GamingShorts",
+    "video_id": "PPQfRz6i4Sw",
+    "imagem": "https://i.ytimg.com/vi/PPQfRz6i4Sw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:48:16+00:00",
+  "atualizado": "2026-11-29T20:48:16+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-secretos",
+  "titulo": "Colecionáveis Secretos",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "O vídeo afirma que é possível coletar uma camiseta escondida e dois cards de futebol de times (football trading cards) em um dos locais dos veículos.",
+  "resumo_original": "you can also collect a hidden T-shirt and two football trading cards!",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Local não especificado",
+    "onde": "Não especificado",
+    "detalhe": "O vídeo não fornece as coordenadas ou descrições dos locais dos colecionáveis."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O GTA 6 ainda não foi lançado, tornando a existência desses itens no jogo impossível de confirmar através desta fonte.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PPQfRz6i4Sw",
+    "autor": "Gatorbait",
+    "titulo": "5 SECRET CAR LOCATIONS in GTA 6! 🏎️ #GTA6 #GTAVI #GTA6Cars #GTA6Secrets #Supercars #GamingShorts",
+    "video_id": "PPQfRz6i4Sw",
+    "imagem": "https://i.ytimg.com/vi/PPQfRz6i4Sw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:48:16+00:00",
+  "atualizado": "2026-11-29T20:48:16+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-1970-chevrolet-chevelle-ss",
+  "titulo": "1970 Chevrolet Chevelle SS",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo inspirado no clássico de Dominic Toretto em Velozes e Furiosos.",
+  "resumo_original": "1970 Chevrolet Chevelle SS (Dominic Toretto)",
+  "passos": [
+   "Vá até a localização indicada no marcador de 0:03 do vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "Localização específica conforme timestamp 0:03"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O conteúdo é baseado em gameplay de um canal, a confiabilidade depende da verificação visual dos locais no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=n25U6ZIHl1Y",
+    "autor": "Southern Vice",
+    "titulo": "I Found 6 Secret Fast & Furious Cars in GTA 6",
+    "video_id": "n25U6ZIHl1Y",
+    "imagem": "https://i.ytimg.com/vi/n25U6ZIHl1Y/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:47:24+00:00",
+  "atualizado": "2026-11-29T20:47:24+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-1969-dodge-charger-daytona",
+  "titulo": "1969 Dodge Charger Daytona",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Carro baseado no icônico modelo utilizado por Dominic Toretto.",
+  "resumo_original": "1969 Dodge Charger Daytona (Dominic Toretto)",
+  "passos": [
+   "Vá até a localização indicada no marcador de 1:29 do vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "Localização específica conforme timestamp 1:29"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O conteúdo é baseado em gameplay de um canal, a confiabilidade depende da verificação visual dos locais no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=n25U6ZIHl1Y",
+    "autor": "Southern Vice",
+    "titulo": "I Found 6 Secret Fast & Furious Cars in GTA 6",
+    "video_id": "n25U6ZIHl1Y",
+    "imagem": "https://i.ytimg.com/vi/n25U6ZIHl1Y/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:47:24+00:00",
+  "atualizado": "2026-11-29T20:47:24+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-1995-mitsubishi-eclipse-rs",
+  "titulo": "1995 Mitsubishi Eclipse RS",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Réplica do carro de tunagem de Brian O'Conner.",
+  "resumo_original": "1995 Mitsubishi Eclipse RS (Brian O'Conner)",
+  "passos": [
+   "Vá até a localização indicada no marcador de 3:08 do vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "Localização específica conforme timestamp 3:08"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O conteúdo é baseado em gameplay de um canal, a confiabilidade depende da verificação visual dos locais no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=n25U6ZIHl1Y",
+    "autor": "Southern Vice",
+    "titulo": "I Found 6 Secret Fast & Furious Cars in GTA 6",
+    "video_id": "n25U6ZIHl1Y",
+    "imagem": "https://i.ytimg.com/vi/n25U6ZIHl1Y/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:47:24+00:00",
+  "atualizado": "2026-11-29T20:47:24+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-1970-dodge-charger-r-t",
+  "titulo": "1970 Dodge Charger R/T",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "O lendário muscle car de Dominic Toretto.",
+  "resumo_original": "1970 Dodge Charger R/T (Dominic Toretto)",
+  "passos": [
+   "Vá até a localização indicada no marcador de 4:40 do vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "Localização específica conforme timestamp 4:40"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O conteúdo é baseado em gameplay de um canal, a confiabilidade depende da verificação visual dos locais no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=n25U6ZIHl1Y",
+    "autor": "Southern Vice",
+    "titulo": "I Found 6 Secret Fast & Furious Cars in GTA 6",
+    "video_id": "n25U6ZIHl1Y",
+    "imagem": "https://i.ytimg.com/vi/n25U6ZIHl1Y/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:47:24+00:00",
+  "atualizado": "2026-11-29T20:47:24+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-dodge-challenger-srt8",
+  "titulo": "Dodge Challenger SRT8",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Modelo inspirado no veículo de Toretto.",
+  "resumo_original": "Dodge Challenger SRT8 (Dominic Toretto)",
+  "passos": [
+   "Vá até a localização indicada no marcador de 6:04 do vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "Localização específica conforme timestamp 6:04"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O conteúdo é baseado em gameplay de um canal, a confiabilidade depende da verificação visual dos locais no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=n25U6ZIHl1Y",
+    "autor": "Southern Vice",
+    "titulo": "I Found 6 Secret Fast & Furious Cars in GTA 6",
+    "video_id": "n25U6ZIHl1Y",
+    "imagem": "https://i.ytimg.com/vi/n25U6ZIHl1Y/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:47:24+00:00",
+  "atualizado": "2026-11-29T20:47:24+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-nissan-skyline-gt-r",
+  "titulo": "Nissan Skyline GT-R",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "O icônico carro tunado de Brian O'Conner.",
+  "resumo_original": "Nissan Skyline GT-R (Brian O'Conner)",
+  "passos": [
+   "Vá até a localização indicada no marcador de 7:19 do vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "Localização específica conforme timestamp 7:19"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O conteúdo é baseado em gameplay de um canal, a confiabilidade depende da verificação visual dos locais no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=n25U6ZIHl1Y",
+    "autor": "Southern Vice",
+    "titulo": "I Found 6 Secret Fast & Furious Cars in GTA 6",
+    "video_id": "n25U6ZIHl1Y",
+    "imagem": "https://i.ytimg.com/vi/n25U6ZIHl1Y/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:47:24+00:00",
+  "atualizado": "2026-11-29T20:47:24+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-base-secreta-submarina-de-pesquisa",
+  "titulo": "Base Secreta Submarina de Pesquisa",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Instalação governamental submersa contendo itens valiosos e informações secretas sobre bases alienígenas.",
+  "resumo_original": "Secret underwater government research facility containing loot and lore logs.",
+  "passos": [
+   "Navegue até a boia amarela gigante chamada 'Berg' a leste de Little Harden Island.",
+   "Mergulhe diretamente abaixo da boia.",
+   "Nade para dentro do laboratório submarino iluminado."
+  ],
+  "locais": [
+   {
+    "nome": "Base de pesquisa subaquática",
+    "onde": "Leste de Little Harden Island",
+    "detalhe": "Localizada abaixo da boia amarela 'Berg'"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo e a descrição apresentam informações como um 'Easter egg' de um jogo que ainda não foi lançado, tratando especulação como fato confirmado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9mAKRAswrZM",
+    "autor": "GTA 6 Radar",
+    "titulo": "GTA 6 Secret Underwater Base Easter Egg! Hidden Treasure 🌊🛸 #gta6 #gta6radared",
+    "video_id": "9mAKRAswrZM",
+    "imagem": "https://i.ytimg.com/vi/9mAKRAswrZM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:47:15+00:00",
+  "atualizado": "2026-11-29T20:47:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-douradas-secretas-capitulo-1",
+  "titulo": "Armas Douradas Secretas (Capítulo 1)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização de duas armas raras com acabamento dourado encontradas durante o primeiro capítulo do jogo.",
+  "resumo_original": "2 Secret Gold Weapons Locations in GTA 6 (Chapter 1)",
+  "passos": [
+   "Explore as áreas indicadas no vídeo para localizar as armas secretas."
+  ],
+  "locais": [
+   {
+    "nome": "Locais Secretos",
+    "onde": "Mapa do Capítulo 1",
+    "detalhe": "Armas douradas escondidas pelo cenário"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um Short genérico que não exibe visualmente os locais específicos ou o método de obtenção, tratando-se de conteúdo clickbait sem prova concreta.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=F3LT9sZrDxw",
+    "autor": "HeroforFun",
+    "titulo": "2 Secret Gold Weapons Locations in GTA 6 (Chapter 1) #gta6 #gaming #shorts",
+    "video_id": "F3LT9sZrDxw",
+    "imagem": "https://i.ytimg.com/vi/F3LT9sZrDxw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:46:01+00:00",
+  "atualizado": "2026-11-29T20:46:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-espingarda-secreta-em-case-de-armas",
+  "titulo": "Espingarda Secreta em Case de Armas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma espingarda escondida dentro de uma maleta de armas encontrada durante a exploração do mapa.",
+  "resumo_original": "A secret shotgun hidden inside a weapon case that you could easily miss while exploring.",
+  "passos": [
+   "Explore o mapa para encontrar a maleta de armas escondida.",
+   "Interaja com a maleta para coletar a espingarda."
+  ],
+  "locais": [
+   {
+    "nome": "Local de loot secreto",
+    "onde": "",
+    "detalhe": "Localização exata não revelada no vídeo, apenas mencionada como um ponto de loot."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait que não mostra a localização real no mapa, apenas menciona a existência da arma.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8KKsCAVgjWM",
+    "autor": "VibeWithViceCity",
+    "titulo": "This Is ONE Of The BEST LOOT Spots In GTA 6! #gta6 #shorts",
+    "video_id": "8KKsCAVgjWM",
+    "imagem": "https://i.ytimg.com/vi/8KKsCAVgjWM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:45:19+00:00",
+  "atualizado": "2026-11-29T20:45:19+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-assassins-nipper-38-pistol",
+  "titulo": "Assassins Nipper .38 Pistol",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola lendária disponível para coleta.",
+  "resumo_original": "Assassin Nipper .38 Pistol",
+  "passos": [
+   "Localize a arma no mundo do jogo."
+  ],
+  "locais": [
+   {
+    "nome": "Local de spawn da Assassin Nipper",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra a localização real no jogo, apenas lista o nome da arma. Não há prova visual ou geográfica.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
+    "autor": "Caspahz",
+    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
+    "video_id": "-3sXgmXlubI",
+    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8T84MoOrd5c",
+    "autor": "FlayHQ",
+    "titulo": "3 SECRET Legendary Gun Locations in GTA 6!",
+    "video_id": "8T84MoOrd5c",
+    "imagem": "https://i.ytimg.com/vi/8T84MoOrd5c/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tj6NX3Q7AOM",
+    "autor": "Zyro",
+    "titulo": "10 Secret Legendary Weapon Locations in GTA 6",
+    "video_id": "tj6NX3Q7AOM",
+    "imagem": "https://i.ytimg.com/vi/tj6NX3Q7AOM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T20:38:19+00:00",
+  "atualizado": "2026-11-29T20:43:23+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-kvga-semi-auto-shotgun",
+  "titulo": "KVGA Semi Auto Shotgun",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma espingarda semiautomática lendária.",
+  "resumo_original": "KVGA Semi Auto Shotgun",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo; não há prova visual ou localização descrita no conteúdo, tratando-se apenas de uma lista de nomes sem instrução de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tj6NX3Q7AOM",
+    "autor": "Zyro",
+    "titulo": "10 Secret Legendary Weapon Locations in GTA 6",
+    "video_id": "tj6NX3Q7AOM",
+    "imagem": "https://i.ytimg.com/vi/tj6NX3Q7AOM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:43:23+00:00",
+  "atualizado": "2026-11-29T20:43:23+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-black-eagle-semi-auto-sniper",
+  "titulo": "Black Eagle Semi Auto Sniper",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um rifle de precisão semiautomático lendário.",
+  "resumo_original": "Black Eagle Semi Auto Sniper",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo meramente especulativo sem demonstração de localização ou método de aquisição.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tj6NX3Q7AOM",
+    "autor": "Zyro",
+    "titulo": "10 Secret Legendary Weapon Locations in GTA 6",
+    "video_id": "tj6NX3Q7AOM",
+    "imagem": "https://i.ytimg.com/vi/tj6NX3Q7AOM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:43:23+00:00",
+  "atualizado": "2026-11-29T20:43:23+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-guardia-brothers-smg",
+  "titulo": "Guardia Brothers SMG",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma submetralhadora lendária.",
+  "resumo_original": "Guardia Brothers SMG",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo meramente especulativo sem demonstração de localização ou método de aquisição.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tj6NX3Q7AOM",
+    "autor": "Zyro",
+    "titulo": "10 Secret Legendary Weapon Locations in GTA 6",
+    "video_id": "tj6NX3Q7AOM",
+    "imagem": "https://i.ytimg.com/vi/tj6NX3Q7AOM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:43:23+00:00",
+  "atualizado": "2026-11-29T20:43:23+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-gold-ak47",
+  "titulo": "Gold AK47",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um fuzil AK47 dourado lendário.",
+  "resumo_original": "Gold AK47",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo meramente especulativo sem demonstração de localização ou método de aquisição.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tj6NX3Q7AOM",
+    "autor": "Zyro",
+    "titulo": "10 Secret Legendary Weapon Locations in GTA 6",
+    "video_id": "tj6NX3Q7AOM",
+    "imagem": "https://i.ytimg.com/vi/tj6NX3Q7AOM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:43:23+00:00",
+  "atualizado": "2026-11-29T20:43:23+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-glock-switch",
+  "titulo": "Glock Switch",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma modificação ou variação lendária para pistola.",
+  "resumo_original": "Glock Switch",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo meramente especulativo sem demonstração de localização ou método de aquisição.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tj6NX3Q7AOM",
+    "autor": "Zyro",
+    "titulo": "10 Secret Legendary Weapon Locations in GTA 6",
+    "video_id": "tj6NX3Q7AOM",
+    "imagem": "https://i.ytimg.com/vi/tj6NX3Q7AOM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:43:23+00:00",
+  "atualizado": "2026-11-29T20:43:23+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-m4-scoped-ar",
+  "titulo": "M4 Scoped AR",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um fuzil de assalto M4 equipado com mira.",
+  "resumo_original": "M4 Scoped AR",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo meramente especulativo sem demonstração de localização ou método de aquisição.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tj6NX3Q7AOM",
+    "autor": "Zyro",
+    "titulo": "10 Secret Legendary Weapon Locations in GTA 6",
+    "video_id": "tj6NX3Q7AOM",
+    "imagem": "https://i.ytimg.com/vi/tj6NX3Q7AOM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:43:23+00:00",
+  "atualizado": "2026-11-29T20:43:23+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-sniper-shotgun",
+  "titulo": "Sniper Shotgun",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma espingarda de longo alcance lendária.",
+  "resumo_original": "Sniper Shotgun",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo meramente especulativo sem demonstração de localização ou método de aquisição.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tj6NX3Q7AOM",
+    "autor": "Zyro",
+    "titulo": "10 Secret Legendary Weapon Locations in GTA 6",
+    "video_id": "tj6NX3Q7AOM",
+    "imagem": "https://i.ytimg.com/vi/tj6NX3Q7AOM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:43:23+00:00",
+  "atualizado": "2026-11-29T20:43:23+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-scoped-vatra-smg",
+  "titulo": "Scoped Vatra SMG",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma submetralhadora Vatra equipada com mira.",
+  "resumo_original": "Scoped Vatra SMG",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo meramente especulativo sem demonstração de localização ou método de aquisição.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tj6NX3Q7AOM",
+    "autor": "Zyro",
+    "titulo": "10 Secret Legendary Weapon Locations in GTA 6",
+    "video_id": "tj6NX3Q7AOM",
+    "imagem": "https://i.ytimg.com/vi/tj6NX3Q7AOM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:43:23+00:00",
+  "atualizado": "2026-11-29T20:43:23+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-gold-scar",
+  "titulo": "Gold Scar",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um fuzil Scar dourado lendário.",
+  "resumo_original": "Gold Scar",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo meramente especulativo sem demonstração de localização ou método de aquisição.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tj6NX3Q7AOM",
+    "autor": "Zyro",
+    "titulo": "10 Secret Legendary Weapon Locations in GTA 6",
+    "video_id": "tj6NX3Q7AOM",
+    "imagem": "https://i.ytimg.com/vi/tj6NX3Q7AOM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:43:23+00:00",
+  "atualizado": "2026-11-29T20:43:23+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-cartas-nine1nine",
+  "titulo": "Colecionáveis: Cartas Nine1Nine",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 36 cartas colecionáveis da marca Nine1Nine espalhadas pelo mundo de GTA 6 para ajudar no progresso de 100%.",
+  "resumo_original": "There are 36 Nine1Nine Collectible cards in GTA 6 to help towards 100%.",
+  "passos": [
+   "Siga os locais indicados pelas marcações de tempo no vídeo para encontrar todas as 36 cartas."
+  ],
+  "locais": [
+   {
+    "nome": "Diversos",
+    "onde": "Mundo de GTA 6",
+    "detalhe": "Cartas variando entre variantes de cores como Silver, Purple, Pink, Gold, Deep Red e Bronze."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "18 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo afirma ser sobre GTA 6, mas o jogo ainda não foi lançado. Trata-se provavelmente de um vídeo de clickbait utilizando mods ou fan-art, dado que o conteúdo não condiz com as informações oficiais atuais sobre o jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JjFUmGFGXv0",
+    "autor": "IFreeMz",
+    "titulo": "GTA 6 NINE1NINE Collectible Card Locations - All 36 Nine1nine Collectable Cards",
+    "video_id": "JjFUmGFGXv0",
+    "imagem": "https://i.ytimg.com/vi/JjFUmGFGXv0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:40:33+00:00",
+  "atualizado": "2026-11-29T20:40:33+00:00",
+  "status": "retido"
+ },
+ {
   "id": "gun-mustang-357",
   "titulo": "Mustang .357",
   "categoria": "gun",
@@ -2837,51 +4103,6 @@
   "criado": "2026-11-24T00:47:19+00:00",
   "atualizado": "2026-11-29T04:57:10+00:00",
   "status": "confirmado"
- },
- {
-  "id": "gun-assassins-nipper-38-pistol",
-  "titulo": "Assassins Nipper .38 Pistol",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Pistola lendária disponível para coleta.",
-  "resumo_original": "Assassin Nipper .38 Pistol",
-  "passos": [
-   "Localize a arma no mundo do jogo."
-  ],
-  "locais": [
-   {
-    "nome": "Local de spawn da Assassin Nipper",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo não mostra a localização real no jogo, apenas lista o nome da arma. Não há prova visual ou geográfica.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
-    "autor": "Caspahz",
-    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
-    "video_id": "-3sXgmXlubI",
-    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8T84MoOrd5c",
-    "autor": "FlayHQ",
-    "titulo": "3 SECRET Legendary Gun Locations in GTA 6!",
-    "video_id": "8T84MoOrd5c",
-    "imagem": "https://i.ytimg.com/vi/8T84MoOrd5c/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T20:38:19+00:00",
-  "atualizado": "2026-11-29T04:57:10+00:00",
-  "status": "aguardando"
  },
  {
   "id": "gun-black-eagle-import-kalinga-50-cal",
@@ -7585,37 +8806,6 @@
   ],
   "criado": "2026-11-27T04:58:33+00:00",
   "atualizado": "2026-11-27T04:58:33+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-armas-de-gta-vi",
-  "titulo": "Armas de GTA VI",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Lista completa de armamentos dividida por categorias, confirmada para o estado de Leonida.",
-  "resumo_original": "The following table lists weapons appearing in Grand Theft Auto VI.",
-  "passos": [
-   "Consulte a lista de classificações: Melee, Pistols, Revolvers, Shotguns, SMGs, Assault rifles, Tactical rifles, Sniper rifles, Machine guns, Launchers e Thrown."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI/table",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:28+00:00",
-  "atualizado": "2026-11-27T04:58:28+00:00",
   "status": "confirmado"
  },
  {
@@ -19864,43 +21054,6 @@
   "spoiler": false,
   "confianca": "baixa",
   "alerta": "O vídeo afirma haver um carro lendário, mas não especifica o modelo ou a localização exata sem a visualização do vídeo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=xU3VMbon1PU",
-    "autor": "Jay Dunna ",
-    "titulo": "GTA 6 Chapter 2 COMPLETE WALKTHROUGH (All Missions & Missables)",
-    "video_id": "xU3VMbon1PU",
-    "imagem": "https://i.ytimg.com/vi/xU3VMbon1PU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T08:55:05+00:00",
-  "atualizado": "2026-11-24T08:55:05+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-carro-do-paul-walker",
-  "titulo": "Carro do Paul Walker",
-  "categoria": "car",
-  "regiao": "Port Gellhorn",
-  "resumo": "Veículo especial (Easter Egg) localizado em Port Gellhorn.",
-  "resumo_original": "Paul Walker's Car.",
-  "passos": [
-   "Localize o veículo seguindo as instruções do vídeo em 13:26."
-  ],
-  "locais": [
-   {
-    "nome": "Port Gellhorn",
-    "onde": "Port Gellhorn",
-    "detalhe": "Localização detalhada no vídeo em 13:26"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "A fonte menciona a existência, mas trata-se de um conteúdo visual não detalhado textualmente.",
   "fontes": [
    {
     "tipo": "YouTube",
