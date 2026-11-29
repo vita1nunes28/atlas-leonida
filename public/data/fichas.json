@@ -1,5 +1,418 @@
 [
  {
+  "id": "gun-mustang-357",
+  "titulo": "Mustang .357",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um revólver de calibre .357 fabricado pela Duke Arms Company.",
+  "resumo_original": "A Mustang .357 in Grand Theft Auto VI.",
+  "passos": [
+   "Procure pelo revólver Mustang .357, inspirado no Colt Python, fabricado pela Duke Arms."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/images",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/images",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Duke_carbine",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Unnamed GTA VI Duke carbine",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Duke_Arms_Company",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Duke Arms Company",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T02:59:58+00:00",
+  "atualizado": "2026-11-29T16:39:00+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-duke-carbine",
+  "titulo": "Duke Carbine",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Fuzil de assalto fabricado pela Duke Arms, inspirado na série Colt LE6920.",
+  "resumo_original": "An unnamed Duke carbine in Grand Theft Auto VI.",
+  "passos": [
+   "Obtenha o fuzil de assalto Duke Carbine no jogo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Duke_Arms_Company",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Duke Arms Company",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T16:39:00+00:00",
+  "atualizado": "2026-11-29T16:39:00+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-duke-special-ops-carbine",
+  "titulo": "Duke Special Ops Carbine",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Fuzil de assalto para operações especiais, inspirado no M4A1 Block II.",
+  "resumo_original": "An unnamed Duke special ops carbine in Grand Theft Auto VI.",
+  "passos": [
+   "Localize o modelo Special Ops da carabina Duke para combate especializado."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Duke_Arms_Company",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Duke Arms Company",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T16:39:00+00:00",
+  "atualizado": "2026-11-29T16:39:00+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-duke-assault-sniper-rifle",
+  "titulo": "Duke Assault Sniper Rifle",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Fuzil de precisão (sniper) fabricado pela Duke Arms.",
+  "resumo_original": "An unnamed Duke assault sniper rifle in Grand Theft Auto VI.",
+  "passos": [
+   "Utilize o fuzil sniper da Duke Arms para disparos de longa distância."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Duke_Arms_Company",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Duke Arms Company",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T16:39:00+00:00",
+  "atualizado": "2026-11-29T16:39:00+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-armas-brancas-melee",
+  "titulo": "Armas Brancas (Melee)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lista de armas brancas disponíveis em Leonida.",
+  "resumo_original": "List of melee weapons appearing in Grand Theft Auto VI.",
+  "passos": [
+   "Localize equipamentos de combate corporal como Baseball Bat, Baton, Brass Knuckles, facas (Bushcraft, Combat, Diving, EDC, Hunting, Survival, Switchblade), Crowbar, Hammer, Golf Club, Pipe Wrench, Pool Cue e o Coil Shocker."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T16:38:56+00:00",
+  "atualizado": "2026-11-29T16:38:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-pistolas-e-revolveres",
+  "titulo": "Pistolas e Revólveres",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Armas de fogo de porte curto listadas para o jogo.",
+  "resumo_original": "List of pistols and revolvers in GTA VI.",
+  "passos": [
+   "Obtenha modelos como Duke 1922, Fairview Kalinga .50, Flare Gun, Girardi (ES9, ES18), Klose (K17, K17 MCD), Schlamm DRX, Scorpio Nipper .38, Duke Mustang .357 e Hawk & Little (Morgan, Scorpio, Akulus) ou Wortham WCR1."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T16:38:56+00:00",
+  "atualizado": "2026-11-29T16:38:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-escopetas",
+  "titulo": "Escopetas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Armas de fogo de grosso calibre para curta distância.",
+  "resumo_original": "List of shotguns in GTA VI.",
+  "passos": [
+   "Utilize modelos de fabricantes como Fortune & Son, Girardi, Goodwin, Kozlov, Mason & Keen, Shrewsbury, ADB, BZI, Vatra Deever, Tech DSG, Schlamm, Vom Feuer, Wortham e Zhang Wu."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T16:38:56+00:00",
+  "atualizado": "2026-11-29T16:38:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-submetralhadoras-rifles-e-metralhadoras",
+  "titulo": "Submetralhadoras, Rifles e Metralhadoras",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Armas automáticas e de precisão listadas.",
+  "resumo_original": "List of submachine guns, assault/tactical/sniper rifles, and machine guns.",
+  "passos": [
+   "Procure por armamentos como ADB FRA, Duke 556, Hillinger Heathen, Kozlov (Hind, KZ-59), Vom Feuer VF-G1, Hawk & Little Mediator, Hillinger M306, Wortham (W-14, W-22), Fairview (FF-50, FF-SR), Fortune & Son Laird 350, Shrewsbury (SM-69, SMS-01) e ADB M350."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T16:38:56+00:00",
+  "atualizado": "2026-11-29T16:38:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-lancadores-e-explosivos",
+  "titulo": "Lançadores e Explosivos",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Armamento pesado, arremessáveis e de lançamento.",
+  "resumo_original": "List of launchers and thrown weapons.",
+  "passos": [
+   "Colete Deever Tech GLR40, Hauners H-AT, Hillinger Boomer, Speargun, Flash Grenade, Frag Grenade, Molotov e Sticky Bomb."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T16:38:56+00:00",
+  "atualizado": "2026-11-29T16:38:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-bug-de-dinheiro-infinito",
+  "titulo": "Bug de dinheiro infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Suposto glitch envolvendo vans e uma localização específica para obter dinheiro rapidamente.",
+  "resumo_original": "Existe um bug envolvendo vans e uma localização específica do mapa de GTA 6 que vai te deixar rico!",
+  "passos": [
+   "Localizar vans",
+   "Ir até a localização específica mencionada no vídeo (não detalhada)"
+  ],
+  "locais": [
+   {
+    "nome": "Localização específica",
+    "onde": "",
+    "detalhe": "Não especificada no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo sensacionalista (clickbait) que não apresenta demonstração real do método ou das localizações, tratando-se apenas de especulação ou publicidade enganosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s_KhgCmCWgM",
+    "autor": "Braun GTA 6",
+    "titulo": "BUG DE DINHEIRO FÁCIL NO GTA 6! FAÇA ENQUANTO AINDA DÁ!",
+    "video_id": "s_KhgCmCWgM",
+    "imagem": "https://i.ytimg.com/vi/s_KhgCmCWgM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T16:38:51+00:00",
+  "atualizado": "2026-11-29T16:38:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-braquage-do-cartel-sinfrontera-national-bank",
+  "titulo": "Braquage do Cartel (Sinfrontera National Bank)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Realize o roubo perfeito no Capítulo 3 salvando toda a equipe e garantindo 11 milhões.",
+  "resumo_original": "Le braquage PARFAIT de la fin du chapitre (le coup du cartel) à la Sinfrontera National Bank, pour rafler les 11 millions du coffre sans alarme.",
+  "passos": [
+   "Faça o reconhecimento do banco.",
+   "Recupere as 4 caixas de armas.",
+   "Treine a abertura do cofre.",
+   "Interrogue Monty com sucesso.",
+   "Destrua as 3 antenas de comunicação para maximizar o tempo.",
+   "Execute o roubo sem matar os guardas para manter a nota 'Profissional'.",
+   "Abra o cofre sem disparar o alarme e colete os 10 pacotes de 1 milhão."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Peacock Bay",
+    "detalhe": "Local do cofre de 11 milhões."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 11000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo é altamente sensacionalista. GTA 6 ainda não foi lançado e o conteúdo parece ser uma criação especulativa ou baseada em rumores/mods de jogos anteriores, visto que não há confirmação oficial das mecânicas descritas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7uGUA_ASJOc",
+    "autor": "SNIR",
+    "titulo": "GTA 6: Comment Réussir le Braquage du Chapitre 3 (Bons Choix, Sauver Tout le Monde, 11 Millions)",
+    "video_id": "7uGUA_ASJOc",
+    "imagem": "https://i.ytimg.com/vi/7uGUA_ASJOc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T16:37:07+00:00",
+  "atualizado": "2026-11-29T16:37:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-armadura-unica-de-monty",
+  "titulo": "Armadura Única de Monty",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Item colecionável/equipável obtido através da missão de interrogatório de Monty.",
+  "resumo_original": "Armure Unique de Monty (Le chaînon manquant)",
+  "passos": [
+   "Conclua o interrogatório de Monty durante a preparação do roubo."
+  ],
+  "locais": [
+   {
+    "nome": "Desconhecido",
+    "onde": "Peacock Bay",
+    "detalhe": "Obtido durante a sequência de interrogatório."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "A existência desta armadura específica é apresentada sem provas concretas, podendo ser conteúdo inventado para o vídeo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7uGUA_ASJOc",
+    "autor": "SNIR",
+    "titulo": "GTA 6: Comment Réussir le Braquage du Chapitre 3 (Bons Choix, Sauver Tout le Monde, 11 Millions)",
+    "video_id": "7uGUA_ASJOc",
+    "imagem": "https://i.ytimg.com/vi/7uGUA_ASJOc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T16:37:07+00:00",
+  "atualizado": "2026-11-29T16:37:07+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-reparos-e-customizacao-de-veiculos",
   "titulo": "Reparos e customização de veículos",
   "categoria": "car",
@@ -24963,43 +25376,6 @@
   ],
   "criado": "2026-11-23T03:00:30+00:00",
   "atualizado": "2026-11-23T03:00:30+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-mustang-357",
-  "titulo": "Mustang .357",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Pistola de grande calibre confirmada.",
-  "resumo_original": "Mustang .357 Pistol",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/images",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI/images",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Duke_carbine",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Unnamed GTA VI Duke carbine",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T02:59:58+00:00",
-  "atualizado": "2026-11-23T03:00:15+00:00",
   "status": "confirmado"
  },
  {
