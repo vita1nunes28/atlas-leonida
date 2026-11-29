@@ -1,5 +1,1059 @@
 [
  {
+  "id": "gun-armas-de-melee-brancas",
+  "titulo": "Armas de Melee (Brancas)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lista de armas de combate corpo a corpo confirmadas para o jogo.",
+  "resumo_original": "Melee weapons list.",
+  "passos": [
+   "Equipe o item através do menu de seleção de armas."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T04:58:07+00:00",
+  "atualizado": "2026-11-29T04:58:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-pistolas",
+  "titulo": "Pistolas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistolas disponíveis, incluindo modelos como Duke 1922, Girardi ES9, Klose K17 e Scorpio Nipper.",
+  "resumo_original": "Pistol weapon list.",
+  "passos": [
+   "Adquira em lojas de armas ou colete durante missões."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T04:58:07+00:00",
+  "atualizado": "2026-11-29T04:58:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-revolveres",
+  "titulo": "Revólveres",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Revólveres presentes no jogo, como o Duke Mustang .357 e modelos da Hawk & Little.",
+  "resumo_original": "Revolver weapon list.",
+  "passos": [
+   "Equipe o revólver no inventário."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T04:58:07+00:00",
+  "atualizado": "2026-11-29T04:58:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-shotguns",
+  "titulo": "Shotguns",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Espingardas variadas, incluindo modelos de fabricantes como Girardi, Mason & Keen e Shrewsbury.",
+  "resumo_original": "Shotgun weapon list.",
+  "passos": [
+   "Utilize para combate de curto alcance."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T04:58:07+00:00",
+  "atualizado": "2026-11-29T04:58:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-submetralhadoras-smgs",
+  "titulo": "Submetralhadoras (SMGs)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Submetralhadoras como ADB PD-90, BZI Vatra e Vom Feuer VF5.",
+  "resumo_original": "Submachine gun weapon list.",
+  "passos": [
+   "Ideal para disparos rápidos em movimento."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T04:58:07+00:00",
+  "atualizado": "2026-11-29T04:58:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-fuzis-de-assalto",
+  "titulo": "Fuzis de Assalto",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Fuzis automáticos como ADB FRA, Hillinger Heathen e Kozlov KZ-59.",
+  "resumo_original": "Assault rifle weapon list.",
+  "passos": [
+   "Equipe para confrontos de média distância."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T04:58:07+00:00",
+  "atualizado": "2026-11-29T04:58:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-fuzis-taticos-e-snipers",
+  "titulo": "Fuzis Táticos e Snipers",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Armas de precisão incluindo Hillinger M306 TMR e Shrewsbury SM-69.",
+  "resumo_original": "Tactical and sniper rifle weapon list.",
+  "passos": [
+   "Use a mira telescópica para disparos de longa distância."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T04:58:07+00:00",
+  "atualizado": "2026-11-29T04:58:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-metralhadoras-pesadas-e-lancadores",
+  "titulo": "Metralhadoras Pesadas e Lançadores",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Armas de suporte como LMGs (Goodwin) e lançadores de granadas (Deever Tech GLR40).",
+  "resumo_original": "Machine guns and launchers weapon list.",
+  "passos": [
+   "Utilize para causar dano em área ou contra veículos."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T04:58:07+00:00",
+  "atualizado": "2026-11-29T04:58:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-explosivos-e-arremessaveis",
+  "titulo": "Explosivos e Arremessáveis",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Itens de arremesso como granadas, coquetéis molotov e bombas adesivas.",
+  "resumo_original": "Thrown weapons list.",
+  "passos": [
+   "Selecione no menu de armas e mire para lançar."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T04:58:07+00:00",
+  "atualizado": "2026-11-29T04:58:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-a-casa-de-empenho-yasmani-s-jewelry-jobs",
+  "titulo": "Roubo à Casa de Empenho (Yasmani's Jewelry Jobs)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Realize um roubo furtivo na Casa de Empenho para obter joias e itens de valor para Yasmani.",
+  "resumo_original": "Perfect heist at Casa de Empeno in Vice City for Yasmani's jewelry jobs.",
+  "passos": [
+   "Vá até a Casa de Empenho durante a noite.",
+   "Entre pela frente usando uma pistola com silenciador.",
+   "Nocauteie o funcionário (tente evitar tiros se houver apenas um).",
+   "Após o alarme soar ao quebrar o primeiro item, atire no braço do segundo funcionário.",
+   "Corra para os fundos, desative o sistema de segurança e destrua as filmagens.",
+   "Digite o código do cofre (exemplo: 1680) para pegar o 'Buffalo Skull Chain' e dinheiro.",
+   "Quebre as vitrines para coletar as joias.",
+   "Guarde a arma antes de sair, entre no carro com seu parceiro e fuja para vender as joias a Yasmani."
+  ],
+  "locais": [
+   {
+    "nome": "Casa de Empenho",
+    "onde": "Vice City",
+    "detalhe": "Local onde o roubo ocorre."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Noturno",
+  "ganho": 4470,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "Necessário ter progredido na história até o Capítulo 2 para aprender a roubar joias.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zj_9PMPo1A0",
+    "autor": "Kibbles Gaming",
+    "titulo": "GTA 6 Hit Casa De Empeno Guide, Perfect Heist No Cops, Jewelry Store Robbery Yasmani's Jewelry Jobs",
+    "video_id": "zj_9PMPo1A0",
+    "imagem": "https://i.ytimg.com/vi/zj_9PMPo1A0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:58:02+00:00",
+  "atualizado": "2026-11-29T04:58:02+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-a-bancos",
+  "titulo": "Assalto a Bancos",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia para roubar bancos e maximizar lucros, incluindo cofres, caixas e depósitos.",
+  "resumo_original": "Learn how to rob banks in GTA 6 and steal up to $200,000 per bank robbery.",
+  "passos": [
+   "Esgueire-se para dentro do banco",
+   "Roube os caixas",
+   "Obtenha o código do cofre para roubá-lo",
+   "Roube o cofre principal e as caixas de depósito de segurança",
+   "Fuja da polícia"
+  ],
+  "locais": [
+   {
+    "nome": "Lombank",
+    "onde": "Downtown",
+    "detalhe": "Local do assalto de exemplo no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 140000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=in0rg1FNcGA",
+    "autor": "Vice City Dispatch",
+    "titulo": "15 Ways to Make Money in GTA 6, Ranked Worst to Best",
+    "video_id": "in0rg1FNcGA",
+    "imagem": "https://i.ytimg.com/vi/in0rg1FNcGA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
+    "video_id": "5IAL9lWCN-A",
+    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:04:35+00:00",
+  "atualizado": "2026-11-29T04:57:59+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-a-carro-forte",
+  "titulo": "Assalto a Carro-Forte",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para roubar veículos de segurança blindados em trânsito.",
+  "resumo_original": "How to rob armored security trucks",
+  "passos": [
+   "Aborde o veículo",
+   "Neutralize a segurança",
+   "Roube o conteúdo interno"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O GTA 6 ainda não foi lançado. O conteúdo é especulativo/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
+    "video_id": "5IAL9lWCN-A",
+    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:57:59+00:00",
+  "atualizado": "2026-11-29T04:57:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-the-vault-radio-e-the-sniper-of-la-perle",
+  "titulo": "The Vault Radio e The Sniper of La Perle",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Colecionáveis em formato de pôsteres que desbloqueiam estações de rádio secretas e playlists para completar 100% do jogo.",
+  "resumo_original": "Unlockable secret radio stations and hidden playlists by finding 4 hidden posters throughout Vice City.",
+  "passos": [
+   "Explore Vice City para localizar e interagir com os 4 pôsteres colecionáveis."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Espalhados pela cidade",
+    "detalhe": "Existem 4 locais de pôsteres para coletar."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "15-20 min",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo contém informações sobre conteúdos que ainda não foram confirmados no jogo final, tratando-se provavelmente de especulação ou conteúdo criado para cliques (clickbait), já que GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=spgE1XHEyg4",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - Secret Radio Stations & Hidden Playlists You NEED to Unlock! (All Locations)",
+    "video_id": "spgE1XHEyg4",
+    "imagem": "https://i.ytimg.com/vi/spgE1XHEyg4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:57:55+00:00",
+  "atualizado": "2026-11-29T04:57:55+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-crab-shack-vf5-smg",
+  "titulo": "Crab Shack VF5 SMG",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Submetralhadora localizada em um posto avançado.",
+  "resumo_original": "Crab Shack VF5 SMG",
+  "passos": [
+   "Dirija-se ao posto avançado de Pelican Valley (Pelican Valley Outpost)",
+   "Busque pela SMG no local"
+  ],
+  "locais": [
+   {
+    "nome": "Pelican Valley Outpost",
+    "onde": "Pelican Valley",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de vídeo sobre um jogo ainda não lançado publicamente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VxM4Zhb1cVk",
+    "autor": "TagBackTV",
+    "titulo": "GTA 6 - Best Legendary Weapons To Get Early",
+    "video_id": "VxM4Zhb1cVk",
+    "imagem": "https://i.ytimg.com/vi/VxM4Zhb1cVk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9QT0iokTZe0",
+    "autor": "Lucky Ghost",
+    "titulo": "Don't Miss The BEST Gold Weapons for FREE!! ( All Locations )",
+    "video_id": "9QT0iokTZe0",
+    "imagem": "https://i.ytimg.com/vi/9QT0iokTZe0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T09:10:07+00:00",
+  "atualizado": "2026-11-29T04:57:15+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-conspiracist-type-9",
+  "titulo": "Conspiracist Type 9",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "SMG variante Conspiracist.",
+  "resumo_original": "Conspiracist Type 9 (SMG) 08:26",
+  "passos": [
+   "Vá até o local indicado no guia em 08:26.",
+   "Colete a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Conspiracist Type 9",
+    "onde": "Consultar timestamp 08:26",
+    "detalhe": "SMG única"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de procedência duvidosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kSByFdB_KQ8",
+    "autor": "100% Guides",
+    "titulo": "GTA 6 10 Unique Weapon Locations (Legendary Weapon Variants)",
+    "video_id": "kSByFdB_KQ8",
+    "imagem": "https://i.ytimg.com/vi/kSByFdB_KQ8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9QT0iokTZe0",
+    "autor": "Lucky Ghost",
+    "titulo": "Don't Miss The BEST Gold Weapons for FREE!! ( All Locations )",
+    "video_id": "9QT0iokTZe0",
+    "imagem": "https://i.ytimg.com/vi/9QT0iokTZe0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:04:54+00:00",
+  "atualizado": "2026-11-29T04:57:15+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-hellspawn-comshot-12",
+  "titulo": "Hellspawn Comshot 12",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma escopeta lendária permanente que fica salva no seu cofre de armas e porta-malas.",
+  "resumo_original": "Hellspawn Comshot 12 Shotgun Location",
+  "passos": [
+   "Vá até o local indicado no timestamp 0:29 para coletar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Hellspawn Comshot 12",
+    "onde": "",
+    "detalhe": "Localização detalhada no vídeo aos 0:29"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "0:29",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de modificações ou conteúdos que não existem no jogo base de GTA 6, usando nomes fictícios e clickbait para gerar cliques, já que o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9QT0iokTZe0",
+    "autor": "Lucky Ghost",
+    "titulo": "Don't Miss The BEST Gold Weapons for FREE!! ( All Locations )",
+    "video_id": "9QT0iokTZe0",
+    "imagem": "https://i.ytimg.com/vi/9QT0iokTZe0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:57:15+00:00",
+  "atualizado": "2026-11-29T04:57:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-mercenary-lmg-6",
+  "titulo": "Mercenary LMG 6",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Metralhadora leve de variante lendária que permanece no arsenal do jogador após coletada.",
+  "resumo_original": "Mercenary LMG 6 Location",
+  "passos": [
+   "Vá até o ponto indicado no timestamp 9:37 para encontrar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Mercenary LMG 6",
+    "onde": "",
+    "detalhe": "Localização detalhada no vídeo aos 9:37"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "9:37",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo falso/clickbait sobre armas inexistentes no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9QT0iokTZe0",
+    "autor": "Lucky Ghost",
+    "titulo": "Don't Miss The BEST Gold Weapons for FREE!! ( All Locations )",
+    "video_id": "9QT0iokTZe0",
+    "imagem": "https://i.ytimg.com/vi/9QT0iokTZe0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:57:15+00:00",
+  "atualizado": "2026-11-29T04:57:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-chromium-w-10",
+  "titulo": "Chromium W-10",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Submetralhadora lendária encontrada dentro de uma maleta em um quarto.",
+  "resumo_original": "Chromium W-10 SMG",
+  "passos": [
+   "Procure pela maleta aberta sobre a cama."
+  ],
+  "locais": [
+   {
+    "nome": "Quarto",
+    "onde": "",
+    "detalhe": "Sobre a cama, dentro de uma maleta rígida."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
+    "autor": "Caspahz",
+    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
+    "video_id": "-3sXgmXlubI",
+    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8T84MoOrd5c",
+    "autor": "FlayHQ",
+    "titulo": "3 SECRET Legendary Gun Locations in GTA 6!",
+    "video_id": "8T84MoOrd5c",
+    "imagem": "https://i.ytimg.com/vi/8T84MoOrd5c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T00:47:19+00:00",
+  "atualizado": "2026-11-29T04:57:10+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-assassins-nipper-38-pistol",
+  "titulo": "Assassins Nipper .38 Pistol",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola lendária disponível para coleta.",
+  "resumo_original": "Assassin Nipper .38 Pistol",
+  "passos": [
+   "Localize a arma no mundo do jogo."
+  ],
+  "locais": [
+   {
+    "nome": "Local de spawn da Assassin Nipper",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra a localização real no jogo, apenas lista o nome da arma. Não há prova visual ou geográfica.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
+    "autor": "Caspahz",
+    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
+    "video_id": "-3sXgmXlubI",
+    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8T84MoOrd5c",
+    "autor": "FlayHQ",
+    "titulo": "3 SECRET Legendary Gun Locations in GTA 6!",
+    "video_id": "8T84MoOrd5c",
+    "imagem": "https://i.ytimg.com/vi/8T84MoOrd5c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T20:38:19+00:00",
+  "atualizado": "2026-11-29T04:57:10+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-black-eagle-import-kalinga-50-cal",
+  "titulo": "Black Eagle Import Kalinga .50 Cal",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma lendária localizada no jogo.",
+  "resumo_original": "Black Eagle Import Kalinga .50 Cal",
+  "passos": [
+   "Localize a arma no mapa conforme indicado pelo guia."
+  ],
+  "locais": [
+   {
+    "nome": "Local de spawn da Black Eagle",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra a localização real no mapa, apenas cita os nomes das armas. Não há prova visual da existência dessas armas no jogo oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8T84MoOrd5c",
+    "autor": "FlayHQ",
+    "titulo": "3 SECRET Legendary Gun Locations in GTA 6!",
+    "video_id": "8T84MoOrd5c",
+    "imagem": "https://i.ytimg.com/vi/8T84MoOrd5c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:57:10+00:00",
+  "atualizado": "2026-11-29T04:57:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-carros",
+  "titulo": "Glitch de Duplicação de Carros",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo alega um método para duplicar carros raros no GTA 6 para obter dinheiro infinito.",
+  "resumo_original": "Dupe the RAREST car in GTA 6 then flip it — still working after the patch.",
+  "passos": [
+   "Não especificados no conteúdo fornecido."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que não demonstra o método, não exibe gameplay real de GTA 6 e utiliza títulos sensacionalistas comuns em golpes de visualizações sobre jogos que ainda não foram lançados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ng5xWtFOgg0",
+    "autor": "XMBWesley",
+    "titulo": "*NEW* GTA 6 CAR DUPLICATION GLITCH = INFINITE MONEY 🤯 #gta6",
+    "video_id": "Ng5xWtFOgg0",
+    "imagem": "https://i.ytimg.com/vi/Ng5xWtFOgg0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:58+00:00",
+  "atualizado": "2026-11-29T04:56:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-suposto-glitch-de-dinheiro-em-gta-6",
+  "titulo": "Suposto Glitch de Dinheiro em GTA 6",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo sensacionalista que promete um método rápido de dinheiro em GTA VI, mas não apresenta qualquer evidência, tutorial ou prova visual do glitch.",
+  "resumo_original": "INSANE GTA 6 MONEY GLITCH - NEW Fastest Method! (Easy)",
+  "passos": [
+   "Nenhum passo é apresentado no conteúdo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de clickbait que não contém informações reais sobre GTA 6. A descrição apenas menciona que cheats são desbloqueados após a história, sem oferecer método funcional de ganho de dinheiro.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=fSkbMf9vw_4",
+    "autor": "Obese Giraffe",
+    "titulo": "INSANE GTA 6 MONEY GLITCH - NEW Fastest Method! (Easy)",
+    "video_id": "fSkbMf9vw_4",
+    "imagem": "https://i.ytimg.com/vi/fSkbMf9vw_4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=q99-RSa497M",
+    "autor": "ImBones",
+    "titulo": "THIS NEW GTA 6 MONEY GLITCH MAKES $1 MILLION PER HOUR!",
+    "video_id": "q99-RSa497M",
+    "imagem": "https://i.ytimg.com/vi/q99-RSa497M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T20:38:07+00:00",
+  "atualizado": "2026-11-29T04:56:54+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-com-bolsas-de-stash",
+  "titulo": "Glitch de Dinheiro Infinito com Bolsas de Stash",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Um método de exploração de falhas (glitch) que promete ganhos rápidos de dinheiro ao interagir repetidamente com bolsas de itens.",
+  "resumo_original": "Unlimited money glitch using stash bags to make 500k every 10 minutes.",
+  "passos": [
+   "Localize a área de interação com as bolsas de stash.",
+   "Interaja repetidamente com a opção 'Take Stash Bag ($ Infinite)'."
+  ],
+  "locais": [
+   {
+    "nome": "Local não especificado",
+    "onde": "Não indicado na fonte",
+    "detalhe": "O vídeo não detalha a localização exata no mapa de Leonida."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "10 minutos",
+  "ganho": 500000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é sensacionalista, utiliza clickbait e não apresenta evidências concretas ou localização clara, tratando-se provavelmente de um vídeo de exploração de engajamento sobre um jogo ainda não lançado ou em estado de desenvolvimento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UG8HohNJt2s",
+    "autor": "Bubs",
+    "titulo": "DON'T MISS *NEW* 500K EVERY 10 MINS! UNLIMITED MONEY BAG GLITCH! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "UG8HohNJt2s",
+    "imagem": "https://i.ytimg.com/vi/UG8HohNJt2s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:50+00:00",
+  "atualizado": "2026-11-29T04:56:50+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-pecas-do-67-sirius-transgressor",
+  "titulo": "Peças do '67 Sirius Transgressor",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colete 3 peças espalhadas pelo mapa para restaurar o veículo '67 Sirius Transgressor para o personagem Wyman.",
+  "resumo_original": "Collect 3 parts for the '67 Sirius Transgressor.",
+  "passos": [
+   "Vá até a localização da primeira peça (00:35)",
+   "Vá até a localização da segunda peça (01:11)",
+   "Vá até a localização da terceira peça (01:44)"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se refere a um jogo (GTA 6) que, na data atual, não foi lançado ou não possui essa missão específica confirmada, tratando-se provavelmente de conteúdo especulativo ou fake.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eAZ6p6p6Wz8",
+    "autor": "Trophy Tom",
+    "titulo": "GTA 6 - All 15 Classic Vehicle Parts - Find Cars for Wyman",
+    "video_id": "eAZ6p6p6Wz8",
+    "imagem": "https://i.ytimg.com/vi/eAZ6p6p6Wz8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:41+00:00",
+  "atualizado": "2026-11-29T04:56:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-pecas-do-70-vapid-riata",
+  "titulo": "Peças do '70 Vapid Riata",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colete 3 peças espalhadas pelo mapa para restaurar o veículo '70 Vapid Riata para o personagem Wyman.",
+  "resumo_original": "Collect 3 parts for the '70 Vapid Riata.",
+  "passos": [
+   "Vá até a localização da primeira peça (02:18)",
+   "Vá até a localização da segunda peça (02:43)",
+   "Vá até a localização da terceira peça (03:09)"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo ou possivelmente falso, dado que não há registro oficial dessa missão no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eAZ6p6p6Wz8",
+    "autor": "Trophy Tom",
+    "titulo": "GTA 6 - All 15 Classic Vehicle Parts - Find Cars for Wyman",
+    "video_id": "eAZ6p6p6Wz8",
+    "imagem": "https://i.ytimg.com/vi/eAZ6p6p6Wz8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:41+00:00",
+  "atualizado": "2026-11-29T04:56:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-pecas-do-64-mamba-gt",
+  "titulo": "Peças do '64 Mamba GT",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colete 4 peças espalhadas pelo mapa para restaurar o veículo '64 Mamba GT para o personagem Wyman.",
+  "resumo_original": "Collect 4 parts for the '64 Mamba GT.",
+  "passos": [
+   "Vá até a localização da primeira peça (03:38)",
+   "Vá até a localização da segunda peça (04:10)",
+   "Vá até a localização da terceira peça (04:53)",
+   "Vá até a localização da quarta peça (05:25)"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo ou possivelmente falso.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eAZ6p6p6Wz8",
+    "autor": "Trophy Tom",
+    "titulo": "GTA 6 - All 15 Classic Vehicle Parts - Find Cars for Wyman",
+    "video_id": "eAZ6p6p6Wz8",
+    "imagem": "https://i.ytimg.com/vi/eAZ6p6p6Wz8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:41+00:00",
+  "atualizado": "2026-11-29T04:56:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-pecas-do-reynolds-kit-car",
+  "titulo": "Peças do Reynolds Kit Car",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colete 5 peças espalhadas pelo mapa para restaurar o Reynolds Kit Car para o personagem Wyman.",
+  "resumo_original": "Collect 5 parts for the Reynolds Kit Car.",
+  "passos": [
+   "Vá até a localização da primeira peça (05:59)",
+   "Vá até a localização da segunda peça (06:43)",
+   "Vá até a localização da terceira peça (07:22)",
+   "Vá até a localização da quarta peça (07:50)",
+   "Vá até a localização da quinta peça (08:30)"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo ou possivelmente falso.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eAZ6p6p6Wz8",
+    "autor": "Trophy Tom",
+    "titulo": "GTA 6 - All 15 Classic Vehicle Parts - Find Cars for Wyman",
+    "video_id": "eAZ6p6p6Wz8",
+    "imagem": "https://i.ytimg.com/vi/eAZ6p6p6Wz8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:41+00:00",
+  "atualizado": "2026-11-29T04:56:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-67-dominator-buggy-de-wyman",
+  "titulo": "'67 Dominator Buggy de Wyman",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Obtenha o veículo '67 Dominator Buggy através de Wyman.",
+  "resumo_original": "Get the Wyman's 67 Dominator Buggy.",
+  "passos": [
+   "Vá até o local indicado no vídeo para encontrar o veículo (00:00)"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo ou possivelmente falso.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eAZ6p6p6Wz8",
+    "autor": "Trophy Tom",
+    "titulo": "GTA 6 - All 15 Classic Vehicle Parts - Find Cars for Wyman",
+    "video_id": "eAZ6p6p6Wz8",
+    "imagem": "https://i.ytimg.com/vi/eAZ6p6p6Wz8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:41+00:00",
+  "atualizado": "2026-11-29T04:56:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-ed-comics-universe",
+  "titulo": "Colecionáveis Ed Comics Universe",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 36 cartas colecionáveis da Ed Comics Universe espalhadas pelo mapa de GTA 6.",
+  "resumo_original": "There is a total of 36 Ed Comics Universe Cards to collect in GTA 6.",
+  "passos": [
+   "Localize as 36 cartas seguindo a ordem cronológica do vídeo para obter todos os itens colecionáveis."
+  ],
+  "locais": [
+   {
+    "nome": "Todas as 36 cartas",
+    "onde": "Espalhadas pelo mapa",
+    "detalhe": "As localizações específicas de cada carta (Femi-Nemesis, Right Wing, Diagnosis, etc.) estão detalhadas ao longo da linha do tempo do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Aprox. 17 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8ABpn-MEU64",
+    "autor": "WarbyGaming",
+    "titulo": "GTA 6 - All 36 Ed Comics Universe Card Locations (Collectible Cards)",
+    "video_id": "8ABpn-MEU64",
+    "imagem": "https://i.ytimg.com/vi/8ABpn-MEU64/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:25+00:00",
+  "atualizado": "2026-11-29T04:56:25+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "gun-armas-lista-completa",
   "titulo": "Armas (Lista Completa)",
   "categoria": "gun",
@@ -411,43 +1465,6 @@
   "status": "aguardando"
  },
  {
-  "id": "gun-chromium-w-10",
-  "titulo": "Chromium W-10",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Submetralhadora (SMG) com silenciador.",
-  "resumo_original": "Silenced SMG.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
-    "autor": "Caspahz",
-    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
-    "video_id": "-3sXgmXlubI",
-    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T00:47:19+00:00",
-  "atualizado": "2026-11-28T20:38:19+00:00",
-  "status": "aguardando"
- },
- {
   "id": "gun-guardia-brothers-vf5",
   "titulo": "Guardia Brothers VF5",
   "categoria": "gun",
@@ -483,35 +1500,6 @@
   "criado": "2026-11-24T00:47:19+00:00",
   "atualizado": "2026-11-28T20:38:19+00:00",
   "status": "aguardando"
- },
- {
-  "id": "gun-assassins-nipper-38-pistol",
-  "titulo": "Assassins Nipper .38 Pistol",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Pistola silenciada de variante única ideal para missões furtivas.",
-  "resumo_original": "Silenced unique variant pistol, perfect for stealth missions.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo não mostra a localização real no jogo, apenas lista o nome da arma. Não há prova visual ou geográfica.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
-    "autor": "Caspahz",
-    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
-    "video_id": "-3sXgmXlubI",
-    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T20:38:19+00:00",
-  "atualizado": "2026-11-28T20:38:19+00:00",
-  "status": "retido"
  },
  {
   "id": "gun-copperheads-w-14-rifle",
@@ -656,37 +1644,6 @@
   ],
   "criado": "2026-11-28T20:38:19+00:00",
   "atualizado": "2026-11-28T20:38:19+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-suposto-glitch-de-dinheiro-em-gta-6",
-  "titulo": "Suposto Glitch de Dinheiro em GTA 6",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Vídeo sensacionalista que promete um método rápido de dinheiro em GTA VI, mas não apresenta qualquer evidência, tutorial ou prova visual do glitch.",
-  "resumo_original": "INSANE GTA 6 MONEY GLITCH - NEW Fastest Method! (Easy)",
-  "passos": [
-   "Nenhum passo é apresentado no conteúdo."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo de clickbait que não contém informações reais sobre GTA 6. A descrição apenas menciona que cheats são desbloqueados após a história, sem oferecer método funcional de ganho de dinheiro.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=fSkbMf9vw_4",
-    "autor": "Obese Giraffe",
-    "titulo": "INSANE GTA 6 MONEY GLITCH - NEW Fastest Method! (Easy)",
-    "video_id": "fSkbMf9vw_4",
-    "imagem": "https://i.ytimg.com/vi/fSkbMf9vw_4/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T20:38:07+00:00",
-  "atualizado": "2026-11-28T20:38:07+00:00",
   "status": "retido"
  },
  {
@@ -20272,44 +21229,6 @@
   "status": "retido"
  },
  {
-  "id": "gun-crab-shack-vf5-smg",
-  "titulo": "Crab Shack VF5 SMG",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Submetralhadora localizada em um posto avançado.",
-  "resumo_original": "Crab Shack VF5 SMG",
-  "passos": [
-   "Dirija-se ao posto avançado de Pelican Valley (Pelican Valley Outpost)",
-   "Busque pela SMG no local"
-  ],
-  "locais": [
-   {
-    "nome": "Pelican Valley Outpost",
-    "onde": "Pelican Valley",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "2 minutos",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo de vídeo sobre um jogo ainda não lançado publicamente.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=VxM4Zhb1cVk",
-    "autor": "TagBackTV",
-    "titulo": "GTA 6 - Best Legendary Weapons To Get Early",
-    "video_id": "VxM4Zhb1cVk",
-    "imagem": "https://i.ytimg.com/vi/VxM4Zhb1cVk/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T09:10:07+00:00",
-  "atualizado": "2026-11-23T09:10:07+00:00",
-  "status": "retido"
- },
- {
   "id": "farm-glitch-de-dinheiro-infinito-em-south-vice-dale",
   "titulo": "Glitch de Dinheiro Infinito em South Vice Dale",
   "categoria": "farm",
@@ -21581,44 +22500,6 @@
   "status": "retido"
  },
  {
-  "id": "gun-conspiracist-type-9",
-  "titulo": "Conspiracist Type 9",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "SMG variante Conspiracist.",
-  "resumo_original": "Conspiracist Type 9 (SMG) 08:26",
-  "passos": [
-   "Vá até o local indicado no guia em 08:26.",
-   "Colete a arma."
-  ],
-  "locais": [
-   {
-    "nome": "Conspiracist Type 9",
-    "onde": "Consultar timestamp 08:26",
-    "detalhe": "SMG única"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "curto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo de procedência duvidosa.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kSByFdB_KQ8",
-    "autor": "100% Guides",
-    "titulo": "GTA 6 10 Unique Weapon Locations (Legendary Weapon Variants)",
-    "video_id": "kSByFdB_KQ8",
-    "imagem": "https://i.ytimg.com/vi/kSByFdB_KQ8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:04:54+00:00",
-  "atualizado": "2026-11-23T05:04:54+00:00",
-  "status": "retido"
- },
- {
   "id": "gun-turnt-nipper-38",
   "titulo": "Turnt Nipper .38",
   "categoria": "gun",
@@ -21809,38 +22690,6 @@
   "dificuldade": 3,
   "tempo": "",
   "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=in0rg1FNcGA",
-    "autor": "Vice City Dispatch",
-    "titulo": "15 Ways to Make Money in GTA 6, Ranked Worst to Best",
-    "video_id": "in0rg1FNcGA",
-    "imagem": "https://i.ytimg.com/vi/in0rg1FNcGA/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:04:35+00:00",
-  "atualizado": "2026-11-23T05:04:35+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "heist-assalto-a-bancos",
-  "titulo": "Assalto a Bancos",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "O método mais lucrativo de roubo listado, rendendo até $140.000 em 10 minutos.",
-  "resumo_original": "#1 Banks: $140,000 in 10 minutes",
-  "passos": [
-   "Planeje o assalto a uma agência bancária",
-   "Execute o roubo e garanta a fuga em até 10 minutos"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "10 minutos",
-  "ganho": 140000,
   "spoiler": false,
   "confianca": "alta",
   "alerta": "",
