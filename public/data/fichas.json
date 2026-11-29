@@ -1,5 +1,68 @@
 [
  {
+  "id": "gun-armas-lista-completa",
+  "titulo": "Armas (Lista Completa)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Catálogo de armas confirmadas para o jogo, divididas por classes como pistolas, escopetas, fuzis e itens de arremesso.",
+  "resumo_original": "List of weapons appearing in Grand Theft Auto VI.",
+  "passos": [
+   "Verifique a categoria desejada no inventário.",
+   "Equipe o item através do menu de armas."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T00:39:38+00:00",
+  "atualizado": "2026-11-29T00:39:38+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carros-secretos-em-gta-vi",
+  "titulo": "Carros Secretos em GTA VI",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo promete revelar a localização e o método de obtenção de cinco veículos icônicos, incluindo referências a filmes e marcas de luxo.",
+  "resumo_original": "Descubre dónde encontrar estos carrazos escondidos en GTA 6, incluyendo el Skyline de Rápidos y Furiosos, el DeLorean y varios McLaren.",
+  "passos": [
+   "O vídeo não especifica os passos individuais para cada carro."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de Clickbait. Não há imagens de jogabilidade real confirmando a presença desses veículos específicos no jogo final, tratando-se apenas de especulação ou montagem visual para visualizações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dXjPCIwHLjk",
+    "autor": "Rickystrikis",
+    "titulo": "¡5 CARROS SECRETOS en GTA VI! 🔥",
+    "video_id": "dXjPCIwHLjk",
+    "imagem": "https://i.ytimg.com/vi/dXjPCIwHLjk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T00:39:34+00:00",
+  "atualizado": "2026-11-29T00:39:34+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-coleta-no-grassrivers-visitor-center",
   "titulo": "Coleta no Grassrivers Visitor Center",
   "categoria": "heist",
