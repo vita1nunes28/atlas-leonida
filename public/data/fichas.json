@@ -1,5 +1,1283 @@
 [
  {
+  "id": "car-reparos-e-customizacao-de-veiculos",
+  "titulo": "Reparos e customização de veículos",
+  "categoria": "car",
+  "regiao": "Leonida Keys",
+  "resumo": "Utilize a oficina Coastal Auto Care para consertar seu veículo e aplicar novos acabamentos.",
+  "resumo_original": "Jason takes his Ganado to Coastal Auto Care for repairs and a respray, introducing the game's vehicle repair and customization mechanics.",
+  "passos": [
+   "Leve o seu veículo até a oficina",
+   "Solicite reparos ou pintura"
+  ],
+  "locais": [
+   {
+    "nome": "Coastal Auto Care",
+    "onde": "Leonida Keys",
+    "detalhe": "Oficina para reparos e customização"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Missions in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T05:06:35+00:00",
+  "atualizado": "2026-11-29T12:48:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armamento-em-ammu-nation",
+  "titulo": "Armamento em Ammu-Nation",
+  "categoria": "gun",
+  "regiao": "Leonida Keys",
+  "resumo": "Visite uma loja Ammu-Nation para adquirir armas de longo alcance.",
+  "resumo_original": "Jason visits Ammu-Nation to purchase a long gun.",
+  "passos": [
+   "Vá até uma loja Ammu-Nation",
+   "Compre uma arma de longo alcance (long gun)"
+  ],
+  "locais": [
+   {
+    "nome": "Ammu-Nation",
+    "onde": "Leonida Keys",
+    "detalhe": "Disponível durante a missão 'Gear Up'"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Missions in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T12:48:56+00:00",
+  "atualizado": "2026-11-29T12:48:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-colecao-de-carros-classicos",
+  "titulo": "Coleção de Carros Clássicos",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Rastreie e restaure carros clássicos abandonados para o colecionador Wyman.",
+  "resumo_original": "Track down a variety of abandoned classic and work-in-progress project cars and revitalize them.",
+  "passos": [
+   "Localize os projetos de carros clássicos",
+   "Restaure-os à sua antiga glória"
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "longo",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo exclusivo da Ultimate Edition.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Missions in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T12:48:56+00:00",
+  "atualizado": "2026-11-29T12:48:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-invasao-de-composto-de-gangue",
+  "titulo": "Invasão de Composto de Gangue",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Invada o complexo de uma gangue para roubar itens especiais e contrabando.",
+  "resumo_original": "Raid the compound of one of Southside Vice City's loudest and most socially active gangs.",
+  "passos": [
+   "Infiltre-se no complexo da gangue no Southside",
+   "Obtenha os itens e fuja com segurança"
+  ],
+  "locais": [
+   {
+    "nome": "Complexo de Gangue",
+    "onde": "Southside Vice City",
+    "detalhe": "Missão PTT Youngin$"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "médio",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo exclusivo da Ultimate Edition.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Missions in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T12:48:56+00:00",
+  "atualizado": "2026-11-29T12:48:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-de-carro-blindado",
+  "titulo": "Roubo de Carro Blindado",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto a um carro-forte planejado pela equipe de Kordell Grant com auxílio de um trator.",
+  "resumo_original": "Kordell and his crew robbed an armored car using a bulldozer.",
+  "passos": [
+   "Reúna-se na estação de tratamento de esgoto para planejar.",
+   "Use roupas de controle de tráfego para bloquear o veículo.",
+   "Utilize um trator (bulldozer) para interceptar o carro-forte.",
+   "Fuga através de um canteiro de obras."
+  ],
+  "locais": [
+   {
+    "nome": "Estação de tratamento de esgoto",
+    "onde": "Vice City",
+    "detalhe": "Local utilizado para planejamento."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T12:48:52+00:00",
+  "atualizado": "2026-11-29T12:48:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-aeroporto",
+  "titulo": "Roubo ao Aeroporto",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto audacioso ao depósito de dinheiro do aeroporto utilizando transporte de vinho como disfarce.",
+  "resumo_original": "Kordell's crew planned to rob the money deposit at the airport, using transported wine as a means of entry.",
+  "passos": [
+   "Infiltre-se no aeroporto disfarçado de sommelier de vinhos.",
+   "Renda os seguranças e tranque-os em uma sala.",
+   "Acesse o cofre e extraia as bolsas de dinheiro.",
+   "Transporte o dinheiro para um avião público."
+  ],
+  "locais": [
+   {
+    "nome": "Aeroporto de Vice City",
+    "onde": "Vice City",
+    "detalhe": "Local do depósito de dinheiro."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T12:48:52+00:00",
+  "atualizado": "2026-11-29T12:48:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-ajax-gym",
+  "titulo": "Ajax Gym",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Academia que serve como base de operações e área de treinamento para a equipe de Kordell Grant.",
+  "resumo_original": "Kordell runs a tight-knit crew out of Ajax Gym in Vice City.",
+  "passos": [
+   "Visite a academia para interagir com membros da equipe.",
+   "Utilize a área de treino privada conhecida como 'Trauma Floor'."
+  ],
+  "locais": [
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Base de Kordell Grant."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T12:48:52+00:00",
+  "atualizado": "2026-11-29T12:48:52+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-11-29T12:48:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
+  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
+  "passos": [
+   "Ser recrutado pelo criminoso Raul Bautista",
+   "Planejar a operação com a equipe",
+   "Executar o assalto ao banco Sinfrontera"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-11-29T12:48:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional",
+  "titulo": "Assalto ao Aeroporto Internacional",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Roubo a uma organização criminosa liderada por Kordell Grant operando no aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltre-se na organização de Kordell Grant",
+   "Reúna informações sobre a operação",
+   "Execute o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T04:59:08+00:00",
+  "atualizado": "2026-11-29T12:48:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-trabalho-para-brian-heder",
+  "titulo": "Trabalho para Brian Heder",
+  "categoria": "farm",
+  "regiao": "Leonida Keys",
+  "resumo": "Realizar contrabando de drogas e cobrança de dívidas para Brian Heder.",
+  "resumo_original": "Assist with drug trafficking and collecting money owed by Brian's associates.",
+  "passos": [
+   "Contate Brian Heder em sua marina",
+   "Realize entregas de drogas",
+   "Colete pagamentos de associados"
+  ],
+  "locais": [
+   {
+    "nome": "Brian's Boat Works & Marina",
+    "onde": "Leonida Keys",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-28T16:37:59+00:00",
+  "atualizado": "2026-11-29T12:48:45+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-mclaren-senna",
+  "titulo": "McLaren Senna",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de luxo guardado em uma garagem residencial no Distrito Kelly.",
+  "resumo_original": "McLaren Senna · Capri (Distrito Kelly) · garagem de casa",
+  "passos": [
+   "Vá até Capri, no Distrito Kelly",
+   "Procure o veículo em uma garagem de casa"
+  ],
+  "locais": [
+   {
+    "nome": "Capri",
+    "onde": "Distrito Kelly",
+    "detalhe": "Dentro de uma garagem de casa"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte não descreve os locais no texto, apenas menciona que estão presentes nos capítulos do vídeo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eaQnrDX6tKQ",
+    "autor": "HELLOO",
+    "titulo": "Where to Find 7 Rare Cars in GTA 6 | SF90, Urus & More",
+    "video_id": "eaQnrDX6tKQ",
+    "imagem": "https://i.ytimg.com/vi/eaQnrDX6tKQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=S_zs8wAdnDI",
+    "autor": "Garcia Gamer ",
+    "titulo": "5 CARROS SECRETOS de luxo em GTA 6",
+    "video_id": "S_zs8wAdnDI",
+    "imagem": "https://i.ytimg.com/vi/S_zs8wAdnDI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mEv5GiFz4Uk",
+    "autor": "GTA Radar",
+    "titulo": "5 carros LENDÁRIOS escondidos no GTA 6 (e onde achar) 🔥 #gta6 #lamborghini #shorts",
+    "video_id": "mEv5GiFz4Uk",
+    "imagem": "https://i.ytimg.com/vi/mEv5GiFz4Uk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:57:48+00:00",
+  "atualizado": "2026-11-29T12:48:14+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-ferrari-sf90",
+  "titulo": "Ferrari SF90",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro localizado nas Rialto Islands.",
+  "resumo_original": "Ferrari SF90 · Rialto Islands (Vice-Dale) · precisa do clonador de chave",
+  "passos": [
+   "Consiga um clonador de chave",
+   "Vá até as Rialto Islands em Vice-Dale"
+  ],
+  "locais": [
+   {
+    "nome": "Rialto Islands",
+    "onde": "Vice-Dale",
+    "detalhe": "Requer clonador de chave"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte não descreve os locais no texto, apenas menciona que estão presentes nos capítulos do vídeo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eaQnrDX6tKQ",
+    "autor": "HELLOO",
+    "titulo": "Where to Find 7 Rare Cars in GTA 6 | SF90, Urus & More",
+    "video_id": "eaQnrDX6tKQ",
+    "imagem": "https://i.ytimg.com/vi/eaQnrDX6tKQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mEv5GiFz4Uk",
+    "autor": "GTA Radar",
+    "titulo": "5 carros LENDÁRIOS escondidos no GTA 6 (e onde achar) 🔥 #gta6 #lamborghini #shorts",
+    "video_id": "mEv5GiFz4Uk",
+    "imagem": "https://i.ytimg.com/vi/mEv5GiFz4Uk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:57:48+00:00",
+  "atualizado": "2026-11-29T12:48:14+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-lamborghini-urus-dourada",
+  "titulo": "Lamborghini Urus Dourada",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro de luxo dourado localizado no estacionamento do Crimson Palms.",
+  "resumo_original": "Lamborghini Dourada · Washington Beach (Vice-Dale) · estacionamento do Crimson Palms · precisa do clonador de chave",
+  "passos": [
+   "Consiga um clonador de chave",
+   "Vá até Washington Beach em Vice-Dale",
+   "Procure no estacionamento do Crimson Palms"
+  ],
+  "locais": [
+   {
+    "nome": "Crimson Palms",
+    "onde": "Washington Beach (Vice-Dale)",
+    "detalhe": "No estacionamento; requer clonador de chave"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte não descreve os locais no texto, apenas menciona que estão presentes nos capítulos do vídeo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eaQnrDX6tKQ",
+    "autor": "HELLOO",
+    "titulo": "Where to Find 7 Rare Cars in GTA 6 | SF90, Urus & More",
+    "video_id": "eaQnrDX6tKQ",
+    "imagem": "https://i.ytimg.com/vi/eaQnrDX6tKQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mEv5GiFz4Uk",
+    "autor": "GTA Radar",
+    "titulo": "5 carros LENDÁRIOS escondidos no GTA 6 (e onde achar) 🔥 #gta6 #lamborghini #shorts",
+    "video_id": "mEv5GiFz4Uk",
+    "imagem": "https://i.ytimg.com/vi/mEv5GiFz4Uk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:57:48+00:00",
+  "atualizado": "2026-11-29T12:48:14+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-ferrari-grotti-rsx",
+  "titulo": "Ferrari Grotti RSX",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo encontrado sobre um guincho no Distrito Kelly.",
+  "resumo_original": "Ferrari Grotti RSX · Distrito Kelly · em cima de um guincho",
+  "passos": [
+   "Vá até o Distrito Kelly",
+   "Procure o carro em cima de um guincho"
+  ],
+  "locais": [
+   {
+    "nome": "Distrito Kelly",
+    "onde": "Distrito Kelly",
+    "detalhe": "O carro está sobre um guincho"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto que especula sobre elementos do GTA 6, jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mEv5GiFz4Uk",
+    "autor": "GTA Radar",
+    "titulo": "5 carros LENDÁRIOS escondidos no GTA 6 (e onde achar) 🔥 #gta6 #lamborghini #shorts",
+    "video_id": "mEv5GiFz4Uk",
+    "imagem": "https://i.ytimg.com/vi/mEv5GiFz4Uk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:48:14+00:00",
+  "atualizado": "2026-11-29T12:48:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-nissan-silvia-s15-do-han",
+  "titulo": "Nissan Silvia S15 do Han",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Carro icônico localizado em um galpão na Pista de Gellhorn.",
+  "resumo_original": "Nissan Silvia S15 do Han · Pista de Gellhorn · galpão Qwick-Fix",
+  "passos": [
+   "Vá até a Pista de Gellhorn",
+   "Procure o galpão Qwick-Fix"
+  ],
+  "locais": [
+   {
+    "nome": "Pista de Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": "Dentro do galpão Qwick-Fix"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto que especula sobre elementos do GTA 6, jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mEv5GiFz4Uk",
+    "autor": "GTA Radar",
+    "titulo": "5 carros LENDÁRIOS escondidos no GTA 6 (e onde achar) 🔥 #gta6 #lamborghini #shorts",
+    "video_id": "mEv5GiFz4Uk",
+    "imagem": "https://i.ytimg.com/vi/mEv5GiFz4Uk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:48:14+00:00",
+  "atualizado": "2026-11-29T12:48:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-codigo-para-raul",
+  "titulo": "Código para Raul",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Código necessário para a missão de encontro com Raul.",
+  "resumo_original": "First Impressions – Meet Raul (Code 2404)",
+  "passos": [
+   "Ao encontrar Raul, insira o código 2404."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
+    "video_id": "MfcSb8pM4oQ",
+    "imagem": "https://i.ytimg.com/vi/MfcSb8pM4oQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:48:08+00:00",
+  "atualizado": "2026-11-29T12:48:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-key-cloner-clonador-de-chaves",
+  "titulo": "Key Cloner (Clonador de Chaves)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Obtenha o clonador de chaves durante a missão de roubo do Zorrusso.",
+  "resumo_original": "Unlock the Key Cloner",
+  "passos": [
+   "Complete a missão 'Clonin' Keys, Makin' Gs'."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
+    "video_id": "MfcSb8pM4oQ",
+    "imagem": "https://i.ytimg.com/vi/MfcSb8pM4oQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:48:08+00:00",
+  "atualizado": "2026-11-29T12:48:08+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-dye-pack-jammer",
+  "titulo": "Dye Pack Jammer",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Dispositivo para desativar pacotes de tinta em roubos a banco.",
+  "resumo_original": "Unlock the Dye Pack Jammer & Bank Robberies",
+  "passos": [
+   "Encontre a equipe de Raul na missão 'Credit Check'."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
+    "video_id": "MfcSb8pM4oQ",
+    "imagem": "https://i.ytimg.com/vi/MfcSb8pM4oQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:48:08+00:00",
+  "atualizado": "2026-11-29T12:48:08+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-ao-cartel",
+  "titulo": "Roubo ao Cartel",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia para realizar o roubo perfeito ao banco com ganho de 10 milhões.",
+  "resumo_original": "The Cartel Heist – Perfect Walkthrough",
+  "passos": [
+   "Prepare os explosivos nas 3 torres (Hidden Charges).",
+   "Segure todos os reféns.",
+   "Hackeie o cofre corretamente (ouça o 'DING!').",
+   "Garanta uma fuga limpa."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "",
+    "detalhe": "Local do grande roubo"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
+    "video_id": "MfcSb8pM4oQ",
+    "imagem": "https://i.ytimg.com/vi/MfcSb8pM4oQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:48:08+00:00",
+  "atualizado": "2026-11-29T12:48:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-esportivo-gratuito-e-garagem",
+  "titulo": "Carro esportivo gratuito e garagem",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Obtenha um carro esportivo e uma garagem gratuitos que podem ser perdidos se não forem resgatados no Capítulo 3.",
+  "resumo_original": "FREE Sports Car & Garage (Missable)",
+  "passos": [
+   "Siga a orientação da missão no minuto 01:13 do vídeo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
+    "video_id": "MfcSb8pM4oQ",
+    "imagem": "https://i.ytimg.com/vi/MfcSb8pM4oQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:48:07+00:00",
+  "atualizado": "2026-11-29T12:48:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-cut-off-tool-e-loot-lendario",
+  "titulo": "Cut-Off Tool e Loot Lendário",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Desbloqueie a ferramenta de corte (Cut-Off Tool) ao completar a missão de encontro com os Heders.",
+  "resumo_original": "Unlock the Cut-Off Tool & Legendary Loot",
+  "passos": [
+   "Encontre Brian e Lori (Heders).",
+   "Siga os passos da missão para desbloquear a ferramenta."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
+    "video_id": "MfcSb8pM4oQ",
+    "imagem": "https://i.ytimg.com/vi/MfcSb8pM4oQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:48:07+00:00",
+  "atualizado": "2026-11-29T12:48:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-cofre-da-casa-de-empeno",
+  "titulo": "Cofre da Casa de Empeño",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Código para abrir o cofre na missão da Casa de Empeño.",
+  "resumo_original": "Casa de Empeño (Safe Code 1680)",
+  "passos": [
+   "Localize o cofre.",
+   "Insira o código 1680."
+  ],
+  "locais": [
+   {
+    "nome": "Casa de Empeño",
+    "onde": "",
+    "detalhe": "Código do cofre: 1680"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
+    "video_id": "MfcSb8pM4oQ",
+    "imagem": "https://i.ytimg.com/vi/MfcSb8pM4oQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:48:07+00:00",
+  "atualizado": "2026-11-29T12:48:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-snap-gun",
+  "titulo": "Snap Gun",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Desbloqueio da arma Snap Gun durante a progressão do capítulo.",
+  "resumo_original": "Unlock the Snap Gun",
+  "passos": [
+   "Prossiga com as missões de assalto a joalherias de Yasmani para desbloqueá-la."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
+    "video_id": "MfcSb8pM4oQ",
+    "imagem": "https://i.ytimg.com/vi/MfcSb8pM4oQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:48:07+00:00",
+  "atualizado": "2026-11-29T12:48:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-ao-cartel-cartel-heist",
+  "titulo": "Assalto ao Cartel (Cartel Heist)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto ao Sinfrontera National Bank onde é possível obter o pagamento máximo de $10.583.000.",
+  "resumo_original": "The full Chapter 3 bank heist in Grand Theft Auto 6 at Sinfrontera National Bank in Vice City, with a max payout of $10,583,000.",
+  "passos": [
+   "Faça um salvamento manual antes de chamar Raul, pois não há repetição de missão.",
+   "Exploda as torres de celular usando as cargas escondidas (Hidden Charges).",
+   "Domine o saguão do banco com Jason e Lucia.",
+   "Supere Lex e a sala de segurança.",
+   "Combata a equipe de segurança do cartel até o terminal no telhado.",
+   "Perfure o cofre e colete o valor máximo possível."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto do Capítulo 3"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo se apresenta como um guia de GTA 6, mas o autor é conhecido por guias de Red Dead Redemption e não há provas visuais de que este assalto específico exista no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AdriZjl3Pgw",
+    "autor": "Dirty Tyler",
+    "titulo": "GTA 6 Cartel Heist Perfect Score: How to Get ALL $10 MILLION!",
+    "video_id": "AdriZjl3Pgw",
+    "imagem": "https://i.ytimg.com/vi/AdriZjl3Pgw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tkLWcZSKzwA",
+    "autor": "Bobsta",
+    "titulo": "GTA 6 Cartel Heist MAX TAKE ($10,583,000) - Full Heist Gameplay",
+    "video_id": "tkLWcZSKzwA",
+    "imagem": "https://i.ytimg.com/vi/tkLWcZSKzwA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T16:58:05+00:00",
+  "atualizado": "2026-11-29T12:47:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-de-shopping-em-stealth",
+  "titulo": "Roubo de Shopping em Stealth",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para realizar roubos em shoppings de forma furtiva, sem disparar alarmes ou atrair a polícia.",
+  "resumo_original": "Robbing EVERY MALL in GTA 6 (No Cops, 100% Stealth)",
+  "passos": [
+   "Aproxime-se do shopping alvo",
+   "Evite alarmes e detecção",
+   "Execute o saque de forma furtiva"
+  ],
+  "locais": [
+   {
+    "nome": "Shopping center genérico",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Locais de comércio internos usados para roubos."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 1735256,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza edição ou mods/clickbait, já que o GTA 6 ainda não foi lançado. O conteúdo não reflete mecânicas reais de gameplay confirmadas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qmye5Yibemw",
+    "autor": "Nemsk",
+    "titulo": "Robbing EVERY MALL in GTA 6 (No Cops, 100% Stealth)",
+    "video_id": "qmye5Yibemw",
+    "imagem": "https://i.ytimg.com/vi/qmye5Yibemw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:47:38+00:00",
+  "atualizado": "2026-11-29T12:47:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-aumento-permanente-de-vida",
+  "titulo": "Aumento Permanente de Vida",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Encontre uma droga experimental secreta para aumentar permanentemente sua saúde máxima.",
+  "resumo_original": "Secret experimental drug that permanently increases your max health.",
+  "passos": [
+   "Vá até o local marcado no vídeo aos 00:28"
+  ],
+  "locais": [
+   {
+    "nome": "1º Local de Loot",
+    "onde": "",
+    "detalhe": "Local de spawn da droga experimental"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo do vídeo é puramente especulativo ou baseia-se em prévias, não havendo confirmação oficial de mecânicas de 'aumento permanente de saúde' no GTA 6 atual.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1uJxY5w03hs",
+    "autor": "Millzaa",
+    "titulo": "Get INSANELY RICH Early in GTA 6 With THESE 4 SECRET Money Spots + Legendary Guns",
+    "video_id": "1uJxY5w03hs",
+    "imagem": "https://i.ytimg.com/vi/1uJxY5w03hs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:47:14+00:00",
+  "atualizado": "2026-11-29T12:47:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-rota-de-dinheiro-e-itens-raros",
+  "titulo": "Rota de Dinheiro e Itens Raros",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Rota para coletar dinheiro, armas lendárias, cartas colecionáveis e relógios de luxo.",
+  "resumo_original": "Tons of cash, Legendary weapons, collectible cards, luxury watches.",
+  "passos": [
+   "Siga a rota pelos 4 pontos indicados nos carimbos de tempo",
+   "Três dos locais estão próximos (100 jardas)"
+  ],
+  "locais": [
+   {
+    "nome": "Pontos de Loot 1-4",
+    "onde": "",
+    "detalhe": "Locais citados nos minutos 00:28, 07:10, 11:00 e 14:28"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Médio",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O autor utiliza tags de busca genéricas e títulos sensacionalistas típicos de 'clickbait' sobre jogos ainda não lançados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1uJxY5w03hs",
+    "autor": "Millzaa",
+    "titulo": "Get INSANELY RICH Early in GTA 6 With THESE 4 SECRET Money Spots + Legendary Guns",
+    "video_id": "1uJxY5w03hs",
+    "imagem": "https://i.ytimg.com/vi/1uJxY5w03hs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:47:14+00:00",
+  "atualizado": "2026-11-29T12:47:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-moto-unica-stand-out-bike",
+  "titulo": "Moto Única (Stand-Out Bike)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Obtenha uma moto única e exclusiva escondida em um dos locais da rota.",
+  "resumo_original": "Unique Stand-Out Bike",
+  "passos": [
+   "Siga até o 4º ponto de loot no vídeo"
+  ],
+  "locais": [
+   {
+    "nome": "4º Local de Loot",
+    "onde": "",
+    "detalhe": "Onde a moto está escondida"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Não há provas visuais de gameplay real de GTA 6 no conteúdo descrito; a existência de veículos ou locais específicos é duvidosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1uJxY5w03hs",
+    "autor": "Millzaa",
+    "titulo": "Get INSANELY RICH Early in GTA 6 With THESE 4 SECRET Money Spots + Legendary Guns",
+    "video_id": "1uJxY5w03hs",
+    "imagem": "https://i.ytimg.com/vi/1uJxY5w03hs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:47:14+00:00",
+  "atualizado": "2026-11-29T12:47:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-rpg-gratuito",
+  "titulo": "RPG Gratuito",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização para obter um Lança-Foguetes (RPG) de forma gratuita.",
+  "resumo_original": "Another Option & Free RPG",
+  "passos": [
+   "Siga o guia de vídeo para encontrar a localização do item."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é genérico e não exibe localizações específicas no mapa ou provas concretas de que o item está no jogo final, tratando-se provavelmente de especulação ou clickbait comum em vídeos de GTA 6 pré-lançamento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AhJ3_C0YKow",
+    "autor": "NorZZa",
+    "titulo": "10 BEST WEAPONS In Grand Theft Auto 6! (Pistols, LMG's, Melee & MORE) | GTA6 Beginner's Guide & Tips",
+    "video_id": "AhJ3_C0YKow",
+    "imagem": "https://i.ytimg.com/vi/AhJ3_C0YKow/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:46:54+00:00",
+  "atualizado": "2026-11-29T12:46:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-lmg-gratuita",
+  "titulo": "LMG Gratuita",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização para obter uma metralhadora leve (LMG) sem custo.",
+  "resumo_original": "How To Get A FREE LMG",
+  "passos": [
+   "Siga os passos indicados no vídeo para encontrar a LMG."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é vago e não apresenta provas visuais de locais, sendo parte de uma estratégia de engajamento baseada em especulações sobre o jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AhJ3_C0YKow",
+    "autor": "NorZZa",
+    "titulo": "10 BEST WEAPONS In Grand Theft Auto 6! (Pistols, LMG's, Melee & MORE) | GTA6 Beginner's Guide & Tips",
+    "video_id": "AhJ3_C0YKow",
+    "imagem": "https://i.ytimg.com/vi/AhJ3_C0YKow/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:46:54+00:00",
+  "atualizado": "2026-11-29T12:46:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-missoes-de-caca-de-bret-vogel",
+  "titulo": "Missões de Caça de Bret Vogel",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colecionáveis de caça necessários para 100% de conclusão do jogo.",
+  "resumo_original": "Hunting missions for Bret Vogel required for 100% completion.",
+  "passos": [
+   "Conclua a missão 'Veteran Hunted' no Capítulo 2 para desbloquear.",
+   "Apenas o personagem Jason pode realizar as caçadas.",
+   "Use binóculos para identificar a arma recomendada para cada animal.",
+   "Pressione L3 e R3 para visualizar os pontos fracos (vermelhos).",
+   "Abata o animal com um único tiro no ponto fraco para obter condição impecável.",
+   "Coloque o animal no veículo e leve-o até Bret."
+  ],
+  "locais": [
+   {
+    "nome": "Vários locais de Leonida",
+    "onde": "",
+    "detalhe": "Existem 15 conjuntos de caça (Target Decks) espalhados pelo mapa."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=fLnYD-Lxhfo",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Bret's Target Decks - All Animal Locations for Bret's Hunting Missions",
+    "video_id": "fLnYD-Lxhfo",
+    "imagem": "https://i.ytimg.com/vi/fLnYD-Lxhfo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:46:49+00:00",
+  "atualizado": "2026-11-29T12:46:49+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-relogios-de-luxo",
+  "titulo": "Relógios de Luxo",
+  "categoria": "col",
+  "regiao": "Leonida Keys",
+  "resumo": "Colecionável composto por 34 itens raros escondidos pelo estado de Leonida.",
+  "resumo_original": "All 34 luxury watches locations.",
+  "passos": [
+   "Explore o mapa de Leonida para localizar todos os 34 itens."
+  ],
+  "locais": [
+   {
+    "nome": "Bobcat Key",
+    "onde": "Leonida Keys",
+    "detalhe": "Ponto de localização exemplificado no mapa do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo/clickbait. Até o momento, o GTA VI não foi lançado e não há confirmação da existência desse colecionável ou da localização citada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5pqMrxbK0mQ",
+    "autor": "KingAlexHD",
+    "titulo": "HOW TO FIND ALL 34 LUXURY WATCH LOCATIONS IN GTA 6! (EASY STEPS)",
+    "video_id": "5pqMrxbK0mQ",
+    "imagem": "https://i.ytimg.com/vi/5pqMrxbK0mQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jFBYIzSsMU8",
+    "autor": "Nerpah",
+    "titulo": "*ALL* 34 LUXURY WATCH LOCATIONS in GTA 6! (Full Watch Guide)",
+    "video_id": "jFBYIzSsMU8",
+    "imagem": "https://i.ytimg.com/vi/jFBYIzSsMU8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lhcCelwf1p4",
+    "autor": "Incredilags",
+    "titulo": "GTA 6 - All 34 Luxury Watch Locations (GTA VI Luxury Watch Collectible Locations)",
+    "video_id": "lhcCelwf1p4",
+    "imagem": "https://i.ytimg.com/vi/lhcCelwf1p4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T04:55:56+00:00",
+  "atualizado": "2026-11-29T12:46:45+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "car-carro-estilo-toretto",
   "titulo": "Carro Estilo Toretto",
   "categoria": "car",
@@ -1604,45 +2882,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-11-28T20:38:47+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-assalto-ao-aeroporto-de-vice-city",
   "titulo": "Assalto ao Aeroporto de Vice City",
   "categoria": "heist",
@@ -2178,123 +3417,6 @@
   "criado": "2026-11-28T20:38:03+00:00",
   "atualizado": "2026-11-28T20:38:03+00:00",
   "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
-  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
-  "passos": [
-   "Ser recrutado pelo criminoso Raul Bautista",
-   "Planejar a operação com a equipe",
-   "Executar o assalto ao banco Sinfrontera"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 3",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-11-28T16:37:59+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional",
-  "titulo": "Assalto ao Aeroporto Internacional",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Roubo a uma organização criminosa liderada por Kordell Grant operando no aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltre-se na organização de Kordell Grant",
-   "Reúna informações sobre a operação",
-   "Execute o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-25T04:59:08+00:00",
-  "atualizado": "2026-11-28T16:37:59+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-trabalho-para-brian-heder",
-  "titulo": "Trabalho para Brian Heder",
-  "categoria": "farm",
-  "regiao": "Leonida Keys",
-  "resumo": "Realizar contrabando de drogas e cobrança de dívidas para Brian Heder.",
-  "resumo_original": "Assist with drug trafficking and collecting money owed by Brian's associates.",
-  "passos": [
-   "Contate Brian Heder em sua marina",
-   "Realize entregas de drogas",
-   "Colete pagamentos de associados"
-  ],
-  "locais": [
-   {
-    "nome": "Brian's Boat Works & Marina",
-    "onde": "Leonida Keys",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-28T16:37:59+00:00",
-  "atualizado": "2026-11-28T16:37:59+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-cartao-colecionavel-delights-dancers-starlet-motel",
@@ -3411,51 +4533,6 @@
   "criado": "2026-11-28T04:52:12+00:00",
   "atualizado": "2026-11-28T04:52:12+00:00",
   "status": "confirmado"
- },
- {
-  "id": "col-relogios-de-luxo",
-  "titulo": "Relógios de Luxo",
-  "categoria": "col",
-  "regiao": "Leonida Keys",
-  "resumo": "Colecionável composto por 34 itens raros escondidos pelo estado de Leonida.",
-  "resumo_original": "All 34 luxury watches locations.",
-  "passos": [
-   "Explore o mapa de Leonida para localizar todos os 34 itens."
-  ],
-  "locais": [
-   {
-    "nome": "Bobcat Key",
-    "onde": "Leonida Keys",
-    "detalhe": "Ponto de localização exemplificado no mapa do vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "não especificado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo especulativo/clickbait. Até o momento, o GTA VI não foi lançado e não há confirmação da existência desse colecionável ou da localização citada.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5pqMrxbK0mQ",
-    "autor": "KingAlexHD",
-    "titulo": "HOW TO FIND ALL 34 LUXURY WATCH LOCATIONS IN GTA 6! (EASY STEPS)",
-    "video_id": "5pqMrxbK0mQ",
-    "imagem": "https://i.ytimg.com/vi/5pqMrxbK0mQ/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jFBYIzSsMU8",
-    "autor": "Nerpah",
-    "titulo": "*ALL* 34 LUXURY WATCH LOCATIONS in GTA 6! (Full Watch Guide)",
-    "video_id": "jFBYIzSsMU8",
-    "imagem": "https://i.ytimg.com/vi/jFBYIzSsMU8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T04:55:56+00:00",
-  "atualizado": "2026-11-28T04:52:06+00:00",
-  "status": "aguardando"
  },
  {
   "id": "car-willard-station-wagon",
@@ -9004,47 +10081,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-assalto-ao-cartel-cartel-heist",
-  "titulo": "Assalto ao Cartel (Cartel Heist)",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Guia para obter a pontuação máxima e o prêmio de 10 milhões de dólares no assalto, focando em furtividade e coleta de objetivos.",
-  "resumo_original": "Learn how to complete the perfect heist and get ALL $10 MILLION!",
-  "passos": [
-   "Conclua todas as missões de preparação",
-   "Localize as cargas escondidas (Hidden Charges)",
-   "Identifique a palavra-passe do cofre (Safe Word)",
-   "Colete todos os 10 sacos de dinheiro",
-   "Execute a fuga furtiva para evitar o alarme"
-  ],
-  "locais": [
-   {
-    "nome": "Cofre do Cartel",
-    "onde": "Local do assalto",
-    "detalhe": "Onde se encontram os 10 sacos de dinheiro"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Desconhecido",
-  "ganho": 10000000,
-  "spoiler": true,
-  "confianca": "baixa",
-  "alerta": "O vídeo se apresenta como um guia de GTA 6, mas o autor é conhecido por guias de Red Dead Redemption e não há provas visuais de que este assalto específico exista no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=AdriZjl3Pgw",
-    "autor": "Dirty Tyler",
-    "titulo": "GTA 6 Cartel Heist Perfect Score: How to Get ALL $10 MILLION!",
-    "video_id": "AdriZjl3Pgw",
-    "imagem": "https://i.ytimg.com/vi/AdriZjl3Pgw/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T16:58:05+00:00",
-  "atualizado": "2026-11-26T16:58:05+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-roubo-a-bancos",
   "titulo": "Roubo a Bancos",
   "categoria": "heist",
@@ -11274,51 +12310,6 @@
   "criado": "2026-11-26T04:59:34+00:00",
   "atualizado": "2026-11-26T04:59:34+00:00",
   "status": "retido"
- },
- {
-  "id": "car-mclaren-senna",
-  "titulo": "McLaren Senna",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Localização do supercarro baseado na McLaren Senna.",
-  "resumo_original": "Macleren Sena.",
-  "passos": [
-   "Assista ao capítulo do vídeo aos 02:56 para encontrar a localização."
-  ],
-  "locais": [
-   {
-    "nome": "Localização da McLaren Senna",
-    "onde": "Não especificado no texto",
-    "detalhe": "Verificar capítulo 02:56 do vídeo fonte."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "1 minuto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "A fonte não descreve os locais no texto, apenas menciona que estão presentes nos capítulos do vídeo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=eaQnrDX6tKQ",
-    "autor": "HELLOO",
-    "titulo": "Where to Find 7 Rare Cars in GTA 6 | SF90, Urus & More",
-    "video_id": "eaQnrDX6tKQ",
-    "imagem": "https://i.ytimg.com/vi/eaQnrDX6tKQ/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=S_zs8wAdnDI",
-    "autor": "Garcia Gamer ",
-    "titulo": "5 CARROS SECRETOS de luxo em GTA 6",
-    "video_id": "S_zs8wAdnDI",
-    "imagem": "https://i.ytimg.com/vi/S_zs8wAdnDI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:57:48+00:00",
-  "atualizado": "2026-11-26T04:59:26+00:00",
-  "status": "aguardando"
  },
  {
   "id": "car-carros-secretos-em-mansao",
@@ -15489,80 +16480,6 @@
   "criado": "2026-11-25T08:56:56+00:00",
   "atualizado": "2026-11-25T08:57:48+00:00",
   "status": "aguardando"
- },
- {
-  "id": "car-ferrari-sf90",
-  "titulo": "Ferrari SF90",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Localização do supercarro baseado na Ferrari SF90.",
-  "resumo_original": "How to find the SF90 Ferrari.",
-  "passos": [
-   "Assista ao capítulo do vídeo aos 00:05 para encontrar a localização exata."
-  ],
-  "locais": [
-   {
-    "nome": "Localização do SF90",
-    "onde": "Não especificado no texto",
-    "detalhe": "Verificar capítulo 00:05 do vídeo fonte."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "1 minuto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "A fonte não descreve os locais no texto, apenas menciona que estão presentes nos capítulos do vídeo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=eaQnrDX6tKQ",
-    "autor": "HELLOO",
-    "titulo": "Where to Find 7 Rare Cars in GTA 6 | SF90, Urus & More",
-    "video_id": "eaQnrDX6tKQ",
-    "imagem": "https://i.ytimg.com/vi/eaQnrDX6tKQ/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:57:48+00:00",
-  "atualizado": "2026-11-25T08:57:48+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-lamborghini-urus-dourada",
-  "titulo": "Lamborghini Urus Dourada",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Localização da versão dourada do SUV Lamborghini Urus.",
-  "resumo_original": "Golden Lamborghini Urus.",
-  "passos": [
-   "Assista ao capítulo do vídeo aos 01:00 para encontrar a localização."
-  ],
-  "locais": [
-   {
-    "nome": "Localização da Urus Dourada",
-    "onde": "Não especificado no texto",
-    "detalhe": "Verificar capítulo 01:00 do vídeo fonte."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "1 minuto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "A fonte não descreve os locais no texto, apenas menciona que estão presentes nos capítulos do vídeo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=eaQnrDX6tKQ",
-    "autor": "HELLOO",
-    "titulo": "Where to Find 7 Rare Cars in GTA 6 | SF90, Urus & More",
-    "video_id": "eaQnrDX6tKQ",
-    "imagem": "https://i.ytimg.com/vi/eaQnrDX6tKQ/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:57:48+00:00",
-  "atualizado": "2026-11-25T08:57:48+00:00",
-  "status": "retido"
  },
  {
   "id": "car-dodge-challenger",
@@ -21957,44 +22874,6 @@
     "nome": "Ammu-Nation",
     "onde": "Leonida Keys",
     "detalhe": "Local de compra de armamento"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Missions in Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T05:06:35+00:00",
-  "atualizado": "2026-11-23T05:06:35+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-reparos-e-customizacao-de-veiculos",
-  "titulo": "Reparos e customização de veículos",
-  "categoria": "car",
-  "regiao": "Leonida Keys",
-  "resumo": "Utilize a oficina Coastal Auto Care para consertar seu veículo e aplicar novos acabamentos.",
-  "resumo_original": "Jason takes his Ganado to Coastal Auto Care for repairs and a respray, introducing the game's vehicle repair and customization mechanics.",
-  "passos": [
-   "Leve o seu veículo até a oficina",
-   "Solicite reparos ou pintura"
-  ],
-  "locais": [
-   {
-    "nome": "Coastal Auto Care",
-    "onde": "Leonida Keys",
-    "detalhe": "Oficina para reparos e customização"
    }
   ],
   "dificuldade": 1,
