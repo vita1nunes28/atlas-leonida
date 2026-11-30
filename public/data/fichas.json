@@ -1,5 +1,293 @@
 [
  {
+  "id": "heist-rota-de-assalto-a-bancos-farm-de-dinheiro",
+  "titulo": "Rota de Assalto a Bancos (Farm de Dinheiro)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Rota otimizada passando por 4 bancos em uma única sessão para lucrar entre $60 mil e $100 mil sem chamar a polícia.",
+  "resumo_original": "Assalto a banco no GTA 6 com a rota segura pra fazer o primeiro milhão: 4 bancos numa run só.",
+  "passos": [
+   "Certifique-se de ter liberado o recurso no Capítulo 3 após a missão do Raul (obter o jammer de bomba de tinta).",
+   "Entre pelos fundos/lateral de cada banco.",
+   "Acesse a sala de segurança para obter a senha.",
+   "Saque o cofre sem acionar alarmes.",
+   "Após a rota, venda as cédulas marcadas para o contato Yasmani e deposite o dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Fleeca Aeroporto",
+    "onde": "Aeroporto",
+    "detalhe": ""
+   },
+   {
+    "nome": "Fleeca Tequesta",
+    "onde": "Tequesta",
+    "detalhe": ""
+   },
+   {
+    "nome": "Lombank",
+    "onde": "Centro",
+    "detalhe": ""
+   },
+   {
+    "nome": "Fleeca",
+    "onde": "Centro",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "15 minutos",
+  "ganho": 90000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista/clickbait sobre um jogo que ainda não possui tais mecânicas confirmadas publicamente desta forma.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vFuSx5kpM2s",
+    "autor": "Ikoma Games",
+    "titulo": "GTA 6: Como ASSALTAR Banco sem Polícia, até $90 mil. Farm primeiro $ 1 Milhão💰",
+    "video_id": "vFuSx5kpM2s",
+    "imagem": "https://i.ytimg.com/vi/vFuSx5kpM2s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T12:56:51+00:00",
+  "atualizado": "2026-11-30T12:56:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-de-carro-forte",
+  "titulo": "Roubo de Carro Forte",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para realizar o roubo de um carro forte evitando o nível de procurado de 4 estrelas.",
+  "resumo_original": "Como ROUBAR o CARRO FORTE no GTA 6sem ativar 4 ESTRELAS e sem POLÍCIA!",
+  "passos": [
+   "Localize o carro forte em trânsito pela cidade.",
+   "Aborde o veículo para iniciar o procedimento de roubo.",
+   "Execute o assalto evitando ações que disparem o alerta máximo de 4 estrelas."
+  ],
+  "locais": [
+   {
+    "nome": "Carro Forte",
+    "onde": "Mundo aberto",
+    "detalhe": "Veículo aleatório encontrado circulando nas ruas."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se trata de uma especulação ou montagem sobre um jogo ainda não lançado (GTA 6), utilizando o título para atrair cliques (clickbait). Não há confirmação de mecânicas reais de jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_Pk_0hjEDv4",
+    "autor": "HadesPlays",
+    "titulo": "Como ROUBAR o CARRO FORTE no GTA 6sem ativar 4 ESTRELAS e sem POLÍCIA!",
+    "video_id": "_Pk_0hjEDv4",
+    "imagem": "https://i.ytimg.com/vi/_Pk_0hjEDv4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T12:56:41+00:00",
+  "atualizado": "2026-11-30T12:56:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-complexo-oculto-de-little-cuba",
+  "titulo": "Complexo Oculto de Little Cuba",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um esconderijo ao norte de Little Cuba contendo dinheiro, uma arma lendária e um veículo gratuito.",
+  "resumo_original": "A hidden compound north of Little Cuba containing cash, a legendary gun, and a free car.",
+  "passos": [
+   "Contorne o portão da frente e pule o muro sem espinhos na parte de trás.",
+   "Suba as escadas externas até o telhado para saquear o local.",
+   "Desça um nível e elimine o guarda no cofre silenciosamente.",
+   "No Vault Room, elimine três guardas com silenciador e colete o dinheiro e itens.",
+   "Pegue o rifle de assalto e fuja no veículo estacionado."
+  ],
+  "locais": [
+   {
+    "nome": "Complexo em Little Cuba",
+    "onde": "Norte de Little Cuba",
+    "detalhe": "Um terreno murado com acesso pelos fundos."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Rápido",
+  "ganho": 50000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo e o texto descrevem um local em um jogo que ainda não foi lançado (GTA 6). Trata-se de um conteúdo especulativo ou fake típico de caçadores de cliques.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uMauvkw8xFg",
+    "autor": "ShadowGaming",
+    "titulo": "Easiest $50k in GTA 6: Hidden Compound Location! 📍 #gta6secrets",
+    "video_id": "uMauvkw8xFg",
+    "imagem": "https://i.ytimg.com/vi/uMauvkw8xFg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T12:56:33+00:00",
+  "atualizado": "2026-11-30T12:56:33+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-rolex-do-robo-domestobot",
+  "titulo": "Rolex do Robô Domestobot",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um relógio Rolex escondido em um robô doméstico.",
+  "resumo_original": "The Domestobot's hidden Rolex in Balsero.",
+  "passos": [
+   "Vá até a região de Balsero.",
+   "Procure pelo robô doméstico específico para coletar o item."
+  ],
+  "locais": [
+   {
+    "nome": "Balsero",
+    "onde": "Balsero",
+    "detalhe": "Localização do robô doméstico."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo menciona que não há confirmação oficial da Rockstar sobre a existência desses itens.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zYbX8gN6q0Q",
+    "autor": "GTA 6 Answers",
+    "titulo": "3 Secret Loot Spots In GTA 6 (No Fighting Needed)",
+    "video_id": "zYbX8gN6q0Q",
+    "imagem": "https://i.ytimg.com/vi/zYbX8gN6q0Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T12:56:28+00:00",
+  "atualizado": "2026-11-30T12:56:28+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-meteorito-raro-na-baleia",
+  "titulo": "Meteorito raro na baleia",
+  "categoria": "col",
+  "regiao": "Port Gellhorn",
+  "resumo": "Um meteorito raro pode ser encontrado dentro de uma baleia encalhada.",
+  "resumo_original": "The exploding beached whale with a rare meteorite near Gellhorn Racetrack.",
+  "passos": [
+   "Vá até as proximidades do autódromo de Gellhorn (Gellhorn Racetrack).",
+   "Localize a baleia encalhada e colete o meteorito."
+  ],
+  "locais": [
+   {
+    "nome": "Gellhorn Racetrack",
+    "onde": "Port Gellhorn",
+    "detalhe": "Próximo ao autódromo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação baseada em relatos de jogadores, sem confirmação oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zYbX8gN6q0Q",
+    "autor": "GTA 6 Answers",
+    "titulo": "3 Secret Loot Spots In GTA 6 (No Fighting Needed)",
+    "video_id": "zYbX8gN6q0Q",
+    "imagem": "https://i.ytimg.com/vi/zYbX8gN6q0Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T12:56:28+00:00",
+  "atualizado": "2026-11-30T12:56:28+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-loot-da-praia-de-featherstone",
+  "titulo": "Loot da Praia de Featherstone",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um conjunto de itens úteis incluindo um lançador de foguetes, equipamento de mergulho e uma carta colecionável rara.",
+  "resumo_original": "Featherstone Islands beach with a rocket launcher, scuba gear and a rare collectible card.",
+  "passos": [
+   "Vá até a praia das Ilhas Featherstone.",
+   "Procure pelos itens deixados na areia."
+  ],
+  "locais": [
+   {
+    "nome": "Featherstone Islands",
+    "onde": "Featherstone Islands",
+    "detalhe": "Na praia."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo não confirmado oficialmente, baseado apenas em relatos de terceiros.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zYbX8gN6q0Q",
+    "autor": "GTA 6 Answers",
+    "titulo": "3 Secret Loot Spots In GTA 6 (No Fighting Needed)",
+    "video_id": "zYbX8gN6q0Q",
+    "imagem": "https://i.ytimg.com/vi/zYbX8gN6q0Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T12:56:28+00:00",
+  "atualizado": "2026-11-30T12:56:28+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-secreto-spiderman-vehicle",
+  "titulo": "Carro Secreto (Spiderman Vehicle)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um suposto veículo secreto temático do Homem-Aranha que pode ser encontrado em uma garagem.",
+  "resumo_original": "SECRET Spiderman Vehicle Location in GTA 6",
+  "passos": [
+   "Localize a garagem mostrada no vídeo.",
+   "O veículo vermelho está estacionado no interior."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem",
+    "onde": "Não especificado",
+    "detalhe": "Ambiente interno com luzes focadas no veículo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo e utiliza uma miniatura genérica; não há evidências concretas de que este veículo exista no jogo ou que o conteúdo seja realmente de uma build oficial do GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_V6p2R3UYz0",
+    "autor": "Ultimate Survival",
+    "titulo": "SECRET Spiderman Vehicle Location in GTA 6",
+    "video_id": "_V6p2R3UYz0",
+    "imagem": "https://i.ytimg.com/vi/_V6p2R3UYz0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T12:56:18+00:00",
+  "atualizado": "2026-11-30T12:56:18+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-rota-de-dinheiro-familia-buckme",
   "titulo": "Rota de Dinheiro: Família BuckMe",
   "categoria": "farm",
