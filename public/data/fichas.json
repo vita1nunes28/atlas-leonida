@@ -1,5 +1,341 @@
 [
  {
+  "id": "col-catalan-bay",
+  "titulo": "Catalan Bay",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma baía costeira que abriga o porto principal de Vice City e as Ilhas Rialto.",
+  "resumo_original": "It is a lagoon with characteristics of an estuary primarily located between mainland Vice City and Vice Beach in Vice-Dale County.",
+  "passos": [
+   "Navegue pela região entre a parte continental de Vice City e Vice Beach."
+  ],
+  "locais": [
+   {
+    "nome": "Catalan Bay",
+    "onde": "Costa atlântica de South Leonida",
+    "detalhe": "Localiza-se em Vice-Dale County, entre Vice City e Vice Beach."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_south_Leonida_bay",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Unnamed GTA VI south Leonida bay",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T20:38:43+00:00",
+  "atualizado": "2026-11-30T20:38:43+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-portvicecity",
+  "titulo": "PortViceCity",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "O principal porto da cidade de Vice City, localizado dentro de Catalan Bay.",
+  "resumo_original": "It is home to Vice City's main port, PortViceCity.",
+  "passos": [
+   "Dirija-se à área de Catalan Bay para localizar o complexo portuário."
+  ],
+  "locais": [
+   {
+    "nome": "PortViceCity",
+    "onde": "Catalan Bay",
+    "detalhe": "Principal porto de Vice City."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_south_Leonida_bay",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Unnamed GTA VI south Leonida bay",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T20:38:43+00:00",
+  "atualizado": "2026-11-30T20:38:43+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
+  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
+  "passos": [
+   "Ser recrutado pelo criminoso Raul Bautista",
+   "Planejar a operação com a equipe",
+   "Executar o assalto ao banco Sinfrontera"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-11-30T20:38:40+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-11-30T20:38:40+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional",
+  "titulo": "Assalto ao Aeroporto Internacional",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Roubo a uma organização criminosa liderada por Kordell Grant operando no aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltre-se na organização de Kordell Grant",
+   "Reúna informações sobre a operação",
+   "Execute o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T04:59:08+00:00",
+  "atualizado": "2026-11-30T20:38:40+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-delights",
+  "titulo": "Assalto ao Delights",
+  "categoria": "heist",
+  "regiao": "Port Gellhorn",
+  "resumo": "Roubo realizado pela dupla com a ajuda de Vicki, uma dançarina do local.",
+  "resumo_original": "Jason and Lucia begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
+  "passos": [
+   "Conheça Vicki em Delights",
+   "Planeje o roubo",
+   "Execute a ação"
+  ],
+  "locais": [
+   {
+    "nome": "Delights",
+    "onde": "Port Gellhorn",
+    "detalhe": "Clube onde Vicki trabalha"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 2",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T13:05:13+00:00",
+  "atualizado": "2026-11-30T20:38:40+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-lista-de-veiculos-de-leonida",
+  "titulo": "Lista de Veículos de Leonida",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O estado de Leonida apresenta uma vasta gama de veículos, incluindo carros, motos, barcos e aeronaves, com modelos clássicos retornando e novos modelos introduzidos no GTA VI.",
+  "resumo_original": "Grand Theft Auto VI features a wide variety of vehicles, including automobiles, motorcycles, bicycles, watercraft, aircraft and specialist vehicles.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Vehicles_in_GTA_VI/Sandbox",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Vehicles in GTA VI/Sandbox",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T20:38:36+00:00",
+  "atualizado": "2026-11-30T20:38:36+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-arsenal-na-garagem-secreta-ao-norte-de-tequesta",
+  "titulo": "Arsenal na Garagem Secreta ao Norte de Tequesta",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Local secreto contendo um fuzil de assalto silenciado, lançador de granadas e colete balístico.",
+  "resumo_original": "Grab a legendary silenced AR with a red dot, a grenade launcher, and body armor in this secret GTA 6 garage!",
+  "passos": [
+   "Vá até a região ao norte de Tequesta, em Vice City.",
+   "Localize a garagem descrita.",
+   "Caminhe através da pilha de papel higiênico para revelar o esconderijo.",
+   "Colete as armas e saqueie o cofre no local."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem secreta",
+    "onde": "Norte de Tequesta",
+    "detalhe": "Escondido atrás de uma pilha de caixas de papel higiênico."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de jogos diferentes (como The Last of Us ou outros títulos), tratando-se de conteúdo especulativo ou fake comum em vídeos de 'clickbait' sobre o GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rFndV2t6Kg4",
+    "autor": "FlayHQ",
+    "titulo": "This SECRET Garage in GTA 6 Has INSANE Loot!",
+    "video_id": "rFndV2t6Kg4",
+    "imagem": "https://i.ytimg.com/vi/rFndV2t6Kg4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T20:38:24+00:00",
+  "atualizado": "2026-11-30T20:38:24+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-twin-s-lured-350-sniper",
+  "titulo": "Twin's Lured 350 Sniper",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma arma classificada como \"lendária\" pelo autor do vídeo, localizada em uma área de mata densa.",
+  "resumo_original": "Legendary weapon Twin's Lured 350 Sniper location.",
+  "passos": [
+   "Vá até a localização indicada no vídeo para encontrar a arma no chão, no meio da vegetação."
+  ],
+  "locais": [
+   {
+    "nome": "Localização do Sniper",
+    "onde": "Área de mata/floresta",
+    "detalhe": "O item aparece no chão, entre árvores e arbustos."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo ou genérico sem prova oficial de que GTA 6 possui um sistema de armas lendárias ou este modelo específico de sniper.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vlX2jgIp1xM",
+    "autor": "Tsamm",
+    "titulo": "3 Legendary Weapon locations in GTA 6 #gta6 #gtavi #gta #grandtheftauto6 #grandtheftautovi",
+    "video_id": "vlX2jgIp1xM",
+    "imagem": "https://i.ytimg.com/vi/vlX2jgIp1xM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T20:38:21+00:00",
+  "atualizado": "2026-11-30T20:38:21+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-gauntlet-interceptor-viatura",
   "titulo": "Gauntlet Interceptor (Viatura)",
   "categoria": "car",
@@ -1420,45 +1756,6 @@
   ],
   "criado": "2026-11-30T09:21:32+00:00",
   "atualizado": "2026-11-30T09:21:32+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
-  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
-  "passos": [
-   "Ser recrutado pelo criminoso Raul Bautista",
-   "Planejar a operação com a equipe",
-   "Executar o assalto ao banco Sinfrontera"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 3",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-11-30T05:04:57+00:00",
   "status": "retido"
  },
  {
@@ -5996,84 +6293,6 @@
   "criado": "2026-11-29T12:48:52+00:00",
   "atualizado": "2026-11-29T12:48:52+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-11-29T12:48:45+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional",
-  "titulo": "Assalto ao Aeroporto Internacional",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Roubo a uma organização criminosa liderada por Kordell Grant operando no aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltre-se na organização de Kordell Grant",
-   "Reúna informações sobre a operação",
-   "Execute o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-25T04:59:08+00:00",
-  "atualizado": "2026-11-29T12:48:45+00:00",
-  "status": "retido"
  },
  {
   "id": "farm-trabalho-para-brian-heder",
@@ -10976,45 +11195,6 @@
    }
   ],
   "criado": "2026-11-27T04:58:38+00:00",
-  "atualizado": "2026-11-27T12:56:42+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-delights",
-  "titulo": "Assalto ao Delights",
-  "categoria": "heist",
-  "regiao": "Port Gellhorn",
-  "resumo": "Roubo realizado pela dupla com a ajuda de Vicki, uma dançarina do local.",
-  "resumo_original": "Jason and Lucia begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
-  "passos": [
-   "Conheça Vicki em Delights",
-   "Planeje o roubo",
-   "Execute a ação"
-  ],
-  "locais": [
-   {
-    "nome": "Delights",
-    "onde": "Port Gellhorn",
-    "detalhe": "Clube onde Vicki trabalha"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 2",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-25T13:05:13+00:00",
   "atualizado": "2026-11-27T12:56:42+00:00",
   "status": "retido"
  },
