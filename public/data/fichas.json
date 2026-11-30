@@ -1,5 +1,701 @@
 [
  {
+  "id": "farm-rota-de-dinheiro-familia-buckme",
+  "titulo": "Rota de Dinheiro: Família BuckMe",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Deposite dinheiro na conta da família BuckMe para influenciar os finais e garantir o futuro de Tomás.",
+  "resumo_original": "Money deposited into the BuckMe family savings account for Tomas affects your finale options and epilogue.",
+  "passos": [
+   "Acumule dinheiro durante o jogo",
+   "Deposite na conta da família BuckMe",
+   "Tente atingir a meta de 2 milhões para liberar melhores finais"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 2000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "A fonte é uma Wiki da comunidade sobre finais e pode conter especulações ou spoilers de enredo não confirmados oficialmente.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Endings in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T09:22:06+00:00",
+  "atualizado": "2026-11-30T09:22:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-da-bolsa-invisivel",
+  "titulo": "Glitch da Bolsa Invisível",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para vender bolsas de itens repetidamente utilizando um glitch.",
+  "resumo_original": "Utilizando o glitch da bolsa invisível para vender a mesma bolsa repetidamente.",
+  "passos": [
+   "Executar o glitch da bolsa invisível conforme detalhado no vídeo",
+   "Vender a bolsa de espólios",
+   "Repetir o processo de venda da mesma bolsa"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "Indeterminado",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e o jogo (GTA 6) ainda não foi lançado, tornando impossível a veracidade de um glitch no modo história ou qualquer outra parte do jogo neste momento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HXghGpTdZeQ",
+    "autor": "Guedes Games",
+    "titulo": "DINHEIRO SEM FIM! O novo METODO da bolsa invisível no GTA 6!",
+    "video_id": "HXghGpTdZeQ",
+    "imagem": "https://i.ytimg.com/vi/HXghGpTdZeQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T09:22:02+00:00",
+  "atualizado": "2026-11-30T09:22:02+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-maibatsu-penumbra-ff-eclipse",
+  "titulo": "Maibatsu Penumbra FF (Eclipse)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo inspirado no modelo do Paul Walker, escondido em uma garagem nas ilhas Rialto.",
+  "resumo_original": "Eclipse do Paul Walker (Maibatsu Penumbra FF) numa garagem das ilhas Rialto",
+  "passos": [
+   "Dirija até as ilhas Rialto.",
+   "Procure pelo veículo em uma das garagens locais.",
+   "Escaneie o veículo com o celular (rastreador em 'nenhum').",
+   "Registre o carro na oficina do Moses em Port Gellhorn."
+  ],
+  "locais": [
+   {
+    "nome": "Ilhas Rialto",
+    "onde": "Ilhas Rialto",
+    "detalhe": "Dentro de uma garagem"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo e o texto tratam de supostos conteúdos de GTA 6 que ainda não foram confirmados oficialmente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rS8BTiHngAo",
+    "autor": "JTM",
+    "titulo": "GTA 6: 4 CARROS RAROS ESCONDIDOS (E COMO FICAR COM ELES)",
+    "video_id": "rS8BTiHngAo",
+    "imagem": "https://i.ytimg.com/vi/rS8BTiHngAo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tIhITbexG0I",
+    "autor": "Hydra BR",
+    "titulo": "GTA 6: GUIA COMPLETO DE GARAGENS! Como Comprar, Guardar e Registrar Carros no Capítulo 2.",
+    "video_id": "tIhITbexG0I",
+    "imagem": "https://i.ytimg.com/vi/tIhITbexG0I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-27T00:53:23+00:00",
+  "atualizado": "2026-11-30T09:21:57+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-primeira-garagem-gratuita",
+  "titulo": "Primeira Garagem Gratuita",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização e desbloqueio da primeira garagem sem custo no jogo.",
+  "resumo_original": "Como Encontrar a Primeira Garagem Grátis no GTA 6",
+  "passos": [
+   "Siga o procedimento indicado no capítulo 01:25 do vídeo para localizar a garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Primeira Garagem",
+    "onde": "Vice City",
+    "detalhe": "Consulte o guia no vídeo para a localização exata."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo ainda não lançado com essas mecânicas confirmadas desta forma.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tIhITbexG0I",
+    "autor": "Hydra BR",
+    "titulo": "GTA 6: GUIA COMPLETO DE GARAGENS! Como Comprar, Guardar e Registrar Carros no Capítulo 2.",
+    "video_id": "tIhITbexG0I",
+    "imagem": "https://i.ytimg.com/vi/tIhITbexG0I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T09:21:57+00:00",
+  "atualizado": "2026-11-30T09:21:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-registro-de-veiculos-roubados",
+  "titulo": "Registro de Veículos Roubados",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Processo para registrar veículos obtidos através de roubo para mantê-los na garagem.",
+  "resumo_original": "Como Registrar Carros Roubados no GTA 6",
+  "passos": [
+   "Leve o veículo ao local indicado no capítulo 04:41 para realizar o registro."
+  ],
+  "locais": [
+   {
+    "nome": "Local de Registro",
+    "onde": "Vice City",
+    "detalhe": "Consulte o vídeo para identificar o ponto de registro."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre mecânicas de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tIhITbexG0I",
+    "autor": "Hydra BR",
+    "titulo": "GTA 6: GUIA COMPLETO DE GARAGENS! Como Comprar, Guardar e Registrar Carros no Capítulo 2.",
+    "video_id": "tIhITbexG0I",
+    "imagem": "https://i.ytimg.com/vi/tIhITbexG0I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T09:21:57+00:00",
+  "atualizado": "2026-11-30T09:21:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-bonus-ultimate-edition",
+  "titulo": "Bônus Ultimate Edition",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Como resgatar os itens exclusivos inclusos na edição Ultimate do jogo.",
+  "resumo_original": "Como resgatar a Garagem e o Veículo da Edição Ultimate no GTA 6",
+  "passos": [
+   "Acesse o menu ou local indicado no capítulo 10:43 para efetuar o resgate dos bônus."
+  ],
+  "locais": [
+   {
+    "nome": "Menu de Bônus",
+    "onde": "Vice City",
+    "detalhe": "Dentro do jogo conforme exibido no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre mecânicas e edições de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tIhITbexG0I",
+    "autor": "Hydra BR",
+    "titulo": "GTA 6: GUIA COMPLETO DE GARAGENS! Como Comprar, Guardar e Registrar Carros no Capítulo 2.",
+    "video_id": "tIhITbexG0I",
+    "imagem": "https://i.ytimg.com/vi/tIhITbexG0I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T09:21:57+00:00",
+  "atualizado": "2026-11-30T09:21:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-imponte-turbo-ruiner",
+  "titulo": "Imponte Turbo Ruiner",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
+  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
+  "passos": [
+   "Vá ao local indicado",
+   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
+  ],
+  "locais": [
+   {
+    "nome": "Imponte Turbo Ruiner",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
+    "video_id": "0NIez05L0YE",
+    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
+    "autor": "PAPAMIKE EM QTI ",
+    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
+    "video_id": "kXOWDX8yaP8",
+    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:56:56+00:00",
+  "atualizado": "2026-11-30T09:21:51+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-maibatsu-blue-drake-penumbra",
+  "titulo": "Maibatsu Blue Drake Penumbra",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
+  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
+  "passos": [
+   "Vá ao local indicado",
+   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
+  ],
+  "locais": [
+   {
+    "nome": "Maibatsu Blue Drake Penumbra",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
+    "autor": "PAPAMIKE EM QTI ",
+    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
+    "video_id": "kXOWDX8yaP8",
+    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:43:58+00:00",
+  "atualizado": "2026-11-30T09:21:51+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-progen-seaspray-emerus",
+  "titulo": "Progen Seaspray Emerus",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
+  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
+  "passos": [
+   "Vá ao local indicado",
+   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
+  ],
+  "locais": [
+   {
+    "nome": "Progen Seaspray Emerus",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
+    "autor": "PAPAMIKE EM QTI ",
+    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
+    "video_id": "kXOWDX8yaP8",
+    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:43:58+00:00",
+  "atualizado": "2026-11-30T09:21:51+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-annis-chameleon-elegy",
+  "titulo": "Annis Chameleon Elegy",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
+  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
+  "passos": [
+   "Vá ao local indicado",
+   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
+  ],
+  "locais": [
+   {
+    "nome": "Annis Chameleon Elegy",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
+    "autor": "PAPAMIKE EM QTI ",
+    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
+    "video_id": "kXOWDX8yaP8",
+    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:43:58+00:00",
+  "atualizado": "2026-11-30T09:21:51+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-classique-apocalypse-stallion",
+  "titulo": "Classique Apocalypse Stallion",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
+  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
+  "passos": [
+   "Vá ao local indicado",
+   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
+  ],
+  "locais": [
+   {
+    "nome": "Classique Apocalypse Stallion",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
+    "autor": "PAPAMIKE EM QTI ",
+    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
+    "video_id": "kXOWDX8yaP8",
+    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:43:58+00:00",
+  "atualizado": "2026-11-30T09:21:51+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-bravado-driveshaft-gauntlet-toretto",
+  "titulo": "Bravado DriveShaft Gauntlet/Toretto",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Localização de veículo raro e customizado disponível gratuitamente.",
+  "resumo_original": "Localização de veículo raro e customizado disponível gratuitamente.",
+  "passos": [
+   "Vá até a marcação no mapa indicada no vídeo aos 01:12."
+  ],
+  "locais": [
+   {
+    "nome": "Localização secreta 3",
+    "onde": "Vice City",
+    "detalhe": "Conforme mapa no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo/clickbait sobre um jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
+    "autor": "PAPAMIKE EM QTI ",
+    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
+    "video_id": "kXOWDX8yaP8",
+    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T09:21:51+00:00",
+  "atualizado": "2026-11-30T09:21:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-maibatsu-penumbra-ff-eclipse-do-brian",
+  "titulo": "Maibatsu Penumbra FF/ECLIPSE DO BRIAN",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Localização de veículo raro e customizado disponível gratuitamente.",
+  "resumo_original": "Localização de veículo raro e customizado disponível gratuitamente.",
+  "passos": [
+   "Vá até a marcação no mapa indicada no vídeo aos 03:28."
+  ],
+  "locais": [
+   {
+    "nome": "Localização secreta 7",
+    "onde": "Vice City",
+    "detalhe": "Conforme mapa no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo/clickbait sobre um jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
+    "autor": "PAPAMIKE EM QTI ",
+    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
+    "video_id": "kXOWDX8yaP8",
+    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T09:21:51+00:00",
+  "atualizado": "2026-11-30T09:21:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-camisa-e-moto-de-tommy-vercetti",
+  "titulo": "Camisa e Moto de Tommy Vercetti",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Itens cosméticos e veículo icônicos baseados no protagonista de GTA Vice City.",
+  "resumo_original": "how to obtain Tommy Vercetti's iconic shirt and bike",
+  "passos": [
+   "Siga os passos do guia para desbloquear os itens após interagir com o portal."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Conteúdo provavelmente modificado ou clickbait, não há confirmação de presença desses itens como recompensas oficiais de easter egg no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4KwBs_RkilM",
+    "autor": "Dan Allen Gaming",
+    "titulo": "GTA 6 - How to Unlock the Secret Vice City Portal Easter Egg (Full Guide)",
+    "video_id": "4KwBs_RkilM",
+    "imagem": "https://i.ytimg.com/vi/4KwBs_RkilM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gh03K1TmqOk",
+    "autor": "Ben-Gun",
+    "titulo": "30 NEW Secrets & Easter Eggs In GTA 6!",
+    "video_id": "gh03K1TmqOk",
+    "imagem": "https://i.ytimg.com/vi/gh03K1TmqOk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T04:57:06+00:00",
+  "atualizado": "2026-11-30T09:21:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-cabana-secreta-com-saque-lendario",
+  "titulo": "Cabana Secreta com Saque Lendário",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Encontre uma cabana secreta para obter itens lendários e uma recompensa de $67.000.",
+  "resumo_original": "Obtain legendary items in GTA 6 by completing this specific cabin Easter egg. This walkthrough helps you secure $67,000 in gear.",
+  "passos": [
+   "Utilize equipamento de mergulho (scuba gear).",
+   "Decodifique e-mails para rastrear a localização.",
+   "Interaja com o personagem Zanda Burg para ganhar acesso ao esconderijo."
+  ],
+  "locais": [
+   {
+    "nome": "Cabana Secreta",
+    "onde": "Leonida",
+    "detalhe": "Localizada via decodificação de e-mails."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 67000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo/clickbait comum sobre GTA 6. Como o jogo ainda não foi lançado, as informações sobre 'cabana secreta', 'Zanda Burg' e os métodos descritos não são baseados em fatos reais do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HRKcFgROfDM",
+    "autor": "Schlayer",
+    "titulo": "How to Find the SECRET Cabin with INSANE Loot in GTA 6 🤫 #gta6 #gtavi #gaming",
+    "video_id": "HRKcFgROfDM",
+    "imagem": "https://i.ytimg.com/vi/HRKcFgROfDM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T09:21:41+00:00",
+  "atualizado": "2026-11-30T09:21:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-mercenary-lmg-6",
+  "titulo": "Mercenary LMG 6",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma variante lendária e única da LMG, pronta para uso imediato sem necessidade de modificações.",
+  "resumo_original": "Legendary Mercenary LMG 6, unique variant that doesn't need modifications.",
+  "passos": [
+   "Localize a arma no mapa conforme indicado.",
+   "Colete o item gratuitamente para usar como arma principal."
+  ],
+  "locais": [
+   {
+    "nome": "Local da LMG",
+    "onde": "",
+    "detalhe": "Localização não especificada no texto ou na imagem fornecida."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo falso/clickbait sobre armas inexistentes no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9QT0iokTZe0",
+    "autor": "Lucky Ghost",
+    "titulo": "Don't Miss The BEST Gold Weapons for FREE!! ( All Locations )",
+    "video_id": "9QT0iokTZe0",
+    "imagem": "https://i.ytimg.com/vi/9QT0iokTZe0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=We7sqBog0Ig",
+    "autor": "Caspahz",
+    "titulo": "FREE Legendary LMG in GTA 6! (Best Weapon) Mercenary LMG 6 Location",
+    "video_id": "We7sqBog0Ig",
+    "imagem": "https://i.ytimg.com/vi/We7sqBog0Ig/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:57:15+00:00",
+  "atualizado": "2026-11-30T09:21:37+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-bugatti-raro",
+  "titulo": "Bugatti raro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo apresenta um Bugatti em um ambiente de garagem, mas não fornece localização, método ou informações reais sobre como obtê-lo no jogo.",
+  "resumo_original": "Video presents a Bugatti in a garage, but provides no location, method, or actual information on how to obtain it in-game.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Garagem desconhecida",
+    "onde": "",
+    "detalhe": "O vídeo não especifica onde esta garagem está localizada no mapa."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; não há instruções, localização ou método real para obter o veículo mostrado, tratando-se apenas de uma imagem sem contexto no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=aHEkAo6eqUk",
+    "autor": "Typical Gamer",
+    "titulo": "Where to Find the Rare Bugatti in GTA 6! (Glitch)",
+    "video_id": "aHEkAo6eqUk",
+    "imagem": "https://i.ytimg.com/vi/aHEkAo6eqUk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T09:21:32+00:00",
+  "atualizado": "2026-11-30T09:21:32+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-roubo-ao-sinfrontera-national-bank",
   "titulo": "Roubo ao Sinfrontera National Bank",
   "categoria": "heist",
@@ -6559,43 +7255,6 @@
   "status": "retido"
  },
  {
-  "id": "gun-mercenary-lmg-6",
-  "titulo": "Mercenary LMG 6",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Metralhadora leve de variante lendária que permanece no arsenal do jogador após coletada.",
-  "resumo_original": "Mercenary LMG 6 Location",
-  "passos": [
-   "Vá até o ponto indicado no timestamp 9:37 para encontrar a arma."
-  ],
-  "locais": [
-   {
-    "nome": "Mercenary LMG 6",
-    "onde": "",
-    "detalhe": "Localização detalhada no vídeo aos 9:37"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "9:37",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo falso/clickbait sobre armas inexistentes no GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=9QT0iokTZe0",
-    "autor": "Lucky Ghost",
-    "titulo": "Don't Miss The BEST Gold Weapons for FREE!! ( All Locations )",
-    "video_id": "9QT0iokTZe0",
-    "imagem": "https://i.ytimg.com/vi/9QT0iokTZe0/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T04:57:15+00:00",
-  "atualizado": "2026-11-29T04:57:15+00:00",
-  "status": "retido"
- },
- {
   "id": "gun-chromium-w-10",
   "titulo": "Chromium W-10",
   "categoria": "gun",
@@ -11597,46 +12256,6 @@
   "status": "retido"
  },
  {
-  "id": "car-maibatsu-penumbra-ff-eclipse",
-  "titulo": "Maibatsu Penumbra FF (Eclipse)",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo inspirado no modelo do Paul Walker, escondido em uma garagem nas ilhas Rialto.",
-  "resumo_original": "Eclipse do Paul Walker (Maibatsu Penumbra FF) numa garagem das ilhas Rialto",
-  "passos": [
-   "Dirija até as ilhas Rialto.",
-   "Procure pelo veículo em uma das garagens locais.",
-   "Escaneie o veículo com o celular (rastreador em 'nenhum').",
-   "Registre o carro na oficina do Moses em Port Gellhorn."
-  ],
-  "locais": [
-   {
-    "nome": "Ilhas Rialto",
-    "onde": "Ilhas Rialto",
-    "detalhe": "Dentro de uma garagem"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo e o texto tratam de supostos conteúdos de GTA 6 que ainda não foram confirmados oficialmente.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=rS8BTiHngAo",
-    "autor": "JTM",
-    "titulo": "GTA 6: 4 CARROS RAROS ESCONDIDOS (E COMO FICAR COM ELES)",
-    "video_id": "rS8BTiHngAo",
-    "imagem": "https://i.ytimg.com/vi/rS8BTiHngAo/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-27T00:53:23+00:00",
-  "atualizado": "2026-11-27T00:53:23+00:00",
-  "status": "retido"
- },
- {
   "id": "col-alcapao-subaquatico-oculto",
   "titulo": "Alçapão subaquático oculto",
   "categoria": "col",
@@ -12952,52 +13571,6 @@
   "status": "retido"
  },
  {
-  "id": "car-imponte-turbo-ruiner",
-  "titulo": "Imponte Turbo Ruiner",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Imponte Turbo Ruiner",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
-    "video_id": "0NIez05L0YE",
-    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:56:56+00:00",
-  "atualizado": "2026-11-26T20:43:58+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-albany-cuban-hermes",
   "titulo": "Albany Cuban Hermes",
   "categoria": "car",
@@ -13074,120 +13647,6 @@
   "status": "confirmado"
  },
  {
-  "id": "car-maibatsu-blue-drake-penumbra",
-  "titulo": "Maibatsu Blue Drake Penumbra",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Maibatsu Blue Drake Penumbra",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:43:58+00:00",
-  "atualizado": "2026-11-26T20:43:58+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-progen-seaspray-emerus",
-  "titulo": "Progen Seaspray Emerus",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Progen Seaspray Emerus",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:43:58+00:00",
-  "atualizado": "2026-11-26T20:43:58+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-annis-chameleon-elegy",
-  "titulo": "Annis Chameleon Elegy",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Annis Chameleon Elegy",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:43:58+00:00",
-  "atualizado": "2026-11-26T20:43:58+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-benefactor-dwnply-s-schutzen",
   "titulo": "Benefactor DWNPLY's Schutzen",
   "categoria": "car",
@@ -13239,44 +13698,6 @@
   "locais": [
    {
     "nome": "Annis Pixel Elegy",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:43:58+00:00",
-  "atualizado": "2026-11-26T20:43:58+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-classique-apocalypse-stallion",
-  "titulo": "Classique Apocalypse Stallion",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Classique Apocalypse Stallion",
     "onde": "",
     "detalhe": ""
    }
@@ -23340,37 +23761,6 @@
   "spoiler": true,
   "confianca": "baixa",
   "alerta": "O vídeo sugere conteúdo fictício ou clickbait, comum em thumbnails de mods/fan-made para GTA. Não há confirmação oficial de que esse conteúdo existe no jogo GTA 6 real.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=4KwBs_RkilM",
-    "autor": "Dan Allen Gaming",
-    "titulo": "GTA 6 - How to Unlock the Secret Vice City Portal Easter Egg (Full Guide)",
-    "video_id": "4KwBs_RkilM",
-    "imagem": "https://i.ytimg.com/vi/4KwBs_RkilM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T04:57:06+00:00",
-  "atualizado": "2026-11-24T04:57:06+00:00",
-  "status": "retido"
- },
- {
-  "id": "col-camisa-e-moto-de-tommy-vercetti",
-  "titulo": "Camisa e Moto de Tommy Vercetti",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Itens cosméticos e veículo icônicos baseados no protagonista de GTA Vice City.",
-  "resumo_original": "how to obtain Tommy Vercetti's iconic shirt and bike",
-  "passos": [
-   "Siga os passos do guia para desbloquear os itens após interagir com o portal."
-  ],
-  "locais": [],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "baixa",
-  "alerta": "Conteúdo provavelmente modificado ou clickbait, não há confirmação de presença desses itens como recompensas oficiais de easter egg no jogo final.",
   "fontes": [
    {
     "tipo": "YouTube",
