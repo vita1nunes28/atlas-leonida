@@ -35,7 +35,7 @@
    }
   ],
   "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-11-30T00:46:24+00:00",
+  "atualizado": "2026-11-30T05:04:57+00:00",
   "status": "retido"
  },
  {
@@ -74,46 +74,7 @@
    }
   ],
   "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-11-30T00:46:24+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-delights",
-  "titulo": "Roubo ao Delights",
-  "categoria": "heist",
-  "regiao": "Port Gellhorn",
-  "resumo": "Roubo a um estabelecimento local realizado com a ajuda de Vicki, uma dançarina do local.",
-  "resumo_original": "They begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
-  "passos": [
-   "Conheça Vicki no Delights",
-   "Planeje o roubo",
-   "Execute o assalto ao Delights"
-  ],
-  "locais": [
-   {
-    "nome": "Delights",
-    "onde": "Port Gellhorn",
-    "detalhe": "Clube frequentado por Vicki"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:38+00:00",
-  "atualizado": "2026-11-30T00:46:24+00:00",
+  "atualizado": "2026-11-30T05:04:57+00:00",
   "status": "retido"
  },
  {
@@ -152,6 +113,1219 @@
    }
   ],
   "criado": "2026-11-30T00:46:24+00:00",
+  "atualizado": "2026-11-30T05:04:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistolas-e-revolveres",
+  "titulo": "Pistolas e Revólveres",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Armas de fogo de porte curto listadas para o jogo.",
+  "resumo_original": "List of pistols and revolvers in GTA VI.",
+  "passos": [
+   "Obtenha modelos como Duke 1922, Fairview Kalinga .50, Flare Gun, Girardi (ES9, ES18), Klose (K17, K17 MCD), Schlamm DRX, Scorpio Nipper .38, Duke Mustang .357 e Hawk & Little (Morgan, Scorpio, Akulus) ou Wortham WCR1."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T16:38:56+00:00",
+  "atualizado": "2026-11-30T05:04:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-armas-de-combate-corpo-a-corpo",
+  "titulo": "Armas de Combate Corpo a Corpo",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lista de armas brancas confirmadas para o jogo.",
+  "resumo_original": "List of melee weapons confirmed for the game.",
+  "passos": [
+   "Procure por itens como Taco de Beisebol, Bastão, Soco Inglês, Faca de Sobrevivência, Canivete, Martelo, Taco de Golfe, Faca de Caça, Pé de Cabra, Faca de Mergulho, Faca EDC, Faca de Combate, Taco de Sinuca, Chave Inglesa e o Coil Shocker."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T05:04:50+00:00",
+  "atualizado": "2026-11-30T05:04:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-shotguns-smgs-e-rifles-de-assalto",
+  "titulo": "Shotguns, SMGs e Rifles de Assalto",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Armas de fogo de médio a longo alcance para combate.",
+  "resumo_original": "Medium to long range firearms for combat.",
+  "passos": [
+   "Equipe-se com modelos como Fortune & Son Gorse 425, Moreland 850, Girardi AZ1200, Super400, Verro, Goodwin Comshot 12, Kozlov KVGA-12, Mason & Keen Longshot/Shortstraw, Shrewsbury Drifter/Hobo, ADB PD-90, BZI Vatra Deever, Schlamm DW-9, Vom Feuer VF5/VF5C, Wortham W-10, Zhang Wu Type 9, ADB FRA Duke 556, Hillinger Heathen, Kozlov Hind/KZ-59 e Vom Feuer VF-G1."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T05:04:50+00:00",
+  "atualizado": "2026-11-30T05:04:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-rifles-taticos-snipers-e-metralhadoras",
+  "titulo": "Rifles Táticos, Snipers e Metralhadoras",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Armas de precisão e alto poder de fogo.",
+  "resumo_original": "Precision weapons and high firepower.",
+  "passos": [
+   "Utilize o arsenal de longo alcance: Hawk & Little Mediator, Hillinger M306/TMR, Wortham W-14/W-22, Fairview FF-50/FF-SR, Fortune & Son Laird 350, Shrewsbury SM-69/SMS-01 e ADB M350 Goodwin LMG 6."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T05:04:50+00:00",
+  "atualizado": "2026-11-30T05:04:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-explosivos-e-armas-pesadas",
+  "titulo": "Explosivos e Armas Pesadas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lançadores, granadas e itens de arremesso.",
+  "resumo_original": "Launchers, grenades, and throwable items.",
+  "passos": [
+   "Use Deever Tech GLR40, Hauners H-AT, Hillinger Boomer, Lança-arpão, Granada de Luz, Granada de Fragmentação, Coquetel Molotov, Bomba Adesiva ou o Galão de Gasolina."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T05:04:50+00:00",
+  "atualizado": "2026-11-30T05:04:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-carros",
+  "titulo": "Glitch de Duplicação de Carros",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar veículos e vendê-los repetidamente para obter dinheiro infinito.",
+  "resumo_original": "Duplicate any car in GTA 6 using this GTA 6 GLITCH to get infinite money.",
+  "passos": [
+   "Execute o glitch de duplicação de veículo",
+   "Venda o carro duplicado no jogo para obter o valor estipulado"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que não demonstra o método, não exibe gameplay real de GTA 6 e utiliza títulos sensacionalistas comuns em golpes de visualizações sobre jogos que ainda não foram lançados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ng5xWtFOgg0",
+    "autor": "XMBWesley",
+    "titulo": "*NEW* GTA 6 CAR DUPLICATION GLITCH = INFINITE MONEY 🤯 #gta6",
+    "video_id": "Ng5xWtFOgg0",
+    "imagem": "https://i.ytimg.com/vi/Ng5xWtFOgg0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sFq8SgqPHQc",
+    "autor": "Bubs",
+    "titulo": "DON'T MISS *NEW* CAR DUPLICATION! INFINITE MONEY GLITCH MILLIONS! GTA 6 MONEY GLITCH! GTA 6 GLITCHES",
+    "video_id": "sFq8SgqPHQc",
+    "imagem": "https://i.ytimg.com/vi/sFq8SgqPHQc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:58+00:00",
+  "atualizado": "2026-11-30T05:04:45+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-pegassi-toros",
+  "titulo": "Pegassi Toros",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de fuga de alto desempenho, ideal para facilitar roubos no Capítulo 3.",
+  "resumo_original": "Performance getaway vehicle to make robberies in Chapter 3 easier.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo, pois o GTA 6 ainda não foi lançado. As informações sobre veículos e missões de roubo do 'Capítulo 3' não procedem de uma fonte oficial do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JWY02UpZcEY",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - The BEST Robbery Vehicles & Where to Find Them! (Chapter 3 Tips & Tricks)",
+    "video_id": "JWY02UpZcEY",
+    "imagem": "https://i.ytimg.com/vi/JWY02UpZcEY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:42+00:00",
+  "atualizado": "2026-11-30T05:04:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pfister-astron",
+  "titulo": "Pfister Astron",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo recomendado para facilitar a execução de roubos no Capítulo 3.",
+  "resumo_original": "Recommended vehicle to make robberies in Chapter 3 easier.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JWY02UpZcEY",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - The BEST Robbery Vehicles & Where to Find Them! (Chapter 3 Tips & Tricks)",
+    "video_id": "JWY02UpZcEY",
+    "imagem": "https://i.ytimg.com/vi/JWY02UpZcEY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:42+00:00",
+  "atualizado": "2026-11-30T05:04:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-canis-kamacho",
+  "titulo": "Canis Kamacho",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Caminhonete útil para realizar roubos a caixas eletrônicos (ATM).",
+  "resumo_original": "Pickup truck useful for robbing ATMs.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JWY02UpZcEY",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - The BEST Robbery Vehicles & Where to Find Them! (Chapter 3 Tips & Tricks)",
+    "video_id": "JWY02UpZcEY",
+    "imagem": "https://i.ytimg.com/vi/JWY02UpZcEY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:42+00:00",
+  "atualizado": "2026-11-30T05:04:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-vapid-caracara",
+  "titulo": "Vapid Caracara",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Caminhonete recomendada para otimizar roubos a caixas eletrônicos.",
+  "resumo_original": "Pickup truck recommended for optimizing ATM robberies.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JWY02UpZcEY",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - The BEST Robbery Vehicles & Where to Find Them! (Chapter 3 Tips & Tricks)",
+    "video_id": "JWY02UpZcEY",
+    "imagem": "https://i.ytimg.com/vi/JWY02UpZcEY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:42+00:00",
+  "atualizado": "2026-11-30T05:04:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-growler-vanessa-s",
+  "titulo": "Growler (Vanessa's)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de desempenho que pode ser obtido gratuitamente através de Vanessa.",
+  "resumo_original": "Performance vehicle that can be obtained for free from Vanessa.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JWY02UpZcEY",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - The BEST Robbery Vehicles & Where to Find Them! (Chapter 3 Tips & Tricks)",
+    "video_id": "JWY02UpZcEY",
+    "imagem": "https://i.ytimg.com/vi/JWY02UpZcEY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:42+00:00",
+  "atualizado": "2026-11-30T05:04:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-burrito-van",
+  "titulo": "Burrito Van",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Van de transporte usada para armazenar itens roubados durante as missões.",
+  "resumo_original": "Storage van for storing stolen loot during missions.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JWY02UpZcEY",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - The BEST Robbery Vehicles & Where to Find Them! (Chapter 3 Tips & Tricks)",
+    "video_id": "JWY02UpZcEY",
+    "imagem": "https://i.ytimg.com/vi/JWY02UpZcEY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:42+00:00",
+  "atualizado": "2026-11-30T05:04:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-locais-de-dinheiro-no-porta-malas",
+  "titulo": "Locais de Dinheiro no Porta-Malas",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Identificação de pontos secretos no mapa onde veículos abandonados contêm grandes somas de dinheiro.",
+  "resumo_original": "Secret spots where you can find vehicles with money inside.",
+  "passos": [
+   "Explore os locais marcados no mapa global de Leonida",
+   "Procure por veículos estacionados em áreas isoladas",
+   "Verifique o porta-malas de veículos específicos para coletar o dinheiro"
+  ],
+  "locais": [
+   {
+    "nome": "Pontos de interesse",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Diversos pontos marcados com ícones no mapa apresentado no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma compilação de especulação/clickbait sobre GTA 6. As imagens do mapa e do carro com dinheiro não possuem confirmação oficial do jogo e podem ser montagens ou mods de outros títulos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=CUsRw4fjJZM",
+    "autor": "angellupetx",
+    "titulo": "Secret Spots In GTA 6 You HAVE To Check Out Before It's Too Late",
+    "video_id": "CUsRw4fjJZM",
+    "imagem": "https://i.ytimg.com/vi/CUsRw4fjJZM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:34+00:00",
+  "atualizado": "2026-11-30T05:04:34+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-esportivo-branco-tipo-lamborghini",
+  "titulo": "Carro Esportivo Branco (Tipo Lamborghini)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de luxo de alto valor encontrado em local sugerido pelo vídeo.",
+  "resumo_original": "White sports car (Lamborghini type) found in a suggested spot.",
+  "passos": [
+   "Vá até o local indicado no mapa (não especificado na fonte).",
+   "Localize o veículo estacionado."
+  ],
+  "locais": [
+   {
+    "nome": "Local não especificado",
+    "onde": "",
+    "detalhe": "O vídeo não mostra o mapa ou localização exata."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 250000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo caça-cliques (clickbait) com elementos de edição que não correspondem a uma gameplay real de GTA 6, usando apenas imagens ilustrativas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JbCVzkwxfXE",
+    "autor": "iDeaLPlay",
+    "titulo": "GTA 6 - $2M Secret Super Cars Spot (Gold Porsche 911, Rolex's, AP's, Superbike, Money, Aventador)",
+    "video_id": "JbCVzkwxfXE",
+    "imagem": "https://i.ytimg.com/vi/JbCVzkwxfXE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:24+00:00",
+  "atualizado": "2026-11-30T05:04:24+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-classico-prateado-tipo-porsche-911",
+  "titulo": "Carro Clássico Prateado (Tipo Porsche 911)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo clássico de alto valor sugerido pelo criador do vídeo.",
+  "resumo_original": "Silver classic car (Porsche 911 type) suggested by the video creator.",
+  "passos": [
+   "Busque pelo veículo em áreas de luxo conforme sugerido."
+  ],
+  "locais": [
+   {
+    "nome": "Local não especificado",
+    "onde": "",
+    "detalhe": "Nenhuma coordenada ou mapa fornecido."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 1690420,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo altamente especulativo e sem evidência de localização real no jogo. Trata-se de um vídeo de divulgação enganosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JbCVzkwxfXE",
+    "autor": "iDeaLPlay",
+    "titulo": "GTA 6 - $2M Secret Super Cars Spot (Gold Porsche 911, Rolex's, AP's, Superbike, Money, Aventador)",
+    "video_id": "JbCVzkwxfXE",
+    "imagem": "https://i.ytimg.com/vi/JbCVzkwxfXE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:24+00:00",
+  "atualizado": "2026-11-30T05:04:24+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-troca-de-equipamento-veicular",
+  "titulo": "Troca de Equipamento Veicular",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "É possível trocar o equipamento de armas enquanto estiver dentro de um veículo.",
+  "resumo_original": "Change Loadout In Car",
+  "passos": [
+   "Mantenha-se dentro do veículo.",
+   "Acesse o menu de armas para alternar o loadout."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZA-bFmyc9vw",
+    "autor": "JorRaptor",
+    "titulo": "20+ GTA 6 Secret Tricks I Wish I Knew Earlier... (Grand Theft Auto 6 Tips And Tricks)",
+    "video_id": "ZA-bFmyc9vw",
+    "imagem": "https://i.ytimg.com/vi/ZA-bFmyc9vw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:19+00:00",
+  "atualizado": "2026-11-30T05:04:19+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-estrategia-de-fuga-para-veiculos",
+  "titulo": "Estratégia de Fuga para Veículos",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Evite deixar veículos em locais inseguros ou mal posicionados para garantir uma fuga eficiente.",
+  "resumo_original": "Save Getaway",
+  "passos": [
+   "Posicione o veículo de fuga estrategicamente antes de iniciar atividades de risco."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "media",
+  "alerta": "O vídeo menciona 'Save Getaway' mostrando uma imagem de um porta-malas aberto, sugerindo cautela no posicionamento do veículo para evitar problemas na fuga.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZA-bFmyc9vw",
+    "autor": "JorRaptor",
+    "titulo": "20+ GTA 6 Secret Tricks I Wish I Knew Earlier... (Grand Theft Auto 6 Tips And Tricks)",
+    "video_id": "ZA-bFmyc9vw",
+    "imagem": "https://i.ytimg.com/vi/ZA-bFmyc9vw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:19+00:00",
+  "atualizado": "2026-11-30T05:04:19+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-roubo-de-veiculos-multiplos",
+  "titulo": "Roubo de Veículos Múltiplos",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Técnica para subtrair diversos veículos simultaneamente durante ações.",
+  "resumo_original": "Steal Multiple Vehicles In One Go",
+  "passos": [
+   "Identifique alvos próximos.",
+   "Utilize a tática de roubo em grupo ou sequência rápida."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo sugere a possibilidade de roubar múltiplos veículos, mas não detalha a mecânica exata.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZA-bFmyc9vw",
+    "autor": "JorRaptor",
+    "titulo": "20+ GTA 6 Secret Tricks I Wish I Knew Earlier... (Grand Theft Auto 6 Tips And Tricks)",
+    "video_id": "ZA-bFmyc9vw",
+    "imagem": "https://i.ytimg.com/vi/ZA-bFmyc9vw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:19+00:00",
+  "atualizado": "2026-11-30T05:04:19+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-motocicletas-gratuitas-no-inicio-do-jogo",
+  "titulo": "Motocicletas Gratuitas no Início do Jogo",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localize motocicletas disponíveis gratuitamente durante as fases iniciais do jogo.",
+  "resumo_original": "Early Game Free Motorcycles",
+  "passos": [
+   "Explore áreas comuns no início do jogo para localizar motos abandonadas ou acessíveis."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O autor cita a existência, mas não fornece coordenadas específicas ou mapas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZA-bFmyc9vw",
+    "autor": "JorRaptor",
+    "titulo": "20+ GTA 6 Secret Tricks I Wish I Knew Earlier... (Grand Theft Auto 6 Tips And Tricks)",
+    "video_id": "ZA-bFmyc9vw",
+    "imagem": "https://i.ytimg.com/vi/ZA-bFmyc9vw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:19+00:00",
+  "atualizado": "2026-11-30T05:04:19+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-no-armazem-apollo-aggregates",
+  "titulo": "Glitch de Dinheiro Infinito no Armazém Apollo Aggregates",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Explore o respawn de itens dentro do armazém Apollo Aggregates para acumular loot rapidamente e vender em Brian's Lockup.",
+  "resumo_original": "Loot the Apollo Aggregates warehouse, stash the bags in your vehicle, save and reload, and the loot comes straight back.",
+  "passos": [
+   "Vá até o armazém Apollo Aggregates com um veículo de carga (caminhonete recomendada).",
+   "Saqueie o caminhão de ursos de pelúcia, a cocaína, o cofre e a bolsa de dinheiro no local.",
+   "Coloque as bolsas no seu veículo.",
+   "Salve o jogo e carregue o save recém-criado para resetar o estoque do armazém.",
+   "Repita o processo e venda os itens em Brian's Lockup (código 7700).",
+   "Deposite ou receba o dinheiro na caixa de correio da casa do Jason."
+  ],
+  "locais": [
+   {
+    "nome": "Apollo Aggregates",
+    "onde": "Leste de Hamlet, South Vice-Dale County",
+    "detalhe": "Armazém com itens de loot"
+   },
+   {
+    "nome": "Brian's Lockup",
+    "onde": "Key Lento",
+    "detalhe": "Local de venda com código 7700"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um suposto glitch de jogo ainda não lançado oficialmente, tratando-se de conteúdo especulativo ou fake.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pozUFVUCahs",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: $1,000,000 IN MINUTES!!",
+    "video_id": "pozUFVUCahs",
+    "imagem": "https://i.ytimg.com/vi/pozUFVUCahs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3kCczFnNcLI",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCHES: MAKE $1,000,000 AN HOUR!",
+    "video_id": "3kCczFnNcLI",
+    "imagem": "https://i.ytimg.com/vi/3kCczFnNcLI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T20:38:03+00:00",
+  "atualizado": "2026-11-30T05:04:10+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-gauntlet-celeiro-de-ambrosia",
+  "titulo": "Gauntlet (Celeiro de Ambrosia)",
+  "categoria": "car",
+  "regiao": "Ambrosia",
+  "resumo": "Carro muscle supercharged encontrado em um celeiro para restauração.",
+  "resumo_original": "Supercharged muscle car in a barn.",
+  "passos": [
+   "Vá até o celeiro em Ambrosia",
+   "Pague a taxa de registro."
+  ],
+  "locais": [
+   {
+    "nome": "Celeiro de Ambrosia",
+    "onde": "Ambrosia",
+    "detalhe": "O carro está dentro de um celeiro."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "-",
+  "ganho": 23750,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em vídeo de especulação/clickbait sobre GTA 6; não há confirmação oficial de mecânica de restauração de carros no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sNGXqk67-fQ",
+    "autor": "Gta Pilot",
+    "titulo": "Every Abandoned Car You Can Restore in GTA 6 (Dom's Charger, Skyline & More)",
+    "video_id": "sNGXqk67-fQ",
+    "imagem": "https://i.ytimg.com/vi/sNGXqk67-fQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:06+00:00",
+  "atualizado": "2026-11-30T05:04:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-annis-90-elegy-skyline-enferrujado",
+  "titulo": "Annis '90 Elegy (Skyline enferrujado)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo clássico encontrado em estado de sucata para restauração.",
+  "resumo_original": "Rusted Skyline (Annis '90 Elegy).",
+  "passos": [
+   "Localize a sucata do veículo no mapa."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "-",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em vídeo de especulação/clickbait sobre GTA 6; não há confirmação oficial de mecânica de restauração de carros no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sNGXqk67-fQ",
+    "autor": "Gta Pilot",
+    "titulo": "Every Abandoned Car You Can Restore in GTA 6 (Dom's Charger, Skyline & More)",
+    "video_id": "sNGXqk67-fQ",
+    "imagem": "https://i.ytimg.com/vi/sNGXqk67-fQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:06+00:00",
+  "atualizado": "2026-11-30T05:04:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-vamos-da-martha",
+  "titulo": "Vamos da Martha",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro encontrado em condições de sucata para restauração.",
+  "resumo_original": "Martha's Vamos.",
+  "passos": [
+   "Localize o veículo",
+   "Pague a taxa de registro."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "-",
+  "ganho": 1800,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em vídeo de especulação/clickbait sobre GTA 6; não há confirmação oficial de mecânica de restauração de carros no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sNGXqk67-fQ",
+    "autor": "Gta Pilot",
+    "titulo": "Every Abandoned Car You Can Restore in GTA 6 (Dom's Charger, Skyline & More)",
+    "video_id": "sNGXqk67-fQ",
+    "imagem": "https://i.ytimg.com/vi/sNGXqk67-fQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:06+00:00",
+  "atualizado": "2026-11-30T05:04:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-classicos-do-wyman-ultimate-edition",
+  "titulo": "Carros Clássicos do Wyman (Ultimate Edition)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Cinco veículos clássicos exclusivos da edição Ultimate.",
+  "resumo_original": "Wyman's five Ultimate Edition classics.",
+  "passos": [
+   "Adquira a versão Ultimate Edition do jogo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "-",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em vídeo de especulação/clickbait sobre GTA 6; não há confirmação oficial de mecânica de restauração de carros no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sNGXqk67-fQ",
+    "autor": "Gta Pilot",
+    "titulo": "Every Abandoned Car You Can Restore in GTA 6 (Dom's Charger, Skyline & More)",
+    "video_id": "sNGXqk67-fQ",
+    "imagem": "https://i.ytimg.com/vi/sNGXqk67-fQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:06+00:00",
+  "atualizado": "2026-11-30T05:04:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-custom-impala-wagon",
+  "titulo": "Custom Impala Wagon",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Veículo customizado raro localizado ao sul do circuito Gellhorn International Raceway.",
+  "resumo_original": "Custom Impala Wagon located south of Gellhorn International Raceway.",
+  "passos": [
+   "Vá até a região de Capri.",
+   "Procure ao sul do Gellhorn International Raceway."
+  ],
+  "locais": [
+   {
+    "nome": "Capri",
+    "onde": "Sul do Gellhorn International Raceway",
+    "detalhe": "Região de Capri"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
+    "autor": "case.zero4 ",
+    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
+    "video_id": "bTae7sfsnGg",
+    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:03:57+00:00",
+  "atualizado": "2026-11-30T05:03:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-gold-manana-lowrider",
+  "titulo": "Gold Manana Lowrider",
+  "categoria": "car",
+  "regiao": "Leonida Keys",
+  "resumo": "Versão dourada do Manana Lowrider encontrada no entroncamento da rodovia em Mariana County.",
+  "resumo_original": "Gold Manana Lowrider found at the Hamlet highway interchange in Mariana County.",
+  "passos": [
+   "Siga para Mariana County.",
+   "Procure no entroncamento da rodovia de Hamlet."
+  ],
+  "locais": [
+   {
+    "nome": "Entroncamento de Hamlet",
+    "onde": "Mariana County",
+    "detalhe": "Entroncamento da rodovia"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
+    "autor": "case.zero4 ",
+    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
+    "video_id": "bTae7sfsnGg",
+    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:03:57+00:00",
+  "atualizado": "2026-11-30T05:03:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bravado-gauntlet-hellfire",
+  "titulo": "Bravado Gauntlet Hellfire",
+  "categoria": "car",
+  "regiao": "Ambrosia",
+  "resumo": "Bravado Gauntlet Hellfire localizado na margem sudoeste do Lago Leonida.",
+  "resumo_original": "Bravado Gauntlet Hellfire located at the southwest shore of Lake Leonida.",
+  "passos": [
+   "Vá para o leste de Ambrosia.",
+   "Procure na margem sudoeste do Lago Leonida."
+  ],
+  "locais": [
+   {
+    "nome": "Lago Leonida",
+    "onde": "Leste de Ambrosia",
+    "detalhe": "Margem sudoeste"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
+    "autor": "case.zero4 ",
+    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
+    "video_id": "bTae7sfsnGg",
+    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:03:57+00:00",
+  "atualizado": "2026-11-30T05:03:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-grotti-itali-rsx-27",
+  "titulo": "Grotti Itali RSX (#27)",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Modelo Grotti Itali RSX escondido nas colinas sinuosas a leste do Gellhorn International Raceway.",
+  "resumo_original": "Grotti Itali RSX (#27) found in the winding hills east of Gellhorn International Raceway.",
+  "passos": [
+   "Siga para leste do Gellhorn International Raceway.",
+   "Explore as colinas sinuosas da área."
+  ],
+  "locais": [
+   {
+    "nome": "Colinas próximas ao Gellhorn International Raceway",
+    "onde": "Leste do autódromo",
+    "detalhe": "Área de colinas sinuosas"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
+    "autor": "case.zero4 ",
+    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
+    "video_id": "bTae7sfsnGg",
+    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:03:57+00:00",
+  "atualizado": "2026-11-30T05:03:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-overflod-tyrant-gt",
+  "titulo": "Overflod Tyrant GT",
+  "categoria": "car",
+  "regiao": "Leonida Keys",
+  "resumo": "Carro esportivo Overflod localizado nas docas costeiras a sudoeste de Catalan Key.",
+  "resumo_original": "Overflod Tyrant GT located at the coastal docks southwest of Catalan Key.",
+  "passos": [
+   "Vá até o sudoeste de Catalan Key.",
+   "Procure nas docas da costa."
+  ],
+  "locais": [
+   {
+    "nome": "Docas de Catalan Key",
+    "onde": "Sudoeste da ilha",
+    "detalhe": "Docas costeiras"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
+    "autor": "case.zero4 ",
+    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
+    "video_id": "bTae7sfsnGg",
+    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:03:57+00:00",
+  "atualizado": "2026-11-30T05:03:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bravado-gauntlet-classic",
+  "titulo": "Bravado Gauntlet Classic",
+  "categoria": "car",
+  "regiao": "Mount Kalaga",
+  "resumo": "Versão clássica do Bravado Gauntlet encontrada na península da costa norte.",
+  "resumo_original": "Bravado Gauntlet Classic found on the northern coast peninsula west of Mt. Kalaga.",
+  "passos": [
+   "Vá para oeste de Mount Kalaga.",
+   "Explore a península da costa norte."
+  ],
+  "locais": [
+   {
+    "nome": "Península da Costa Norte",
+    "onde": "Oeste de Mt. Kalaga",
+    "detalhe": "Península litorânea"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
+    "autor": "case.zero4 ",
+    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
+    "video_id": "bTae7sfsnGg",
+    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:03:57+00:00",
+  "atualizado": "2026-11-30T05:03:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-cheval-picador-drag",
+  "titulo": "Cheval Picador Drag",
+  "categoria": "car",
+  "regiao": "Grassrivers",
+  "resumo": "Cheval Picador em versão Drag, localizado no cruzamento das rodovias ao norte dos pântanos de Grassrivers.",
+  "resumo_original": "Cheval Picador Drag found at the highway crossroads north of the Grassrivers wetlands.",
+  "passos": [
+   "Vá para o norte dos pântanos de Grassrivers.",
+   "Procure no cruzamento rodoviário da região."
+  ],
+  "locais": [
+   {
+    "nome": "Cruzamento das rodovias",
+    "onde": "Norte dos pântanos de Grassrivers",
+    "detalhe": "Entroncamento rodoviário"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
+    "autor": "case.zero4 ",
+    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
+    "video_id": "bTae7sfsnGg",
+    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:03:57+00:00",
+  "atualizado": "2026-11-30T05:03:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-tempesta-gold",
+  "titulo": "Pegassi Tempesta Gold",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Superesportivo Pegassi Tempesta dourado estacionado na faixa litorânea da Ocean Drive.",
+  "resumo_original": "Pegassi Tempesta Gold located on the Ocean Drive beachfront strip in Vice Beach.",
+  "passos": [
+   "Vá para Vice Beach.",
+   "Procure na faixa litorânea de Ocean Drive."
+  ],
+  "locais": [
+   {
+    "nome": "Ocean Drive",
+    "onde": "Vice Beach",
+    "detalhe": "Faixa litorânea"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
+    "autor": "case.zero4 ",
+    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
+    "video_id": "bTae7sfsnGg",
+    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:03:57+00:00",
+  "atualizado": "2026-11-30T05:03:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-vapid-dominator-gt",
+  "titulo": "Vapid Dominator GT",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Vapid Dominator GT localizado na área do píer e orla de Port Gellhorn.",
+  "resumo_original": "Vapid Dominator GT located at Port Gellhorn coastal pier and waterfront.",
+  "passos": [
+   "Vá até Port Gellhorn.",
+   "Verifique o píer costeiro e a orla."
+  ],
+  "locais": [
+   {
+    "nome": "Píer de Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": "Área de píer e orla"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
+    "autor": "case.zero4 ",
+    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
+    "video_id": "bTae7sfsnGg",
+    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:03:57+00:00",
+  "atualizado": "2026-11-30T05:03:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-delights",
+  "titulo": "Roubo ao Delights",
+  "categoria": "heist",
+  "regiao": "Port Gellhorn",
+  "resumo": "Roubo a um estabelecimento local realizado com a ajuda de Vicki, uma dançarina do local.",
+  "resumo_original": "They begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
+  "passos": [
+   "Conheça Vicki no Delights",
+   "Planeje o roubo",
+   "Execute o assalto ao Delights"
+  ],
+  "locais": [
+   {
+    "nome": "Delights",
+    "onde": "Port Gellhorn",
+    "detalhe": "Clube frequentado por Vicki"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:38+00:00",
   "atualizado": "2026-11-30T00:46:24+00:00",
   "status": "retido"
  },
@@ -2926,37 +4100,6 @@
   "status": "confirmado"
  },
  {
-  "id": "gun-pistolas-e-revolveres",
-  "titulo": "Pistolas e Revólveres",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Armas de fogo de porte curto listadas para o jogo.",
-  "resumo_original": "List of pistols and revolvers in GTA VI.",
-  "passos": [
-   "Obtenha modelos como Duke 1922, Fairview Kalinga .50, Flare Gun, Girardi (ES9, ES18), Klose (K17, K17 MCD), Schlamm DRX, Scorpio Nipper .38, Duke Mustang .357 e Hawk & Little (Morgan, Scorpio, Akulus) ou Wortham WCR1."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI/table",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-29T16:38:56+00:00",
-  "atualizado": "2026-11-29T16:38:56+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-escopetas",
   "titulo": "Escopetas",
   "categoria": "gun",
@@ -5543,37 +6686,6 @@
   "status": "retido"
  },
  {
-  "id": "farm-glitch-de-duplicacao-de-carros",
-  "titulo": "Glitch de Duplicação de Carros",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Vídeo alega um método para duplicar carros raros no GTA 6 para obter dinheiro infinito.",
-  "resumo_original": "Dupe the RAREST car in GTA 6 then flip it — still working after the patch.",
-  "passos": [
-   "Não especificados no conteúdo fornecido."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo curto (Shorts) que não demonstra o método, não exibe gameplay real de GTA 6 e utiliza títulos sensacionalistas comuns em golpes de visualizações sobre jogos que ainda não foram lançados.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Ng5xWtFOgg0",
-    "autor": "XMBWesley",
-    "titulo": "*NEW* GTA 6 CAR DUPLICATION GLITCH = INFINITE MONEY 🤯 #gta6",
-    "video_id": "Ng5xWtFOgg0",
-    "imagem": "https://i.ytimg.com/vi/Ng5xWtFOgg0/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T04:56:58+00:00",
-  "atualizado": "2026-11-29T04:56:58+00:00",
-  "status": "retido"
- },
- {
   "id": "farm-suposto-glitch-de-dinheiro-em-gta-6",
   "titulo": "Suposto Glitch de Dinheiro em GTA 6",
   "categoria": "farm",
@@ -6368,52 +7480,6 @@
   ],
   "criado": "2026-11-28T20:38:19+00:00",
   "atualizado": "2026-11-28T20:38:19+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-no-armazem-apollo-aggregates",
-  "titulo": "Glitch de Dinheiro Infinito no Armazém Apollo Aggregates",
-  "categoria": "farm",
-  "regiao": "Vice City",
-  "resumo": "Exploração de falha de duplicação de itens para acumular dinheiro rapidamente através de saque e recarga.",
-  "resumo_original": "Loot the Apollo Aggregates warehouse, stash the bags in your vehicle, save and reload, and the loot comes straight back.",
-  "passos": [
-   "Vá até o armazém Apollo Aggregates com um veículo de carga (caminhonete recomendada).",
-   "Saque o caminhão de ursos de pelúcia, a cocaína, o cofre e o dinheiro no local.",
-   "Use o comando de agachar e soltar sacos, focando apenas com a câmera para duplicar os itens.",
-   "Armazene no veículo e repita o processo.",
-   "Venda os itens no Brian's Lockup e deposite o lucro na conta BuckMe."
-  ],
-  "locais": [
-   {
-    "nome": "Apollo Aggregates",
-    "onde": "Leste de Hamlet, South Vice-Dale County",
-    "detalhe": "Armazém com mercadorias saquáveis"
-   },
-   {
-    "nome": "Brian's Lockup",
-    "onde": "Não especificado",
-    "detalhe": "Local para venda dos itens"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "10 minutos",
-  "ganho": 1000000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata de um suposto glitch de jogo ainda não lançado oficialmente, tratando-se de conteúdo especulativo ou fake.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pozUFVUCahs",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: $1,000,000 IN MINUTES!!",
-    "video_id": "pozUFVUCahs",
-    "imagem": "https://i.ytimg.com/vi/pozUFVUCahs/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T20:38:03+00:00",
-  "atualizado": "2026-11-28T20:38:03+00:00",
   "status": "retido"
  },
  {
