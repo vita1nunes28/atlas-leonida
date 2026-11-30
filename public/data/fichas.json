@@ -1,5 +1,444 @@
 [
  {
+  "id": "car-gauntlet-interceptor-viatura",
+  "titulo": "Gauntlet Interceptor (Viatura)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Viatura policial baseada no modelo Gauntlet Hellfire, utilizada pela Leonida Highway Patrol.",
+  "resumo_original": "Police variant of the Gauntlet Hellfire with a black and tan livery.",
+  "passos": [
+   "Identifique a viatura pelas cores preta e bege (tan) nas rodovias de Leonida."
+  ],
+  "locais": [
+   {
+    "nome": "Rodovias de Leonida",
+    "onde": "Estado de Leonida",
+    "detalhe": "Avistada no primeiro trailer do jogo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Leonida_Highway_Patrol",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Leonida Highway Patrol",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T16:54:14+00:00",
+  "atualizado": "2026-11-30T16:54:14+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-leonida-penitentiary",
+  "titulo": "Leonida Penitentiary",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Penitenciária estadual onde a protagonista Lucia está encarcerada.",
+  "resumo_original": "Leonida Penitentiary in Vice-Dale County, where Lucia Caminos is incarcerated.",
+  "passos": [
+   "Siga para o Vice-Dale County para localizar a estrutura da penitenciária."
+  ],
+  "locais": [
+   {
+    "nome": "Leonida Penitentiary",
+    "onde": "Vice-Dale County",
+    "detalhe": "Instalação operacional do LDC."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Leonida_Department_of_Corrections",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Leonida Department of Corrections",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T16:53:29+00:00",
+  "atualizado": "2026-11-30T16:53:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartas-colecionaveis-raras",
+  "titulo": "Cartas Colecionáveis Raras",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colecionáveis espalhados pelo mapa de GTA 6 que podem ser vendidos por dinheiro.",
+  "resumo_original": "Rare Collectible Cards found throughout the map that can be sold for cash.",
+  "passos": [
+   "Explore o mapa para encontrar as cartas escondidas",
+   "Colete os itens",
+   "Venda a coleção completa por $6.000"
+  ],
+  "locais": [
+   {
+    "nome": "Hamlet Pahn",
+    "onde": "",
+    "detalhe": "Interface do jogo exibe a coleção 'Vice City Narcos' e o valor de venda de $6.000"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 6000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo parece usar imagens editadas ou de um conceito/mod, pois GTA 6 ainda não foi lançado. Não há evidências confirmadas de que este sistema de cartas existirá no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rhHyMTCQiAU",
+    "autor": "KingAlexHD",
+    "titulo": "How to Find RARE COLLECTIBLE CARDS in GTA 6! (EASY LOCATION GUIDE)",
+    "video_id": "rhHyMTCQiAU",
+    "imagem": "https://i.ytimg.com/vi/rhHyMTCQiAU/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Collectibles",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Collectibles",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T08:54:49+00:00",
+  "atualizado": "2026-11-30T16:53:17+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-conjunto-de-cartas-nine1nine-dancers",
+  "titulo": "Conjunto de Cartas: NINE1NINE Dancers",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Este conjunto específico contém 36 cartas colecionáveis que fazem parte das 18 coleções espalhadas pelo estado.",
+  "resumo_original": "There are 36 cards of NINE1NINE Dancers spread across the state.",
+  "passos": [
+   "Procure pelas cartas específicas da coleção NINE1NINE Dancers pelo mapa de Leonida."
+  ],
+  "locais": [
+   {
+    "nome": "Estado de Leonida",
+    "onde": "Espalhadas pela região",
+    "detalhe": "36 cartas no total"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Collectibles",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Collectibles",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T16:53:17+00:00",
+  "atualizado": "2026-11-30T16:53:17+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-da-bolsa-infinita",
+  "titulo": "Glitch da Bolsa Infinita",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para farmar dinheiro utilizando bolsas, dispensando a etapa de guardá-las dentro de um veículo antes de trocar de personagem.",
+  "resumo_original": "O GLITCH DA BOLSA INFINITA FICOU AINDA MAIS FÁCIL NO GTA 6!",
+  "passos": [
+   "Realize o procedimento de coleta de bolsas",
+   "Não é mais necessário guardar as bolsas dentro do veículo",
+   "Troque de personagem diretamente para efetivar o glitch"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um clickbait, uma vez que o GTA 6 ainda não foi lançado. O conteúdo é especulativo ou falso.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sqqVYMcABCo",
+    "autor": "Guedes Games",
+    "titulo": "O MELHOR E MAIS RÁPIDO GLITCH DE DINHEIRO DO GTA 6!",
+    "video_id": "sqqVYMcABCo",
+    "imagem": "https://i.ytimg.com/vi/sqqVYMcABCo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T16:53:13+00:00",
+  "atualizado": "2026-11-30T16:53:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-penumbra-ff",
+  "titulo": "Penumbra FF",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo raro inspirado no modelo do Paul Walker localizado em Neptune Circle.",
+  "resumo_original": "Penumbra FF – Neptune Circle",
+  "passos": [
+   "Vá até Neptune Circle para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Neptune Circle",
+    "onde": "Vice City",
+    "detalhe": "Localização do carro raro"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; o vídeo utiliza filmagens de outros jogos (mods ou GTA V) para especular localizações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GP6K-zekv3I",
+    "autor": "Diário De Vice",
+    "titulo": "COMO CONSEGUIR 10 CARROS RAROS DE GRAÇA NO GTA 6!",
+    "video_id": "GP6K-zekv3I",
+    "imagem": "https://i.ytimg.com/vi/GP6K-zekv3I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=J-acC2iMpvM",
+    "autor": "Tio Dél",
+    "titulo": "TEM UM CARRO DE OURO ESCONDIDO NO GTA 6? TOP 5 RAROS #gta6 #gta #shorts #fyp #fy #games",
+    "video_id": "J-acC2iMpvM",
+    "imagem": "https://i.ytimg.com/vi/J-acC2iMpvM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:45:11+00:00",
+  "atualizado": "2026-11-30T16:53:09+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-toros-lustrosa-de-ouro",
+  "titulo": "Toros Lustrosa de Ouro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro com acabamento em ouro localizado em Casanova Island.",
+  "resumo_original": "Toros Lustrosa de ouro em Casanova Island",
+  "passos": [
+   "Vá até a região de Casanova Island para localizar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Casanova Island",
+    "onde": "Casanova Island",
+    "detalhe": "Localização do carro Toros de ouro."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se refere a um jogo ainda não lançado (GTA 6) e o conteúdo carece de provas visuais concretas ou veracidade confirmada sobre a existência desses itens.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=J-acC2iMpvM",
+    "autor": "Tio Dél",
+    "titulo": "TEM UM CARRO DE OURO ESCONDIDO NO GTA 6? TOP 5 RAROS #gta6 #gta #shorts #fyp #fy #games",
+    "video_id": "J-acC2iMpvM",
+    "imagem": "https://i.ytimg.com/vi/J-acC2iMpvM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T16:53:09+00:00",
+  "atualizado": "2026-11-30T16:53:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-emerus-rubi-regio",
+  "titulo": "Emerus Rubi Régio",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Variante rara do veículo Emerus na cor Rubi.",
+  "resumo_original": "Emerus Rubi Régio",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 sem comprovação de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=J-acC2iMpvM",
+    "autor": "Tio Dél",
+    "titulo": "TEM UM CARRO DE OURO ESCONDIDO NO GTA 6? TOP 5 RAROS #gta6 #gta #shorts #fyp #fy #games",
+    "video_id": "J-acC2iMpvM",
+    "imagem": "https://i.ytimg.com/vi/J-acC2iMpvM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T16:53:09+00:00",
+  "atualizado": "2026-11-30T16:53:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-emerus-purple-drank",
+  "titulo": "Emerus Purple Drank",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Variante rara do veículo Emerus com pintura personalizada.",
+  "resumo_original": "Emerus Purple Drank",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 sem comprovação de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=J-acC2iMpvM",
+    "autor": "Tio Dél",
+    "titulo": "TEM UM CARRO DE OURO ESCONDIDO NO GTA 6? TOP 5 RAROS #gta6 #gta #shorts #fyp #fy #games",
+    "video_id": "J-acC2iMpvM",
+    "imagem": "https://i.ytimg.com/vi/J-acC2iMpvM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T16:53:09+00:00",
+  "atualizado": "2026-11-30T16:53:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-thrax-do-andrew-node",
+  "titulo": "Thrax do Andrew Node",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo descrito como o mais rápido do jogo.",
+  "resumo_original": "Thrax do Andrew Node, o carro mais rápido do jogo",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 sem comprovação de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=J-acC2iMpvM",
+    "autor": "Tio Dél",
+    "titulo": "TEM UM CARRO DE OURO ESCONDIDO NO GTA 6? TOP 5 RAROS #gta6 #gta #shorts #fyp #fy #games",
+    "video_id": "J-acC2iMpvM",
+    "imagem": "https://i.ytimg.com/vi/J-acC2iMpvM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T16:53:09+00:00",
+  "atualizado": "2026-11-30T16:53:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-faca-tallaloko-e-cofre-secreto",
+  "titulo": "Faca Tallaloko e Cofre Secreto",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Desbloqueie uma área secreta com uma faca exclusiva, um colecionável e um cofre com dinheiro.",
+  "resumo_original": "This run rewarded the Tallaloko Knife and $67,200 in jewelry, plus a collectible downstairs.",
+  "passos": [
+   "Localize a cabine e insira o código 7304 na porta.",
+   "Localize o cofre e insira o código 80085.",
+   "Explore as instalações subaquáticas para encontrar o colecionável no andar inferior."
+  ],
+  "locais": [
+   {
+    "nome": "Sala Tallaloko",
+    "onde": "Instalações subaquáticas",
+    "detalhe": "Acesse através da porta da cabine usando o código 7304."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "não especificado",
+  "ganho": 67200,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui título sensacionalista típico de clickbait. Não há imagens reais de gameplay do GTA 6 no vídeo, tratando-se de conteúdo provavelmente falso ou especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jlyFrTzgKTQ",
+    "autor": "Misleading",
+    "titulo": "GTA 6’s HUGE Tallaloko Easter Egg! Secret Weapon + $67,200",
+    "video_id": "jlyFrTzgKTQ",
+    "imagem": "https://i.ytimg.com/vi/jlyFrTzgKTQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T16:52:49+00:00",
+  "atualizado": "2026-11-30T16:52:49+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-lendarias-com-supressor",
+  "titulo": "Armas Lendárias com Supressor",
+  "categoria": "gun",
+  "regiao": "Leonida Keys",
+  "resumo": "Conjunto de três armas lendárias com silenciador encontradas em um barco abandonado.",
+  "resumo_original": "Acquire three legendary suppressed weapons in GTA 6 by following this early-game guide.",
+  "passos": [
+   "Vá até uma ilha próxima a Key Lentos.",
+   "Localize o barco abandonado.",
+   "Insira os códigos necessários.",
+   "Instale os explosivos para abrir o acesso e coletar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Barco Abandonado",
+    "onde": "Ilha próxima a Key Lentos",
+    "detalhe": "Barco contendo as armas lendárias."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Início do jogo",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo e o texto utilizam imagens de GTA V (ou mods) e não fornecem provas visuais reais do jogo GTA 6, que ainda não foi lançado. As informações parecem ser especulativas ou clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tYTlyqfmIXs",
+    "autor": "Schlayer",
+    "titulo": "How to Get The BEST Legendary Weapons Instantly in GTA 6 #gta6 #tutorial #gaming",
+    "video_id": "tYTlyqfmIXs",
+    "imagem": "https://i.ytimg.com/vi/tYTlyqfmIXs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T16:52:43+00:00",
+  "atualizado": "2026-11-30T16:52:43+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-rota-de-assalto-a-bancos-farm-de-dinheiro",
   "titulo": "Rota de Assalto a Bancos (Farm de Dinheiro)",
   "categoria": "heist",
@@ -12769,43 +13208,6 @@
   "status": "confirmado"
  },
  {
-  "id": "car-penumbra-ff",
-  "titulo": "Penumbra FF",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo raro inspirado no modelo do Paul Walker localizado em Neptune Circle.",
-  "resumo_original": "Penumbra FF – Neptune Circle",
-  "passos": [
-   "Vá até Neptune Circle para encontrar o veículo."
-  ],
-  "locais": [
-   {
-    "nome": "Neptune Circle",
-    "onde": "Vice City",
-    "detalhe": "Localização do carro raro"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "curto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O jogo GTA 6 ainda não foi lançado; o vídeo utiliza filmagens de outros jogos (mods ou GTA V) para especular localizações.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=GP6K-zekv3I",
-    "autor": "Diário De Vice",
-    "titulo": "COMO CONSEGUIR 10 CARROS RAROS DE GRAÇA NO GTA 6!",
-    "video_id": "GP6K-zekv3I",
-    "imagem": "https://i.ytimg.com/vi/GP6K-zekv3I/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:45:11+00:00",
-  "atualizado": "2026-11-26T20:45:11+00:00",
-  "status": "retido"
- },
- {
   "id": "car-toros-queimado",
   "titulo": "Toros queimado",
   "categoria": "car",
@@ -23946,45 +24348,6 @@
   ],
   "criado": "2026-11-24T08:55:05+00:00",
   "atualizado": "2026-11-24T08:55:05+00:00",
-  "status": "retido"
- },
- {
-  "id": "col-cartas-colecionaveis-raras",
-  "titulo": "Cartas Colecionáveis Raras",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Colecionáveis espalhados pelo mapa de GTA 6 que podem ser vendidos por dinheiro.",
-  "resumo_original": "Rare Collectible Cards found throughout the map that can be sold for cash.",
-  "passos": [
-   "Explore o mapa para encontrar as cartas escondidas",
-   "Colete os itens",
-   "Venda a coleção completa por $6.000"
-  ],
-  "locais": [
-   {
-    "nome": "Hamlet Pahn",
-    "onde": "",
-    "detalhe": "Interface do jogo exibe a coleção 'Vice City Narcos' e o valor de venda de $6.000"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 6000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo parece usar imagens editadas ou de um conceito/mod, pois GTA 6 ainda não foi lançado. Não há evidências confirmadas de que este sistema de cartas existirá no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=rhHyMTCQiAU",
-    "autor": "KingAlexHD",
-    "titulo": "How to Find RARE COLLECTIBLE CARDS in GTA 6! (EASY LOCATION GUIDE)",
-    "video_id": "rhHyMTCQiAU",
-    "imagem": "https://i.ytimg.com/vi/rhHyMTCQiAU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T08:54:49+00:00",
-  "atualizado": "2026-11-24T08:54:49+00:00",
   "status": "retido"
  },
  {
