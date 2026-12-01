@@ -1,5 +1,894 @@
 [
  {
+  "id": "farm-poupanca-da-familia-buckme",
+  "titulo": "Poupança da Família (BuckMe)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Acumular $2.000.000 na conta poupança da família para garantir melhores desfechos no final do jogo e o futuro de Tomas.",
+  "resumo_original": "Money deposited into the BuckMe family savings account for Tomas affects your finale options and epilogue.",
+  "passos": [
+   "Realize roubos e atividades criminosas durante o jogo.",
+   "Deposite os ganhos na conta poupança da família BuckMe.",
+   "Atingir a meta de $2 milhões é essencial para o final 'Happily Ever After'."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Ao longo de toda a campanha",
+  "ganho": 2000000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Endings in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T03:04:28+00:00",
+  "atualizado": "2026-12-01T21:50:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-lista-completa-de-veiculos",
+  "titulo": "Lista Completa de Veículos",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O Atlas de Leonida lista diversos veículos, incluindo carros, motos, barcos, aeronaves e utilitários que retornam ou estreiam no estado.",
+  "resumo_original": "Grand Theft Auto VI features a wide variety of vehicles, including automobiles, motorcycles, bicycles, watercraft, aircraft and specialist vehicles.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Vehicles_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Vehicles in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-01T21:50:16+00:00",
+  "atualizado": "2026-12-01T21:50:16+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-farm-infinito-de-dinheiro",
+  "titulo": "Farm infinito de dinheiro",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo especulativo sobre métodos de ganhar dinheiro no GTA 6, sem apresentar evidências concretas ou gameplay real.",
+  "resumo_original": "Como Ganhar Muito DINHEIRO no Gta 6. Novo farm de dinheiro",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de edição (clickbait) e o conteúdo não apresenta nenhum método, localização ou passo a passo real. Trata-se de um vídeo de especulação sem provas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vb--CQy2MKQ",
+    "autor": "Galahad Play",
+    "titulo": "Como Ganhar Muito DINHEIRO no Gta 6! Novo Farm Infinito #gta6",
+    "video_id": "vb--CQy2MKQ",
+    "imagem": "https://i.ytimg.com/vi/vb--CQy2MKQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:50:13+00:00",
+  "atualizado": "2026-12-01T21:50:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-spider-man-corvette",
+  "titulo": "Spider-Man Corvette",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de alta performance raro identificado no vídeo como 'Spider-Man Corvette'.",
+  "resumo_original": "Spider-Man Corvette, a sleek AMG, and a BMW M2.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é genérico e não mostra os locais, métodos de obtenção ou as imagens reais dos carros mencionados (Corvette, AMG, M2) no jogo, usando apenas imagens de estoque ou capturas genéricas. O conteúdo parece ser clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8uMlBfUz9-I",
+    "autor": "Schlayer",
+    "titulo": "How to find the Spider-Man Corvette in GTA 6! 🕷️🚗 #gta6 #secret",
+    "video_id": "8uMlBfUz9-I",
+    "imagem": "https://i.ytimg.com/vi/8uMlBfUz9-I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:50:10+00:00",
+  "atualizado": "2026-12-01T21:50:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-amg",
+  "titulo": "AMG",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de alta performance mencionado pelo autor como parte de um guia de localização.",
+  "resumo_original": "Spider-Man Corvette, a sleek AMG, and a BMW M2.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é genérico e não mostra os locais, métodos de obtenção ou as imagens reais dos carros mencionados no jogo. O conteúdo parece ser clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8uMlBfUz9-I",
+    "autor": "Schlayer",
+    "titulo": "How to find the Spider-Man Corvette in GTA 6! 🕷️🚗 #gta6 #secret",
+    "video_id": "8uMlBfUz9-I",
+    "imagem": "https://i.ytimg.com/vi/8uMlBfUz9-I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:50:10+00:00",
+  "atualizado": "2026-12-01T21:50:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bmw-m2",
+  "titulo": "BMW M2",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de alta performance mencionado pelo autor como parte de um guia de localização.",
+  "resumo_original": "Spider-Man Corvette, a sleek AMG, and a BMW M2.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é genérico e não mostra os locais, métodos de obtenção ou as imagens reais dos carros mencionados no jogo. O conteúdo parece ser clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8uMlBfUz9-I",
+    "autor": "Schlayer",
+    "titulo": "How to find the Spider-Man Corvette in GTA 6! 🕷️🚗 #gta6 #secret",
+    "video_id": "8uMlBfUz9-I",
+    "imagem": "https://i.ytimg.com/vi/8uMlBfUz9-I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:50:10+00:00",
+  "atualizado": "2026-12-01T21:50:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-truffade-thrax",
+  "titulo": "Truffade Thrax",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo avaliado em 1 milhão de dólares que pode ser registrado mediante pagamento.",
+  "resumo_original": "Truffade Thrax worth $1,000,000.",
+  "passos": [
+   "Vá até a garagem da mansão em Starfish Island.",
+   "Assoe para o guarda e bloqueie o portão.",
+   "Estacione seu veículo dando ré até a garagem e esprema-se pela fresta.",
+   "Abra o celular e registre o veículo por $70.000."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão",
+    "onde": "Starfish Island",
+    "detalhe": "Garagem da mansão."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo não foi lançado; a existência deste veículo ou desta localização específica no mapa final é especulativa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DWthkQpail8",
+    "autor": "Japeta",
+    "titulo": "Como Remover os Rastreadores Avançados e Registrar qualquer Carro do GTA 6",
+    "video_id": "DWthkQpail8",
+    "imagem": "https://i.ytimg.com/vi/DWthkQpail8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sVwbSHMi3io",
+    "autor": "Loredonia",
+    "titulo": "The 5 Rarest Cars In GTA 6... And How To Get Them FREE",
+    "video_id": "sVwbSHMi3io",
+    "imagem": "https://i.ytimg.com/vi/sVwbSHMi3io/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RVUpk5FcxCA",
+    "autor": "VI no GTA",
+    "titulo": "Os 5 carros MAIS RAROS do GTA 6 (e onde achar) 🏎️ #shorts",
+    "video_id": "RVUpk5FcxCA",
+    "imagem": "https://i.ytimg.com/vi/RVUpk5FcxCA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:05:10+00:00",
+  "atualizado": "2026-12-01T21:50:06+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-pegassi-infernus-96",
+  "titulo": "Pegassi Infernus '96",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo secreto disponível na garagem da delegacia, listado como item para a missão do Randy.",
+  "resumo_original": "Pegassi Infernus '96: police station garage, Crosstown, Vice City (level 7, Randy's list)",
+  "passos": [
+   "Vá até a delegacia em Crosstown",
+   "Acesse a garagem",
+   "Recupere o veículo conforme a lista do Randy"
+  ],
+  "locais": [
+   {
+    "nome": "Delegacia de Polícia",
+    "onde": "Crosstown, Vice City",
+    "detalhe": "Garagem da delegacia"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "N/A",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em rumores de vídeo estilo 'clickbait'. Não há confirmação oficial sobre a existência deste veículo ou mecânica em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jRoAaCIsims",
+    "autor": "Phill GTA 6",
+    "titulo": "5 Secret Cars in GTA 6 and Where to Find Them",
+    "video_id": "jRoAaCIsims",
+    "imagem": "https://i.ytimg.com/vi/jRoAaCIsims/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=90ZyeSdyPPk",
+    "autor": "Caspahz",
+    "titulo": "GTA 6: Do This BEFORE Chapter 3 Ends (Secrets & Locations)",
+    "video_id": "90ZyeSdyPPk",
+    "imagem": "https://i.ytimg.com/vi/90ZyeSdyPPk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=THRicyjwypU",
+    "autor": "Gaming with Griff Griffin",
+    "titulo": "Pegassi Infernus GTA 6 Location",
+    "video_id": "THRicyjwypU",
+    "imagem": "https://i.ytimg.com/vi/THRicyjwypU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RVUpk5FcxCA",
+    "autor": "VI no GTA",
+    "titulo": "Os 5 carros MAIS RAROS do GTA 6 (e onde achar) 🏎️ #shorts",
+    "video_id": "RVUpk5FcxCA",
+    "imagem": "https://i.ytimg.com/vi/RVUpk5FcxCA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:58:56+00:00",
+  "atualizado": "2026-12-01T21:50:06+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-emerus-roxo",
+  "titulo": "Emerus roxo",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo de luxo na cor roxa.",
+  "resumo_original": "Emerus roxo – Waxman Island",
+  "passos": [
+   "Vá até Waxman Island."
+  ],
+  "locais": [
+   {
+    "nome": "Waxman Island",
+    "onde": "Leonida",
+    "detalhe": "Localização do Emerus roxo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GP6K-zekv3I",
+    "autor": "Diário De Vice",
+    "titulo": "COMO CONSEGUIR 10 CARROS RAROS DE GRAÇA NO GTA 6!",
+    "video_id": "GP6K-zekv3I",
+    "imagem": "https://i.ytimg.com/vi/GP6K-zekv3I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RVUpk5FcxCA",
+    "autor": "VI no GTA",
+    "titulo": "Os 5 carros MAIS RAROS do GTA 6 (e onde achar) 🏎️ #shorts",
+    "video_id": "RVUpk5FcxCA",
+    "imagem": "https://i.ytimg.com/vi/RVUpk5FcxCA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:45:11+00:00",
+  "atualizado": "2026-12-01T21:50:06+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-emerus-vermelho-rubi",
+  "titulo": "Emerus Vermelho-Rubi",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão exclusiva do Emerus na cor vermelho-rubi.",
+  "resumo_original": "Emerus vermelho-rubi",
+  "passos": [
+   "Vá até a entrada de uma mansão em Vespucci Island.",
+   "Procure na garagem pequena."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Vespucci Island",
+    "onde": "Vespucci Island",
+    "detalhe": "Garagem pequena na entrada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O GTA 6 ainda não foi lançado; as informações são baseadas em especulações ou conteúdo modificado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RVUpk5FcxCA",
+    "autor": "VI no GTA",
+    "titulo": "Os 5 carros MAIS RAROS do GTA 6 (e onde achar) 🏎️ #shorts",
+    "video_id": "RVUpk5FcxCA",
+    "imagem": "https://i.ytimg.com/vi/RVUpk5FcxCA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:50:06+00:00",
+  "atualizado": "2026-12-01T21:50:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-suv-de-ouro",
+  "titulo": "SUV de Ouro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de luxo raro com pintura dourada.",
+  "resumo_original": "SUV de ouro",
+  "passos": [
+   "Vá até a mansão localizada em Casanova Island.",
+   "Verifique a garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Casanova Island",
+    "onde": "Casanova Island",
+    "detalhe": "Garagem da mansão"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O GTA 6 ainda não foi lançado; as informações são baseadas em especulações ou conteúdo modificado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RVUpk5FcxCA",
+    "autor": "VI no GTA",
+    "titulo": "Os 5 carros MAIS RAROS do GTA 6 (e onde achar) 🏎️ #shorts",
+    "video_id": "RVUpk5FcxCA",
+    "imagem": "https://i.ytimg.com/vi/RVUpk5FcxCA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:50:06+00:00",
+  "atualizado": "2026-12-01T21:50:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-a-bancos",
+  "titulo": "Assalto a Bancos",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia para roubar bancos e maximizar lucros, incluindo cofres, caixas e depósitos.",
+  "resumo_original": "Learn how to rob banks in GTA 6 and steal up to $200,000 per bank robbery.",
+  "passos": [
+   "Esgueire-se para dentro do banco",
+   "Roube os caixas",
+   "Obtenha o código do cofre para roubá-lo",
+   "Roube o cofre principal e as caixas de depósito de segurança",
+   "Fuja da polícia"
+  ],
+  "locais": [
+   {
+    "nome": "Lombank",
+    "onde": "Downtown",
+    "detalhe": "Local do assalto de exemplo no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 140000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=in0rg1FNcGA",
+    "autor": "Vice City Dispatch",
+    "titulo": "15 Ways to Make Money in GTA 6, Ranked Worst to Best",
+    "video_id": "in0rg1FNcGA",
+    "imagem": "https://i.ytimg.com/vi/in0rg1FNcGA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
+    "video_id": "5IAL9lWCN-A",
+    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LSBjOyZpSTg",
+    "autor": "Hazard",
+    "titulo": "The ONLY Bank Robbery Guide You'll EVER Need in GTA 6 (No BS Guide)",
+    "video_id": "LSBjOyZpSTg",
+    "imagem": "https://i.ytimg.com/vi/LSBjOyZpSTg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3mbhwpJD3Xc",
+    "autor": "Hazard",
+    "titulo": "The BEST Ways to Make Money in EVERY CHAPTER of GTA 6 (Ultimate Money Guide)",
+    "video_id": "3mbhwpJD3Xc",
+    "imagem": "https://i.ytimg.com/vi/3mbhwpJD3Xc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RGVTcvbi_0M",
+    "autor": "Misleading",
+    "titulo": "How to Rob Banks in GTA 6! $126,900 Heist Guide",
+    "video_id": "RGVTcvbi_0M",
+    "imagem": "https://i.ytimg.com/vi/RGVTcvbi_0M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:04:35+00:00",
+  "atualizado": "2026-12-01T21:50:00+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-internal-affairs-ff-sr",
+  "titulo": "Internal Affairs FF-SR",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Fuzil de precisão de combate com silenciador, ideal para abordagens furtivas.",
+  "resumo_original": "Internal Affairs FF-SR — a combat sniper rifle with a suppressor fitted.",
+  "passos": [
+   "Vá até o estacionamento em Washington Beach durante a noite.",
+   "Ative o encontro especial de assassinato relacionado ao UFO.",
+   "Siga para os telhados indicados durante o evento para coletar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Washington Beach",
+    "onde": "Vice City",
+    "detalhe": "Encontro ocorre em um estacionamento durante o período noturno"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Noturno",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo e o texto descrevem um conteúdo de GTA 6 que ainda não foi confirmado ou lançado oficialmente. A fonte parece ser clickbait sobre rumores ou mods.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tbscfE5hCMU",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - HIDDEN Legendary Sniper Locations! (UFO Assassin Easter Egg)",
+    "video_id": "tbscfE5hCMU",
+    "imagem": "https://i.ytimg.com/vi/tbscfE5hCMU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:49:57+00:00",
+  "atualizado": "2026-12-01T21:49:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-iaa-sms-01",
+  "titulo": "IAA SMS-01",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Fuzil de precisão avançado de ação por ferrolho.",
+  "resumo_original": "IAA SMS-01 — an advanced bolt-action sniper rifle.",
+  "passos": [
+   "Vá até o estacionamento em Washington Beach durante a noite.",
+   "Ative o encontro especial de assassinato relacionado ao UFO.",
+   "Siga para os telhados indicados durante o evento para coletar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Washington Beach",
+    "onde": "Vice City",
+    "detalhe": "Encontro ocorre em um estacionamento durante o período noturno"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Noturno",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de GTA 6 não confirmado oficialmente. A fonte parece ser clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tbscfE5hCMU",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - HIDDEN Legendary Sniper Locations! (UFO Assassin Easter Egg)",
+    "video_id": "tbscfE5hCMU",
+    "imagem": "https://i.ytimg.com/vi/tbscfE5hCMU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:49:57+00:00",
+  "atualizado": "2026-12-01T21:49:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-fib-sm-69",
+  "titulo": "FIB SM-69",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Fuzil de precisão de caça de ação por ferrolho.",
+  "resumo_original": "FIB SM-69 — a bolt-action hunting sniper rifle.",
+  "passos": [
+   "Vá até o estacionamento em Washington Beach durante a noite.",
+   "Ative o encontro especial de assassinato relacionado ao UFO.",
+   "Siga para os telhados indicados durante o evento para coletar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Washington Beach",
+    "onde": "Vice City",
+    "detalhe": "Encontro ocorre em um estacionamento durante o período noturno"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Noturno",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de GTA 6 não confirmado oficialmente. A fonte parece ser clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tbscfE5hCMU",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - HIDDEN Legendary Sniper Locations! (UFO Assassin Easter Egg)",
+    "video_id": "tbscfE5hCMU",
+    "imagem": "https://i.ytimg.com/vi/tbscfE5hCMU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:49:57+00:00",
+  "atualizado": "2026-12-01T21:49:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-black-eagle-import-m306-tmr-rifle",
+  "titulo": "Black Eagle Import M306 TMR Rifle",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Rifle de precisão (Marksman) exclusivo que permanece no inventário após a morte.",
+  "resumo_original": "Black Eagle Import M306 TMR Rifle (Marksman) 00:00",
+  "passos": [
+   "Vá até o local indicado no guia em 00:00.",
+   "Colete o rifle para adicioná-lo permanentemente ao seu inventário."
+  ],
+  "locais": [
+   {
+    "nome": "Black Eagle Import M306",
+    "onde": "Consultar timestamp 00:00",
+    "detalhe": "Variante lendária de Marksman Rifle"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo se apresenta como guia de GTA 6, mas o conteúdo pode ser mod ou clickbait, dado que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kSByFdB_KQ8",
+    "autor": "100% Guides",
+    "titulo": "GTA 6 10 Unique Weapon Locations (Legendary Weapon Variants)",
+    "video_id": "kSByFdB_KQ8",
+    "imagem": "https://i.ytimg.com/vi/kSByFdB_KQ8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B68Nfjm8Tjk",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - MUST HAVE Black Eagle Rifle Location!",
+    "video_id": "B68Nfjm8Tjk",
+    "imagem": "https://i.ytimg.com/vi/B68Nfjm8Tjk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
+    "autor": "Caspahz",
+    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
+    "video_id": "-3sXgmXlubI",
+    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
+    "autor": "TheGigaDad",
+    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
+    "video_id": "MeqaTaCGIHs",
+    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:04:54+00:00",
+  "atualizado": "2026-12-01T21:49:52+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-la-polilla-negra-vf-g1",
+  "titulo": "La Polilla Negra VF-G1",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Variante exclusiva da pistola VF-G1.",
+  "resumo_original": "La Polilla Negra VF-G1",
+  "passos": [
+   "Vá até o ponto de coleta detalhado pelo criador no minuto 11:40."
+  ],
+  "locais": [
+   {
+    "nome": "Localização VF-G1",
+    "onde": "Consultar vídeo no minuto 11:40",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
+    "autor": "TheGigaDad",
+    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
+    "video_id": "MeqaTaCGIHs",
+    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T00:47:19+00:00",
+  "atualizado": "2026-12-01T21:49:52+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-unpacked-comshot-12",
+  "titulo": "Unpacked Comshot 12",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma escopeta potente e de alto desempenho.",
+  "resumo_original": "GOATED Shotgun (Unpacked Comshot 12)",
+  "passos": [
+   "Siga as instruções do vídeo para localizar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "",
+    "detalhe": "Localização revelada no timestamp 1:44"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte é um vídeo de YouTube com título sensacionalista, não há evidências concretas de que estas armas existam no GTA 6 atual.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WH8IfSdpB0w",
+    "autor": "Vexies",
+    "titulo": "15 Secret Weapons NOBODY Told Me About (GTA 6)",
+    "video_id": "WH8IfSdpB0w",
+    "imagem": "https://i.ytimg.com/vi/WH8IfSdpB0w/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
+    "autor": "TheGigaDad",
+    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
+    "video_id": "MeqaTaCGIHs",
+    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T02:59:06+00:00",
+  "atualizado": "2026-12-01T21:49:52+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-internal-affairs-ff-sr-sniper-rifle",
+  "titulo": "Internal Affairs FF-SR Sniper Rifle",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Fuzil de precisão especial (FF-SR) para combate de longa distância.",
+  "resumo_original": "Internal Affairs FF-SR Sniper Rifle",
+  "passos": [
+   "Assista ao guia de localização no vídeo para encontrar este item específico."
+  ],
+  "locais": [
+   {
+    "nome": "Localização FF-SR",
+    "onde": "Consultar vídeo no minuto 2:35",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo menciona localizações, mas não fornece descrições textuais ou coordenadas na descrição, exigindo a visualização completa do conteúdo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
+    "autor": "TheGigaDad",
+    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
+    "video_id": "MeqaTaCGIHs",
+    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:49:52+00:00",
+  "atualizado": "2026-12-01T21:49:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-gratuitas-em-container",
+  "titulo": "Armas Gratuitas em Container",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização de um container contendo armas gratuitas dentro do jogo.",
+  "resumo_original": "Hidden container location with free weapons",
+  "passos": [
+   "Vá até o local indicado no vídeo",
+   "Localize o container",
+   "Interaja para coletar as armas"
+  ],
+  "locais": [
+   {
+    "nome": "Container escondido",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "Interior de um container com suporte de parede para armas"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra o mapa, a localização exata ou evidências claras de que este conteúdo pertence ao GTA 6, tratando-se de uma alegação vaga sem comprovação visual do local no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=a-BN5eXG1Rc",
+    "autor": "Tsamm",
+    "titulo": "Free weapons location in GTA 6 #gta6 #gtavi #gta #grandtheftauto6 #grandtheftautovi",
+    "video_id": "a-BN5eXG1Rc",
+    "imagem": "https://i.ytimg.com/vi/a-BN5eXG1Rc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:49:46+00:00",
+  "atualizado": "2026-12-01T21:49:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartas-colecionaveis-los-santos-panic",
+  "titulo": "Cartas Colecionáveis - Los Santos Panic",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Coleção de 24 cartas de basquete do conjunto Los Santos Panic espalhadas pelo mapa de GTA 6.",
+  "resumo_original": "All Collectible Card Locations for the Los Santos Panic Collectible Cards Set.",
+  "passos": [
+   "Localize as 24 cartas individuais espalhadas pelo mundo do jogo seguindo os registros temporais do guia."
+  ],
+  "locais": [
+   {
+    "nome": "Conjunto Los Santos Panic",
+    "onde": "Diversos locais",
+    "detalhe": "Santiago Lopez (0:00), Marquise Bernard (0:22), Nikkander Orlov (Silver 0:45, Yellow 1:08, Purple 8:04), Jakob Markic (Purple 1:31, Silver 4:02, Yellow 10:02), Lloyd Robinson (2:01), Terrance Ericks (Gold 2:32, Bronze 5:27, Silver 7:31), Jackson Belton (3:35), Chibuike Bello (Silver 4:27, Gold 9:21, Bronze 12:05), Oluwa Mohammed (5:01), Damarion Carter (Purple 6:01, Silver 6:33, Yellow 8:32), Quinton Allen (Bronze 10:28, Silver 11:01, Gold 12:37), Carl Jump (11:39)."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=avbmQs-FPHc",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Los Santos Panic - All Collectible Cards Locations Guide",
+    "video_id": "avbmQs-FPHc",
+    "imagem": "https://i.ytimg.com/vi/avbmQs-FPHc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:49:36+00:00",
+  "atualizado": "2026-12-01T21:49:36+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "farm-aplicativo-buckme",
   "titulo": "Aplicativo BuckMe",
   "categoria": "farm",
@@ -1953,54 +2842,6 @@
   "status": "retido"
  },
  {
-  "id": "car-truffade-thrax",
-  "titulo": "Truffade Thrax",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo avaliado em 1 milhão de dólares que pode ser registrado mediante pagamento.",
-  "resumo_original": "Truffade Thrax worth $1,000,000.",
-  "passos": [
-   "Vá até a garagem da mansão em Starfish Island.",
-   "Assoe para o guarda e bloqueie o portão.",
-   "Estacione seu veículo dando ré até a garagem e esprema-se pela fresta.",
-   "Abra o celular e registre o veículo por $70.000."
-  ],
-  "locais": [
-   {
-    "nome": "Mansão",
-    "onde": "Starfish Island",
-    "detalhe": "Garagem da mansão."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O jogo não foi lançado; a existência deste veículo ou desta localização específica no mapa final é especulativa.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=DWthkQpail8",
-    "autor": "Japeta",
-    "titulo": "Como Remover os Rastreadores Avançados e Registrar qualquer Carro do GTA 6",
-    "video_id": "DWthkQpail8",
-    "imagem": "https://i.ytimg.com/vi/DWthkQpail8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=sVwbSHMi3io",
-    "autor": "Loredonia",
-    "titulo": "The 5 Rarest Cars In GTA 6... And How To Get Them FREE",
-    "video_id": "sVwbSHMi3io",
-    "imagem": "https://i.ytimg.com/vi/sVwbSHMi3io/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:05:10+00:00",
-  "atualizado": "2026-12-01T10:28:17+00:00",
-  "status": "aguardando"
- },
- {
   "id": "car-lamborghini-de-ouro-macico",
   "titulo": "Lamborghini de ouro maciço",
   "categoria": "car",
@@ -3476,71 +4317,6 @@
   "status": "confirmado"
  },
  {
-  "id": "heist-assalto-a-bancos",
-  "titulo": "Assalto a Bancos",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Guia para roubar bancos e maximizar lucros, incluindo cofres, caixas e depósitos.",
-  "resumo_original": "Learn how to rob banks in GTA 6 and steal up to $200,000 per bank robbery.",
-  "passos": [
-   "Esgueire-se para dentro do banco",
-   "Roube os caixas",
-   "Obtenha o código do cofre para roubá-lo",
-   "Roube o cofre principal e as caixas de depósito de segurança",
-   "Fuja da polícia"
-  ],
-  "locais": [
-   {
-    "nome": "Lombank",
-    "onde": "Downtown",
-    "detalhe": "Local do assalto de exemplo no vídeo"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 140000,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=in0rg1FNcGA",
-    "autor": "Vice City Dispatch",
-    "titulo": "15 Ways to Make Money in GTA 6, Ranked Worst to Best",
-    "video_id": "in0rg1FNcGA",
-    "imagem": "https://i.ytimg.com/vi/in0rg1FNcGA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
-    "video_id": "5IAL9lWCN-A",
-    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=LSBjOyZpSTg",
-    "autor": "Hazard",
-    "titulo": "The ONLY Bank Robbery Guide You'll EVER Need in GTA 6 (No BS Guide)",
-    "video_id": "LSBjOyZpSTg",
-    "imagem": "https://i.ytimg.com/vi/LSBjOyZpSTg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=3mbhwpJD3Xc",
-    "autor": "Hazard",
-    "titulo": "The BEST Ways to Make Money in EVERY CHAPTER of GTA 6 (Ultimate Money Guide)",
-    "video_id": "3mbhwpJD3Xc",
-    "imagem": "https://i.ytimg.com/vi/3mbhwpJD3Xc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:04:35+00:00",
-  "atualizado": "2026-12-01T01:08:16+00:00",
-  "status": "confirmado"
- },
- {
   "id": "farm-metodo-de-dinheiro-da-van-de-urso-de-pelucia",
   "titulo": "Método de dinheiro da Van de Urso de Pelúcia",
   "categoria": "farm",
@@ -3751,61 +4527,6 @@
   "criado": "2026-12-01T01:08:04+00:00",
   "atualizado": "2026-12-01T01:08:04+00:00",
   "status": "retido"
- },
- {
-  "id": "car-pegassi-infernus-96",
-  "titulo": "Pegassi Infernus '96",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo secreto disponível na garagem da delegacia, listado como item para a missão do Randy.",
-  "resumo_original": "Pegassi Infernus '96: police station garage, Crosstown, Vice City (level 7, Randy's list)",
-  "passos": [
-   "Vá até a delegacia em Crosstown",
-   "Acesse a garagem",
-   "Recupere o veículo conforme a lista do Randy"
-  ],
-  "locais": [
-   {
-    "nome": "Delegacia de Polícia",
-    "onde": "Crosstown, Vice City",
-    "detalhe": "Garagem da delegacia"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "N/A",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo baseado em rumores de vídeo estilo 'clickbait'. Não há confirmação oficial sobre a existência deste veículo ou mecânica em GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jRoAaCIsims",
-    "autor": "Phill GTA 6",
-    "titulo": "5 Secret Cars in GTA 6 and Where to Find Them",
-    "video_id": "jRoAaCIsims",
-    "imagem": "https://i.ytimg.com/vi/jRoAaCIsims/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=90ZyeSdyPPk",
-    "autor": "Caspahz",
-    "titulo": "GTA 6: Do This BEFORE Chapter 3 Ends (Secrets & Locations)",
-    "video_id": "90ZyeSdyPPk",
-    "imagem": "https://i.ytimg.com/vi/90ZyeSdyPPk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=THRicyjwypU",
-    "autor": "Gaming with Griff Griffin",
-    "titulo": "Pegassi Infernus GTA 6 Location",
-    "video_id": "THRicyjwypU",
-    "imagem": "https://i.ytimg.com/vi/THRicyjwypU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:58:56+00:00",
-  "atualizado": "2026-12-01T01:07:56+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-lamborghini-aventador-svj",
@@ -12576,68 +13297,6 @@
   "status": "confirmado"
  },
  {
-  "id": "gun-black-eagle-import-m306-tmr-rifle",
-  "titulo": "Black Eagle Import M306 TMR Rifle",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Rifle de precisão (Marksman) exclusivo que permanece no inventário após a morte.",
-  "resumo_original": "Black Eagle Import M306 TMR Rifle (Marksman) 00:00",
-  "passos": [
-   "Vá até o local indicado no guia em 00:00.",
-   "Colete o rifle para adicioná-lo permanentemente ao seu inventário."
-  ],
-  "locais": [
-   {
-    "nome": "Black Eagle Import M306",
-    "onde": "Consultar timestamp 00:00",
-    "detalhe": "Variante lendária de Marksman Rifle"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "curto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo se apresenta como guia de GTA 6, mas o conteúdo pode ser mod ou clickbait, dado que o jogo ainda não foi lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kSByFdB_KQ8",
-    "autor": "100% Guides",
-    "titulo": "GTA 6 10 Unique Weapon Locations (Legendary Weapon Variants)",
-    "video_id": "kSByFdB_KQ8",
-    "imagem": "https://i.ytimg.com/vi/kSByFdB_KQ8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=B68Nfjm8Tjk",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - MUST HAVE Black Eagle Rifle Location!",
-    "video_id": "B68Nfjm8Tjk",
-    "imagem": "https://i.ytimg.com/vi/B68Nfjm8Tjk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
-    "autor": "Caspahz",
-    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
-    "video_id": "-3sXgmXlubI",
-    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:04:54+00:00",
-  "atualizado": "2026-11-28T20:38:19+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-guardia-brothers-vf5",
   "titulo": "Guardia Brothers VF5",
   "categoria": "gun",
@@ -17136,43 +17795,6 @@
     "nome": "Belville",
     "onde": "Ambrosia",
     "detalhe": "Próximo à localidade"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "curto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=GP6K-zekv3I",
-    "autor": "Diário De Vice",
-    "titulo": "COMO CONSEGUIR 10 CARROS RAROS DE GRAÇA NO GTA 6!",
-    "video_id": "GP6K-zekv3I",
-    "imagem": "https://i.ytimg.com/vi/GP6K-zekv3I/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:45:11+00:00",
-  "atualizado": "2026-11-26T20:45:11+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-emerus-roxo",
-  "titulo": "Emerus roxo",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo esportivo de luxo na cor roxa.",
-  "resumo_original": "Emerus roxo – Waxman Island",
-  "passos": [
-   "Vá até Waxman Island."
-  ],
-  "locais": [
-   {
-    "nome": "Waxman Island",
-    "onde": "Leonida",
-    "detalhe": "Localização do Emerus roxo"
    }
   ],
   "dificuldade": 1,
@@ -26652,39 +27274,6 @@
   "status": "retido"
  },
  {
-  "id": "farm-poupanca-da-familia-buckme",
-  "titulo": "Poupança da Família (BuckMe)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Acumular $2.000.000 na conta poupança da família para garantir melhores desfechos no final do jogo e o futuro de Tomas.",
-  "resumo_original": "Money deposited into the BuckMe family savings account for Tomas affects your finale options and epilogue.",
-  "passos": [
-   "Realize roubos e atividades criminosas durante o jogo.",
-   "Deposite os ganhos na conta poupança da família BuckMe.",
-   "Atingir a meta de $2 milhões é essencial para o final 'Happily Ever After'."
-  ],
-  "locais": [],
-  "dificuldade": 3,
-  "tempo": "Ao longo de toda a campanha",
-  "ganho": 2000000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T03:04:28+00:00",
-  "atualizado": "2026-11-24T08:59:57+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-trabalho-de-seguranca-privada-megamundo",
   "titulo": "Trabalho de Segurança Privada (Megamundo)",
   "categoria": "heist",
@@ -28497,35 +29086,6 @@
   "criado": "2026-11-23T05:04:54+00:00",
   "atualizado": "2026-11-24T00:47:19+00:00",
   "status": "aguardando"
- },
- {
-  "id": "gun-la-polilla-negra-vf-g1",
-  "titulo": "La Polilla Negra VF-G1",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Rifle de assalto com silenciador.",
-  "resumo_original": "Silenced assault rifle.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T00:47:19+00:00",
-  "atualizado": "2026-11-24T00:47:19+00:00",
-  "status": "retido"
  },
  {
   "id": "gun-quarter-mile-es9",
@@ -33911,43 +34471,6 @@
   "criado": "2026-11-23T02:59:16+00:00",
   "atualizado": "2026-11-23T02:59:16+00:00",
   "status": "confirmado"
- },
- {
-  "id": "gun-unpacked-comshot-12",
-  "titulo": "Unpacked Comshot 12",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Uma escopeta potente e de alto desempenho.",
-  "resumo_original": "GOATED Shotgun (Unpacked Comshot 12)",
-  "passos": [
-   "Siga as instruções do vídeo para localizar a arma."
-  ],
-  "locais": [
-   {
-    "nome": "Não especificado",
-    "onde": "",
-    "detalhe": "Localização revelada no timestamp 1:44"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "A fonte é um vídeo de YouTube com título sensacionalista, não há evidências concretas de que estas armas existam no GTA 6 atual.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=WH8IfSdpB0w",
-    "autor": "Vexies",
-    "titulo": "15 Secret Weapons NOBODY Told Me About (GTA 6)",
-    "video_id": "WH8IfSdpB0w",
-    "imagem": "https://i.ytimg.com/vi/WH8IfSdpB0w/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T02:59:06+00:00",
-  "atualizado": "2026-11-23T02:59:06+00:00",
-  "status": "retido"
  },
  {
   "id": "gun-sm-69",
