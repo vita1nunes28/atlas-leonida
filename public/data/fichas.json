@@ -1,5 +1,1487 @@
 [
  {
+  "id": "farm-app-buckme",
+  "titulo": "App BuckMe",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Aplicativo bancário para gerenciar finanças, realizar depósitos e poupança conjunta.",
+  "resumo_original": "Digital banking and payment application for managing finances and joint savings.",
+  "passos": [
+   "Abra o celular no jogo",
+   "Acesse o aplicativo BuckMe",
+   "Use a opção 'Buck Yourself' para transferir dinheiro da conta corrente para a poupança"
+  ],
+  "locais": [
+   {
+    "nome": "Fleeca Bank",
+    "onde": "Key Lento",
+    "detalhe": "Local da missão inicial onde o app é desbloqueado"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Início do Capítulo 1",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/BuckMe",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "BuckMe",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:56+00:00",
+  "atualizado": "2026-12-01T10:32:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-poupanca-familiar-family-savings",
+  "titulo": "Poupança Familiar (Family Savings)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Conta compartilhada para poupança que pode influenciar o desenrolar da trama e interações entre os protagonistas.",
+  "resumo_original": "Family Savings is a joint account allowing Jason and Lucia to contribute money toward their shared future.",
+  "passos": [
+   "Abra o app BuckMe.",
+   "Selecione a opção 'Buck Yourself' para depositar fundos.",
+   "Atingir metas de poupança libera bônus de juros."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "Ao longo da história",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "O dinheiro depositado na Family Savings é permanentemente bloqueado e não pode ser sacado ou gasto.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/BuckMe",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "BuckMe",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-26T16:58:39+00:00",
+  "atualizado": "2026-12-01T10:32:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
+  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
+  "passos": [
+   "Ser recrutado pelo criminoso Raul Bautista",
+   "Planejar a operação com a equipe",
+   "Executar o assalto ao banco Sinfrontera"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-01T10:32:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-01T10:32:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional",
+  "titulo": "Assalto ao Aeroporto Internacional",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Roubo a uma organização criminosa liderada por Kordell Grant operando no aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltre-se na organização de Kordell Grant",
+   "Reúna informações sobre a operação",
+   "Execute o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T04:59:08+00:00",
+  "atualizado": "2026-12-01T10:32:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-a-loja-de-emprestimos-payday-loan",
+  "titulo": "Roubo a Loja de Empréstimos (Payday Loan)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Assalto a lojas de empréstimo focando no valor de ganho mencionado.",
+  "resumo_original": "Payday loan store robbery ($17,460)",
+  "passos": [
+   "Entre no estabelecimento.",
+   "Neutralize a segurança ou ameace os funcionários.",
+   "Colete o montante de $17.460."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 17460,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bcBLntak24g",
+    "autor": "BennyCentral",
+    "titulo": "GTA 6 - 50 HUGE Robbery Tips You NEED to Know (Banks, Vaults & Stores)",
+    "video_id": "bcBLntak24g",
+    "imagem": "https://i.ytimg.com/vi/bcBLntak24g/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T20:49:15+00:00",
+  "atualizado": "2026-12-01T10:32:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-heavy-machine-gun",
+  "titulo": "Heavy Machine Gun",
+  "categoria": "gun",
+  "regiao": "Port Gellhorn",
+  "resumo": "Uma metralhadora pesada identificada em arquivos de teste do jogo.",
+  "resumo_original": "The Heavy Machine Gun is a heavy machine gun due to appear in Grand Theft Auto VI.",
+  "passos": [
+   "A arma foi localizada em um container durante um vazamento de desenvolvimento."
+  ],
+  "locais": [
+   {
+    "nome": "Port Vice City",
+    "onde": "Port Gellhorn",
+    "detalhe": "Dentro de um container durante exploração."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação baseada em arquivos de vazamento de 2022 (HUD de desenvolvedor) e não confirmada na versão final do jogo.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Heavy_Machine_Gun",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Heavy Machine Gun",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-01T10:32:03+00:00",
+  "atualizado": "2026-12-01T10:32:03+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-bug-de-dinheiro-infinito",
+  "titulo": "Bug de dinheiro infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Suposto glitch envolvendo vans e uma localização específica para obter dinheiro rapidamente.",
+  "resumo_original": "Existe um bug envolvendo vans e uma localização específica do mapa de GTA 6 que vai te deixar rico!",
+  "passos": [
+   "Localizar vans",
+   "Ir até a localização específica mencionada no vídeo (não detalhada)"
+  ],
+  "locais": [
+   {
+    "nome": "Localização específica",
+    "onde": "",
+    "detalhe": "Não especificada no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo sensacionalista (clickbait) que não apresenta demonstração real do método ou das localizações, tratando-se apenas de especulação ou publicidade enganosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s_KhgCmCWgM",
+    "autor": "Braun GTA 6",
+    "titulo": "BUG DE DINHEIRO FÁCIL NO GTA 6! FAÇA ENQUANTO AINDA DÁ!",
+    "video_id": "s_KhgCmCWgM",
+    "imagem": "https://i.ytimg.com/vi/s_KhgCmCWgM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BhtYj8YXkuY",
+    "autor": "VibeWithViceCity",
+    "titulo": "NEW INFINITE MONEY GLITCH TO MAKE A MILLION EVERY MINUTE IN GTA 6! 😲 💸 #gta6 #shorts",
+    "video_id": "BhtYj8YXkuY",
+    "imagem": "https://i.ytimg.com/vi/BhtYj8YXkuY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OV55zYCUZyY",
+    "autor": "ApelaoGamer BR 329",
+    "titulo": "*ATUALIZADO* COMO FAZER O NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6 - GANHE MILHÕES FÁCIL!",
+    "video_id": "OV55zYCUZyY",
+    "imagem": "https://i.ytimg.com/vi/OV55zYCUZyY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T16:38:51+00:00",
+  "atualizado": "2026-12-01T10:31:53+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-vitello-carros-do-randy",
+  "titulo": "Vitello - Carros do Randy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo da lista do Randy localizado em uma mansão.",
+  "resumo_original": "Vitello: mansão em Waning Sands.",
+  "passos": [
+   "Vá até Waning Sands",
+   "Procure o veículo na mansão"
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Waning Sands",
+    "onde": "Waning Sands",
+    "detalhe": "Local onde o Vitello está estacionado"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B3abdYyrCUg",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: onde estão os carros do Randy (8 locais com mapa)",
+    "video_id": "B3abdYyrCUg",
+    "imagem": "https://i.ytimg.com/vi/B3abdYyrCUg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:47+00:00",
+  "atualizado": "2026-12-01T10:31:47+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-zorrusso-carros-do-randy",
+  "titulo": "Zorrusso - Carros do Randy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo da lista do Randy localizado nos apartamentos Hathaway.",
+  "resumo_original": "Zorrusso: Hathaway Apartments, Ocean Beach.",
+  "passos": [
+   "Vá até Ocean Beach",
+   "Procure o veículo nos Hathaway Apartments"
+  ],
+  "locais": [
+   {
+    "nome": "Hathaway Apartments",
+    "onde": "Ocean Beach",
+    "detalhe": "Local onde o Zorrusso está estacionado"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B3abdYyrCUg",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: onde estão os carros do Randy (8 locais com mapa)",
+    "video_id": "B3abdYyrCUg",
+    "imagem": "https://i.ytimg.com/vi/B3abdYyrCUg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:47+00:00",
+  "atualizado": "2026-12-01T10:31:47+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-coquette-d10-carros-do-randy",
+  "titulo": "Coquette D10 - Carros do Randy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo da lista do Randy localizado em Waxman Island.",
+  "resumo_original": "Coquette D10: Waxman Island.",
+  "passos": [
+   "Vá até Waxman Island para encontrar o carro"
+  ],
+  "locais": [
+   {
+    "nome": "Waxman Island",
+    "onde": "Waxman Island",
+    "detalhe": "Localização do Coquette D10"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B3abdYyrCUg",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: onde estão os carros do Randy (8 locais com mapa)",
+    "video_id": "B3abdYyrCUg",
+    "imagem": "https://i.ytimg.com/vi/B3abdYyrCUg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:47+00:00",
+  "atualizado": "2026-12-01T10:31:47+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-tempesta-carros-do-randy",
+  "titulo": "Tempesta - Carros do Randy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo da lista do Randy que aparece atrás de um guincho durante o dia.",
+  "resumo_original": "Tempesta: de dia, atrás de um guincho.",
+  "passos": [
+   "Espere o período do dia",
+   "Procure por um guincho e verifique a parte traseira"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "Durante o dia",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B3abdYyrCUg",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: onde estão os carros do Randy (8 locais com mapa)",
+    "video_id": "B3abdYyrCUg",
+    "imagem": "https://i.ytimg.com/vi/B3abdYyrCUg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:47+00:00",
+  "atualizado": "2026-12-01T10:31:47+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-infernus-carros-do-randy",
+  "titulo": "Infernus - Carros do Randy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo da lista do Randy localizado na garagem da polícia.",
+  "resumo_original": "Infernus: garagem da polícia, 7º andar.",
+  "passos": [
+   "Entre na garagem da polícia",
+   "Suba até o 7º andar para localizar o carro"
+  ],
+  "locais": [
+   {
+    "nome": "Garagem da Polícia",
+    "onde": "Polícia",
+    "detalhe": "7º andar"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B3abdYyrCUg",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: onde estão os carros do Randy (8 locais com mapa)",
+    "video_id": "B3abdYyrCUg",
+    "imagem": "https://i.ytimg.com/vi/B3abdYyrCUg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:47+00:00",
+  "atualizado": "2026-12-01T10:31:47+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-banshee-carros-do-randy",
+  "titulo": "Banshee - Carros do Randy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo da lista do Randy localizado na concessionária Sunrise.",
+  "resumo_original": "Banshee: concessionária Sunrise, Southside.",
+  "passos": [
+   "Vá até Southside",
+   "Busque o veículo na concessionária Sunrise"
+  ],
+  "locais": [
+   {
+    "nome": "Concessionária Sunrise",
+    "onde": "Southside",
+    "detalhe": "Local de obtenção do Banshee"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B3abdYyrCUg",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: onde estão os carros do Randy (8 locais com mapa)",
+    "video_id": "B3abdYyrCUg",
+    "imagem": "https://i.ytimg.com/vi/B3abdYyrCUg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:47+00:00",
+  "atualizado": "2026-12-01T10:31:47+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-furia-carros-do-randy",
+  "titulo": "Furia - Carros do Randy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo da lista do Randy localizado em uma mansão.",
+  "resumo_original": "Furia: mansão em Peacock Estates.",
+  "passos": [
+   "Vá até Peacock Estates",
+   "Procure o veículo na mansão"
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Peacock Estates",
+    "onde": "Peacock Estates",
+    "detalhe": "Local onde o Furia está estacionado"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B3abdYyrCUg",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: onde estão os carros do Randy (8 locais com mapa)",
+    "video_id": "B3abdYyrCUg",
+    "imagem": "https://i.ytimg.com/vi/B3abdYyrCUg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:47+00:00",
+  "atualizado": "2026-12-01T10:31:47+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-hellfire-carros-do-randy",
+  "titulo": "Hellfire - Carros do Randy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo da lista do Randy localizado no ferro-velho da M7.",
+  "resumo_original": "Hellfire: ferro-velho da M7, em Hamlet.",
+  "passos": [
+   "Vá até Hamlet",
+   "Procure no ferro-velho da M7"
+  ],
+  "locais": [
+   {
+    "nome": "Ferro-velho da M7",
+    "onde": "Hamlet",
+    "detalhe": "Local de obtenção do Hellfire"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B3abdYyrCUg",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: onde estão os carros do Randy (8 locais com mapa)",
+    "video_id": "B3abdYyrCUg",
+    "imagem": "https://i.ytimg.com/vi/B3abdYyrCUg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:47+00:00",
+  "atualizado": "2026-12-01T10:31:47+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-entrega-dos-carros-do-randy",
+  "titulo": "Entrega dos Carros do Randy",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Como entregar os carros coletados para o Randy.",
+  "resumo_original": "Entregue no Randy: Leonida Auto World, em Balsero.",
+  "passos": [
+   "Ligue para o Randy para ele marcar o veículo no mapa",
+   "Vá ao posto de combustível em frente à entrega e conserte o carro",
+   "Entregue o carro no Leonida Auto World em Balsero"
+  ],
+  "locais": [
+   {
+    "nome": "Leonida Auto World",
+    "onde": "Balsero",
+    "detalhe": "Local de entrega dos veículos"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B3abdYyrCUg",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: onde estão os carros do Randy (8 locais com mapa)",
+    "video_id": "B3abdYyrCUg",
+    "imagem": "https://i.ytimg.com/vi/B3abdYyrCUg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:47+00:00",
+  "atualizado": "2026-12-01T10:31:47+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-bugatti-chiron-modelo-esportivo",
+  "titulo": "Bugatti Chiron (modelo esportivo)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo de alto desempenho identificado no material promocional do GTA 6.",
+  "resumo_original": "O carro mais raro e difícil de conseguir no GTA 6",
+  "passos": [
+   "Localizar o veículo no ambiente de jogo."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City (cenário)",
+    "onde": "Estado de Leonida",
+    "detalhe": "Visualizado em área de estacionamento."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza apenas um clipe curto e não especifica localização ou método de obtenção, servindo mais como especulação ou clickbait sobre a raridade do veículo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WJveAh5rwPQ",
+    "autor": "Girou Chegou Tech ",
+    "titulo": "O carro mais raro e difícil de conseguir no GTA 6 😳🔥 #gta6 #gta",
+    "video_id": "WJveAh5rwPQ",
+    "imagem": "https://i.ytimg.com/vi/WJveAh5rwPQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:40+00:00",
+  "atualizado": "2026-12-01T10:31:40+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-perua-grafitada",
+  "titulo": "Perua grafitada",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro localizado no litoral oeste.",
+  "resumo_original": "Perua grafitada – Litoral oeste",
+  "passos": [
+   "Procure pelo veículo no litoral oeste."
+  ],
+  "locais": [
+   {
+    "nome": "Litoral oeste",
+    "onde": "Litoral oeste",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se trata de conteúdo especulativo/clickbait sobre um jogo ainda não lançado com locais genéricos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ua-5Tadpu-k",
+    "autor": "Saulo Rangel On-line",
+    "titulo": "ONDE ACHAR 13 CARROS RAROS NO GTA 6 (LOCALIZAÇÃO) #gta6 #gta #gtavi",
+    "video_id": "Ua-5Tadpu-k",
+    "imagem": "https://i.ytimg.com/vi/Ua-5Tadpu-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:35+00:00",
+  "atualizado": "2026-12-01T10:31:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-lowrider-dourado",
+  "titulo": "Lowrider dourado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Lowrider com pintura dourada encontrado em Hamlet.",
+  "resumo_original": "Lowrider dourado – Hamlet",
+  "passos": [
+   "Vá até a região de Hamlet para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Hamlet",
+    "onde": "Hamlet",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ua-5Tadpu-k",
+    "autor": "Saulo Rangel On-line",
+    "titulo": "ONDE ACHAR 13 CARROS RAROS NO GTA 6 (LOCALIZAÇÃO) #gta6 #gta #gtavi",
+    "video_id": "Ua-5Tadpu-k",
+    "imagem": "https://i.ytimg.com/vi/Ua-5Tadpu-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:35+00:00",
+  "atualizado": "2026-12-01T10:31:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-conversivel-dourado",
+  "titulo": "Conversível dourado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Conversível na cor dourada situado em Stockyard.",
+  "resumo_original": "Conversível dourado – Stockyard",
+  "passos": [
+   "Busque pelo carro em Stockyard."
+  ],
+  "locais": [
+   {
+    "nome": "Stockyard",
+    "onde": "Stockyard",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ua-5Tadpu-k",
+    "autor": "Saulo Rangel On-line",
+    "titulo": "ONDE ACHAR 13 CARROS RAROS NO GTA 6 (LOCALIZAÇÃO) #gta6 #gta #gtavi",
+    "video_id": "Ua-5Tadpu-k",
+    "imagem": "https://i.ytimg.com/vi/Ua-5Tadpu-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:35+00:00",
+  "atualizado": "2026-12-01T10:31:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-superesportivo-prata",
+  "titulo": "Superesportivo prata",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Superesportivo na cor prata encontrado nas docas.",
+  "resumo_original": "Superesportivo prata – Docas de Vice Dale",
+  "passos": [
+   "Vá até as Docas de Vice Dale."
+  ],
+  "locais": [
+   {
+    "nome": "Docas de Vice Dale",
+    "onde": "Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ua-5Tadpu-k",
+    "autor": "Saulo Rangel On-line",
+    "titulo": "ONDE ACHAR 13 CARROS RAROS NO GTA 6 (LOCALIZAÇÃO) #gta6 #gta #gtavi",
+    "video_id": "Ua-5Tadpu-k",
+    "imagem": "https://i.ytimg.com/vi/Ua-5Tadpu-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:35+00:00",
+  "atualizado": "2026-12-01T10:31:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-esportivo-preto",
+  "titulo": "Esportivo preto",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Esportivo preto localizado na região de Vespucci Island.",
+  "resumo_original": "Esportivo preto – Vespucci Island",
+  "passos": [
+   "Procure pelo veículo em Vespucci Island."
+  ],
+  "locais": [
+   {
+    "nome": "Vespucci Island",
+    "onde": "Vespucci Island",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ua-5Tadpu-k",
+    "autor": "Saulo Rangel On-line",
+    "titulo": "ONDE ACHAR 13 CARROS RAROS NO GTA 6 (LOCALIZAÇÃO) #gta6 #gta #gtavi",
+    "video_id": "Ua-5Tadpu-k",
+    "imagem": "https://i.ytimg.com/vi/Ua-5Tadpu-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:35+00:00",
+  "atualizado": "2026-12-01T10:31:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-seda-laranja-com-nitro",
+  "titulo": "Sedã laranja com nitro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Sedã laranja equipado com nitro, contendo $10.000.",
+  "resumo_original": "Sedã laranja com nitro – Little Cuba (+$10.000)",
+  "passos": [
+   "Vá até Little Cuba e procure pelo sedã laranja."
+  ],
+  "locais": [
+   {
+    "nome": "Little Cuba",
+    "onde": "Little Cuba",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 10000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ua-5Tadpu-k",
+    "autor": "Saulo Rangel On-line",
+    "titulo": "ONDE ACHAR 13 CARROS RAROS NO GTA 6 (LOCALIZAÇÃO) #gta6 #gta #gtavi",
+    "video_id": "Ua-5Tadpu-k",
+    "imagem": "https://i.ytimg.com/vi/Ua-5Tadpu-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:35+00:00",
+  "atualizado": "2026-12-01T10:31:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-superesportivo-amarelo",
+  "titulo": "Superesportivo amarelo",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Superesportivo amarelo localizado em Vice Beach.",
+  "resumo_original": "Superesportivo amarelo – Vice Beach",
+  "passos": [
+   "Busque pelo carro em Vice Beach."
+  ],
+  "locais": [
+   {
+    "nome": "Vice Beach",
+    "onde": "Vice Beach",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ua-5Tadpu-k",
+    "autor": "Saulo Rangel On-line",
+    "titulo": "ONDE ACHAR 13 CARROS RAROS NO GTA 6 (LOCALIZAÇÃO) #gta6 #gta #gtavi",
+    "video_id": "Ua-5Tadpu-k",
+    "imagem": "https://i.ytimg.com/vi/Ua-5Tadpu-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:35+00:00",
+  "atualizado": "2026-12-01T10:31:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-picape-envenenada",
+  "titulo": "Picape envenenada",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Picape customizada encontrada próxima à rodovia.",
+  "resumo_original": "Picape envenenada – Perto da rodovia",
+  "passos": [
+   "Verifique as proximidades da rodovia."
+  ],
+  "locais": [
+   {
+    "nome": "Rodovia",
+    "onde": "Leonida",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ua-5Tadpu-k",
+    "autor": "Saulo Rangel On-line",
+    "titulo": "ONDE ACHAR 13 CARROS RAROS NO GTA 6 (LOCALIZAÇÃO) #gta6 #gta #gtavi",
+    "video_id": "Ua-5Tadpu-k",
+    "imagem": "https://i.ytimg.com/vi/Ua-5Tadpu-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:35+00:00",
+  "atualizado": "2026-12-01T10:31:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-muscle-car-vermelho",
+  "titulo": "Muscle car vermelho",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Muscle car na cor vermelha localizado em Port Gellhorn.",
+  "resumo_original": "Muscle car vermelho – Port Gellhorn",
+  "passos": [
+   "Vá até Port Gellhorn."
+  ],
+  "locais": [
+   {
+    "nome": "Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ua-5Tadpu-k",
+    "autor": "Saulo Rangel On-line",
+    "titulo": "ONDE ACHAR 13 CARROS RAROS NO GTA 6 (LOCALIZAÇÃO) #gta6 #gta #gtavi",
+    "video_id": "Ua-5Tadpu-k",
+    "imagem": "https://i.ytimg.com/vi/Ua-5Tadpu-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:35+00:00",
+  "atualizado": "2026-12-01T10:31:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-hipercarro-azul",
+  "titulo": "Hipercarro azul",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Hipercarro azul localizado no porto.",
+  "resumo_original": "Hipercarro azul – Porto de Vice City",
+  "passos": [
+   "Procure no Porto de Vice City."
+  ],
+  "locais": [
+   {
+    "nome": "Porto de Vice City",
+    "onde": "Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ua-5Tadpu-k",
+    "autor": "Saulo Rangel On-line",
+    "titulo": "ONDE ACHAR 13 CARROS RAROS NO GTA 6 (LOCALIZAÇÃO) #gta6 #gta #gtavi",
+    "video_id": "Ua-5Tadpu-k",
+    "imagem": "https://i.ytimg.com/vi/Ua-5Tadpu-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:35+00:00",
+  "atualizado": "2026-12-01T10:31:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-de-corrida",
+  "titulo": "Carro de corrida",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Veículo de corrida encontrado no autódromo.",
+  "resumo_original": "Carro de corrida – Autódromo de Gellhorn",
+  "passos": [
+   "Vá até o autódromo de Gellhorn."
+  ],
+  "locais": [
+   {
+    "nome": "Autódromo de Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ua-5Tadpu-k",
+    "autor": "Saulo Rangel On-line",
+    "titulo": "ONDE ACHAR 13 CARROS RAROS NO GTA 6 (LOCALIZAÇÃO) #gta6 #gta #gtavi",
+    "video_id": "Ua-5Tadpu-k",
+    "imagem": "https://i.ytimg.com/vi/Ua-5Tadpu-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:35+00:00",
+  "atualizado": "2026-12-01T10:31:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-muscle-car-preto",
+  "titulo": "Muscle car preto",
+  "categoria": "car",
+  "regiao": "Mount Kalaga",
+  "resumo": "Muscle car preto localizado em Mount Kalaga.",
+  "resumo_original": "Muscle car preto – Monte Kalaga",
+  "passos": [
+   "Vá até Mount Kalaga."
+  ],
+  "locais": [
+   {
+    "nome": "Mount Kalaga",
+    "onde": "Mount Kalaga",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ua-5Tadpu-k",
+    "autor": "Saulo Rangel On-line",
+    "titulo": "ONDE ACHAR 13 CARROS RAROS NO GTA 6 (LOCALIZAÇÃO) #gta6 #gta #gtavi",
+    "video_id": "Ua-5Tadpu-k",
+    "imagem": "https://i.ytimg.com/vi/Ua-5Tadpu-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:35+00:00",
+  "atualizado": "2026-12-01T10:31:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-muscle-azul-e-laranja",
+  "titulo": "Muscle azul e laranja",
+  "categoria": "car",
+  "regiao": "Ambrosia",
+  "resumo": "Muscle car com pintura azul e laranja em Ambrosia.",
+  "resumo_original": "Muscle azul e laranja – Ambrosia",
+  "passos": [
+   "Busque pelo veículo na região de Ambrosia."
+  ],
+  "locais": [
+   {
+    "nome": "Ambrosia",
+    "onde": "Ambrosia",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ua-5Tadpu-k",
+    "autor": "Saulo Rangel On-line",
+    "titulo": "ONDE ACHAR 13 CARROS RAROS NO GTA 6 (LOCALIZAÇÃO) #gta6 #gta #gtavi",
+    "video_id": "Ua-5Tadpu-k",
+    "imagem": "https://i.ytimg.com/vi/Ua-5Tadpu-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:35+00:00",
+  "atualizado": "2026-12-01T10:31:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-grotti-1010-cheetah-e-garagem-secreta",
+  "titulo": "Grotti 1010 Cheetah e Garagem Secreta",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Desbloqueie o superesportivo Grotti 1010 Cheetah e uma garagem privada com cofre de armas ao encontrar 5 murais escondidos.",
+  "resumo_original": "Unlock a free supercar, the custom Grotti 1010 Cheetah and a secret garage by completing the hidden 1010 mural challenge.",
+  "passos": [
+   "Inicie a missão Snapmatic secreta.",
+   "Fotografe os 5 murais de carros espalhados por Vice City.",
+   "Localize o trem pintado para o último mural.",
+   "Vá até o local da recompensa para resgatar o carro e a garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Espalhados pela cidade",
+    "detalhe": "Inclui 5 murais, sendo um deles em um trem pintado."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O título e o conteúdo do vídeo fazem referência a GTA 6, que é um jogo ainda não lançado (ou sem esse tipo de conteúdo confirmado) no momento desta análise; o vídeo parece ser clickbait ou especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=U-_xJamRv64",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - How to Get a FREE Supercar & Secret Garage! (All 1010 Car Mural Locations)",
+    "video_id": "U-_xJamRv64",
+    "imagem": "https://i.ytimg.com/vi/U-_xJamRv64/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:31:08+00:00",
+  "atualizado": "2026-12-01T10:31:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-clickbait",
+  "titulo": "Glitch de Dinheiro (Clickbait)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo alegando ser um método rápido para ganhar dinheiro no modo história do GTA 6 através de um suposto glitch.",
+  "resumo_original": "GTA 6 Money Glitch that you can use to get money fast in GTA VI.",
+  "passos": [
+   "Não descritos pelo autor no vídeo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait. Não apresenta nenhuma localização, método ou prova visual de como o suposto glitch funciona, sendo uma prática comum de títulos caça-cliques em redes sociais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MA7XY8Yku9c",
+    "autor": "Obese Giraffe",
+    "titulo": "The NEW BEST GTA 6 MONEY GLITCH",
+    "video_id": "MA7XY8Yku9c",
+    "imagem": "https://i.ytimg.com/vi/MA7XY8Yku9c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:29:22+00:00",
+  "atualizado": "2026-12-01T10:29:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-metodo-de-farm-de-dinheiro-stash-bags",
+  "titulo": "Método de Farm de Dinheiro (Stash Bags)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para acumular dinheiro rapidamente após o capítulo 1 através da duplicação de sacos de suprimentos (stash bags) e vans de ursos de pelúcia.",
+  "resumo_original": "Duplicate your stash bag to make crazy money fast in GTA 6",
+  "passos": [
+   "Complete o Capítulo 1 do jogo.",
+   "Utilize o método de duplicação nos sacos de suprimentos (stash bags).",
+   "Use vans de ursos de pelúcia para potencializar a duplicação."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O autor admite que o título é clickbait para o algoritmo e não fornece prova visual de funcionamento; o conteúdo é genérico e altamente suspeito.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8NR085ltVVs",
+    "autor": "B Man",
+    "titulo": "🔴 NEW GTA6 MONEY DUPE GLITCH🔴 MILLIONS IN MINUTES 🔴 GTA6 MONEY GLITCH TUTORIAL 🔴 GTA 6 MONEY GLITCH",
+    "video_id": "8NR085ltVVs",
+    "imagem": "https://i.ytimg.com/vi/8NR085ltVVs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:29:18+00:00",
+  "atualizado": "2026-12-01T10:29:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-truffade-thrax",
+  "titulo": "Truffade Thrax",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo avaliado em 1 milhão de dólares que pode ser registrado mediante pagamento.",
+  "resumo_original": "Truffade Thrax worth $1,000,000.",
+  "passos": [
+   "Vá até a garagem da mansão em Starfish Island.",
+   "Assoe para o guarda e bloqueie o portão.",
+   "Estacione seu veículo dando ré até a garagem e esprema-se pela fresta.",
+   "Abra o celular e registre o veículo por $70.000."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão",
+    "onde": "Starfish Island",
+    "detalhe": "Garagem da mansão."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo não foi lançado; a existência deste veículo ou desta localização específica no mapa final é especulativa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DWthkQpail8",
+    "autor": "Japeta",
+    "titulo": "Como Remover os Rastreadores Avançados e Registrar qualquer Carro do GTA 6",
+    "video_id": "DWthkQpail8",
+    "imagem": "https://i.ytimg.com/vi/DWthkQpail8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sVwbSHMi3io",
+    "autor": "Loredonia",
+    "titulo": "The 5 Rarest Cars In GTA 6... And How To Get Them FREE",
+    "video_id": "sVwbSHMi3io",
+    "imagem": "https://i.ytimg.com/vi/sVwbSHMi3io/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:05:10+00:00",
+  "atualizado": "2026-12-01T10:28:17+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-lamborghini-de-ouro-macico",
+  "titulo": "Lamborghini de ouro maciço",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um supercarro raro que possui um rastreador avançado que deve ser removido.",
+  "resumo_original": "Solid gold Lamborghini with an advanced tracker.",
+  "passos": [
+   "Vá até o estacionamento de Crimson Palms.",
+   "Remova o rastreador avançado utilizando a lista de desejos (wishlist) do Randy no capítulo 3."
+  ],
+  "locais": [
+   {
+    "nome": "Crimson Palms",
+    "onde": "Washington Beach",
+    "detalhe": "Estacionamento, 1º andar à direita."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O GTA 6 ainda não foi lançado; as informações são especulativas e não confirmadas pela Rockstar.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sVwbSHMi3io",
+    "autor": "Loredonia",
+    "titulo": "The 5 Rarest Cars In GTA 6... And How To Get Them FREE",
+    "video_id": "sVwbSHMi3io",
+    "imagem": "https://i.ytimg.com/vi/sVwbSHMi3io/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:28:17+00:00",
+  "atualizado": "2026-12-01T10:28:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-porsche-classico-com-rodas-de-ouro",
+  "titulo": "Porsche clássico com rodas de ouro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo escondido atrás de uma porta de garagem que exige acesso forçado.",
+  "resumo_original": "Hidden OG Porsche with gold wheels.",
+  "passos": [
+   "Empurre as caixas que bloqueiam a parte de trás da porta da garagem.",
+   "Arrombe a porta para acessar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem desconhecida",
+    "onde": "",
+    "detalhe": "Atrás de uma porta de garagem bloqueada por caixas."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sVwbSHMi3io",
+    "autor": "Loredonia",
+    "titulo": "The 5 Rarest Cars In GTA 6... And How To Get Them FREE",
+    "video_id": "sVwbSHMi3io",
+    "imagem": "https://i.ytimg.com/vi/sVwbSHMi3io/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:28:17+00:00",
+  "atualizado": "2026-12-01T10:28:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bmw-m3-gtr",
+  "titulo": "BMW M3 GTR",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Modelo inspirado em Need for Speed que exige uma chave clonada para acesso.",
+  "resumo_original": "BMW M3 GTR from Need for Speed Most Wanted.",
+  "passos": [
+   "Vá até Peacock Estates.",
+   "Pule o portão perto da casa de Jason e Lucia.",
+   "Passe pelas duas portas de enrolar.",
+   "Arrombe a porta atrás delas usando uma chave clonada."
+  ],
+  "locais": [
+   {
+    "nome": "Peacock Estates",
+    "onde": "Perto da casa de Jason e Lucia",
+    "detalhe": "Dentro de uma garagem protegida por portas de enrolar."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação não verificada, típica de boatos pré-lançamento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sVwbSHMi3io",
+    "autor": "Loredonia",
+    "titulo": "The 5 Rarest Cars In GTA 6... And How To Get Them FREE",
+    "video_id": "sVwbSHMi3io",
+    "imagem": "https://i.ytimg.com/vi/sVwbSHMi3io/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:28:17+00:00",
+  "atualizado": "2026-12-01T10:28:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-mclaren-senna-roxa",
+  "titulo": "McLaren Senna roxa",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Supercarro equipado com nitro, localizado em um pátio de transporte protegido.",
+  "resumo_original": "Purple McLaren Senna hidden inside a shipping container.",
+  "passos": [
+   "Aguarde o veículo entrar no pátio de transporte no capítulo 3.",
+   "Lide com os guardas armados.",
+   "Utilize um pé-de-cabra para abrir o contêiner onde o carro está escondido."
+  ],
+  "locais": [
+   {
+    "nome": "Pátio de transporte",
+    "onde": "",
+    "detalhe": "Dentro de um contêiner no pátio."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo baseado em rumores.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sVwbSHMi3io",
+    "autor": "Loredonia",
+    "titulo": "The 5 Rarest Cars In GTA 6... And How To Get Them FREE",
+    "video_id": "sVwbSHMi3io",
+    "imagem": "https://i.ytimg.com/vi/sVwbSHMi3io/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:28:17+00:00",
+  "atualizado": "2026-12-01T10:28:17+00:00",
+  "status": "retido"
+ },
+ {
   "id": "col-edificio-lombank-em-tequesta",
   "titulo": "Edifício Lombank em Tequesta",
   "categoria": "col",
@@ -2225,123 +3707,6 @@
   "criado": "2026-11-30T20:38:43+00:00",
   "atualizado": "2026-11-30T20:38:43+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
-  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
-  "passos": [
-   "Ser recrutado pelo criminoso Raul Bautista",
-   "Planejar a operação com a equipe",
-   "Executar o assalto ao banco Sinfrontera"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 3",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-11-30T20:38:40+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-11-30T20:38:40+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional",
-  "titulo": "Assalto ao Aeroporto Internacional",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Roubo a uma organização criminosa liderada por Kordell Grant operando no aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltre-se na organização de Kordell Grant",
-   "Reúna informações sobre a operação",
-   "Execute o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-25T04:59:08+00:00",
-  "atualizado": "2026-11-30T20:38:40+00:00",
-  "status": "retido"
  },
  {
   "id": "heist-assalto-ao-delights",
@@ -6621,39 +7986,6 @@
   "status": "confirmado"
  },
  {
-  "id": "heist-roubo-a-loja-de-emprestimos-payday-loan",
-  "titulo": "Roubo a Loja de Empréstimos (Payday Loan)",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Assalto a lojas de empréstimo focando no valor de ganho mencionado.",
-  "resumo_original": "Payday loan store robbery ($17,460)",
-  "passos": [
-   "Entre no estabelecimento.",
-   "Neutralize a segurança ou ameace os funcionários.",
-   "Colete o montante de $17.460."
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 17460,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=bcBLntak24g",
-    "autor": "BennyCentral",
-    "titulo": "GTA 6 - 50 HUGE Robbery Tips You NEED to Know (Banks, Vaults & Stores)",
-    "video_id": "bcBLntak24g",
-    "imagem": "https://i.ytimg.com/vi/bcBLntak24g/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T20:49:15+00:00",
-  "atualizado": "2026-11-29T20:49:15+00:00",
-  "status": "confirmado"
- },
- {
   "id": "heist-assalto-ao-cofre-do-banco-safe-only",
   "titulo": "Assalto ao Cofre do Banco (Safe-Only)",
   "categoria": "heist",
@@ -7853,44 +9185,6 @@
   "criado": "2026-11-29T16:38:56+00:00",
   "atualizado": "2026-11-29T16:38:56+00:00",
   "status": "confirmado"
- },
- {
-  "id": "farm-bug-de-dinheiro-infinito",
-  "titulo": "Bug de dinheiro infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Suposto glitch envolvendo vans e uma localização específica para obter dinheiro rapidamente.",
-  "resumo_original": "Existe um bug envolvendo vans e uma localização específica do mapa de GTA 6 que vai te deixar rico!",
-  "passos": [
-   "Localizar vans",
-   "Ir até a localização específica mencionada no vídeo (não detalhada)"
-  ],
-  "locais": [
-   {
-    "nome": "Localização específica",
-    "onde": "",
-    "detalhe": "Não especificada no vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "indeterminado",
-  "ganho": 999999,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo sensacionalista (clickbait) que não apresenta demonstração real do método ou das localizações, tratando-se apenas de especulação ou publicidade enganosa.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=s_KhgCmCWgM",
-    "autor": "Braun GTA 6",
-    "titulo": "BUG DE DINHEIRO FÁCIL NO GTA 6! FAÇA ENQUANTO AINDA DÁ!",
-    "video_id": "s_KhgCmCWgM",
-    "imagem": "https://i.ytimg.com/vi/s_KhgCmCWgM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T16:38:51+00:00",
-  "atualizado": "2026-11-29T16:38:51+00:00",
-  "status": "retido"
  },
  {
   "id": "heist-braquage-do-cartel-sinfrontera-national-bank",
@@ -16445,78 +17739,6 @@
   "criado": "2026-11-26T16:58:42+00:00",
   "atualizado": "2026-11-26T16:58:42+00:00",
   "status": "confirmado"
- },
- {
-  "id": "farm-app-buckme",
-  "titulo": "App BuckMe",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Aplicativo bancário para gerenciar finanças, realizar depósitos e poupança conjunta.",
-  "resumo_original": "Digital banking and payment application for managing finances and joint savings.",
-  "passos": [
-   "Abra o celular no jogo",
-   "Acesse o aplicativo BuckMe",
-   "Use a opção 'Buck Yourself' para transferir dinheiro da conta corrente para a poupança"
-  ],
-  "locais": [
-   {
-    "nome": "Fleeca Bank",
-    "onde": "Key Lento",
-    "detalhe": "Local da missão inicial onde o app é desbloqueado"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Início do Capítulo 1",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/BuckMe",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "BuckMe",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:56+00:00",
-  "atualizado": "2026-11-26T16:58:39+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-poupanca-familiar-family-savings",
-  "titulo": "Poupança Familiar (Family Savings)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Conta compartilhada para poupança que pode influenciar o desenrolar da trama e interações entre os protagonistas.",
-  "resumo_original": "Family Savings is a joint account allowing Jason and Lucia to contribute money toward their shared future.",
-  "passos": [
-   "Abra o app BuckMe.",
-   "Selecione a opção 'Buck Yourself' para depositar fundos.",
-   "Atingir metas de poupança libera bônus de juros."
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "Ao longo da história",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "O dinheiro depositado na Family Savings é permanentemente bloqueado e não pode ser sacado ou gasto.",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/BuckMe",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "BuckMe",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-26T16:58:39+00:00",
-  "atualizado": "2026-11-26T16:58:39+00:00",
-  "status": "retido"
  },
  {
   "id": "car-carro-esportivo-vermelho-rubi",
@@ -29858,44 +31080,6 @@
     "nome": "Local do Mamba GT",
     "onde": "Mapa de GTA 6",
     "detalhe": "Localização detalhada conforme minuto 02:42 do vídeo"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O jogo não foi lançado; a existência deste veículo ou desta localização específica no mapa final é especulativa.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=DWthkQpail8",
-    "autor": "Japeta",
-    "titulo": "Como Remover os Rastreadores Avançados e Registrar qualquer Carro do GTA 6",
-    "video_id": "DWthkQpail8",
-    "imagem": "https://i.ytimg.com/vi/DWthkQpail8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:05:10+00:00",
-  "atualizado": "2026-11-23T05:05:10+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-truffade-thrax",
-  "titulo": "Truffade Thrax",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Localização de um carro secreto (Truffade Thrax) para coleta.",
-  "resumo_original": "Truffade Thrax",
-  "passos": [
-   "Vá até o local indicado no vídeo",
-   "Localize o veículo"
-  ],
-  "locais": [
-   {
-    "nome": "Local do Truffade Thrax",
-    "onde": "Mapa de GTA 6",
-    "detalhe": "Localização detalhada conforme minuto 04:40 do vídeo"
    }
   ],
   "dificuldade": 1,
