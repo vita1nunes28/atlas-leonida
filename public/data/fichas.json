@@ -1,5 +1,557 @@
 [
  {
+  "id": "farm-aplicativo-buckme",
+  "titulo": "Aplicativo BuckMe",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Ferramenta financeira que permite depositar dinheiro, mantendo o saldo após a morte do personagem e possibilitando transferências para uma reserva familiar.",
+  "resumo_original": "The player can now deposit money into a shared BuckMe account, allowing the player to keep that money on death and use the deposited money on legitimate purchases.",
+  "passos": [
+   "Abra o celular no jogo.",
+   "Acesse o aplicativo BuckMe.",
+   "Deposite fundos na conta pessoal ou transfira para a 'Family Savings'."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Buck_Me",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Buck Me",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/BuckMe",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "BuckMe",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T16:58:29+00:00",
+  "atualizado": "2026-12-01T17:45:38+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
+  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
+  "passos": [
+   "Ser recrutado pelo criminoso Raul Bautista",
+   "Planejar a operação com a equipe",
+   "Executar o assalto ao banco Sinfrontera"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-01T17:45:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-01T17:45:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltrar-se na organização de Kordell Grant",
+   "Coletar informações sobre a segurança",
+   "Executar o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-01T17:45:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-trafico-com-brian-s-boat-works-marina",
+  "titulo": "Tráfico com Brian's Boat Works & Marina",
+  "categoria": "farm",
+  "regiao": "Leonida Keys",
+  "resumo": "Atividades de tráfico de drogas e cobrança de dívidas para o contrabandista Brian Heder.",
+  "resumo_original": "Jason... begins working for Brian Heder... In exchange for assisting with drug trafficking and collecting money owed by Brian's associates, Jason is allowed to live rent-free.",
+  "passos": [
+   "Realizar entregas de drogas",
+   "Cobrar dívidas dos associados"
+  ],
+  "locais": [
+   {
+    "nome": "Brian's Boat Works & Marina",
+    "onde": "Leonida Keys",
+    "detalhe": "Base de operações de Brian Heder"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-01T17:45:35+00:00",
+  "atualizado": "2026-12-01T17:45:35+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-progen-royal-ruby-emerus-vermelha",
+  "titulo": "Progen Royal Ruby Emerus (Vermelha)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Carro raro encontrado em um esconderijo de criminosos. Pode ser vendido por cerca de US$ 33 mil.",
+  "resumo_original": "Emerus vermelha (Progen Royal Ruby Emerus) numa mansão de bandidos na Vespucci Island.",
+  "passos": [
+   "Vá até a mansão em Neptune Circle, na Vespucci Island (Rialto Islands).",
+   "Elimine os guardas que protegem o quintal e as varandas.",
+   "Pegue o carro e leve para registrar como veículo pessoal ou guarde em sua garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Neptune Circle",
+    "onde": "Vespucci Island, Rialto Islands",
+    "detalhe": "Esconderijo de criminosos com guardas."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "curto",
+  "ganho": 33000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo menciona locais e mecânicas específicas em um jogo ainda não lançado (GTA 6), baseando-se em rumores e especulações de outros canais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qYsTxHdCRP0",
+    "autor": "CavalcantiPlay",
+    "titulo": "GTA 6 carros secretos: 3 carros raros e onde achar",
+    "video_id": "qYsTxHdCRP0",
+    "imagem": "https://i.ytimg.com/vi/qYsTxHdCRP0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T17:45:31+00:00",
+  "atualizado": "2026-12-01T17:45:31+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-progen-purple-drank-emerus-roxa",
+  "titulo": "Progen Purple Drank Emerus (Roxa)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo de luxo trancado dentro de um contêiner em um pátio de logística controlado por uma gangue.",
+  "resumo_original": "Emerus roxa (Progen Purple Drank Emerus) num contêiner da Chatfield Storage & Logistics, em Waxman Island.",
+  "passos": [
+   "Vá até o pátio da Chatfield Storage & Logistics em Waxman Island.",
+   "Lide com o capanga armado que vigia o local.",
+   "Acesse o contêiner para retirar o carro."
+  ],
+  "locais": [
+   {
+    "nome": "Chatfield Storage & Logistics",
+    "onde": "Waxman Island",
+    "detalhe": "Pátio do porto usado por gangues."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "curto",
+  "ganho": 32000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo menciona locais e mecânicas específicas em um jogo ainda não lançado (GTA 6), baseando-se em rumores e especulações de outros canais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qYsTxHdCRP0",
+    "autor": "CavalcantiPlay",
+    "titulo": "GTA 6 carros secretos: 3 carros raros e onde achar",
+    "video_id": "qYsTxHdCRP0",
+    "imagem": "https://i.ytimg.com/vi/qYsTxHdCRP0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T17:45:31+00:00",
+  "atualizado": "2026-12-01T17:45:31+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-lustrous-toros-ouro",
+  "titulo": "Pegassi Lustrous Toros (Ouro)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Carro com sistema de segurança avançado guardado em uma garagem. Requer item específico da história.",
+  "resumo_original": "Toros de ouro (Pegassi Lustrous Toros) numa garagem da Casanova Island, que só sai com o clonador de chave.",
+  "passos": [
+   "Avance na história até obter a ferramenta clonador de chave.",
+   "Vá até a garagem na Casanova Island.",
+   "Utilize o clonador para desativar o alarme e o rastreador antes de levar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem em Casanova Island",
+    "onde": "Casanova Island",
+    "detalhe": "Local fechado com segurança avançada."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "médio",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O conteúdo menciona locais e mecânicas específicas em um jogo ainda não lançado (GTA 6), baseando-se em rumores e especulações de outros canais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qYsTxHdCRP0",
+    "autor": "CavalcantiPlay",
+    "titulo": "GTA 6 carros secretos: 3 carros raros e onde achar",
+    "video_id": "qYsTxHdCRP0",
+    "imagem": "https://i.ytimg.com/vi/qYsTxHdCRP0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T17:45:31+00:00",
+  "atualizado": "2026-12-01T17:45:31+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-progen-seaspray-emerus",
+  "titulo": "Progen Seaspray Emerus",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
+  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
+  "passos": [
+   "Vá ao local indicado",
+   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
+  ],
+  "locais": [
+   {
+    "nome": "Progen Seaspray Emerus",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
+    "autor": "PAPAMIKE EM QTI ",
+    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
+    "video_id": "kXOWDX8yaP8",
+    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=t0K6HQYyoqs",
+    "autor": "Nexus Retrobyte",
+    "titulo": "CARRO DE 3 MILHÕES NO GTA 6?! 😱🔥 ONDE FICA O EMERUS? #shorts  #gta6 #gta",
+    "video_id": "t0K6HQYyoqs",
+    "imagem": "https://i.ytimg.com/vi/t0K6HQYyoqs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:43:58+00:00",
+  "atualizado": "2026-12-01T17:45:23+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-localizacao-do-pegassi-infernus",
+  "titulo": "Localização do Pegassi Infernus",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Guia sobre como encontrar o carro esportivo clássico Pegassi Infernus no jogo.",
+  "resumo_original": "How to find and get the Pegassi Infernus in Grand Theft Auto 6.",
+  "passos": [
+   "Assista ao vídeo para localizar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Pegassi Infernus",
+    "onde": "",
+    "detalhe": "O vídeo promete mostrar a localização exata, porém não fornece detalhes descritivos ou geográficos no texto."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo/clickbait. Não há confirmação oficial de que o veículo mencionado está no jogo, e a imagem utilizada é provavelmente uma montagem ou mod de versões anteriores da série.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NXLJmViglqA",
+    "autor": "Imack Studios",
+    "titulo": "HOW TO GET PEGASSI INFERNUS LOCATION GTA 6!",
+    "video_id": "NXLJmViglqA",
+    "imagem": "https://i.ytimg.com/vi/NXLJmViglqA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T17:45:18+00:00",
+  "atualizado": "2026-12-01T17:45:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-ferramenta-de-corte-cut-off-tool",
+  "titulo": "Ferramenta de Corte (Cut-Off Tool)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Ferramenta essencial para abrir os contêineres SCOOP e acessar veículos secretos.",
+  "resumo_original": "How To Get Cut-Off Tool (To Open Scoop Containers)",
+  "passos": [
+   "Obtenha a ferramenta de corte para conseguir abrir os contêineres SCOOP."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait sobre o conteúdo de GTA 6, que ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-yc3MdLMPRU",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - 9 SECRET CARS Hidden Inside SCOOP Containers You DON'T Wanna Miss!",
+    "video_id": "-yc3MdLMPRU",
+    "imagem": "https://i.ytimg.com/vi/-yc3MdLMPRU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T17:45:06+00:00",
+  "atualizado": "2026-12-01T17:45:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-secretos-em-conteineres-scoop",
+  "titulo": "Carros Secretos em Contêineres SCOOP",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Coleção de 9 veículos escondidos dentro de contêineres espalhados pelo mapa de Leonida.",
+  "resumo_original": "9 SECRET CARS Hidden Inside SCOOP Containers",
+  "passos": [
+   "Localize os contêineres SCOOP pelo mapa.",
+   "Utilize a ferramenta de corte para abrir os contêineres."
+  ],
+  "locais": [
+   {
+    "nome": "Maibatsu Blue Drake Penumbra",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Annis Pixel Elegy GTR",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Declasse Caliente Picador",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "BF Muckspreader Bandito",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Bravado Bullion Gauntlet",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Albany Cuban Hermes",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Invetero Oubliette Coquette",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Ubermacht Burning Cypher",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Progen Black Widow Emerus",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em especulação de pré-lançamento; a existência destes veículos no jogo final não é confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-yc3MdLMPRU",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - 9 SECRET CARS Hidden Inside SCOOP Containers You DON'T Wanna Miss!",
+    "video_id": "-yc3MdLMPRU",
+    "imagem": "https://i.ytimg.com/vi/-yc3MdLMPRU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T17:45:06+00:00",
+  "atualizado": "2026-12-01T17:45:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-do-prologo-lucia",
+  "titulo": "Pistola do Prólogo (Lúcia)",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Uma pistola inicial que pode ser coletada durante a sequência de abertura em Little Cuba.",
+  "resumo_original": "Locate Lucia's hidden pistol in GTA 6 quickly by following this prologue walkthrough.",
+  "passos": [
+   "Siga o passo a passo da missão de prólogo em Little Cuba.",
+   "Entre na casa especificada.",
+   "Procure a arma sobre o criado-mudo."
+  ],
+  "locais": [
+   {
+    "nome": "Casa em Little Cuba",
+    "onde": "Vice City",
+    "detalhe": "Dentro de uma casa, sobre um criado-mudo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui características de clickbait comum em conteúdos especulativos pré-lançamento de GTA 6, utilizando cenas genéricas e pouco detalhamento sobre a veracidade do conteúdo dentro do jogo real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-8xOQqAL8Ck",
+    "autor": "Schlayer",
+    "titulo": "The Secret GTA 6 Weapon Locations You Didn't Know About!  #gta6 #gtavi",
+    "video_id": "-8xOQqAL8Ck",
+    "imagem": "https://i.ytimg.com/vi/-8xOQqAL8Ck/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T17:43:54+00:00",
+  "atualizado": "2026-12-01T17:43:54+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-bug-de-dinheiro-infinito",
   "titulo": "Bug de dinheiro infinito",
   "categoria": "farm",
@@ -323,84 +875,6 @@
   ],
   "criado": "2026-11-26T16:58:39+00:00",
   "atualizado": "2026-12-01T10:32:11+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
-  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
-  "passos": [
-   "Ser recrutado pelo criminoso Raul Bautista",
-   "Planejar a operação com a equipe",
-   "Executar o assalto ao banco Sinfrontera"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 3",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-01T10:32:07+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-01T10:32:07+00:00",
   "status": "retido"
  },
  {
@@ -4966,52 +5440,6 @@
   "status": "confirmado"
  },
  {
-  "id": "car-progen-seaspray-emerus",
-  "titulo": "Progen Seaspray Emerus",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Progen Seaspray Emerus",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
-    "autor": "PAPAMIKE EM QTI ",
-    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
-    "video_id": "kXOWDX8yaP8",
-    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:43:58+00:00",
-  "atualizado": "2026-11-30T09:21:51+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-annis-chameleon-elegy",
   "titulo": "Annis Chameleon Elegy",
   "categoria": "car",
@@ -5334,45 +5762,6 @@
   ],
   "criado": "2026-11-30T09:21:32+00:00",
   "atualizado": "2026-11-30T09:21:32+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltrar-se na organização de Kordell Grant",
-   "Coletar informações sobre a segurança",
-   "Executar o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-11-30T05:04:57+00:00",
   "status": "retido"
  },
  {
@@ -14070,39 +14459,6 @@
   "criado": "2026-11-27T16:58:29+00:00",
   "atualizado": "2026-11-27T16:58:29+00:00",
   "status": "retido"
- },
- {
-  "id": "farm-aplicativo-buckme",
-  "titulo": "Aplicativo BuckMe",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Ferramenta financeira que permite depositar dinheiro, mantendo o saldo após a morte do personagem e possibilitando transferências para uma reserva familiar.",
-  "resumo_original": "The player can now deposit money into a shared BuckMe account, allowing the player to keep that money on death and use the deposited money on legitimate purchases.",
-  "passos": [
-   "Abra o celular no jogo.",
-   "Acesse o aplicativo BuckMe.",
-   "Deposite fundos na conta pessoal ou transfira para a 'Family Savings'."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Buck_Me",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Buck Me",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T16:58:29+00:00",
-  "atualizado": "2026-11-27T16:58:29+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-carros-raros-sem-rastreador",
