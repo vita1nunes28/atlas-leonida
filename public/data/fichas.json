@@ -1,5 +1,1650 @@
 [
  {
+  "id": "col-arquipelago-leonida-keys",
+  "titulo": "Arquipélago Leonida Keys",
+  "categoria": "col",
+  "regiao": "Leonida Keys",
+  "resumo": "Um conjunto de oito ilhas tropicais localizadas no extremo sul do estado de Leonida, na costa do Condado de Mariana.",
+  "resumo_original": "An archipelago in southern Mariana County, Leonida.",
+  "passos": [
+   "Vá até o sul do Condado de Vice-Dale.",
+   "Acesse a rota Keys Causeway que segue em arco para sudoeste e oeste."
+  ],
+  "locais": [
+   {
+    "nome": "Leonida Keys",
+    "onde": "Sul do Condado de Mariana",
+    "detalhe": "Composto por oito ilhas: Key Lento, Goose Key, Maroon Key, Abismo Key, Permit Keys, Shoeless Keys, Corsair Key e Riquezas Keys."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Leonida_Keys",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Leonida Keys",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-01T01:10:38+00:00",
+  "atualizado": "2026-12-01T01:10:38+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-dinheiro-bolsas",
+  "titulo": "Glitch de Duplicação de Dinheiro (Bolsas)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método de duplicação de bolsas para acumular e vender itens de alto valor para Tyrone.",
+  "resumo_original": "método de duplicação de bolsas no GTA 6 que permite conseguir aproximadamente $1.425.000 em uma única venda",
+  "passos": [
+   "Localize o galpão indicado no vídeo",
+   "Duplique o valor das bolsas",
+   "Faça os itens reaparecerem",
+   "Armazene 10 bolsas na van e transporte duas com seu personagem",
+   "Venda tudo para o contato Tyrone"
+  ],
+  "locais": [
+   {
+    "nome": "Galpão",
+    "onde": "Não especificado",
+    "detalhe": "Local onde ocorre a duplicação dos itens"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 1425000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em glitch (exploit), que pode ser corrigido pela Rockstar a qualquer momento. A fonte não fornece localização precisa nem prova visual do mapa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LOYASEvAJ-s",
+    "autor": "Max Vianna",
+    "titulo": "GTA 6: DINHEIRO INFINITO! $1.425.000 COM ESSE GLITCH FÁCIL!",
+    "video_id": "LOYASEvAJ-s",
+    "imagem": "https://i.ytimg.com/vi/LOYASEvAJ-s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:10:22+00:00",
+  "atualizado": "2026-12-01T01:10:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-penumbra-ff",
+  "titulo": "Penumbra FF",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo raro inspirado no modelo do Paul Walker localizado em Neptune Circle.",
+  "resumo_original": "Penumbra FF – Neptune Circle",
+  "passos": [
+   "Vá até Neptune Circle para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Neptune Circle",
+    "onde": "Vice City",
+    "detalhe": "Localização do carro raro"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; o vídeo utiliza filmagens de outros jogos (mods ou GTA V) para especular localizações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GP6K-zekv3I",
+    "autor": "Diário De Vice",
+    "titulo": "COMO CONSEGUIR 10 CARROS RAROS DE GRAÇA NO GTA 6!",
+    "video_id": "GP6K-zekv3I",
+    "imagem": "https://i.ytimg.com/vi/GP6K-zekv3I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=J-acC2iMpvM",
+    "autor": "Tio Dél",
+    "titulo": "TEM UM CARRO DE OURO ESCONDIDO NO GTA 6? TOP 5 RAROS #gta6 #gta #shorts #fyp #fy #games",
+    "video_id": "J-acC2iMpvM",
+    "imagem": "https://i.ytimg.com/vi/J-acC2iMpvM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIvkem0_OK4",
+    "autor": "Vice City Decifrada",
+    "titulo": "5 CARROS RAROS de graça no GTA 6 (e onde pegar) #shorts",
+    "video_id": "oIvkem0_OK4",
+    "imagem": "https://i.ytimg.com/vi/oIvkem0_OK4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:45:11+00:00",
+  "atualizado": "2026-12-01T01:10:09+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-elegy-de-drift",
+  "titulo": "Elegy de drift",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Carro de drift encontrado dentro de uma garagem no autódromo próximo à região de Port Gellhorn.",
+  "resumo_original": "Elegy de drift numa garagem amarela do autódromo perto de Port Gellhorn",
+  "passos": [
+   "Vá até o autódromo próximo a Port Gellhorn.",
+   "Procure pela garagem amarela.",
+   "Escaneie o veículo com o celular (rastreador em 'nenhum').",
+   "Registre o carro na oficina do Moses em Port Gellhorn."
+  ],
+  "locais": [
+   {
+    "nome": "Autódromo",
+    "onde": "Próximo a Port Gellhorn",
+    "detalhe": "Dentro de uma garagem amarela"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GP6K-zekv3I",
+    "autor": "Diário De Vice",
+    "titulo": "COMO CONSEGUIR 10 CARROS RAROS DE GRAÇA NO GTA 6!",
+    "video_id": "GP6K-zekv3I",
+    "imagem": "https://i.ytimg.com/vi/GP6K-zekv3I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rS8BTiHngAo",
+    "autor": "JTM",
+    "titulo": "GTA 6: 4 CARROS RAROS ESCONDIDOS (E COMO FICAR COM ELES)",
+    "video_id": "rS8BTiHngAo",
+    "imagem": "https://i.ytimg.com/vi/rS8BTiHngAo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIvkem0_OK4",
+    "autor": "Vice City Decifrada",
+    "titulo": "5 CARROS RAROS de graça no GTA 6 (e onde pegar) #shorts",
+    "video_id": "oIvkem0_OK4",
+    "imagem": "https://i.ytimg.com/vi/oIvkem0_OK4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:45:11+00:00",
+  "atualizado": "2026-12-01T01:10:09+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-pegassi-charred-toros",
+  "titulo": "Pegassi Charred Toros",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo raro estacionado em um quintal nos fundos do corpo de bombeiros.",
+  "resumo_original": "Pegassi Charred Toros num quintal atrás do corpo de bombeiros",
+  "passos": [
+   "Localize o corpo de bombeiros.",
+   "Vá até o quintal na parte de trás da construção.",
+   "Escaneie o veículo com o celular (rastreador em 'nenhum').",
+   "Registre o carro na oficina do Moses em Port Gellhorn."
+  ],
+  "locais": [
+   {
+    "nome": "Corpo de bombeiros",
+    "onde": "Não especificado",
+    "detalhe": "Quintal nos fundos"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo sem evidência real no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
+    "video_id": "5f6c9HkezD8",
+    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rS8BTiHngAo",
+    "autor": "JTM",
+    "titulo": "GTA 6: 4 CARROS RAROS ESCONDIDOS (E COMO FICAR COM ELES)",
+    "video_id": "rS8BTiHngAo",
+    "imagem": "https://i.ytimg.com/vi/rS8BTiHngAo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIvkem0_OK4",
+    "autor": "Vice City Decifrada",
+    "titulo": "5 CARROS RAROS de graça no GTA 6 (e onde pegar) #shorts",
+    "video_id": "oIvkem0_OK4",
+    "imagem": "https://i.ytimg.com/vi/oIvkem0_OK4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T20:44:51+00:00",
+  "atualizado": "2026-12-01T01:10:09+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-caliente-picador",
+  "titulo": "Caliente Picador",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização do veículo raro Caliente Picador.",
+  "resumo_original": "Caliente Picador location.",
+  "passos": [
+   "Procure dentro de um container de carga escondido."
+  ],
+  "locais": [
+   {
+    "nome": "Container de carga",
+    "onde": "Desconhecido",
+    "detalhe": "Escondido em um container"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_WeQ-65jid0",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 – All 10 Unique HOT RODS Vehicle Locations (Rare Standout Cars)",
+    "video_id": "_WeQ-65jid0",
+    "imagem": "https://i.ytimg.com/vi/_WeQ-65jid0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIvkem0_OK4",
+    "autor": "Vice City Decifrada",
+    "titulo": "5 CARROS RAROS de graça no GTA 6 (e onde pegar) #shorts",
+    "video_id": "oIvkem0_OK4",
+    "imagem": "https://i.ytimg.com/vi/oIvkem0_OK4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T20:44:57+00:00",
+  "atualizado": "2026-12-01T01:10:09+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-royal-ruby-emerus",
+  "titulo": "Royal Ruby Emerus",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro disponível gratuitamente no mapa.",
+  "resumo_original": "5 carros raros que dá para pegar de graça no GTA 6.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo menciona o nome do carro, mas não fornece a localização específica nem imagem de prova no conteúdo fornecido.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIvkem0_OK4",
+    "autor": "Vice City Decifrada",
+    "titulo": "5 CARROS RAROS de graça no GTA 6 (e onde pegar) #shorts",
+    "video_id": "oIvkem0_OK4",
+    "imagem": "https://i.ytimg.com/vi/oIvkem0_OK4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:10:09+00:00",
+  "atualizado": "2026-12-01T01:10:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-de-ferrari-na-concessionaria",
+  "titulo": "Roubo de Ferrari na Concessionária",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Vídeo de entretenimento/clickbait sem provas reais de mecânicas ou localização de missões de roubo de veículos no jogo.",
+  "resumo_original": "Roubei Todos Os CARROS da LOJA DA FERRARI no GTA 6!",
+  "passos": [
+   "Conteúdo de simulação ou mod sem informações reais sobre o jogo GTA 6."
+  ],
+  "locais": [
+   {
+    "nome": "Concessionária Ferrari",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é de natureza sensacionalista e não apresenta provas reais ou gameplay verídico de mecânicas do GTA 6, utilizando apenas material especulativo ou edições para fins de entretenimento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cncjESypnDc",
+    "autor": "Skorpion Gamer",
+    "titulo": "Roubei Todos Os CARROS da LOJA DA FERRARI no GTA 6!",
+    "video_id": "cncjESypnDc",
+    "imagem": "https://i.ytimg.com/vi/cncjESypnDc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:10:00+00:00",
+  "atualizado": "2026-12-01T01:10:00+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bugatti-veiculo-de-luxo",
+  "titulo": "Bugatti (Veículo de Luxo)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Possível localização de um superesportivo similar a um Bugatti no GTA 6.",
+  "resumo_original": "COMO PEGAR o MELHOR CARRO do GTA 6 *Bugatti*",
+  "passos": [
+   "O vídeo não fornece instruções de localização ou métodos para obter o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico ou clickbait; não apresenta tutorial, localização real ou método de obtenção, apenas imagens estáticas de um carro que aparenta ser um mod ou material promocional não confirmado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EVZmnGkX_tE",
+    "autor": "Slitchy",
+    "titulo": "COMO PEGAR o MELHOR CARRO do GTA 6 *Bugatti*",
+    "video_id": "EVZmnGkX_tE",
+    "imagem": "https://i.ytimg.com/vi/EVZmnGkX_tE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:09:53+00:00",
+  "atualizado": "2026-12-01T01:09:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-quest-do-randy-trofeu-oferta-e-procura",
+  "titulo": "Quest do Randy (Troféu Oferta e Procura)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Coleção de 22 veículos específicos para completar a quest de Randy e obter o troféu Oferta e Procura.",
+  "resumo_original": "Quest completa do Randy com 22 carros e troféu Oferta e Procura.",
+  "passos": [
+   "Localize e adquira os 22 veículos listados na quest.",
+   "Utilize o método de aquisição com valor máximo conforme indicado no guia.",
+   "Complete a missão final para resgatar a recompensa e o troféu."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo usa o termo 'GTA 6' no título, mas as imagens e veículos listados (ex: Zorusso, Itali RSX, Windsor Drop) são claramente de GTA Online (GTA 5). Trata-se de conteúdo sensacionalista/clickbait sobre o futuro jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xeYCjSe7LMU",
+    "autor": "Gameplays em Minutos",
+    "titulo": "TODOS 22 CARROS DO RANDY + MÉTODO FÁCIL E VALOR MÁXIMO NOS CARROS: TROFÉU OFERTA E PROCURA - GTA 6",
+    "video_id": "xeYCjSe7LMU",
+    "imagem": "https://i.ytimg.com/vi/xeYCjSe7LMU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:09:48+00:00",
+  "atualizado": "2026-12-01T01:09:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-maibatsu-penumbra-ff-referencia-a-paul-walker",
+  "titulo": "Maibatsu Penumbra FF (referência a Paul Walker)",
+  "categoria": "car",
+  "regiao": "Leonida Keys",
+  "resumo": "Veículo raro inspirado no Mitsubishi Eclipse de Velozes e Furiosos localizado em uma garagem secreta.",
+  "resumo_original": "Veículo raro inspirado no Mitsubishi Eclipse de Velozes e Furiosos localizado em uma garagem secreta.",
+  "passos": [
+   "Vá até as Ilhas Rialto.",
+   "Procure a garagem onde o veículo está localizado.",
+   "Entre no carro e leve-o até um Pay 'N' Spray.",
+   "Registre o veículo para torná-lo seu."
+  ],
+  "locais": [
+   {
+    "nome": "Ilhas Rialto",
+    "onde": "Leonida Keys",
+    "detalhe": "Dentro de uma garagem."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de GTA 6, jogo ainda não lançado, utilizando informações e imagens de GTA V/Online para criar conteúdo especulativo/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QYJC01kgglo",
+    "autor": "Hunters CLan",
+    "titulo": "🚨 GTA 6: ROCKSTAR LIBEROU O CARRO DO PAUL WALKER GRÁTIS! 😱",
+    "video_id": "QYJC01kgglo",
+    "imagem": "https://i.ytimg.com/vi/QYJC01kgglo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:09:39+00:00",
+  "atualizado": "2026-12-01T01:09:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-de-lojas-sem-policia",
+  "titulo": "Roubo de Lojas (Sem Polícia)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para realizar assaltos a lojas de forma profissional e eficiente, minimizando a atenção policial.",
+  "resumo_original": "How to rob stores like a professional and avoid getting the cops involved.",
+  "passos": [
+   "Entre na loja de forma eficiente",
+   "Realize o assalto rapidamente",
+   "Saia do local antes da chegada das autoridades"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma peça de marketing com título caça-cliques (clickbait) utilizando uma imagem ilustrativa (fan-made ou edição), não apresentando imagens reais de gameplay do GTA 6 ou métodos verificáveis.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=fCmYVp2O2ak",
+    "autor": "ColdBwoyy",
+    "titulo": "How to Rob Stores Like a PRO in GTA 6! (NO COPS)",
+    "video_id": "fCmYVp2O2ak",
+    "imagem": "https://i.ytimg.com/vi/fCmYVp2O2ak/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:09:32+00:00",
+  "atualizado": "2026-12-01T01:09:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-guia-de-roubos-a-bancos-e-joalherias",
+  "titulo": "Guia de Roubos a Bancos e Joalherias",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia estratégico sobre como executar assaltos furtivos, gerenciar alarmes, evitar câmeras e fugir da polícia no GTA 6.",
+  "resumo_original": "Guide des braquages de banque, avec toutes les astuces et les secrets à connaître avant de braquer une banque.",
+  "passos": [
+   "Faça o repérage do local (portas, civis, guardas).",
+   "Desative alarmes e evite câmeras de segurança.",
+   "Evite usar explosivos para abrir cofres.",
+   "Venda o produto do roubo rapidamente no recebedor."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de mecânicas genéricas de jogabilidade (como 'câmeras' e 'cofres') sem especificar nomes de locais, modelos de armas ou rotas precisas dentro do mapa de Leonida, tratando-se de conteúdo especulativo ou teórico sobre o sistema de jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=F1ecppOe7W4",
+    "autor": "SNIR",
+    "titulo": "GTA 6 : Ne Braque PAS de Banque avant d'avoir Vu ça ! Guide des Braquages (Chambre forte, Caméra...)",
+    "video_id": "F1ecppOe7W4",
+    "imagem": "https://i.ytimg.com/vi/F1ecppOe7W4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:09:25+00:00",
+  "atualizado": "2026-12-01T01:09:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-do-cartel-cartel-heist",
+  "titulo": "Roubo do Cartel (Cartel Heist)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Missão principal do Capítulo 3. Siga este guia para obter o pagamento máximo de 11 milhões e salvar a personagem Nicole.",
+  "resumo_original": "Complete the Cartel Heist perfectly to get the maximum $11 million payout and save Nicole from dying in Chapter 3.",
+  "passos": [
+   "Complete as 4 missões de preparação: Company Property, Safe Word, The Missing Link e Hidden Charges.",
+   "Reúna os reféns conforme instruído.",
+   "Evite o erro do elevador de Raul e abra o portão de segurança.",
+   "Posicione Jason no telhado.",
+   "Realize o minijogo de abertura do cofre com perfeição.",
+   "Colete o valor máximo de 11 milhões."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 11000000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "O vídeo faz alegações sobre o conteúdo de GTA 6 que ainda não foi lançado oficialmente ou confirmado pela Rockstar Games. Pode tratar-se de conteúdo especulativo ou modificado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0zkiPTVjyX0",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 Cartel Heist Guide – Perfect Run, Save Nicole & Get $11 Million Max Money",
+    "video_id": "0zkiPTVjyX0",
+    "imagem": "https://i.ytimg.com/vi/0zkiPTVjyX0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PdZyY65hBmY",
+    "autor": "Jay Dunna ",
+    "titulo": "How to Do The PERFECT CARTEL HEIST in GTA 6 ($10M+ & Save Everyone)",
+    "video_id": "PdZyY65hBmY",
+    "imagem": "https://i.ytimg.com/vi/PdZyY65hBmY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Omo7AhcJshI",
+    "autor": "Spawn Szn",
+    "titulo": "GTA 6 Cartel Heist: How to Get All $10,000,000 & Save Nicole (Chapter 3)",
+    "video_id": "Omo7AhcJshI",
+    "imagem": "https://i.ytimg.com/vi/Omo7AhcJshI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-WhJiYwrQbo",
+    "autor": "GTA BOOM",
+    "titulo": "GTA 6 Cartel Heist - MAX PAYOUT & Save Nicole (Full Walkthrough) | GTA BOOM",
+    "video_id": "-WhJiYwrQbo",
+    "imagem": "https://i.ytimg.com/vi/-WhJiYwrQbo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-27T04:58:03+00:00",
+  "atualizado": "2026-12-01T01:09:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-heist-cartel-heist-capitulo-3",
+  "titulo": "Heist: Cartel Heist (Capítulo 3)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Assalto final do Capítulo 3 onde é possível salvar a personagem Nicole e obter o pagamento máximo coletando todos os fardos de dinheiro no cofre.",
+  "resumo_original": "Chapter 3 final cartel heist: save Nicole and get max payout.",
+  "passos": [
+   "Realize as missões de preparação antes do assalto.",
+   "Ao chegar no cofre, colete todos os pacotes de dinheiro grandes no centro.",
+   "Certifique-se de pegar todos os fardos para garantir a fuga correta e a sobrevivência de Nicole."
+  ],
+  "locais": [
+   {
+    "nome": "Cofre do Cartel",
+    "onde": "Cartel Heist (Capítulo 3)",
+    "detalhe": "Local onde o dinheiro deve ser coletado no centro do cofre."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "O vídeo menciona que a falta de tempo e a não coleta de todos os pacotes resultam na traição do motorista e na morte da personagem Nicole.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EBQfzVQ8YiY",
+    "autor": "TheNewbs",
+    "titulo": "How To Get The Perfect Run In The Cartel Heist! (Save Nicole & Get Max Money) | GTA 6",
+    "video_id": "EBQfzVQ8YiY",
+    "imagem": "https://i.ytimg.com/vi/EBQfzVQ8YiY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:09:11+00:00",
+  "atualizado": "2026-12-01T01:09:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-cartel-heist-golpe-do-cartel",
+  "titulo": "Cartel Heist (Golpe do Cartel)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para completar a missão final do Capítulo 3 com sucesso, garantindo o lucro máximo e a sobrevivência de toda a equipe.",
+  "resumo_original": "The EASIEST way to complete The Cartel Heist in GTA 6 flawlessly every single time. Get max cash (over $10 MILLION) and keep your whole crew alive in the Chapter 3 final mission.",
+  "passos": [
+   "Prepare seu equipamento antes de iniciar a missão.",
+   "Infiltre-se no banco conforme o guia.",
+   "Realize a abertura do cofre com a técnica recomendada.",
+   "Coleta otimizada dos itens no cofre para maximizar o lucro."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "-",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O GTA 6 ainda não foi lançado. O vídeo utiliza conteúdo especulativo ou clickbait sobre uma missão que não existe no jogo oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=N-FMQeQ4Ue0",
+    "autor": "Caspahz",
+    "titulo": "GTA 6 Cartel Heist EASY Way – $10M+ & Everyone Survives",
+    "video_id": "N-FMQeQ4Ue0",
+    "imagem": "https://i.ytimg.com/vi/N-FMQeQ4Ue0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:09:06+00:00",
+  "atualizado": "2026-12-01T01:09:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-banco-do-cartel-cartel-bank-heist",
+  "titulo": "Assalto ao Banco do Cartel (Cartel Bank Heist)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Assalto principal envolvendo mecânicas de controle de multidão, segurança e arrombamento de cofre para um prêmio de $10 milhões.",
+  "resumo_original": "How To Pull The Perfect CARTEL BANK HEIST In GTA 6",
+  "passos": [
+   "Realize o controle de multidão e gerencie os portões de segurança",
+   "Defenda o servidor no telhado",
+   "Conclua o minijogo de arrombamento do cofre",
+   "Limpe o cofre para obter o prêmio máximo"
+  ],
+  "locais": [
+   {
+    "nome": "Banco do Cartel",
+    "onde": "",
+    "detalhe": "Local do assalto e do cofre"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo se refere a um suposto 'GTA 6', porém o jogo ainda não foi lançado. As informações e os valores mencionados são especulativos ou baseados em mods/conteúdo não oficial, já que o GTA 6 está em desenvolvimento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2cPTgNsxBGY",
+    "autor": "KhrazeGaming",
+    "titulo": "How To Pull The Perfect CARTEL BANK HEIST In GTA 6 (Max Rewards, All Characters Saved & Missables)",
+    "video_id": "2cPTgNsxBGY",
+    "imagem": "https://i.ytimg.com/vi/2cPTgNsxBGY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:08:58+00:00",
+  "atualizado": "2026-12-01T01:08:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-galinga-de-gil-missable",
+  "titulo": "Pistola Galinga de Gil (Missable)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Item colecionável de arma perdível (missable) ligado ao objetivo 'Safe Word'.",
+  "resumo_original": "Safe Word & missable Gil's Galinga Pistol",
+  "passos": [
+   "Complete o objetivo 'Safe Word' para garantir a aquisição da arma"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Conteúdo referente a jogo não lançado. A existência desta arma e da missão 'Safe Word' não pode ser confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2cPTgNsxBGY",
+    "autor": "KhrazeGaming",
+    "titulo": "How To Pull The Perfect CARTEL BANK HEIST In GTA 6 (Max Rewards, All Characters Saved & Missables)",
+    "video_id": "2cPTgNsxBGY",
+    "imagem": "https://i.ytimg.com/vi/2cPTgNsxBGY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:08:58+00:00",
+  "atualizado": "2026-12-01T01:08:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-1922-de-monty-missable",
+  "titulo": "Pistola 1922 de Monty (Missable)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Item colecionável de arma perdível obtido através da missão 'The Missing Link'.",
+  "resumo_original": "The Missing Link Missable Monty's 1922 pistol",
+  "passos": [
+   "Complete a missão 'The Missing Link'",
+   "Realize a interrogação com sucesso"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Conteúdo referente a jogo não lançado. A existência desta arma e da missão não pode ser confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2cPTgNsxBGY",
+    "autor": "KhrazeGaming",
+    "titulo": "How To Pull The Perfect CARTEL BANK HEIST In GTA 6 (Max Rewards, All Characters Saved & Missables)",
+    "video_id": "2cPTgNsxBGY",
+    "imagem": "https://i.ytimg.com/vi/2cPTgNsxBGY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:08:58+00:00",
+  "atualizado": "2026-12-01T01:08:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubos-a-estabelecimentos-em-leonida",
+  "titulo": "Roubos a Estabelecimentos em Leonida",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Roubos a lojas são uma mecânica central em GTA VI para obter dinheiro entre missões principais, permitindo abordagens silenciosas ou violentas.",
+  "resumo_original": "Robberies are a major part of the open-world gameplay loop in Grand Theft Auto VI, providing Jason Duval and Lucia Caminos with a way to earn money between story missions.",
+  "passos": [
+   "Escolha entre abordar o local de forma silenciosa ou agressiva (rápida e barulhenta).",
+   "Prepare o roubo antecipadamente, como posicionar um veículo para fuga.",
+   "Durante o roubo, procure por cofres, encontre a combinação ou use explosivos para abri-los.",
+   "Divida as funções com o outro protagonista (um entra, o outro espera fora ou dirige na fuga).",
+   "Lide com a chegada dinâmica da polícia."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Robberies",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Robberies",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NgJSNI2NqN4",
+    "autor": "Hiken",
+    "titulo": "Le Vrai Fonctionnement des Braquages dans GTA 6!",
+    "video_id": "NgJSNI2NqN4",
+    "imagem": "https://i.ytimg.com/vi/NgJSNI2NqN4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:06:17+00:00",
+  "atualizado": "2026-12-01T01:08:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-de-caixa-eletronico",
+  "titulo": "Roubo de Caixa Eletrônico",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para arrancar caixas eletrônicos usando um caminhão com guincho para obter dinheiro rápido.",
+  "resumo_original": "Stealing ATMs is a great way to make money in GTA 6, with each towable ATM containing roughly $6,000 to $10,000 in marked bills.",
+  "passos": [
+   "Obtenha um caminhão equipado com guincho",
+   "Prenda o guincho ao caixa eletrônico e arraste-o",
+   "Desbloqueie o 'Dye Pack Jammer' na missão 'Credit Check' para evitar que as notas sejam marcadas",
+   "Troque as notas com Yasmani por dinheiro utilizável"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo é uma compilação de especulações e clipes de fãs/mods, não confirmando se essa mecânica específica está presente no jogo final ou se é apenas uma demonstração de conceito/modificação de jogo anterior.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MXMw7g_V_E4",
+    "autor": "Gaming with Griff Griffin",
+    "titulo": "25 Hidden Mechanics You Should Know in GTA 6",
+    "video_id": "MXMw7g_V_E4",
+    "imagem": "https://i.ytimg.com/vi/MXMw7g_V_E4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gCmnaPvU070",
+    "autor": "IGN",
+    "titulo": "GTA 6: ATM Robbery Guide – Everything You Need to Know",
+    "video_id": "gCmnaPvU070",
+    "imagem": "https://i.ytimg.com/vi/gCmnaPvU070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T20:45:12+00:00",
+  "atualizado": "2026-12-01T01:08:21+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-a-bancos",
+  "titulo": "Assalto a Bancos",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia para roubar bancos e maximizar lucros, incluindo cofres, caixas e depósitos.",
+  "resumo_original": "Learn how to rob banks in GTA 6 and steal up to $200,000 per bank robbery.",
+  "passos": [
+   "Esgueire-se para dentro do banco",
+   "Roube os caixas",
+   "Obtenha o código do cofre para roubá-lo",
+   "Roube o cofre principal e as caixas de depósito de segurança",
+   "Fuja da polícia"
+  ],
+  "locais": [
+   {
+    "nome": "Lombank",
+    "onde": "Downtown",
+    "detalhe": "Local do assalto de exemplo no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 140000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=in0rg1FNcGA",
+    "autor": "Vice City Dispatch",
+    "titulo": "15 Ways to Make Money in GTA 6, Ranked Worst to Best",
+    "video_id": "in0rg1FNcGA",
+    "imagem": "https://i.ytimg.com/vi/in0rg1FNcGA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
+    "video_id": "5IAL9lWCN-A",
+    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LSBjOyZpSTg",
+    "autor": "Hazard",
+    "titulo": "The ONLY Bank Robbery Guide You'll EVER Need in GTA 6 (No BS Guide)",
+    "video_id": "LSBjOyZpSTg",
+    "imagem": "https://i.ytimg.com/vi/LSBjOyZpSTg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3mbhwpJD3Xc",
+    "autor": "Hazard",
+    "titulo": "The BEST Ways to Make Money in EVERY CHAPTER of GTA 6 (Ultimate Money Guide)",
+    "video_id": "3mbhwpJD3Xc",
+    "imagem": "https://i.ytimg.com/vi/3mbhwpJD3Xc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:04:35+00:00",
+  "atualizado": "2026-12-01T01:08:16+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-metodo-de-dinheiro-da-van-de-urso-de-pelucia",
+  "titulo": "Método de dinheiro da Van de Urso de Pelúcia",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para ganhar dinheiro utilizando a Van de Urso de Pelúcia.",
+  "resumo_original": "Teddy Bear Van Money Making Method",
+  "passos": [
+   "Utilize o método da Van de Urso de Pelúcia para gerar renda."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de Clickbait. O jogo GTA VI ainda não foi lançado, portanto, as dicas de gameplay, métodos de dinheiro e localizações mencionados no vídeo são fictícios ou especulativos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3mbhwpJD3Xc",
+    "autor": "Hazard",
+    "titulo": "The BEST Ways to Make Money in EVERY CHAPTER of GTA 6 (Ultimate Money Guide)",
+    "video_id": "3mbhwpJD3Xc",
+    "imagem": "https://i.ytimg.com/vi/3mbhwpJD3Xc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:08:16+00:00",
+  "atualizado": "2026-12-01T01:08:16+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-nissan-gt-r-r33-escondido",
+  "titulo": "Nissan GT-R R33 (Escondido)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um Nissan GT-R R33 raro e gratuito que pode ser encontrado dentro de um contêiner ao sul de Capri.",
+  "resumo_original": "Find the HIDDEN Nissan GT-R R33 in GTA 6! This guide shows you the container location just south of Capri.",
+  "passos": [
+   "Vá até o local indicado ao sul de Capri",
+   "Remova os obstáculos que bloqueiam o contêiner",
+   "Abra o contêiner para pegar o veículo"
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner com GT-R R33",
+    "onde": "Ao sul de Capri",
+    "detalhe": "Procure por um contêiner bloqueado por obstáculos"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "10 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista e não há imagens de gameplay real confirmadas que comprovem a existência desse veículo ou local no GTA 6, que ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=t9ACf_qfhsU",
+    "autor": "Incitable",
+    "titulo": "HIDDEN Nissan GT-R R33 Location in GTA 6! 🔥📍",
+    "video_id": "t9ACf_qfhsU",
+    "imagem": "https://i.ytimg.com/vi/t9ACf_qfhsU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:08:07+00:00",
+  "atualizado": "2026-12-01T01:08:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-tempesta-dourado",
+  "titulo": "Pegassi Tempesta (Dourado)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Uma versão rara e dourada do Pegassi Tempesta encontrada estacionada.",
+  "resumo_original": "Gold Pegassi Tempesta at Vice Beach",
+  "passos": [
+   "Vá até a região de Vice Beach para localizar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Vice Beach",
+    "onde": "Vice City",
+    "detalhe": "Estacionado no local"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de jogos anteriores da franquia GTA e não confirma a existência desse veículo ou local no mapa real do GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RZt8A27xf9M",
+    "autor": "Ryan GTA6",
+    "titulo": "How to get the RAREST Cars in GTA 6 FAST! 🏎️🔥 #gta6 #gta",
+    "video_id": "RZt8A27xf9M",
+    "imagem": "https://i.ytimg.com/vi/RZt8A27xf9M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:08:04+00:00",
+  "atualizado": "2026-12-01T01:08:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-imponte-turbo-ruiner-customizado",
+  "titulo": "Imponte Turbo Ruiner Customizado",
+  "categoria": "car",
+  "regiao": "Leonida Keys",
+  "resumo": "Versão personalizada do 82 Imponte Turbo Ruiner localizada em Leonida Keys.",
+  "resumo_original": "Custom 82 Imponte Turbo Ruiner spotted at Key Lento",
+  "passos": [
+   "Explore a área de Key Lento para encontrar este modelo customizado."
+  ],
+  "locais": [
+   {
+    "nome": "Key Lento",
+    "onde": "Leonida Keys",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é considerado especulativo ou clickbait, comum em vídeos sobre o jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RZt8A27xf9M",
+    "autor": "Ryan GTA6",
+    "titulo": "How to get the RAREST Cars in GTA 6 FAST! 🏎️🔥 #gta6 #gta",
+    "video_id": "RZt8A27xf9M",
+    "imagem": "https://i.ytimg.com/vi/RZt8A27xf9M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:08:04+00:00",
+  "atualizado": "2026-12-01T01:08:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-supercarro-com-estampa-de-leopardo",
+  "titulo": "Supercarro com estampa de leopardo",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um supercarro exclusivo com estampa de leopardo estacionado em uma mansão.",
+  "resumo_original": "Leopard-print supercar parked at the Starfish Island mansion",
+  "passos": [
+   "Vá até a mansão em Starfish Island para procurar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Starfish Island",
+    "onde": "Vice City",
+    "detalhe": "Estacionado na propriedade"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Não há evidências concretas de que este veículo ou localização existam no GTA 6 conforme mostrado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RZt8A27xf9M",
+    "autor": "Ryan GTA6",
+    "titulo": "How to get the RAREST Cars in GTA 6 FAST! 🏎️🔥 #gta6 #gta",
+    "video_id": "RZt8A27xf9M",
+    "imagem": "https://i.ytimg.com/vi/RZt8A27xf9M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:08:04+00:00",
+  "atualizado": "2026-12-01T01:08:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-grotti-turismo-omaggio",
+  "titulo": "Grotti Turismo Omaggio",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Supercarro de alta performance citado como um dos veículos a serem buscados.",
+  "resumo_original": "Grotti Turismo Omaggio in action",
+  "passos": [
+   "Fique atento à aparição deste modelo durante a exploração pelo mapa."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte apenas menciona o nome do veículo sem fornecer localização específica ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RZt8A27xf9M",
+    "autor": "Ryan GTA6",
+    "titulo": "How to get the RAREST Cars in GTA 6 FAST! 🏎️🔥 #gta6 #gta",
+    "video_id": "RZt8A27xf9M",
+    "imagem": "https://i.ytimg.com/vi/RZt8A27xf9M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:08:04+00:00",
+  "atualizado": "2026-12-01T01:08:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-infernus-96",
+  "titulo": "Pegassi Infernus '96",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo secreto disponível na garagem da delegacia, listado como item para a missão do Randy.",
+  "resumo_original": "Pegassi Infernus '96: police station garage, Crosstown, Vice City (level 7, Randy's list)",
+  "passos": [
+   "Vá até a delegacia em Crosstown",
+   "Acesse a garagem",
+   "Recupere o veículo conforme a lista do Randy"
+  ],
+  "locais": [
+   {
+    "nome": "Delegacia de Polícia",
+    "onde": "Crosstown, Vice City",
+    "detalhe": "Garagem da delegacia"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "N/A",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em rumores de vídeo estilo 'clickbait'. Não há confirmação oficial sobre a existência deste veículo ou mecânica em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jRoAaCIsims",
+    "autor": "Phill GTA 6",
+    "titulo": "5 Secret Cars in GTA 6 and Where to Find Them",
+    "video_id": "jRoAaCIsims",
+    "imagem": "https://i.ytimg.com/vi/jRoAaCIsims/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=90ZyeSdyPPk",
+    "autor": "Caspahz",
+    "titulo": "GTA 6: Do This BEFORE Chapter 3 Ends (Secrets & Locations)",
+    "video_id": "90ZyeSdyPPk",
+    "imagem": "https://i.ytimg.com/vi/90ZyeSdyPPk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=THRicyjwypU",
+    "autor": "Gaming with Griff Griffin",
+    "titulo": "Pegassi Infernus GTA 6 Location",
+    "video_id": "THRicyjwypU",
+    "imagem": "https://i.ytimg.com/vi/THRicyjwypU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:58:56+00:00",
+  "atualizado": "2026-12-01T01:07:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-lamborghini-aventador-svj",
+  "titulo": "Lamborghini Aventador SVJ",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Localização de um veículo raro Lamborghini Aventador SVJ em Vice City.",
+  "resumo_original": "Lamborghini Aventador SVJ location in Vice City.",
+  "passos": [
+   "Vá até a região de Distrito Vice Dale (sur) indicada no mapa."
+  ],
+  "locais": [
+   {
+    "nome": "Distrito Vice Dale (sur)",
+    "onde": "Vice City",
+    "detalhe": "Local marcado no mapa do jogo no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo e utiliza imagens geradas ou montagens, pois GTA 6 ainda não foi lançado. Não há confirmação oficial da presença deste carro ou da localização mostrada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=L8k_-cwN5Fk",
+    "autor": "Drxxy",
+    "titulo": "10 INSANE Rare Cars in GTA 6 & Where to Find Them! #GTA6 #GTAVI #GTA6RareCars #GTA6CarLocations",
+    "video_id": "L8k_-cwN5Fk",
+    "imagem": "https://i.ytimg.com/vi/L8k_-cwN5Fk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:07:49+00:00",
+  "atualizado": "2026-12-01T01:07:49+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-veiculo-raro-trap",
+  "titulo": "Veículo raro (trap)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um veículo raro apresentado como uma armadilha que atrai perseguições policiais intensas caso seja roubado.",
+  "resumo_original": "A rare car presented as a trap that triggers intense police chases if stolen.",
+  "passos": [
+   "Evite roubar o veículo específico demonstrado no vídeo para não atrair perseguições policiais."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo/clickbait. Não há evidências reais de gameplay de GTA 6, visto que o jogo ainda não foi lançado. As imagens parecem ser de outro jogo ou uma edição enganosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lZODHp7PQ0k",
+    "autor": "CtrlAltPlay",
+    "titulo": "Don't Steal This Rare Car in GTA 6!",
+    "video_id": "lZODHp7PQ0k",
+    "imagem": "https://i.ytimg.com/vi/lZODHp7PQ0k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:07:42+00:00",
+  "atualizado": "2026-12-01T01:07:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-imponte-turbo-ruiner",
+  "titulo": "Imponte Turbo Ruiner",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
+  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
+  "passos": [
+   "Vá ao local indicado",
+   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
+  ],
+  "locais": [
+   {
+    "nome": "Imponte Turbo Ruiner",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
+    "video_id": "0NIez05L0YE",
+    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
+    "autor": "PAPAMIKE EM QTI ",
+    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
+    "video_id": "kXOWDX8yaP8",
+    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
+    "autor": "Survitt Studios",
+    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
+    "video_id": "2bOGKT18nxw",
+    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:56:56+00:00",
+  "atualizado": "2026-12-01T01:07:38+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-maibatsu-penumbra-ff",
+  "titulo": "Maibatsu Penumbra FF",
+  "categoria": "car",
+  "regiao": "Leonida Keys",
+  "resumo": "Veículo localizado nas Ilhas Rialto. O carro não possui rastreador instalado.",
+  "resumo_original": "Maibatsu Penumbra FF: Rialto Islands. No tracker",
+  "passos": [
+   "Vá até a região das Ilhas Rialto",
+   "Localize o veículo estacionado"
+  ],
+  "locais": [
+   {
+    "nome": "Ilhas Rialto",
+    "onde": "Leonida Keys",
+    "detalhe": "Região mapeada como Rialto"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "N/A",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Informação extraída de conteúdo especulativo de internet sem confirmação real no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jRoAaCIsims",
+    "autor": "Phill GTA 6",
+    "titulo": "5 Secret Cars in GTA 6 and Where to Find Them",
+    "video_id": "jRoAaCIsims",
+    "imagem": "https://i.ytimg.com/vi/jRoAaCIsims/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AMUGcVcyE2g",
+    "autor": "Ceccoti",
+    "titulo": "10 CARROS RAROS E SECRETOS NO GTA 6 (LOCALIZAÇÃO + COMO PEGAR) 💰",
+    "video_id": "AMUGcVcyE2g",
+    "imagem": "https://i.ytimg.com/vi/AMUGcVcyE2g/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
+    "autor": "Survitt Studios",
+    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
+    "video_id": "2bOGKT18nxw",
+    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:58:56+00:00",
+  "atualizado": "2026-12-01T01:07:38+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-albany-cuban-hermes",
+  "titulo": "Albany Cuban Hermes",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
+  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
+  "passos": [
+   "Vá ao local indicado",
+   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
+  ],
+  "locais": [
+   {
+    "nome": "Albany Cuban Hermes",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
+    "autor": "Survitt Studios",
+    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
+    "video_id": "2bOGKT18nxw",
+    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:43:58+00:00",
+  "atualizado": "2026-12-01T01:07:38+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-bravado-revenant-gauntlet",
+  "titulo": "Bravado Revenant Gauntlet",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
+  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
+  "passos": [
+   "Vá ao local indicado",
+   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
+  ],
+  "locais": [
+   {
+    "nome": "Bravado Revenant Gauntlet",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
+    "autor": "Survitt Studios",
+    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
+    "video_id": "2bOGKT18nxw",
+    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:43:58+00:00",
+  "atualizado": "2026-12-01T01:07:38+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-pegassi-valiant-tempesta-policial",
+  "titulo": "Pegassi Valiant Tempesta (Policial)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Supercarro de polícia raro.",
+  "resumo_original": "The Police Supercar",
+  "passos": [
+   "Localize o veículo no mundo do jogo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo menciona ser uma lista de veículos secretos, mas não fornece os locais ou métodos específicos, apenas cita os nomes dos modelos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
+    "autor": "Survitt Studios",
+    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
+    "video_id": "2bOGKT18nxw",
+    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:07:38+00:00",
+  "atualizado": "2026-12-01T01:07:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-gold-rush-tempesta",
+  "titulo": "Pegassi Gold Rush Tempesta",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão dourada do Tempesta.",
+  "resumo_original": "The Gold One",
+  "passos": [
+   "Localize o veículo no mundo do jogo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Fonte não descreve a localização.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
+    "autor": "Survitt Studios",
+    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
+    "video_id": "2bOGKT18nxw",
+    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:07:38+00:00",
+  "atualizado": "2026-12-01T01:07:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-piccia-big-cat-furia",
+  "titulo": "Piccia Big Cat Furia",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo com design inspirado em leopardo.",
+  "resumo_original": "The Leopard",
+  "passos": [
+   "Localize o veículo no mundo do jogo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Nenhum método ou local descrito.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
+    "autor": "Survitt Studios",
+    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
+    "video_id": "2bOGKT18nxw",
+    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:07:38+00:00",
+  "atualizado": "2026-12-01T01:07:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bravado-driveshaft-banshee",
+  "titulo": "Bravado Driveshaft Banshee",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão de ferro-velho do Banshee.",
+  "resumo_original": "The Junkyard Banshee",
+  "passos": [
+   "Procure no ferro-velho por este modelo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Fonte não especifica qual ferro-velho.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
+    "autor": "Survitt Studios",
+    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
+    "video_id": "2bOGKT18nxw",
+    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:07:38+00:00",
+  "atualizado": "2026-12-01T01:07:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-cartas-los-santos-corkers",
+  "titulo": "Colecionáveis: Cartas Los Santos Corkers",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 24 cartas colecionáveis do set 'Los Santos Corkers' espalhadas pelo mapa para serem encontradas.",
+  "resumo_original": "There are a total of 24 Los Santos Corkers to find.",
+  "passos": [
+   "Localize as 24 cartas espalhadas pelo mapa de Leonida.",
+   "O conjunto inclui variantes como Jonah Clemmons (Silver, Blue, Red), Samuel Buono (Blue, Silver, Red), Terrence Jackson (Blue, Red, Silver), Anthony Herndon (Silver, Gold, Bronze), Carlos Larios (Silver, Gold, Bronze), Franklin Turner (Silver, Bronze, Gold), entre outros personagens listados na guia."
+  ],
+  "locais": [
+   {
+    "nome": "Set completo de cartas",
+    "onde": "Leonida",
+    "detalhe": "24 localizações distintas conforme o guia de vídeo (ex: Samuel Buono Silver encontrado em estrutura de antena)."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo afirma ser um guia de GTA 6, porém, o conteúdo e os locais citados (como 'Los Santos Corkers') são referências fictícias ou não confirmadas oficialmente para o mapa de Leonida no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7WzyWz8N1Fs",
+    "autor": "GRILLAZ",
+    "titulo": "GTA 6: ALL Los Santos Corkers Collectible Card Locations (100% Completion Guide)",
+    "video_id": "7WzyWz8N1Fs",
+    "imagem": "https://i.ytimg.com/vi/7WzyWz8N1Fs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7n2TwP9HJPA",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Los Santos Corkers - All Collectible Cards Locations Guide",
+    "video_id": "7n2TwP9HJPA",
+    "imagem": "https://i.ytimg.com/vi/7n2TwP9HJPA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T04:58:02+00:00",
+  "atualizado": "2026-12-01T01:07:29+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "col-catalan-bay",
   "titulo": "Catalan Bay",
   "categoria": "col",
@@ -525,51 +2170,6 @@
   "criado": "2026-11-30T16:53:13+00:00",
   "atualizado": "2026-11-30T16:53:13+00:00",
   "status": "retido"
- },
- {
-  "id": "car-penumbra-ff",
-  "titulo": "Penumbra FF",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo raro inspirado no modelo do Paul Walker localizado em Neptune Circle.",
-  "resumo_original": "Penumbra FF – Neptune Circle",
-  "passos": [
-   "Vá até Neptune Circle para encontrar o veículo."
-  ],
-  "locais": [
-   {
-    "nome": "Neptune Circle",
-    "onde": "Vice City",
-    "detalhe": "Localização do carro raro"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "curto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O jogo GTA 6 ainda não foi lançado; o vídeo utiliza filmagens de outros jogos (mods ou GTA V) para especular localizações.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=GP6K-zekv3I",
-    "autor": "Diário De Vice",
-    "titulo": "COMO CONSEGUIR 10 CARROS RAROS DE GRAÇA NO GTA 6!",
-    "video_id": "GP6K-zekv3I",
-    "imagem": "https://i.ytimg.com/vi/GP6K-zekv3I/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=J-acC2iMpvM",
-    "autor": "Tio Dél",
-    "titulo": "TEM UM CARRO DE OURO ESCONDIDO NO GTA 6? TOP 5 RAROS #gta6 #gta #shorts #fyp #fy #games",
-    "video_id": "J-acC2iMpvM",
-    "imagem": "https://i.ytimg.com/vi/J-acC2iMpvM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:45:11+00:00",
-  "atualizado": "2026-11-30T16:53:09+00:00",
-  "status": "aguardando"
  },
  {
   "id": "car-toros-lustrosa-de-ouro",
@@ -1286,60 +2886,6 @@
   "criado": "2026-11-30T09:21:57+00:00",
   "atualizado": "2026-11-30T09:21:57+00:00",
   "status": "retido"
- },
- {
-  "id": "car-imponte-turbo-ruiner",
-  "titulo": "Imponte Turbo Ruiner",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Imponte Turbo Ruiner",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
-    "video_id": "0NIez05L0YE",
-    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
-    "autor": "PAPAMIKE EM QTI ",
-    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
-    "video_id": "kXOWDX8yaP8",
-    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:56:56+00:00",
-  "atualizado": "2026-11-30T09:21:51+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-maibatsu-blue-drake-penumbra",
@@ -3105,63 +4651,6 @@
   "criado": "2026-11-25T00:50:26+00:00",
   "atualizado": "2026-11-30T00:46:15+00:00",
   "status": "retido"
- },
- {
-  "id": "heist-assalto-a-bancos",
-  "titulo": "Assalto a Bancos",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Guia para roubar bancos e maximizar lucros, incluindo cofres, caixas e depósitos.",
-  "resumo_original": "Learn how to rob banks in GTA 6 and steal up to $200,000 per bank robbery.",
-  "passos": [
-   "Esgueire-se para dentro do banco",
-   "Roube os caixas",
-   "Obtenha o código do cofre para roubá-lo",
-   "Roube o cofre principal e as caixas de depósito de segurança",
-   "Fuja da polícia"
-  ],
-  "locais": [
-   {
-    "nome": "Lombank",
-    "onde": "Downtown",
-    "detalhe": "Local do assalto de exemplo no vídeo"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 140000,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=in0rg1FNcGA",
-    "autor": "Vice City Dispatch",
-    "titulo": "15 Ways to Make Money in GTA 6, Ranked Worst to Best",
-    "video_id": "in0rg1FNcGA",
-    "imagem": "https://i.ytimg.com/vi/in0rg1FNcGA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
-    "video_id": "5IAL9lWCN-A",
-    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=LSBjOyZpSTg",
-    "autor": "Hazard",
-    "titulo": "The ONLY Bank Robbery Guide You'll EVER Need in GTA 6 (No BS Guide)",
-    "video_id": "LSBjOyZpSTg",
-    "imagem": "https://i.ytimg.com/vi/LSBjOyZpSTg/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:04:35+00:00",
-  "atualizado": "2026-11-30T00:46:10+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-suposta-mansao-secreta-de-michael-de-santa",
@@ -7268,58 +8757,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-roubo-do-cartel-cartel-heist",
-  "titulo": "Roubo do Cartel (Cartel Heist)",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Missão principal do Capítulo 3. Siga este guia para obter o pagamento máximo de 11 milhões e salvar a personagem Nicole.",
-  "resumo_original": "Complete the Cartel Heist perfectly to get the maximum $11 million payout and save Nicole from dying in Chapter 3.",
-  "passos": [
-   "Complete as 4 missões de preparação: Company Property, Safe Word, The Missing Link e Hidden Charges.",
-   "Reúna os reféns conforme instruído.",
-   "Evite o erro do elevador de Raul e abra o portão de segurança.",
-   "Posicione Jason no telhado.",
-   "Realize o minijogo de abertura do cofre com perfeição.",
-   "Colete o valor máximo de 11 milhões."
-  ],
-  "locais": [],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 11000000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "O vídeo faz alegações sobre o conteúdo de GTA 6 que ainda não foi lançado oficialmente ou confirmado pela Rockstar Games. Pode tratar-se de conteúdo especulativo ou modificado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0zkiPTVjyX0",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 Cartel Heist Guide – Perfect Run, Save Nicole & Get $11 Million Max Money",
-    "video_id": "0zkiPTVjyX0",
-    "imagem": "https://i.ytimg.com/vi/0zkiPTVjyX0/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=PdZyY65hBmY",
-    "autor": "Jay Dunna ",
-    "titulo": "How to Do The PERFECT CARTEL HEIST in GTA 6 ($10M+ & Save Everyone)",
-    "video_id": "PdZyY65hBmY",
-    "imagem": "https://i.ytimg.com/vi/PdZyY65hBmY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Omo7AhcJshI",
-    "autor": "Spawn Szn",
-    "titulo": "GTA 6 Cartel Heist: How to Get All $10,000,000 & Save Nicole (Chapter 3)",
-    "video_id": "Omo7AhcJshI",
-    "imagem": "https://i.ytimg.com/vi/Omo7AhcJshI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-27T04:58:03+00:00",
-  "atualizado": "2026-11-29T08:44:04+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-interrogar-monty",
   "titulo": "Interrogar Monty",
   "categoria": "heist",
@@ -10168,60 +11605,6 @@
   "status": "retido"
  },
  {
-  "id": "car-maibatsu-penumbra-ff",
-  "titulo": "Maibatsu Penumbra FF",
-  "categoria": "car",
-  "regiao": "Leonida Keys",
-  "resumo": "Veículo localizado nas Ilhas Rialto. O carro não possui rastreador instalado.",
-  "resumo_original": "Maibatsu Penumbra FF: Rialto Islands. No tracker",
-  "passos": [
-   "Vá até a região das Ilhas Rialto",
-   "Localize o veículo estacionado"
-  ],
-  "locais": [
-   {
-    "nome": "Ilhas Rialto",
-    "onde": "Leonida Keys",
-    "detalhe": "Região mapeada como Rialto"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "N/A",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "Informação extraída de conteúdo especulativo de internet sem confirmação real no jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jRoAaCIsims",
-    "autor": "Phill GTA 6",
-    "titulo": "5 Secret Cars in GTA 6 and Where to Find Them",
-    "video_id": "jRoAaCIsims",
-    "imagem": "https://i.ytimg.com/vi/jRoAaCIsims/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=AMUGcVcyE2g",
-    "autor": "Ceccoti",
-    "titulo": "10 CARROS RAROS E SECRETOS NO GTA 6 (LOCALIZAÇÃO + COMO PEGAR) 💰",
-    "video_id": "AMUGcVcyE2g",
-    "imagem": "https://i.ytimg.com/vi/AMUGcVcyE2g/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:58:56+00:00",
-  "atualizado": "2026-11-28T00:50:17+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-vapid-hustler-ardente-capri",
   "titulo": "Vapid Hustler Ardente (Capri)",
   "categoria": "car",
@@ -13027,102 +14410,6 @@
   "status": "retido"
  },
  {
-  "id": "car-elegy-de-drift",
-  "titulo": "Elegy de drift",
-  "categoria": "car",
-  "regiao": "Port Gellhorn",
-  "resumo": "Carro de drift encontrado dentro de uma garagem no autódromo próximo à região de Port Gellhorn.",
-  "resumo_original": "Elegy de drift numa garagem amarela do autódromo perto de Port Gellhorn",
-  "passos": [
-   "Vá até o autódromo próximo a Port Gellhorn.",
-   "Procure pela garagem amarela.",
-   "Escaneie o veículo com o celular (rastreador em 'nenhum').",
-   "Registre o carro na oficina do Moses em Port Gellhorn."
-  ],
-  "locais": [
-   {
-    "nome": "Autódromo",
-    "onde": "Próximo a Port Gellhorn",
-    "detalhe": "Dentro de uma garagem amarela"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=GP6K-zekv3I",
-    "autor": "Diário De Vice",
-    "titulo": "COMO CONSEGUIR 10 CARROS RAROS DE GRAÇA NO GTA 6!",
-    "video_id": "GP6K-zekv3I",
-    "imagem": "https://i.ytimg.com/vi/GP6K-zekv3I/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=rS8BTiHngAo",
-    "autor": "JTM",
-    "titulo": "GTA 6: 4 CARROS RAROS ESCONDIDOS (E COMO FICAR COM ELES)",
-    "video_id": "rS8BTiHngAo",
-    "imagem": "https://i.ytimg.com/vi/rS8BTiHngAo/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:45:11+00:00",
-  "atualizado": "2026-11-27T00:53:23+00:00",
-  "status": "aguardando"
- },
- {
-  "id": "car-pegassi-charred-toros",
-  "titulo": "Pegassi Charred Toros",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo raro estacionado em um quintal nos fundos do corpo de bombeiros.",
-  "resumo_original": "Pegassi Charred Toros num quintal atrás do corpo de bombeiros",
-  "passos": [
-   "Localize o corpo de bombeiros.",
-   "Vá até o quintal na parte de trás da construção.",
-   "Escaneie o veículo com o celular (rastreador em 'nenhum').",
-   "Registre o carro na oficina do Moses em Port Gellhorn."
-  ],
-  "locais": [
-   {
-    "nome": "Corpo de bombeiros",
-    "onde": "Não especificado",
-    "detalhe": "Quintal nos fundos"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem evidência real no jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
-    "video_id": "5f6c9HkezD8",
-    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=rS8BTiHngAo",
-    "autor": "JTM",
-    "titulo": "GTA 6: 4 CARROS RAROS ESCONDIDOS (E COMO FICAR COM ELES)",
-    "video_id": "rS8BTiHngAo",
-    "imagem": "https://i.ytimg.com/vi/rS8BTiHngAo/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T20:44:51+00:00",
-  "atualizado": "2026-11-27T00:53:23+00:00",
-  "status": "aguardando"
- },
- {
   "id": "car-progen-emerus-roxo",
   "titulo": "Progen Emerus Roxo",
   "categoria": "car",
@@ -14439,82 +15726,6 @@
   "criado": "2026-11-26T20:44:02+00:00",
   "atualizado": "2026-11-26T20:44:02+00:00",
   "status": "retido"
- },
- {
-  "id": "car-albany-cuban-hermes",
-  "titulo": "Albany Cuban Hermes",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Albany Cuban Hermes",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:43:58+00:00",
-  "atualizado": "2026-11-26T20:43:58+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-bravado-revenant-gauntlet",
-  "titulo": "Bravado Revenant Gauntlet",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Bravado Revenant Gauntlet",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:43:58+00:00",
-  "atualizado": "2026-11-26T20:43:58+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-benefactor-dwnply-s-schutzen",
@@ -16531,53 +17742,6 @@
   "criado": "2026-11-26T08:57:43+00:00",
   "atualizado": "2026-11-26T08:57:43+00:00",
   "status": "retido"
- },
- {
-  "id": "car-pegassi-infernus-96",
-  "titulo": "Pegassi Infernus '96",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo secreto disponível na garagem da delegacia, listado como item para a missão do Randy.",
-  "resumo_original": "Pegassi Infernus '96: police station garage, Crosstown, Vice City (level 7, Randy's list)",
-  "passos": [
-   "Vá até a delegacia em Crosstown",
-   "Acesse a garagem",
-   "Recupere o veículo conforme a lista do Randy"
-  ],
-  "locais": [
-   {
-    "nome": "Delegacia de Polícia",
-    "onde": "Crosstown, Vice City",
-    "detalhe": "Garagem da delegacia"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "N/A",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo baseado em rumores de vídeo estilo 'clickbait'. Não há confirmação oficial sobre a existência deste veículo ou mecânica em GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jRoAaCIsims",
-    "autor": "Phill GTA 6",
-    "titulo": "5 Secret Cars in GTA 6 and Where to Find Them",
-    "video_id": "jRoAaCIsims",
-    "imagem": "https://i.ytimg.com/vi/jRoAaCIsims/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=90ZyeSdyPPk",
-    "autor": "Caspahz",
-    "titulo": "GTA 6: Do This BEFORE Chapter 3 Ends (Secrets & Locations)",
-    "video_id": "90ZyeSdyPPk",
-    "imagem": "https://i.ytimg.com/vi/90ZyeSdyPPk/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:58:56+00:00",
-  "atualizado": "2026-11-26T08:56:58+00:00",
-  "status": "aguardando"
  },
  {
   "id": "car-venda-de-carros-com-dinheiro-dobrado",
@@ -18910,45 +20074,6 @@
   "status": "aguardando"
  },
  {
-  "id": "heist-roubo-de-caixa-eletronico",
-  "titulo": "Roubo de Caixa Eletrônico",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "É possível destruir caixas eletrônicos (ATMs) para coletar dinheiro em espécie que cai do equipamento.",
-  "resumo_original": "Shoot ATMs to get money.",
-  "passos": [
-   "Localize um caixa eletrônico (ATM).",
-   "Atire no caixa eletrônico para danificá-lo.",
-   "Colete o dinheiro que cai do equipamento danificado."
-  ],
-  "locais": [
-   {
-    "nome": "Caixa Eletrônico (ATM)",
-    "onde": "Ambientes internos, como lojas de conveniência",
-    "detalhe": "Geralmente encontrado perto de balcões de atendimento."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Segundos",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é uma compilação de especulações e clipes de fãs/mods, não confirmando se essa mecânica específica está presente no jogo final ou se é apenas uma demonstração de conceito/modificação de jogo anterior.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MXMw7g_V_E4",
-    "autor": "Gaming with Griff Griffin",
-    "titulo": "25 Hidden Mechanics You Should Know in GTA 6",
-    "video_id": "MXMw7g_V_E4",
-    "imagem": "https://i.ytimg.com/vi/MXMw7g_V_E4/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T20:45:12+00:00",
-  "atualizado": "2026-11-25T20:45:12+00:00",
-  "status": "retido"
- },
- {
   "id": "gun-hillinger-m306-tmr-marksman-elite-rifle",
   "titulo": "Hillinger M306 TMR Marksman Elite Rifle",
   "categoria": "gun",
@@ -19082,43 +20207,6 @@
     "nome": "Bobcat Key",
     "onde": "Leonida Keys",
     "detalhe": "Localização do Blazing Mallard"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=_WeQ-65jid0",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 – All 10 Unique HOT RODS Vehicle Locations (Rare Standout Cars)",
-    "video_id": "_WeQ-65jid0",
-    "imagem": "https://i.ytimg.com/vi/_WeQ-65jid0/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T20:44:57+00:00",
-  "atualizado": "2026-11-25T20:44:57+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-caliente-picador",
-  "titulo": "Caliente Picador",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Localização do veículo raro Caliente Picador.",
-  "resumo_original": "Caliente Picador location.",
-  "passos": [
-   "Procure dentro de um container de carga escondido."
-  ],
-  "locais": [
-   {
-    "nome": "Container de carga",
-    "onde": "Desconhecido",
-    "detalhe": "Escondido em um container"
    }
   ],
   "dificuldade": 1,
@@ -21965,88 +23053,6 @@
   ],
   "criado": "2026-11-25T04:58:33+00:00",
   "atualizado": "2026-11-25T04:58:33+00:00",
-  "status": "retido"
- },
- {
-  "id": "col-colecionaveis-cartas-los-santos-corkers",
-  "titulo": "Colecionáveis: Cartas Los Santos Corkers",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Encontre todas as 24 cartas colecionáveis da coleção 'Los Santos Corkers' espalhadas por diversas regiões de Leonida para progredir na conclusão de 100% do jogo.",
-  "resumo_original": "Find all 24 Los Santos Corkers cards to help reach 100% completion.",
-  "passos": [
-   "Explore as localizações listadas nas carimbos de tempo do vídeo para coletar cada carta individualmente."
-  ],
-  "locais": [
-   {
-    "nome": "Mariana County",
-    "onde": "4 cartas",
-    "detalhe": "Cartas de Jonah Clemmons, Samuel Buono e Terrence Jackson"
-   },
-   {
-    "nome": "Hamlet",
-    "onde": "3 cartas",
-    "detalhe": "Cartas de Xavier Gomez, Jesus De Fuente e Carlos Larios"
-   },
-   {
-    "nome": "South Vice County",
-    "onde": "1 carta",
-    "detalhe": "Carta de Jonah Clemmons"
-   },
-   {
-    "nome": "Vice Dale County",
-    "onde": "6 cartas",
-    "detalhe": "Cartas de Aoi Watanabe, Jonah Clemmons, Anthony Herndon, Samuel Buono e Carlos Larios"
-   },
-   {
-    "nome": "Vice Beach",
-    "onde": "2 cartas",
-    "detalhe": "Cartas de Carlos Larios e Si Woo Choo"
-   },
-   {
-    "nome": "Leonard County",
-    "onde": "2 cartas",
-    "detalhe": "Cartas de Franklin Turner e Terrence Jackson"
-   },
-   {
-    "nome": "Belville",
-    "onde": "1 carta",
-    "detalhe": "Carta de Franklin Turner"
-   },
-   {
-    "nome": "Ambrosia",
-    "onde": "1 carta",
-    "detalhe": "Carta de Victor Maravilla"
-   },
-   {
-    "nome": "Lummox County",
-    "onde": "2 cartas",
-    "detalhe": "Cartas de Terrence Jackson e Miguel Ayala"
-   },
-   {
-    "nome": "Kelly County",
-    "onde": "1 carta",
-    "detalhe": "Carta de Anthony Herndon"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "13 minutos",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo afirma ser um guia de GTA 6, porém, o conteúdo e os locais citados (como 'Los Santos Corkers') são referências fictícias ou não confirmadas oficialmente para o mapa de Leonida no GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=7WzyWz8N1Fs",
-    "autor": "GRILLAZ",
-    "titulo": "GTA 6: ALL Los Santos Corkers Collectible Card Locations (100% Completion Guide)",
-    "video_id": "7WzyWz8N1Fs",
-    "imagem": "https://i.ytimg.com/vi/7WzyWz8N1Fs/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T04:58:02+00:00",
-  "atualizado": "2026-11-25T04:58:02+00:00",
   "status": "retido"
  },
  {
@@ -27977,41 +28983,6 @@
   "criado": "2026-11-23T05:06:21+00:00",
   "atualizado": "2026-11-23T05:06:21+00:00",
   "status": "retido"
- },
- {
-  "id": "heist-roubos-a-estabelecimentos-em-leonida",
-  "titulo": "Roubos a Estabelecimentos em Leonida",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Roubos a lojas são uma mecânica central em GTA VI para obter dinheiro entre missões principais, permitindo abordagens silenciosas ou violentas.",
-  "resumo_original": "Robberies are a major part of the open-world gameplay loop in Grand Theft Auto VI, providing Jason Duval and Lucia Caminos with a way to earn money between story missions.",
-  "passos": [
-   "Escolha entre abordar o local de forma silenciosa ou agressiva (rápida e barulhenta).",
-   "Prepare o roubo antecipadamente, como posicionar um veículo para fuga.",
-   "Durante o roubo, procure por cofres, encontre a combinação ou use explosivos para abri-los.",
-   "Divida as funções com o outro protagonista (um entra, o outro espera fora ou dirige na fuga).",
-   "Lide com a chegada dinâmica da polícia."
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Robberies",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Robberies",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T05:06:17+00:00",
-  "atualizado": "2026-11-23T05:06:17+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-starlet-motel",
