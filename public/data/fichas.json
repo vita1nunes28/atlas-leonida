@@ -1,5 +1,259 @@
 [
  {
+  "id": "farm-bug-de-dinheiro-infinito",
+  "titulo": "Bug de dinheiro infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar itens de valor, narcóticos e dinheiro para obter lucro rápido após a última atualização.",
+  "resumo_original": "An updated INFINITE MONEY GLITCH in GTA 6 that still works after the latest patch!",
+  "passos": [
+   "Duplique sua mochila de itens (Stash Bag) conforme o método do vídeo.",
+   "Corrija possíveis erros de coleta de itens caso a mochila não possa ser recolhida.",
+   "Venda os itens duplicados nos locais indicados para obter até $500.000."
+  ],
+  "locais": [
+   {
+    "nome": "Locais de Venda",
+    "onde": "Não especificado na fonte",
+    "detalhe": "O vídeo menciona que explica onde vender os itens."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo sensacionalista (clickbait) que não apresenta demonstração real do método ou das localizações, tratando-se apenas de especulação ou publicidade enganosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s_KhgCmCWgM",
+    "autor": "Braun GTA 6",
+    "titulo": "BUG DE DINHEIRO FÁCIL NO GTA 6! FAÇA ENQUANTO AINDA DÁ!",
+    "video_id": "s_KhgCmCWgM",
+    "imagem": "https://i.ytimg.com/vi/s_KhgCmCWgM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BhtYj8YXkuY",
+    "autor": "VibeWithViceCity",
+    "titulo": "NEW INFINITE MONEY GLITCH TO MAKE A MILLION EVERY MINUTE IN GTA 6! 😲 💸 #gta6 #shorts",
+    "video_id": "BhtYj8YXkuY",
+    "imagem": "https://i.ytimg.com/vi/BhtYj8YXkuY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OV55zYCUZyY",
+    "autor": "ApelaoGamer BR 329",
+    "titulo": "*ATUALIZADO* COMO FAZER O NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6 - GANHE MILHÕES FÁCIL!",
+    "video_id": "OV55zYCUZyY",
+    "imagem": "https://i.ytimg.com/vi/OV55zYCUZyY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qH3Gl3SmJAU",
+    "autor": "Jay Dunna ",
+    "titulo": "UPDATED INFINITE MONEY GLITCH in GTA 6",
+    "video_id": "qH3Gl3SmJAU",
+    "imagem": "https://i.ytimg.com/vi/qH3Gl3SmJAU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VS_MbEQCfpw",
+    "autor": "Ears",
+    "titulo": "*AFTER PATCH* WORKING GTA 6 UNLIMITED MONEY GLITCH! (GTA 6 How To Make Money Fast PS5/XBOX)",
+    "video_id": "VS_MbEQCfpw",
+    "imagem": "https://i.ytimg.com/vi/VS_MbEQCfpw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T16:38:51+00:00",
+  "atualizado": "2026-12-01T13:52:06+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-dinheiro-bolsas",
+  "titulo": "Glitch de Duplicação de Dinheiro (Bolsas)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método de duplicação de bolsas para acumular e vender itens de alto valor para Tyrone.",
+  "resumo_original": "método de duplicação de bolsas no GTA 6 que permite conseguir aproximadamente $1.425.000 em uma única venda",
+  "passos": [
+   "Localize o galpão indicado no vídeo",
+   "Duplique o valor das bolsas",
+   "Faça os itens reaparecerem",
+   "Armazene 10 bolsas na van e transporte duas com seu personagem",
+   "Venda tudo para o contato Tyrone"
+  ],
+  "locais": [
+   {
+    "nome": "Galpão",
+    "onde": "Não especificado",
+    "detalhe": "Local onde ocorre a duplicação dos itens"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 1425000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em glitch (exploit), que pode ser corrigido pela Rockstar a qualquer momento. A fonte não fornece localização precisa nem prova visual do mapa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LOYASEvAJ-s",
+    "autor": "Max Vianna",
+    "titulo": "GTA 6: DINHEIRO INFINITO! $1.425.000 COM ESSE GLITCH FÁCIL!",
+    "video_id": "LOYASEvAJ-s",
+    "imagem": "https://i.ytimg.com/vi/LOYASEvAJ-s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tqY9dTIa2OM",
+    "autor": "YTLukeyy",
+    "titulo": "$300,000 in 30 Seconds In GTA 6 ( Insane Money Duplication Glitch )",
+    "video_id": "tqY9dTIa2OM",
+    "imagem": "https://i.ytimg.com/vi/tqY9dTIa2OM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:10:22+00:00",
+  "atualizado": "2026-12-01T13:51:10+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-localizacao-de-veiculos-secretos-skyline-bmw-black-emerus",
+  "titulo": "Localização de veículos secretos (Skyline, BMW, Black Emerus)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo alega mostrar locais secretos de veículos como Skyline, BMW e Black Emerus no GTA 6.",
+  "resumo_original": "SECRET Car locations in GTA 6 | SKYLINE | BMW | BLACK EMERUS",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto que utiliza apenas uma imagem de um personagem cortando um contêiner (provavelmente editada ou de outro contexto), sem demonstrar efetivamente nenhum veículo ou mapa do jogo GTA 6. É um conteúdo sensacionalista típico de \"clickbait\".",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=j0UArUpodVU",
+    "autor": "JuJuBrazy",
+    "titulo": "SECRET Car locations in GTA 6 | SKYLINE | BMW | BLACK EMERUS #gta6 #gta #fyp #gaming #fakejuju4k",
+    "video_id": "j0UArUpodVU",
+    "imagem": "https://i.ytimg.com/vi/j0UArUpodVU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T13:50:39+00:00",
+  "atualizado": "2026-12-01T13:50:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-lista-de-desejos-de-randy-randy-s-wish-list",
+  "titulo": "Lista de Desejos de Randy (Randy's Wish List)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Complete a entrega de 15 veículos específicos para a concessionária 'Randy's Auto Imports' para receber recompensas em dinheiro.",
+  "resumo_original": "Complete Randy's Wish List to maximize payouts.",
+  "passos": [
+   "Tenha acesso a ambos os personagens.",
+   "Obtenha o 'Key Cloner'.",
+   "Utilize ambos os personagens no veículo para realizar a entrega.",
+   "Use o sistema de viagem rápida para entregar o carro a Randy."
+  ],
+  "locais": [
+   {
+    "nome": "Randy's Auto Imports",
+    "onde": "",
+    "detalhe": "Local de entrega dos veículos da lista."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 186000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo menciona 'GTA 6' e nomes de carros de 'GTA Online', sugerindo que este vídeo pode ser um conteúdo enganoso (clickbait) ou uma especulação, visto que GTA 6 ainda não foi lançado para o público confirmar esses modelos ou mecânicas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nzWGxge8bcw",
+    "autor": "UncDubs Gaming",
+    "titulo": "GTA 6: Randy's Wish List Made EASY! (ALL 15 Car Locations)",
+    "video_id": "nzWGxge8bcw",
+    "imagem": "https://i.ytimg.com/vi/nzWGxge8bcw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T13:50:33+00:00",
+  "atualizado": "2026-12-01T13:50:33+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-veiculos-da-lista-de-desejos",
+  "titulo": "Veículos da Lista de Desejos",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização dos 15 veículos necessários para a lista de Randy.",
+  "resumo_original": "Locations of all 15 cars on Randy's Wish List.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Status Auto Imports (Bayside)",
+    "onde": "Bayside",
+    "detalhe": "Buckingham Windsor Drop, Ascot Paragon, Buckingham Jubilee, Grotti Itali RSX, Benefactor Dubsta."
+   },
+   {
+    "nome": "Concessionárias (Southside)",
+    "onde": "Southside",
+    "detalhe": "Pegassi Toros, Pfister Growler, Bravado Banshee."
+   },
+   {
+    "nome": "Rialto Islands",
+    "onde": "Rialto Islands",
+    "detalhe": "Pegassi Tempesta, Piccia Furia, Gallivanter Baller ST-D."
+   },
+   {
+    "nome": "Belville",
+    "onde": "Belville",
+    "detalhe": "Ocelot Jugular."
+   },
+   {
+    "nome": "Capri",
+    "onde": "Capri",
+    "detalhe": "Bravado Gauntlet Hellfire."
+   },
+   {
+    "nome": "Waning Sands",
+    "onde": "Waning Sands",
+    "detalhe": "Pegassi Vitello."
+   },
+   {
+    "nome": "Crosstown Police Garage",
+    "onde": "Crosstown",
+    "detalhe": "Pegassi Infernus."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Os modelos de carros citados são oriundos de GTA Online e a existência dessas localizações em GTA 6 não é verificável.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nzWGxge8bcw",
+    "autor": "UncDubs Gaming",
+    "titulo": "GTA 6: Randy's Wish List Made EASY! (ALL 15 Car Locations)",
+    "video_id": "nzWGxge8bcw",
+    "imagem": "https://i.ytimg.com/vi/nzWGxge8bcw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T13:50:33+00:00",
+  "atualizado": "2026-12-01T13:50:33+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-app-buckme",
   "titulo": "App BuckMe",
   "categoria": "farm",
@@ -265,60 +519,6 @@
   "criado": "2026-12-01T10:32:03+00:00",
   "atualizado": "2026-12-01T10:32:03+00:00",
   "status": "retido"
- },
- {
-  "id": "farm-bug-de-dinheiro-infinito",
-  "titulo": "Bug de dinheiro infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Suposto glitch envolvendo vans e uma localização específica para obter dinheiro rapidamente.",
-  "resumo_original": "Existe um bug envolvendo vans e uma localização específica do mapa de GTA 6 que vai te deixar rico!",
-  "passos": [
-   "Localizar vans",
-   "Ir até a localização específica mencionada no vídeo (não detalhada)"
-  ],
-  "locais": [
-   {
-    "nome": "Localização específica",
-    "onde": "",
-    "detalhe": "Não especificada no vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "indeterminado",
-  "ganho": 999999,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo sensacionalista (clickbait) que não apresenta demonstração real do método ou das localizações, tratando-se apenas de especulação ou publicidade enganosa.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=s_KhgCmCWgM",
-    "autor": "Braun GTA 6",
-    "titulo": "BUG DE DINHEIRO FÁCIL NO GTA 6! FAÇA ENQUANTO AINDA DÁ!",
-    "video_id": "s_KhgCmCWgM",
-    "imagem": "https://i.ytimg.com/vi/s_KhgCmCWgM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=BhtYj8YXkuY",
-    "autor": "VibeWithViceCity",
-    "titulo": "NEW INFINITE MONEY GLITCH TO MAKE A MILLION EVERY MINUTE IN GTA 6! 😲 💸 #gta6 #shorts",
-    "video_id": "BhtYj8YXkuY",
-    "imagem": "https://i.ytimg.com/vi/BhtYj8YXkuY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=OV55zYCUZyY",
-    "autor": "ApelaoGamer BR 329",
-    "titulo": "*ATUALIZADO* COMO FAZER O NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6 - GANHE MILHÕES FÁCIL!",
-    "video_id": "OV55zYCUZyY",
-    "imagem": "https://i.ytimg.com/vi/OV55zYCUZyY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T16:38:51+00:00",
-  "atualizado": "2026-12-01T10:31:53+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-vitello-carros-do-randy",
@@ -2026,47 +2226,6 @@
   "criado": "2026-12-01T01:10:38+00:00",
   "atualizado": "2026-12-01T01:10:38+00:00",
   "status": "confirmado"
- },
- {
-  "id": "farm-glitch-de-duplicacao-de-dinheiro-bolsas",
-  "titulo": "Glitch de Duplicação de Dinheiro (Bolsas)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método de duplicação de bolsas para acumular e vender itens de alto valor para Tyrone.",
-  "resumo_original": "método de duplicação de bolsas no GTA 6 que permite conseguir aproximadamente $1.425.000 em uma única venda",
-  "passos": [
-   "Localize o galpão indicado no vídeo",
-   "Duplique o valor das bolsas",
-   "Faça os itens reaparecerem",
-   "Armazene 10 bolsas na van e transporte duas com seu personagem",
-   "Venda tudo para o contato Tyrone"
-  ],
-  "locais": [
-   {
-    "nome": "Galpão",
-    "onde": "Não especificado",
-    "detalhe": "Local onde ocorre a duplicação dos itens"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 1425000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo baseado em glitch (exploit), que pode ser corrigido pela Rockstar a qualquer momento. A fonte não fornece localização precisa nem prova visual do mapa.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=LOYASEvAJ-s",
-    "autor": "Max Vianna",
-    "titulo": "GTA 6: DINHEIRO INFINITO! $1.425.000 COM ESSE GLITCH FÁCIL!",
-    "video_id": "LOYASEvAJ-s",
-    "imagem": "https://i.ytimg.com/vi/LOYASEvAJ-s/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T01:10:22+00:00",
-  "atualizado": "2026-12-01T01:10:22+00:00",
-  "status": "retido"
  },
  {
   "id": "car-penumbra-ff",
