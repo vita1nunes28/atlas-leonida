@@ -1,5 +1,513 @@
 [
  {
+  "id": "col-edificio-lombank-em-tequesta",
+  "titulo": "Edifício Lombank em Tequesta",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Um arranha-céu com a logomarca da Lombank localizado no bairro de Tequesta.",
+  "resumo_original": "A high-rise office building in the Tequesta neighborhood of Vice City bearing the Lombank logo can also be seen in the second trailer (0:36).",
+  "passos": [
+   "Explore a região de Tequesta em Vice City para localizar o edifício."
+  ],
+  "locais": [
+   {
+    "nome": "Edifício Lombank",
+    "onde": "Tequesta",
+    "detalhe": "Arranha-céu com logomarca da empresa"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Lombank",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Lombank",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-01T06:01:04+00:00",
+  "atualizado": "2026-12-01T06:01:04+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-sistema-de-compartilhamento-lombike",
+  "titulo": "Sistema de compartilhamento LomBike",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Estações de bicicletas compartilhadas espalhadas por Vice Beach, patrocinadas pela Lombank.",
+  "resumo_original": "...a bike docking station with docked bicycles can be seen in Vice Beach , featuring a bike share kiosk labeled with \"LomBike\"",
+  "passos": [
+   "Procure pelas estações de aluguel de bicicletas em Vice Beach."
+  ],
+  "locais": [
+   {
+    "nome": "Kioske LomBike",
+    "onde": "Vice Beach",
+    "detalhe": "Estação de docking para bicicletas"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Lombank",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Lombank",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-01T06:01:04+00:00",
+  "atualizado": "2026-12-01T06:01:04+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-localizacao-da-ferrari-sf90",
+  "titulo": "Localização da Ferrari SF90",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo alega mostrar a localização de uma Ferrari SF90 no GTA 6, mas exibe imagens de gameplay de GTA 5.",
+  "resumo_original": "Localização da Ferrari SF90 no GTA 6",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Não especificado",
+    "detalhe": "O vídeo utiliza imagens de uma garagem do GTA 5, não revelando nenhum local real do GTA 6."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é falso; as imagens exibidas no vídeo pertencem ao GTA 5, e não ao GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=CkYnoDL8YSI",
+    "autor": "Breno Vala",
+    "titulo": "Dia 3: te mostrando localizações de carros raros no GTA 6 🔑  #gta6 #ferrari #carros",
+    "video_id": "CkYnoDL8YSI",
+    "imagem": "https://i.ytimg.com/vi/CkYnoDL8YSI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T06:01:00+00:00",
+  "atualizado": "2026-12-01T06:01:00+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-no-armazem-apollo-aggregates",
+  "titulo": "Glitch de Dinheiro Infinito no Armazém Apollo Aggregates",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Explore o respawn de itens dentro do armazém Apollo Aggregates para acumular loot rapidamente e vender em Brian's Lockup.",
+  "resumo_original": "Loot the Apollo Aggregates warehouse, stash the bags in your vehicle, save and reload, and the loot comes straight back.",
+  "passos": [
+   "Vá até o armazém Apollo Aggregates com um veículo de carga (caminhonete recomendada).",
+   "Saqueie o caminhão de ursos de pelúcia, a cocaína, o cofre e a bolsa de dinheiro no local.",
+   "Coloque as bolsas no seu veículo.",
+   "Salve o jogo e carregue o save recém-criado para resetar o estoque do armazém.",
+   "Repita o processo e venda os itens em Brian's Lockup (código 7700).",
+   "Deposite ou receba o dinheiro na caixa de correio da casa do Jason."
+  ],
+  "locais": [
+   {
+    "nome": "Apollo Aggregates",
+    "onde": "Leste de Hamlet, South Vice-Dale County",
+    "detalhe": "Armazém com itens de loot"
+   },
+   {
+    "nome": "Brian's Lockup",
+    "onde": "Key Lento",
+    "detalhe": "Local de venda com código 7700"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um suposto glitch de jogo ainda não lançado oficialmente, tratando-se de conteúdo especulativo ou fake.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pozUFVUCahs",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: $1,000,000 IN MINUTES!!",
+    "video_id": "pozUFVUCahs",
+    "imagem": "https://i.ytimg.com/vi/pozUFVUCahs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3kCczFnNcLI",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCHES: MAKE $1,000,000 AN HOUR!",
+    "video_id": "3kCczFnNcLI",
+    "imagem": "https://i.ytimg.com/vi/3kCczFnNcLI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=E51b38M3Z6Q",
+    "autor": "Front Runnah",
+    "titulo": "$1.4 MILLION Money Glitch in minutes! 🤯 The GTA 6 Unlimited Money Method!  #gta6 #gta",
+    "video_id": "E51b38M3Z6Q",
+    "imagem": "https://i.ytimg.com/vi/E51b38M3Z6Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T20:38:03+00:00",
+  "atualizado": "2026-12-01T06:00:57+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-gestao-de-dinheiro-via-atm",
+  "titulo": "Gestão de Dinheiro via ATM",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Utilize caixas eletrônicos (ATMs) para depositar e proteger o dinheiro acumulado, evitando perdas ao ser preso ou morto.",
+  "resumo_original": "How to use ATMs to make money and protect every dollar you earn in Leonida.",
+  "passos": [
+   "Utilize o aplicativo BuckMe no celular do jogo para localizar o ATM mais próximo.",
+   "Deposite o dinheiro excedente nos ATMs para evitar perdê-lo caso seja preso ou morto."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo foca em dicas gerais de gestão de dinheiro e mecânicas de jogo, sem apresentar um método comprovado de 'roubo de ATMs' ou rotas específicas, apesar do título sensacionalista.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=54t7cyrxJe0",
+    "autor": "Nbrisky",
+    "titulo": "How to Make Money With ATMs in GTA 6 (Never Lose Cash Again)",
+    "video_id": "54t7cyrxJe0",
+    "imagem": "https://i.ytimg.com/vi/54t7cyrxJe0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T06:00:52+00:00",
+  "atualizado": "2026-12-01T06:00:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-metodo-de-dinheiro-rapido-especulacao",
+  "titulo": "Método de dinheiro rápido (Especulação)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo genérico sobre métodos de dinheiro em GTA 6 sem apresentar nenhuma localização, método ou passo específico.",
+  "resumo_original": "Fastest and easiest way to make money in GTA 6 without specific details.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e não fornece nenhum método, local ou passo real. Trata-se de conteúdo apenas para engajamento (clickbait).",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bLDpbGzyoc0",
+    "autor": "VibeWithViceCity",
+    "titulo": "THE FASTEST & EASIEST WAY TO MAKE MONEY IN GTA 6! #gta #gaming #shorts",
+    "video_id": "bLDpbGzyoc0",
+    "imagem": "https://i.ytimg.com/vi/bLDpbGzyoc0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T06:00:49+00:00",
+  "atualizado": "2026-12-01T06:00:49+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-metodo-de-dinheiro-rapido-200k-20min",
+  "titulo": "Método de Dinheiro Rápido - $200k/20min",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método sugerido para obtenção de $200.000 a cada 20 minutos de jogo.",
+  "resumo_original": "Fastest Money Method in GTA 6: $200K Every 20 Mins.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "20 minutos",
+  "ganho": 200000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e não apresenta nenhum método, local ou passo a passo real no conteúdo fornecido; trata-se de clickbait típico de thumbnails.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qU01YEagdPQ",
+    "autor": "IQContained GTA",
+    "titulo": "The FASTEST Money Method in GTA 6: $200K Every 20 Mins At ANY Chapter 🤑😳 #gta6 #gta",
+    "video_id": "qU01YEagdPQ",
+    "imagem": "https://i.ytimg.com/vi/qU01YEagdPQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kH-lYI80QRQ",
+    "autor": "Glitz Plays GTA",
+    "titulo": "*NEW* FASTEST MONEY METHOD in GTA 6! 200k/HOUR UNLIMITED MONEY METHOD GTA 6!",
+    "video_id": "kH-lYI80QRQ",
+    "imagem": "https://i.ytimg.com/vi/kH-lYI80QRQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T06:00:41+00:00",
+  "atualizado": "2026-12-01T06:00:45+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-exploit-de-dinheiro-infinito-e-duplicacao",
+  "titulo": "Exploit de Dinheiro Infinito e Duplicação",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar bolsas de alto valor (Dinheiro Marcado e Narcóticos) para acumular riqueza rapidamente.",
+  "resumo_original": "Repeatable exploit to duplicate high-value bags for fast money.",
+  "passos": [
+   "Obtenha um caminhão e um guincho.",
+   "Colete bolsas de Dinheiro Marcado (Marked Cash) e Narcóticos (Narcotics/Bricks).",
+   "Utilize o método de empilhamento para dobrar o valor das bolsas.",
+   "Execute o processo de duplicação conforme mostrado no vídeo."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "variável",
+  "ganho": 999999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é puramente sensacionalista e focado em 'glitches', usando imagens manipuladas (clickbait). Como GTA VI ainda não foi lançado, qualquer vídeo alegando 'glitch pós-patch' é falso.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wUE7z0Aex_U",
+    "autor": "DPJ",
+    "titulo": "*NEW* BEST GTA 6 UNLIMITED MONEY GLITCH After Latest Patch! (MAX MONEY FAST)",
+    "video_id": "wUE7z0Aex_U",
+    "imagem": "https://i.ytimg.com/vi/wUE7z0Aex_U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T06:00:38+00:00",
+  "atualizado": "2026-12-01T06:00:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-metodos-rapidos-de-dinheiro-inicial",
+  "titulo": "Métodos rápidos de dinheiro inicial",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo promete dois métodos legítimos para ganhar mais de $20.000 rapidamente no início do jogo, mas não apresenta o conteúdo prometido no vídeo.",
+  "resumo_original": "2 legit, super easy early-game money methods that can make you $20,000+ in just a few minutes.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "poucos minutos",
+  "ganho": 20000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um 'clickbait'. A miniatura exibe ícones de moedas com valores, mas o conteúdo do vídeo não demonstra nenhum método, localização ou passo a passo, sendo apenas um vídeo genérico pedindo inscrições.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wprl0Bql_wc",
+    "autor": "Musty Sky",
+    "titulo": "*SIMPLE* GTA 6 MONEY Method To make cash! (Insane)",
+    "video_id": "wprl0Bql_wc",
+    "imagem": "https://i.ytimg.com/vi/wprl0Bql_wc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T06:00:33+00:00",
+  "atualizado": "2026-12-01T06:00:33+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-de-luxo",
+  "titulo": "Carros de Luxo",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo alega mostrar localizações de carros de luxo, mas o conteúdo é apenas uma compilação de imagens de veículos da marca Lamborghini sem qualquer instrução de mapa, coordenadas ou método de obtenção.",
+  "resumo_original": "The video claims to show luxury car locations but contains only images of Lamborghini vehicles without map instructions or acquisition methods.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, não apresenta gameplay real do jogo, não exibe mapas ou locais específicos e trata-se apenas de uma montagem de imagens promocionais ou renderizações de veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TJqlf8unV8I",
+    "autor": "Hazard",
+    "titulo": "Secret Luxury Car Locations in GTA 6",
+    "video_id": "TJqlf8unV8I",
+    "imagem": "https://i.ytimg.com/vi/TJqlf8unV8I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T06:00:25+00:00",
+  "atualizado": "2026-12-01T06:00:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartas-colecionaveis-de-port-gellhorn",
+  "titulo": "Cartas Colecionáveis de Port Gellhorn",
+  "categoria": "col",
+  "regiao": "Port Gellhorn",
+  "resumo": "Localização de todas as cartas colecionáveis escondidas na região de Port Gellhorn.",
+  "resumo_original": "All collectable card locations in Port Gellhorn.",
+  "passos": [
+   "Navegue até a área de Port Gellhorn indicada no mapa do vídeo.",
+   "Siga a rota demonstrada pelo autor para coletar todos os itens da série."
+  ],
+  "locais": [
+   {
+    "nome": "Port Gellhorn",
+    "onde": "Região de Port Gellhorn",
+    "detalhe": "Consulte o mapa do vídeo para os pontos específicos de cada carta."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Qqc2irNAxaA",
+    "autor": "JustGamingFella",
+    "titulo": "Gta 6 All PORT GELLHORN Collectable Card Locations #6",
+    "video_id": "Qqc2irNAxaA",
+    "imagem": "https://i.ytimg.com/vi/Qqc2irNAxaA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T06:00:22+00:00",
+  "atualizado": "2026-12-01T06:00:22+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionavel-relogios-crowex",
+  "titulo": "Colecionável: Relógios (Crowex)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 13 relógios colecionáveis estilo Rolex espalhados pelo mapa de Leonida.",
+  "resumo_original": "Find 13 collectible Crowex / Rolex-style watches in GTA 6.",
+  "passos": [
+   "Siga a rota sugerida no guia para encontrar os 13 pontos de coleta.",
+   "Aproxime-se do item para realizar a coleta do relógio."
+  ],
+  "locais": [
+   {
+    "nome": "Rota de Colecionáveis",
+    "onde": "Mundo aberto",
+    "detalhe": "13 localizações espalhadas pelo mapa, excluindo a recompensa da missão Bobby Ambrose."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui título sensacionalista comum em clickbaits de GTA 6 e não apresenta visualmente as 13 localizações no conteúdo fornecido.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LvbEDSZQrSg",
+    "autor": "Misleading",
+    "titulo": "13 Rolex Watch Locations in GTA 6!",
+    "video_id": "LvbEDSZQrSg",
+    "imagem": "https://i.ytimg.com/vi/LvbEDSZQrSg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T06:00:18+00:00",
+  "atualizado": "2026-12-01T06:00:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-cofre-de-crosstown",
+  "titulo": "Cofre de Crosstown",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Código para abrir o cofre localizado em Crosstown.",
+  "resumo_original": "Crosstown safe code: 955214.",
+  "passos": [
+   "Vá até o cofre em Crosstown.",
+   "Insira a combinação 955214."
+  ],
+  "locais": [
+   {
+    "nome": "Cofre de Crosstown",
+    "onde": "Crosstown",
+    "detalhe": "Código: 955214"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Não há evidências visuais no vídeo que comprovem a existência deste cofre ou a funcionalidade do código informado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LvbEDSZQrSg",
+    "autor": "Misleading",
+    "titulo": "13 Rolex Watch Locations in GTA 6!",
+    "video_id": "LvbEDSZQrSg",
+    "imagem": "https://i.ytimg.com/vi/LvbEDSZQrSg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T06:00:18+00:00",
+  "atualizado": "2026-12-01T06:00:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-interacao-com-robo",
+  "titulo": "Interação com Robô",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Como interagir e provocar robôs no jogo.",
+  "resumo_original": "Robot interaction: hold LT, then press X to taunt.",
+  "passos": [
+   "Aproxime-se do robô.",
+   "Segure LT (no controle Xbox) e pressione X para provocar."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Imediato",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte é um canal de clickbait e não fornece contexto ou local para esta interação.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LvbEDSZQrSg",
+    "autor": "Misleading",
+    "titulo": "13 Rolex Watch Locations in GTA 6!",
+    "video_id": "LvbEDSZQrSg",
+    "imagem": "https://i.ytimg.com/vi/LvbEDSZQrSg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T06:00:18+00:00",
+  "atualizado": "2026-12-01T06:00:18+00:00",
+  "status": "retido"
+ },
+ {
   "id": "col-arquipelago-leonida-keys",
   "titulo": "Arquipélago Leonida Keys",
   "categoria": "col",
@@ -4025,61 +4533,6 @@
   ],
   "criado": "2026-11-30T05:04:19+00:00",
   "atualizado": "2026-11-30T05:04:19+00:00",
-  "status": "aguardando"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-no-armazem-apollo-aggregates",
-  "titulo": "Glitch de Dinheiro Infinito no Armazém Apollo Aggregates",
-  "categoria": "farm",
-  "regiao": "Vice City",
-  "resumo": "Explore o respawn de itens dentro do armazém Apollo Aggregates para acumular loot rapidamente e vender em Brian's Lockup.",
-  "resumo_original": "Loot the Apollo Aggregates warehouse, stash the bags in your vehicle, save and reload, and the loot comes straight back.",
-  "passos": [
-   "Vá até o armazém Apollo Aggregates com um veículo de carga (caminhonete recomendada).",
-   "Saqueie o caminhão de ursos de pelúcia, a cocaína, o cofre e a bolsa de dinheiro no local.",
-   "Coloque as bolsas no seu veículo.",
-   "Salve o jogo e carregue o save recém-criado para resetar o estoque do armazém.",
-   "Repita o processo e venda os itens em Brian's Lockup (código 7700).",
-   "Deposite ou receba o dinheiro na caixa de correio da casa do Jason."
-  ],
-  "locais": [
-   {
-    "nome": "Apollo Aggregates",
-    "onde": "Leste de Hamlet, South Vice-Dale County",
-    "detalhe": "Armazém com itens de loot"
-   },
-   {
-    "nome": "Brian's Lockup",
-    "onde": "Key Lento",
-    "detalhe": "Local de venda com código 7700"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Variável",
-  "ganho": 1000000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata de um suposto glitch de jogo ainda não lançado oficialmente, tratando-se de conteúdo especulativo ou fake.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pozUFVUCahs",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: $1,000,000 IN MINUTES!!",
-    "video_id": "pozUFVUCahs",
-    "imagem": "https://i.ytimg.com/vi/pozUFVUCahs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=3kCczFnNcLI",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCHES: MAKE $1,000,000 AN HOUR!",
-    "video_id": "3kCczFnNcLI",
-    "imagem": "https://i.ytimg.com/vi/3kCczFnNcLI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T20:38:03+00:00",
-  "atualizado": "2026-11-30T05:04:10+00:00",
   "status": "aguardando"
  },
  {
