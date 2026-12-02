@@ -1,5 +1,923 @@
 [
  {
+  "id": "gun-lista-de-armas-de-fogo-e-corpo-a-corpo",
+  "titulo": "Lista de Armas de Fogo e Corpo a Corpo",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O arsenal de Leonida inclui uma vasta gama de pistolas, rifles, escopetas, armas de corpo a corpo e explosivos produzidos por fabricantes como Duke, Vom Feuer e Shrewsbury.",
+  "resumo_original": "Grand Theft Auto VI features a variety of weapons, including handguns, submachine guns, shotguns, assault rifles, sniper rifles, machine guns, projectile launchers, melee weapons, and throwables.",
+  "passos": [
+   "Explore lojas de armas e o mundo aberto para encontrar modelos como a Klose K17, a escopeta Girardi AZ1200 ou rifles como o Duke 556.",
+   "Utilize bancadas de personalização para adicionar miras, silenciadores, empunhaduras e acabamentos estéticos aos seus equipamentos."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-02T05:59:46+00:00",
+  "atualizado": "2026-12-02T21:51:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-bug-de-dinheiro-infinito",
+  "titulo": "Bug de dinheiro infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar itens de valor, narcóticos e dinheiro para obter lucro rápido após a última atualização.",
+  "resumo_original": "An updated INFINITE MONEY GLITCH in GTA 6 that still works after the latest patch!",
+  "passos": [
+   "Duplique sua mochila de itens (Stash Bag) conforme o método do vídeo.",
+   "Corrija possíveis erros de coleta de itens caso a mochila não possa ser recolhida.",
+   "Venda os itens duplicados nos locais indicados para obter até $500.000."
+  ],
+  "locais": [
+   {
+    "nome": "Locais de Venda",
+    "onde": "Não especificado na fonte",
+    "detalhe": "O vídeo menciona que explica onde vender os itens."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo sensacionalista (clickbait) que não apresenta demonstração real do método ou das localizações, tratando-se apenas de especulação ou publicidade enganosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s_KhgCmCWgM",
+    "autor": "Braun GTA 6",
+    "titulo": "BUG DE DINHEIRO FÁCIL NO GTA 6! FAÇA ENQUANTO AINDA DÁ!",
+    "video_id": "s_KhgCmCWgM",
+    "imagem": "https://i.ytimg.com/vi/s_KhgCmCWgM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BhtYj8YXkuY",
+    "autor": "VibeWithViceCity",
+    "titulo": "NEW INFINITE MONEY GLITCH TO MAKE A MILLION EVERY MINUTE IN GTA 6! 😲 💸 #gta6 #shorts",
+    "video_id": "BhtYj8YXkuY",
+    "imagem": "https://i.ytimg.com/vi/BhtYj8YXkuY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OV55zYCUZyY",
+    "autor": "ApelaoGamer BR 329",
+    "titulo": "*ATUALIZADO* COMO FAZER O NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6 - GANHE MILHÕES FÁCIL!",
+    "video_id": "OV55zYCUZyY",
+    "imagem": "https://i.ytimg.com/vi/OV55zYCUZyY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qH3Gl3SmJAU",
+    "autor": "Jay Dunna ",
+    "titulo": "UPDATED INFINITE MONEY GLITCH in GTA 6",
+    "video_id": "qH3Gl3SmJAU",
+    "imagem": "https://i.ytimg.com/vi/qH3Gl3SmJAU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VS_MbEQCfpw",
+    "autor": "Ears",
+    "titulo": "*AFTER PATCH* WORKING GTA 6 UNLIMITED MONEY GLITCH! (GTA 6 How To Make Money Fast PS5/XBOX)",
+    "video_id": "VS_MbEQCfpw",
+    "imagem": "https://i.ytimg.com/vi/VS_MbEQCfpw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JssSlh8cOPE",
+    "autor": "AnderLyneGames",
+    "titulo": "O MELHOR GLITCH DE DINHEIRO INFINITO NO GTA 6 FUNCIONANDO APÓS A ATUALIZAÇÃO APROVEITE AGORA!",
+    "video_id": "JssSlh8cOPE",
+    "imagem": "https://i.ytimg.com/vi/JssSlh8cOPE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T16:38:51+00:00",
+  "atualizado": "2026-12-02T21:51:03+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-raro-chevrolet-camaro-modificado",
+  "titulo": "Carro Raro - Chevrolet Camaro Modificado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um carro esportivo com pintura personalizada azul e amarela, estacionado em uma garagem residencial.",
+  "resumo_original": "Localização de um carro esportivo com pintura personalizada azul e amarela, estacionado em uma garagem residencial.",
+  "passos": [
+   "Vá até o local indicado no vídeo",
+   "Verifique a garagem da residência para encontrar o veículo"
+  ],
+  "locais": [
+   {
+    "nome": "Garagem residencial",
+    "onde": "Não especificado",
+    "detalhe": "O veículo está estacionado dentro de uma garagem com uma cesta de basquete acima da porta."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui título clickbait, pois o GTA 6 ainda não foi lançado. O conteúdo parece ser uma montagem ou uso de mod em outro jogo (provavelmente GTA 5) para simular o GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=CnXRLrTlbQM",
+    "autor": "LENLI GTA",
+    "titulo": "LOCALIZAÇÃO DE 3 CARROS RAROS NO GTA VI",
+    "video_id": "CnXRLrTlbQM",
+    "imagem": "https://i.ytimg.com/vi/CnXRLrTlbQM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:58+00:00",
+  "atualizado": "2026-12-02T21:50:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-charred-toros",
+  "titulo": "Pegassi Charred Toros",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo raro estacionado em um quintal nos fundos do corpo de bombeiros.",
+  "resumo_original": "Pegassi Charred Toros num quintal atrás do corpo de bombeiros",
+  "passos": [
+   "Localize o corpo de bombeiros.",
+   "Vá até o quintal na parte de trás da construção.",
+   "Escaneie o veículo com o celular (rastreador em 'nenhum').",
+   "Registre o carro na oficina do Moses em Port Gellhorn."
+  ],
+  "locais": [
+   {
+    "nome": "Corpo de bombeiros",
+    "onde": "Não especificado",
+    "detalhe": "Quintal nos fundos"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo sem evidência real no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
+    "video_id": "5f6c9HkezD8",
+    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rS8BTiHngAo",
+    "autor": "JTM",
+    "titulo": "GTA 6: 4 CARROS RAROS ESCONDIDOS (E COMO FICAR COM ELES)",
+    "video_id": "rS8BTiHngAo",
+    "imagem": "https://i.ytimg.com/vi/rS8BTiHngAo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIvkem0_OK4",
+    "autor": "Vice City Decifrada",
+    "titulo": "5 CARROS RAROS de graça no GTA 6 (e onde pegar) #shorts",
+    "video_id": "oIvkem0_OK4",
+    "imagem": "https://i.ytimg.com/vi/oIvkem0_OK4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T20:44:51+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-albany-cuban-hermes",
+  "titulo": "Albany Cuban Hermes",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
+  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
+  "passos": [
+   "Vá ao local indicado",
+   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
+  ],
+  "locais": [
+   {
+    "nome": "Albany Cuban Hermes",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
+    "autor": "Survitt Studios",
+    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
+    "video_id": "2bOGKT18nxw",
+    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:43:58+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-vapid-red-hot-hustler",
+  "titulo": "Vapid Red Hot Hustler",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro sem rastreador, pode ser guardado ou vendido por lucro.",
+  "resumo_original": "Tracker-free car, can be kept or sold for profit.",
+  "passos": [
+   "Vá até o local indicado no vídeo no timestamp 0:21."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait sobre GTA 6; não há prova real de que o jogo já possua esses veículos ou mecânicas de 'tracker-free' como descrito.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
+    "video_id": "5f6c9HkezD8",
+    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_WeQ-65jid0",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 – All 10 Unique HOT RODS Vehicle Locations (Rare Standout Cars)",
+    "video_id": "_WeQ-65jid0",
+    "imagem": "https://i.ytimg.com/vi/_WeQ-65jid0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T20:44:51+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-progen-royal-ruby-emerus",
+  "titulo": "Progen Royal Ruby Emerus",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Hipercarro gratuito.",
+  "resumo_original": "Progen Royal Ruby Emerus - Free Hypercar",
+  "passos": [
+   "Encontre o hipercarro no local indicado."
+  ],
+  "locais": [
+   {
+    "nome": "Progen Royal Ruby Emerus",
+    "onde": "",
+    "detalhe": "Localização no vídeo aos 6:08."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
+    "video_id": "0NIez05L0YE",
+    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
+    "video_id": "5f6c9HkezD8",
+    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:56:56+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-progen-purple-drank-emerus",
+  "titulo": "Progen Purple Drank Emerus",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão do Emerus equipada com NOS.",
+  "resumo_original": "Progen Purple Drank Emerus with NOS",
+  "passos": [
+   "Vá até o local indicado."
+  ],
+  "locais": [
+   {
+    "nome": "Progen Purple Drank Emerus",
+    "onde": "",
+    "detalhe": "Localização no vídeo aos 7:14."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
+    "video_id": "0NIez05L0YE",
+    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
+    "video_id": "5f6c9HkezD8",
+    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:56:56+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-vapid-cultivator-sandking",
+  "titulo": "Vapid Cultivator Sandking",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo sem rastreador para coleção ou venda.",
+  "resumo_original": "Tracker-free vehicle for collection or sale.",
+  "passos": [
+   "Vá até o local indicado no vídeo no timestamp 1:04."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem evidência real no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
+    "video_id": "5f6c9HkezD8",
+    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T20:44:51+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-canis-black-moth-kamacho",
+  "titulo": "Canis Black Moth Kamacho",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo off-road sem rastreador.",
+  "resumo_original": "Tracker-free off-road vehicle.",
+  "passos": [
+   "Vá até o local indicado no vídeo no timestamp 2:15."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem evidência real no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
+    "video_id": "5f6c9HkezD8",
+    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T20:44:51+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-progen-black-widow-emerus",
+  "titulo": "Progen Black Widow Emerus",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Modelo Emerus raro sem rastreador.",
+  "resumo_original": "Progen Black Widow Emerus",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-buckingham-bourbon-emerus",
+  "titulo": "Buckingham Bourbon Emerus",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo especial da linha Emerus.",
+  "resumo_original": "Buckingham Bourbon Emerus",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-truffade-andrew-node-s-thrax",
+  "titulo": "Truffade Andrew Node's Thrax",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de luxo da marca Truffade.",
+  "resumo_original": "Truffade Andrew Node's Thrax",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-vanessa-s-pfister-growler",
+  "titulo": "Vanessa's Pfister Growler",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo Pfister raro.",
+  "resumo_original": "Vanessa's Pfister Growler",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bravado-devil-s-rope-gauntlet",
+  "titulo": "Bravado Devil's Rope Gauntlet",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Muscle car da série Gauntlet.",
+  "resumo_original": "Bravado Devil's Rope Gauntlet",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-canis-gunrunner-kamacho",
+  "titulo": "Canis Gunrunner Kamacho",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Variante militar do Kamacho.",
+  "resumo_original": "Canis Gunrunner Kamacho",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-declasse-ghosts-exposed-parkland",
+  "titulo": "Declasse Ghosts Exposed Parkland",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo temático de Caça Fantasmas.",
+  "resumo_original": "DECLASSE GHOSTS EXPOSED PARKLAND (CAÇA FANTASMAS)",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-maibatsu-97-penumbra-ff-paul-walker",
+  "titulo": "Maibatsu '97 Penumbra FF (Paul Walker)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Easter egg em homenagem ao ator Paul Walker.",
+  "resumo_original": "MAIBATSU '97 PENUMBRA FF (PAUL WALKER)",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-declasse-akane-anime",
+  "titulo": "Declasse Akane (Anime)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Moto com pintura temática de anime.",
+  "resumo_original": "DECLASSE AKANE (ANIME)",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2026-12-02T21:50:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-secretos-em-conteineres-scoop",
+  "titulo": "Carros Secretos em Contêineres SCOOP",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Coleção de 9 veículos escondidos dentro de contêineres espalhados pelo mapa de Leonida.",
+  "resumo_original": "9 SECRET CARS Hidden Inside SCOOP Containers",
+  "passos": [
+   "Localize os contêineres SCOOP pelo mapa.",
+   "Utilize a ferramenta de corte para abrir os contêineres."
+  ],
+  "locais": [
+   {
+    "nome": "Maibatsu Blue Drake Penumbra",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Annis Pixel Elegy GTR",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Declasse Caliente Picador",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "BF Muckspreader Bandito",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Bravado Bullion Gauntlet",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Albany Cuban Hermes",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Invetero Oubliette Coquette",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Ubermacht Burning Cypher",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Progen Black Widow Emerus",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em especulação de pré-lançamento; a existência destes veículos no jogo final não é confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-yc3MdLMPRU",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - 9 SECRET CARS Hidden Inside SCOOP Containers You DON'T Wanna Miss!",
+    "video_id": "-yc3MdLMPRU",
+    "imagem": "https://i.ytimg.com/vi/-yc3MdLMPRU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0XJyw-1TFLw",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 – 17 SECRET Cars Hidden in SCOOP Containers (Don't Waste Your Cash!)",
+    "video_id": "0XJyw-1TFLw",
+    "imagem": "https://i.ytimg.com/vi/0XJyw-1TFLw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T17:45:06+00:00",
+  "atualizado": "2026-12-02T21:50:19+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-colecionaveis-cartas-los-santos-corkers",
+  "titulo": "Colecionáveis: Cartas Los Santos Corkers",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Conjunto de 24 cartões colecionáveis do time Los Santos Corkers espalhados por Leonida para completar o set.",
+  "resumo_original": "Find all 24 Los Santos Corkers Collectible Cards in Grand Theft Auto VI and complete the set.",
+  "passos": [
+   "Explore o estado de Leonida para encontrar os 24 cartões específicos do conjunto Los Santos Corkers.",
+   "Guarde os cartões encontrados em seu esconderijo ou venda-os individualmente em Casas de Penhores (Pawn Shops).",
+   "Venda conjuntos completos em Casas de Penhores para obter melhores valores baseados na raridade."
+  ],
+  "locais": [
+   {
+    "nome": "Estado de Leonida",
+    "onde": "Espalhados pelo mapa",
+    "detalhe": "Consulte o mapa interativo em https://gta-maps.com para as localizações exatas."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Varia",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo afirma ser um guia de GTA 6, porém, o conteúdo e os locais citados (como 'Los Santos Corkers') são referências fictícias ou não confirmadas oficialmente para o mapa de Leonida no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7WzyWz8N1Fs",
+    "autor": "GRILLAZ",
+    "titulo": "GTA 6: ALL Los Santos Corkers Collectible Card Locations (100% Completion Guide)",
+    "video_id": "7WzyWz8N1Fs",
+    "imagem": "https://i.ytimg.com/vi/7WzyWz8N1Fs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7n2TwP9HJPA",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Los Santos Corkers - All Collectible Cards Locations Guide",
+    "video_id": "7n2TwP9HJPA",
+    "imagem": "https://i.ytimg.com/vi/7n2TwP9HJPA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7aQW8fl900A",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 24 Los Santos Corkers Card Locations (Collectibles Guide)",
+    "video_id": "7aQW8fl900A",
+    "imagem": "https://i.ytimg.com/vi/7aQW8fl900A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T04:58:02+00:00",
+  "atualizado": "2026-12-02T21:50:15+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "car-gauntlet-interceptor-viatura",
   "titulo": "Gauntlet Interceptor (Viatura)",
   "categoria": "car",
@@ -936,38 +1854,6 @@
   ],
   "criado": "2026-11-27T04:58:28+00:00",
   "atualizado": "2026-12-02T05:59:49+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-lista-de-armas-de-fogo-e-corpo-a-corpo",
-  "titulo": "Lista de Armas de Fogo e Corpo a Corpo",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "O arsenal de Leonida inclui uma vasta gama de pistolas, rifles, escopetas, armas de corpo a corpo e explosivos produzidos por fabricantes como Duke, Vom Feuer e Shrewsbury.",
-  "resumo_original": "Grand Theft Auto VI features a variety of weapons, including handguns, submachine guns, shotguns, assault rifles, sniper rifles, machine guns, projectile launchers, melee weapons, and throwables.",
-  "passos": [
-   "Explore lojas de armas e o mundo aberto para encontrar modelos como a Klose K17, a escopeta Girardi AZ1200 ou rifles como o Duke 556.",
-   "Utilize bancadas de personalização para adicionar miras, silenciadores, empunhaduras e acabamentos estéticos aos seus equipamentos."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-02T05:59:46+00:00",
-  "atualizado": "2026-12-02T05:59:46+00:00",
   "status": "confirmado"
  },
  {
@@ -3187,84 +4073,6 @@
   "status": "retido"
  },
  {
-  "id": "car-carros-secretos-em-conteineres-scoop",
-  "titulo": "Carros Secretos em Contêineres SCOOP",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Coleção de 9 veículos escondidos dentro de contêineres espalhados pelo mapa de Leonida.",
-  "resumo_original": "9 SECRET CARS Hidden Inside SCOOP Containers",
-  "passos": [
-   "Localize os contêineres SCOOP pelo mapa.",
-   "Utilize a ferramenta de corte para abrir os contêineres."
-  ],
-  "locais": [
-   {
-    "nome": "Maibatsu Blue Drake Penumbra",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "Annis Pixel Elegy GTR",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "Declasse Caliente Picador",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "BF Muckspreader Bandito",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "Bravado Bullion Gauntlet",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "Albany Cuban Hermes",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "Invetero Oubliette Coquette",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "Ubermacht Burning Cypher",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "Progen Black Widow Emerus",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo baseado em especulação de pré-lançamento; a existência destes veículos no jogo final não é confirmada.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-yc3MdLMPRU",
-    "autor": "DPJ",
-    "titulo": "GTA 6 - 9 SECRET CARS Hidden Inside SCOOP Containers You DON'T Wanna Miss!",
-    "video_id": "-yc3MdLMPRU",
-    "imagem": "https://i.ytimg.com/vi/-yc3MdLMPRU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T17:45:06+00:00",
-  "atualizado": "2026-12-01T17:45:06+00:00",
-  "status": "retido"
- },
- {
   "id": "gun-pistola-do-prologo-lucia",
   "titulo": "Pistola do Prólogo (Lúcia)",
   "categoria": "gun",
@@ -3302,77 +4110,6 @@
   "criado": "2026-12-01T17:43:54+00:00",
   "atualizado": "2026-12-01T17:43:54+00:00",
   "status": "retido"
- },
- {
-  "id": "farm-bug-de-dinheiro-infinito",
-  "titulo": "Bug de dinheiro infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar itens de valor, narcóticos e dinheiro para obter lucro rápido após a última atualização.",
-  "resumo_original": "An updated INFINITE MONEY GLITCH in GTA 6 that still works after the latest patch!",
-  "passos": [
-   "Duplique sua mochila de itens (Stash Bag) conforme o método do vídeo.",
-   "Corrija possíveis erros de coleta de itens caso a mochila não possa ser recolhida.",
-   "Venda os itens duplicados nos locais indicados para obter até $500.000."
-  ],
-  "locais": [
-   {
-    "nome": "Locais de Venda",
-    "onde": "Não especificado na fonte",
-    "detalhe": "O vídeo menciona que explica onde vender os itens."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "1 minuto",
-  "ganho": 999999,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo sensacionalista (clickbait) que não apresenta demonstração real do método ou das localizações, tratando-se apenas de especulação ou publicidade enganosa.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=s_KhgCmCWgM",
-    "autor": "Braun GTA 6",
-    "titulo": "BUG DE DINHEIRO FÁCIL NO GTA 6! FAÇA ENQUANTO AINDA DÁ!",
-    "video_id": "s_KhgCmCWgM",
-    "imagem": "https://i.ytimg.com/vi/s_KhgCmCWgM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=BhtYj8YXkuY",
-    "autor": "VibeWithViceCity",
-    "titulo": "NEW INFINITE MONEY GLITCH TO MAKE A MILLION EVERY MINUTE IN GTA 6! 😲 💸 #gta6 #shorts",
-    "video_id": "BhtYj8YXkuY",
-    "imagem": "https://i.ytimg.com/vi/BhtYj8YXkuY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=OV55zYCUZyY",
-    "autor": "ApelaoGamer BR 329",
-    "titulo": "*ATUALIZADO* COMO FAZER O NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6 - GANHE MILHÕES FÁCIL!",
-    "video_id": "OV55zYCUZyY",
-    "imagem": "https://i.ytimg.com/vi/OV55zYCUZyY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=qH3Gl3SmJAU",
-    "autor": "Jay Dunna ",
-    "titulo": "UPDATED INFINITE MONEY GLITCH in GTA 6",
-    "video_id": "qH3Gl3SmJAU",
-    "imagem": "https://i.ytimg.com/vi/qH3Gl3SmJAU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=VS_MbEQCfpw",
-    "autor": "Ears",
-    "titulo": "*AFTER PATCH* WORKING GTA 6 UNLIMITED MONEY GLITCH! (GTA 6 How To Make Money Fast PS5/XBOX)",
-    "video_id": "VS_MbEQCfpw",
-    "imagem": "https://i.ytimg.com/vi/VS_MbEQCfpw/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T16:38:51+00:00",
-  "atualizado": "2026-12-01T13:52:06+00:00",
-  "status": "confirmado"
  },
  {
   "id": "farm-glitch-de-duplicacao-de-dinheiro-bolsas",
@@ -5452,62 +6189,6 @@
   "status": "confirmado"
  },
  {
-  "id": "car-pegassi-charred-toros",
-  "titulo": "Pegassi Charred Toros",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo raro estacionado em um quintal nos fundos do corpo de bombeiros.",
-  "resumo_original": "Pegassi Charred Toros num quintal atrás do corpo de bombeiros",
-  "passos": [
-   "Localize o corpo de bombeiros.",
-   "Vá até o quintal na parte de trás da construção.",
-   "Escaneie o veículo com o celular (rastreador em 'nenhum').",
-   "Registre o carro na oficina do Moses em Port Gellhorn."
-  ],
-  "locais": [
-   {
-    "nome": "Corpo de bombeiros",
-    "onde": "Não especificado",
-    "detalhe": "Quintal nos fundos"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "Conteúdo especulativo sem evidência real no jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
-    "video_id": "5f6c9HkezD8",
-    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=rS8BTiHngAo",
-    "autor": "JTM",
-    "titulo": "GTA 6: 4 CARROS RAROS ESCONDIDOS (E COMO FICAR COM ELES)",
-    "video_id": "rS8BTiHngAo",
-    "imagem": "https://i.ytimg.com/vi/rS8BTiHngAo/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oIvkem0_OK4",
-    "autor": "Vice City Decifrada",
-    "titulo": "5 CARROS RAROS de graça no GTA 6 (e onde pegar) #shorts",
-    "video_id": "oIvkem0_OK4",
-    "imagem": "https://i.ytimg.com/vi/oIvkem0_OK4/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T20:44:51+00:00",
-  "atualizado": "2026-12-01T01:10:09+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-caliente-picador",
   "titulo": "Caliente Picador",
   "categoria": "car",
@@ -6527,52 +7208,6 @@
   "status": "confirmado"
  },
  {
-  "id": "car-albany-cuban-hermes",
-  "titulo": "Albany Cuban Hermes",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Albany Cuban Hermes",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
-    "autor": "Survitt Studios",
-    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
-    "video_id": "2bOGKT18nxw",
-    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:43:58+00:00",
-  "atualizado": "2026-12-01T01:07:38+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-bravado-revenant-gauntlet",
   "titulo": "Bravado Revenant Gauntlet",
   "categoria": "car",
@@ -6741,52 +7376,6 @@
   "criado": "2026-12-01T01:07:38+00:00",
   "atualizado": "2026-12-01T01:07:38+00:00",
   "status": "retido"
- },
- {
-  "id": "col-colecionaveis-cartas-los-santos-corkers",
-  "titulo": "Colecionáveis: Cartas Los Santos Corkers",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Existem 24 cartas colecionáveis do set 'Los Santos Corkers' espalhadas pelo mapa para serem encontradas.",
-  "resumo_original": "There are a total of 24 Los Santos Corkers to find.",
-  "passos": [
-   "Localize as 24 cartas espalhadas pelo mapa de Leonida.",
-   "O conjunto inclui variantes como Jonah Clemmons (Silver, Blue, Red), Samuel Buono (Blue, Silver, Red), Terrence Jackson (Blue, Red, Silver), Anthony Herndon (Silver, Gold, Bronze), Carlos Larios (Silver, Gold, Bronze), Franklin Turner (Silver, Bronze, Gold), entre outros personagens listados na guia."
-  ],
-  "locais": [
-   {
-    "nome": "Set completo de cartas",
-    "onde": "Leonida",
-    "detalhe": "24 localizações distintas conforme o guia de vídeo (ex: Samuel Buono Silver encontrado em estrutura de antena)."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo afirma ser um guia de GTA 6, porém, o conteúdo e os locais citados (como 'Los Santos Corkers') são referências fictícias ou não confirmadas oficialmente para o mapa de Leonida no GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=7WzyWz8N1Fs",
-    "autor": "GRILLAZ",
-    "titulo": "GTA 6: ALL Los Santos Corkers Collectible Card Locations (100% Completion Guide)",
-    "video_id": "7WzyWz8N1Fs",
-    "imagem": "https://i.ytimg.com/vi/7WzyWz8N1Fs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=7n2TwP9HJPA",
-    "autor": "HarryNinetyFour",
-    "titulo": "GTA 6 - Los Santos Corkers - All Collectible Cards Locations Guide",
-    "video_id": "7n2TwP9HJPA",
-    "imagem": "https://i.ytimg.com/vi/7n2TwP9HJPA/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T04:58:02+00:00",
-  "atualizado": "2026-12-01T01:07:29+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-catalan-bay",
@@ -24579,51 +25168,6 @@
   "status": "retido"
  },
  {
-  "id": "car-vapid-red-hot-hustler",
-  "titulo": "Vapid Red Hot Hustler",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Carro sem rastreador, pode ser guardado ou vendido por lucro.",
-  "resumo_original": "Tracker-free car, can be kept or sold for profit.",
-  "passos": [
-   "Vá até o local indicado no vídeo no timestamp 0:21."
-  ],
-  "locais": [
-   {
-    "nome": "",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo genérico de clickbait sobre GTA 6; não há prova real de que o jogo já possua esses veículos ou mecânicas de 'tracker-free' como descrito.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
-    "video_id": "5f6c9HkezD8",
-    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=_WeQ-65jid0",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 – All 10 Unique HOT RODS Vehicle Locations (Rare Standout Cars)",
-    "video_id": "_WeQ-65jid0",
-    "imagem": "https://i.ytimg.com/vi/_WeQ-65jid0/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T20:44:51+00:00",
-  "atualizado": "2026-11-25T20:44:57+00:00",
-  "status": "aguardando"
- },
- {
   "id": "car-turbo-ruiner",
   "titulo": "Turbo Ruiner",
   "categoria": "car",
@@ -24920,133 +25464,6 @@
   "status": "retido"
  },
  {
-  "id": "car-progen-royal-ruby-emerus",
-  "titulo": "Progen Royal Ruby Emerus",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Hipercarro gratuito.",
-  "resumo_original": "Progen Royal Ruby Emerus - Free Hypercar",
-  "passos": [
-   "Encontre o hipercarro no local indicado."
-  ],
-  "locais": [
-   {
-    "nome": "Progen Royal Ruby Emerus",
-    "onde": "",
-    "detalhe": "Localização no vídeo aos 6:08."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
-    "video_id": "0NIez05L0YE",
-    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
-    "video_id": "5f6c9HkezD8",
-    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:56:56+00:00",
-  "atualizado": "2026-11-25T20:44:51+00:00",
-  "status": "aguardando"
- },
- {
-  "id": "car-progen-purple-drank-emerus",
-  "titulo": "Progen Purple Drank Emerus",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Versão do Emerus equipada com NOS.",
-  "resumo_original": "Progen Purple Drank Emerus with NOS",
-  "passos": [
-   "Vá até o local indicado."
-  ],
-  "locais": [
-   {
-    "nome": "Progen Purple Drank Emerus",
-    "onde": "",
-    "detalhe": "Localização no vídeo aos 7:14."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
-    "video_id": "0NIez05L0YE",
-    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
-    "video_id": "5f6c9HkezD8",
-    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:56:56+00:00",
-  "atualizado": "2026-11-25T20:44:51+00:00",
-  "status": "aguardando"
- },
- {
-  "id": "car-vapid-cultivator-sandking",
-  "titulo": "Vapid Cultivator Sandking",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo sem rastreador para coleção ou venda.",
-  "resumo_original": "Tracker-free vehicle for collection or sale.",
-  "passos": [
-   "Vá até o local indicado no vídeo no timestamp 1:04."
-  ],
-  "locais": [
-   {
-    "nome": "",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem evidência real no jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
-    "video_id": "5f6c9HkezD8",
-    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T20:44:51+00:00",
-  "atualizado": "2026-11-25T20:44:51+00:00",
-  "status": "retido"
- },
- {
   "id": "car-western-magma-cliffhanger",
   "titulo": "Western Magma Cliffhanger",
   "categoria": "car",
@@ -25055,43 +25472,6 @@
   "resumo_original": "Tracker-free vehicle available for capture.",
   "passos": [
    "Vá até o local indicado no vídeo no timestamp 1:32."
-  ],
-  "locais": [
-   {
-    "nome": "",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem evidência real no jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
-    "video_id": "5f6c9HkezD8",
-    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T20:44:51+00:00",
-  "atualizado": "2026-11-25T20:44:51+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-canis-black-moth-kamacho",
-  "titulo": "Canis Black Moth Kamacho",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo off-road sem rastreador.",
-  "resumo_original": "Tracker-free off-road vehicle.",
-  "passos": [
-   "Vá até o local indicado no vídeo no timestamp 2:15."
   ],
   "locais": [
    {
