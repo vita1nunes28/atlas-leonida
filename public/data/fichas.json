@@ -1,5 +1,286 @@
 [
  {
+  "id": "gun-lista-de-armas-disponiveis",
+  "titulo": "Lista de Armas Disponíveis",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O jogo apresenta um arsenal vasto composto por pistolas, fuzis de assalto, escopetas, armas de combate corpo a corpo e explosivos de diversos fabricantes.",
+  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-02T10:26:24+00:00",
+  "atualizado": "2026-12-02T10:26:24+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-raro-verde",
+  "titulo": "Carro Raro Verde",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo de cor verde com interior claro localizado dentro de uma garagem residencial.",
+  "resumo_original": "COMO ACHAR ESSE CARRO RARO NO GTA 6!",
+  "passos": [
+   "Vá até o local indicado no vídeo para encontrar uma residência com garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem residencial",
+    "onde": "Leonida",
+    "detalhe": "O carro encontra-se estacionado no interior da garagem de uma casa."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra a localização real no mapa, apenas o veículo dentro de uma garagem, tornando impossível determinar a região exata em Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TQc3eaohWLs",
+    "autor": "Cachorrinho fofinho",
+    "titulo": "COMO ACHAR ESSE CARRO RARO NO GTA 6!       (Localização no final)",
+    "video_id": "TQc3eaohWLs",
+    "imagem": "https://i.ytimg.com/vi/TQc3eaohWLs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T10:26:18+00:00",
+  "atualizado": "2026-12-02T10:26:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-rota-de-carros-do-randy",
+  "titulo": "Rota de Carros do Randy",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Complete a lista de veículos solicitados pelo Randy sem causar danos para maximizar o pagamento.",
+  "resumo_original": "Entregar os veículos solicitados pelo Randy em perfeito estado para garantir o bônus máximo de pagamento.",
+  "passos": [
+   "Obtenha os veículos listados",
+   "Entregue os veículos sem danos para obter o bônus"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "1 hora",
+  "ganho": 400000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um clickbait, visto que GTA 6 ainda não foi lançado e não existem essas missões ou valores confirmados no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wnRsIGWsefw",
+    "autor": "ClickBait GamePlay",
+    "titulo": "GTA 6 Pegue Todos os Carros do Randy (Sem Danificar, Rápido e Fácil)",
+    "video_id": "wnRsIGWsefw",
+    "imagem": "https://i.ytimg.com/vi/wnRsIGWsefw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T10:26:12+00:00",
+  "atualizado": "2026-12-02T10:26:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-mag10-silenciada",
+  "titulo": "Pistola Mag10 Silenciada",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma pistola rara com silenciador para abordagens furtivas.",
+  "resumo_original": "Powerful Mag10 pistol with suppressor.",
+  "passos": [
+   "Navegue até a localização da caixa indicada pelo vídeo.",
+   "Abra a caixa para coletar o equipamento."
+  ],
+  "locais": [
+   {
+    "nome": "Caixa de suprimentos",
+    "onde": "Leonida",
+    "detalhe": "Localização específica exibida visualmente no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens genéricas ou de mods, não havendo confirmação oficial de que este item específico exista da forma descrita no lançamento final do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Hhtu2o8QRsg",
+    "autor": "Schlayer",
+    "titulo": "How To Find The Rarest Suppressed Weapons In GTA 6 #gta6 #gta #guide",
+    "video_id": "Hhtu2o8QRsg",
+    "imagem": "https://i.ytimg.com/vi/Hhtu2o8QRsg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T10:26:06+00:00",
+  "atualizado": "2026-12-02T10:26:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-rifle-silenciado",
+  "titulo": "Rifle Silenciado",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Rifle equipado com silenciador encontrado em caixa escondida.",
+  "resumo_original": "Suppressed rifle found in hidden crate.",
+  "passos": [
+   "Localize a caixa contendo a arma.",
+   "Interaja com a caixa para obter o rifle."
+  ],
+  "locais": [
+   {
+    "nome": "Caixa de suprimentos",
+    "onde": "Leonida",
+    "detalhe": "Localização específica exibida visualmente no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens genéricas ou de mods, não havendo confirmação oficial de que este item específico exista da forma descrita no lançamento final do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Hhtu2o8QRsg",
+    "autor": "Schlayer",
+    "titulo": "How To Find The Rarest Suppressed Weapons In GTA 6 #gta6 #gta #guide",
+    "video_id": "Hhtu2o8QRsg",
+    "imagem": "https://i.ytimg.com/vi/Hhtu2o8QRsg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T10:26:06+00:00",
+  "atualizado": "2026-12-02T10:26:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-duplicacao-de-bolsas",
+  "titulo": "Glitch de Dinheiro Infinito (Duplicação de Bolsas)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar bolsas e vendê-las repetidamente para obter dinheiro rápido no modo história.",
+  "resumo_original": "GTA 6 Money Glitch that you can use to get money fast in GTA VI and this can be done by anyone!",
+  "passos": [
+   "Prepare a duplicação das bolsas",
+   "Realize a duplicação para obter bolsas ilimitadas",
+   "Venda as bolsas utilizando o novo método apresentado"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "10-15 minutos",
+  "ganho": 2000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo clássico de clickbait. Como o GTA 6 ainda não foi lançado, o conteúdo é inteiramente falso e especulativo, utilizando imagens de outros jogos ou edições para enganar o espectador.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JJQQj0DS9Zs",
+    "autor": "Obese Giraffe",
+    "titulo": "New GTA 6 MONEY GLITCH (AFTER PATCH) - Unlimited Money!",
+    "video_id": "JJQQj0DS9Zs",
+    "imagem": "https://i.ytimg.com/vi/JJQQj0DS9Zs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T10:25:10+00:00",
+  "atualizado": "2026-12-02T10:25:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionavel-cartas-vice-city-narcos",
+  "titulo": "Colecionável: Cartas Vice City Narcos",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Conjunto de 24 cartas colecionáveis espalhadas pelo jogo para completar o set 'Vice City Narcos'.",
+  "resumo_original": "All Collectible Card Locations for the 'Vice City Narcos' Collectible Cards Set.",
+  "passos": [
+   "Explore o mundo do jogo para encontrar as 24 cartas individuais."
+  ],
+  "locais": [
+   {
+    "nome": "Diversas localizações",
+    "onde": "Mundo do jogo (GTA VI)",
+    "detalhe": "Cartas individuais conforme listagem de tempo: Carl Kasey, Beck R. Heffer, Nicky McVee, Leroy Rook, Dylan Ezequiel Mack Jr., Kyle Lewicki, Andre Stevenson, Otis Adams, Bryson Powers, Christoph Schulz, Branko Roncevic, Antoine Bello."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gcCs-6wI-fE",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Vice City Narcos - All Collectible Cards Locations Guide",
+    "video_id": "gcCs-6wI-fE",
+    "imagem": "https://i.ytimg.com/vi/gcCs-6wI-fE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T10:23:52+00:00",
+  "atualizado": "2026-12-02T10:23:52+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-revista-ratface",
+  "titulo": "Revista Ratface",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Item colecionável do tipo revista em quadrinhos necessário para os 100% de conclusão do jogo.",
+  "resumo_original": "Ratface comic book collectible needed for 100% completion.",
+  "passos": [
+   "Acesse o vídeo na marca de 5:14 para localizar o item exato."
+  ],
+  "locais": [
+   {
+    "nome": "Ratface",
+    "onde": "vazio",
+    "detalhe": "Item 15 de 27 da lista de colecionáveis."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pAiCNOYPVwA",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Magazines, Books, Comics Locations",
+    "video_id": "pAiCNOYPVwA",
+    "imagem": "https://i.ytimg.com/vi/pAiCNOYPVwA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T10:21:29+00:00",
+  "atualizado": "2026-12-02T10:21:29+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "heist-finais-de-gta-vi",
   "titulo": "Finais de GTA VI",
   "categoria": "heist",
