@@ -1,5 +1,771 @@
 [
  {
+  "id": "heist-finais-de-gta-vi",
+  "titulo": "Finais de GTA VI",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "O desfecho do jogo depende de escolhas morais, histórico criminal e economias da família.",
+  "resumo_original": "The game's ending is decided by multiple factors: Family Savings, Relationship System, Criminal Profile and Story Choices.",
+  "passos": [
+   "Mantenha um perfil criminoso baixo ou alto para influenciar a agressividade da polícia.",
+   "Gerencie o relacionamento entre Jason e Lucia através de atividades e escolhas.",
+   "Acumule $2.000.000 na conta 'BuckMe' para desbloquear finais otimistas.",
+   "Decida entre aceitar ou recusar o acordo de Mendez."
+  ],
+  "locais": [
+   {
+    "nome": "Fleming Key",
+    "onde": "Bloqueio policial",
+    "detalhe": "Local onde ocorrem os confrontos finais do jogo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Final do jogo",
+  "ganho": 2000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "A fonte afirma se tratar de especulações não oficiais, já que a Rockstar não confirmou os nomes ou requisitos dos finais.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Endings in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-02T05:59:59+00:00",
+  "atualizado": "2026-12-02T05:59:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
+  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
+  "passos": [
+   "Ser recrutado pelo criminoso Raul Bautista",
+   "Planejar a operação com a equipe",
+   "Executar o assalto ao banco Sinfrontera"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-02T05:59:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-02T05:59:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltrar-se na organização de Kordell Grant",
+   "Coletar informações sobre a segurança",
+   "Executar o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-02T05:59:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-delights",
+  "titulo": "Assalto ao Delights",
+  "categoria": "heist",
+  "regiao": "Port Gellhorn",
+  "resumo": "Roubo realizado pela dupla com a ajuda de Vicki, uma dançarina do local.",
+  "resumo_original": "Jason and Lucia begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
+  "passos": [
+   "Conheça Vicki em Delights",
+   "Planeje o roubo",
+   "Execute a ação"
+  ],
+  "locais": [
+   {
+    "nome": "Delights",
+    "onde": "Port Gellhorn",
+    "detalhe": "Clube onde Vicki trabalha"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 2",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T13:05:13+00:00",
+  "atualizado": "2026-12-02T05:59:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-de-gta-vi",
+  "titulo": "Armas de GTA VI",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lista completa de armamentos dividida por categorias, confirmada para o estado de Leonida.",
+  "resumo_original": "The following table lists weapons appearing in Grand Theft Auto VI.",
+  "passos": [
+   "Consulte a lista de classificações: Melee, Pistols, Revolvers, Shotguns, SMGs, Assault rifles, Tactical rifles, Sniper rifles, Machine guns, Launchers e Thrown."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:28+00:00",
+  "atualizado": "2026-12-02T05:59:49+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-lista-de-armas-de-fogo-e-corpo-a-corpo",
+  "titulo": "Lista de Armas de Fogo e Corpo a Corpo",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O arsenal de Leonida inclui uma vasta gama de pistolas, rifles, escopetas, armas de corpo a corpo e explosivos produzidos por fabricantes como Duke, Vom Feuer e Shrewsbury.",
+  "resumo_original": "Grand Theft Auto VI features a variety of weapons, including handguns, submachine guns, shotguns, assault rifles, sniper rifles, machine guns, projectile launchers, melee weapons, and throwables.",
+  "passos": [
+   "Explore lojas de armas e o mundo aberto para encontrar modelos como a Klose K17, a escopeta Girardi AZ1200 ou rifles como o Duke 556.",
+   "Utilize bancadas de personalização para adicionar miras, silenciadores, empunhaduras e acabamentos estéticos aos seus equipamentos."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-02T05:59:46+00:00",
+  "atualizado": "2026-12-02T05:59:46+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-com-bolsas-de-espolios",
+  "titulo": "Glitch de dinheiro com bolsas de espólios",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para obter dinheiro utilizando bolsas de espólios, alegadamente funcional após atualização de novembro de 2026.",
+  "resumo_original": "Novo glitch envolvendo bolsas de espólios para ganhar dinheiro após atualização.",
+  "passos": [
+   "Assista ao vídeo para seguir o procedimento de manipulação de bolsas de espólios."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, não apresenta o passo a passo claro no texto e utiliza uma capa (thumbnail) genérica. Não há provas concretas de que o método funcione ou em qual local específico ocorre.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OgdseCzzvWk",
+    "autor": "Guedes Games",
+    "titulo": "NÃO ACABOU! NOVO GLITCH DE DINHEIRO APÓS A ATUALIZAÇÃO DO GTA 6!",
+    "video_id": "OgdseCzzvWk",
+    "imagem": "https://i.ytimg.com/vi/OgdseCzzvWk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T05:59:41+00:00",
+  "atualizado": "2026-12-02T05:59:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-cupe-amarelo-estilo-vintage",
+  "titulo": "Carro Raro - Cupê Amarelo Estilo Vintage",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo clássico de cor amarela com grade frontal cromada característico de Vice City.",
+  "resumo_original": "Gta6 carros raros localização",
+  "passos": [
+   "Localize o veículo estacionado próximo a áreas de carga ou portuárias"
+  ],
+  "locais": [
+   {
+    "nome": "Porto de Vice City (suposto)",
+    "onde": "Zona industrial",
+    "detalhe": "Estacionado em pátio aberto, próximo a contêineres."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo mostra apenas uma imagem estática de um veículo. Não há demonstração do processo de captura, mapa ou confirmação de que este seja um veículo específico do jogo ou um mod.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UOEUig_DQlk",
+    "autor": "clovão dicas",
+    "titulo": "Gta6 carros raros localização",
+    "video_id": "UOEUig_DQlk",
+    "imagem": "https://i.ytimg.com/vi/UOEUig_DQlk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T05:59:37+00:00",
+  "atualizado": "2026-12-02T05:59:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-grotti-cheeta-carro-secreto",
+  "titulo": "Grotti Cheeta (Carro Secreto)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Supercarro gratuito obtido ao completar um desafio de fotografia de murais espalhados pela cidade.",
+  "resumo_original": "Supercarro secreto grátis no GTA 6!",
+  "passos": [
+   "Ative o desafio através de um anúncio na rede social do jogo (recomenda-se fazer no Capítulo 3).",
+   "Encontre e fotografe cinco murais espalhados por Vice City (incluindo um em Rock Ridge e um em um trem grafitado).",
+   "Dirija-se à garagem secreta após completar as fotos.",
+   "Insira a senha '1010' para abrir a garagem e resgatar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem Secreta",
+    "onde": "Vice City",
+    "detalhe": "Local de acesso ao carro após completar o desafio de murais"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um suposto conteúdo de GTA 6, jogo ainda não lançado com essas funcionalidades confirmadas. O autor admite que ainda precisa confirmar detalhes sobre a disponibilidade do anúncio, indicando possível especulação ou conteúdo não verificado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jXxEAHFjKbk",
+    "autor": "Max Vianna",
+    "titulo": "NÃO PERCA ESSE SUPERCARRO SECRETO GRÁTIS! - Cheeta Grotti 1010 - GTA 6",
+    "video_id": "jXxEAHFjKbk",
+    "imagem": "https://i.ytimg.com/vi/jXxEAHFjKbk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T05:59:11+00:00",
+  "atualizado": "2026-12-02T05:59:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-a-icegem-jewelers",
+  "titulo": "Roubo à Icegem Jewelers",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para realizar um roubo à joalheria Icegem sem acionar alarmes ou atrair a polícia.",
+  "resumo_original": "How to easily rob jewelry stores (no cops, no alarms) Icegem Jewelers",
+  "passos": [
+   "Entre na Icegem Jewelers.",
+   "Aborde os funcionários ou mantenha controle da área para evitar que acionem o alarme."
+  ],
+  "locais": [
+   {
+    "nome": "Icegem Jewelers",
+    "onde": "",
+    "detalhe": "Joalheria onde ocorre o roubo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de entretenimento e não demonstra um método técnico ou passo a passo confiável que justifique as afirmações de 'sem policiais' ou 'sem alarmes' no jogo, servindo apenas como uma demonstração visual vaga.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lB8hDTIVTGM",
+    "autor": "Jaycerr",
+    "titulo": "The PERFECT Robbery Guide (No Cops, No Alarms) 🤯👀 | GTA 6",
+    "video_id": "lB8hDTIVTGM",
+    "imagem": "https://i.ytimg.com/vi/lB8hDTIVTGM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T05:59:07+00:00",
+  "atualizado": "2026-12-02T05:59:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-rare-revolver",
+  "titulo": "Rare Revolver",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um revólver raro de aparência clássica.",
+  "resumo_original": "Rare Revolver",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo e utiliza imagens geradas ou de outros jogos. Não há confirmação oficial da existência ou localização desta arma no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0WuehqYsL-A",
+    "autor": "Xakon Gaming",
+    "titulo": "3 SECRET Legendary Weapons in GTA 6",
+    "video_id": "0WuehqYsL-A",
+    "imagem": "https://i.ytimg.com/vi/0WuehqYsL-A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T05:58:26+00:00",
+  "atualizado": "2026-12-02T05:58:26+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-gold-lmg",
+  "titulo": "Gold LMG",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma metralhadora leve (LMG) com acabamento dourado.",
+  "resumo_original": "Gold LMG",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo e utiliza imagens geradas ou de outros jogos. Não há confirmação oficial da existência ou localização desta arma no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0WuehqYsL-A",
+    "autor": "Xakon Gaming",
+    "titulo": "3 SECRET Legendary Weapons in GTA 6",
+    "video_id": "0WuehqYsL-A",
+    "imagem": "https://i.ytimg.com/vi/0WuehqYsL-A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T05:58:25+00:00",
+  "atualizado": "2026-12-02T05:58:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-rail-shotgun",
+  "titulo": "Rail Shotgun",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma escopeta com design futurista denominada Rail Shotgun.",
+  "resumo_original": "Rail Shotgun",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo e utiliza imagens geradas ou de outros jogos. Não há confirmação oficial da existência ou localização desta arma no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0WuehqYsL-A",
+    "autor": "Xakon Gaming",
+    "titulo": "3 SECRET Legendary Weapons in GTA 6",
+    "video_id": "0WuehqYsL-A",
+    "imagem": "https://i.ytimg.com/vi/0WuehqYsL-A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T05:58:25+00:00",
+  "atualizado": "2026-12-02T05:58:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-no-armazem-apollo-aggregates",
+  "titulo": "Glitch de Dinheiro Infinito no Armazém Apollo Aggregates",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Explore o respawn de itens dentro do armazém Apollo Aggregates para acumular loot rapidamente e vender em Brian's Lockup.",
+  "resumo_original": "Loot the Apollo Aggregates warehouse, stash the bags in your vehicle, save and reload, and the loot comes straight back.",
+  "passos": [
+   "Vá até o armazém Apollo Aggregates com um veículo de carga (caminhonete recomendada).",
+   "Saqueie o caminhão de ursos de pelúcia, a cocaína, o cofre e a bolsa de dinheiro no local.",
+   "Coloque as bolsas no seu veículo.",
+   "Salve o jogo e carregue o save recém-criado para resetar o estoque do armazém.",
+   "Repita o processo e venda os itens em Brian's Lockup (código 7700).",
+   "Deposite ou receba o dinheiro na caixa de correio da casa do Jason."
+  ],
+  "locais": [
+   {
+    "nome": "Apollo Aggregates",
+    "onde": "Leste de Hamlet, South Vice-Dale County",
+    "detalhe": "Armazém com itens de loot"
+   },
+   {
+    "nome": "Brian's Lockup",
+    "onde": "Key Lento",
+    "detalhe": "Local de venda com código 7700"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um suposto glitch de jogo ainda não lançado oficialmente, tratando-se de conteúdo especulativo ou fake.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pozUFVUCahs",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: $1,000,000 IN MINUTES!!",
+    "video_id": "pozUFVUCahs",
+    "imagem": "https://i.ytimg.com/vi/pozUFVUCahs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3kCczFnNcLI",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCHES: MAKE $1,000,000 AN HOUR!",
+    "video_id": "3kCczFnNcLI",
+    "imagem": "https://i.ytimg.com/vi/3kCczFnNcLI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=E51b38M3Z6Q",
+    "autor": "Front Runnah",
+    "titulo": "$1.4 MILLION Money Glitch in minutes! 🤯 The GTA 6 Unlimited Money Method!  #gta6 #gta",
+    "video_id": "E51b38M3Z6Q",
+    "imagem": "https://i.ytimg.com/vi/E51b38M3Z6Q/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=C3K_gexFoUw",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH AFTER PATCH: $1,000,000 IN MINUTES!!",
+    "video_id": "C3K_gexFoUw",
+    "imagem": "https://i.ytimg.com/vi/C3K_gexFoUw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T20:38:03+00:00",
+  "atualizado": "2026-12-02T05:58:17+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-locais-lucrativos-para-roubos",
+  "titulo": "Locais lucrativos para roubos",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "O vídeo menciona a existência de bancos, cofres, caminhões-fortes e joalherias em Leonida como fontes de dinheiro rápido, porém não especifica os locais exatos no mapa.",
+  "resumo_original": "The video explores the best money-making methods, including multiple bank robberies, secret bank vault loot, armored truck tips, and easy jewelry store heists.",
+  "passos": [
+   "Explore o mapa de Leonida",
+   "Identifique bancos, joalherias ou caminhões-fortes para assaltar",
+   "Maximize os lucros durante o roubo",
+   "Realize uma fuga limpa"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e não apresenta gameplay real ou localizações específicas no mapa, apenas menciona de forma genérica atividades possíveis no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2sGU8WGwpq0",
+    "autor": "Hazard",
+    "titulo": "The BEST Places to Make Money FAST in GTA 6",
+    "video_id": "2sGU8WGwpq0",
+    "imagem": "https://i.ytimg.com/vi/2sGU8WGwpq0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T05:58:13+00:00",
+  "atualizado": "2026-12-02T05:58:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bugatti-thrax",
+  "titulo": "Bugatti Thrax",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O carro mais rápido do jogo, disponível em uma garagem na sede (HQ).",
+  "resumo_original": "Bugatti Thrax (FASTEST Car in GTA 6)",
+  "passos": [
+   "Vá até a garagem da sede (HQ).",
+   "Utilize o código 8554013 para acessar."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem HQ Thrax",
+    "onde": "HQ",
+    "detalhe": "Código de acesso: 8554013"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O criador do vídeo menciona que o método pode ser um erro (glitch) e estar sujeito a correção pela desenvolvedora.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7C4w2eLLjiM",
+    "autor": "Caspahz",
+    "titulo": "25 BEST Free Cars in GTA 6 (Locations + Which to Keep)",
+    "video_id": "7C4w2eLLjiM",
+    "imagem": "https://i.ytimg.com/vi/7C4w2eLLjiM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T05:58:05+00:00",
+  "atualizado": "2026-12-02T05:58:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-coquette-classico-enferrujado",
+  "titulo": "Coquette Clássico Enferrujado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo clássico localizado dentro de uma garagem fechada por código.",
+  "resumo_original": "Rusty Classic Coquette",
+  "passos": [
+   "Vá até o local da garagem.",
+   "Insira o código 092319 para abrir."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem do Coquette",
+    "onde": "Mapa",
+    "detalhe": "Código: 092319"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não especifica as coordenadas exatas no mapa, apenas cita códigos de acesso.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7C4w2eLLjiM",
+    "autor": "Caspahz",
+    "titulo": "25 BEST Free Cars in GTA 6 (Locations + Which to Keep)",
+    "video_id": "7C4w2eLLjiM",
+    "imagem": "https://i.ytimg.com/vi/7C4w2eLLjiM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T05:58:05+00:00",
+  "atualizado": "2026-12-02T05:58:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-supercarro-do-valet",
+  "titulo": "Supercarro do Valet",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Supercarro obtido através do manobrista durante o Capítulo 4.",
+  "resumo_original": "Valet Steal Supercar (Chapter 4)",
+  "passos": [
+   "Avance até o Capítulo 4 da história.",
+   "Localize o manobrista e obtenha o carro."
+  ],
+  "locais": [
+   {
+    "nome": "Local do Valet",
+    "onde": "Ambiente de missão",
+    "detalhe": "Disponível no Capítulo 4"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Informação genérica sem localização precisa no mapa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7C4w2eLLjiM",
+    "autor": "Caspahz",
+    "titulo": "25 BEST Free Cars in GTA 6 (Locations + Which to Keep)",
+    "video_id": "7C4w2eLLjiM",
+    "imagem": "https://i.ytimg.com/vi/7C4w2eLLjiM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T05:58:05+00:00",
+  "atualizado": "2026-12-02T05:58:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-lamborghini-urus",
+  "titulo": "Lamborghini Urus",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "SUV de alta performance ideal para realizar roubos.",
+  "resumo_original": "Lamborghini Urus (Best Robbery SUV)",
+  "passos": [
+   "Localize o veículo conforme mostrado no guia."
+  ],
+  "locais": [
+   {
+    "nome": "Localização de spawn",
+    "onde": "",
+    "detalhe": "Consulte o timestamp 11:32 do vídeo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo não fornece a localização textual, apenas indicação visual por vídeo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7C4w2eLLjiM",
+    "autor": "Caspahz",
+    "titulo": "25 BEST Free Cars in GTA 6 (Locations + Which to Keep)",
+    "video_id": "7C4w2eLLjiM",
+    "imagem": "https://i.ytimg.com/vi/7C4w2eLLjiM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T05:58:05+00:00",
+  "atualizado": "2026-12-02T05:58:05+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-glitch-de-duplicacao-de-bolsas-de-espolios",
   "titulo": "Glitch de Duplicação de Bolsas de Espólios",
   "categoria": "heist",
@@ -1430,123 +2196,6 @@
   "criado": "2026-11-27T16:58:29+00:00",
   "atualizado": "2026-12-01T17:45:38+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
-  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
-  "passos": [
-   "Ser recrutado pelo criminoso Raul Bautista",
-   "Planejar a operação com a equipe",
-   "Executar o assalto ao banco Sinfrontera"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 3",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-01T17:45:35+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-01T17:45:35+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltrar-se na organização de Kordell Grant",
-   "Coletar informações sobre a segurança",
-   "Executar o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-01T17:45:35+00:00",
-  "status": "retido"
  },
  {
   "id": "farm-trafico-com-brian-s-boat-works-marina",
@@ -3608,69 +4257,6 @@
   "status": "retido"
  },
  {
-  "id": "farm-glitch-de-dinheiro-infinito-no-armazem-apollo-aggregates",
-  "titulo": "Glitch de Dinheiro Infinito no Armazém Apollo Aggregates",
-  "categoria": "farm",
-  "regiao": "Vice City",
-  "resumo": "Explore o respawn de itens dentro do armazém Apollo Aggregates para acumular loot rapidamente e vender em Brian's Lockup.",
-  "resumo_original": "Loot the Apollo Aggregates warehouse, stash the bags in your vehicle, save and reload, and the loot comes straight back.",
-  "passos": [
-   "Vá até o armazém Apollo Aggregates com um veículo de carga (caminhonete recomendada).",
-   "Saqueie o caminhão de ursos de pelúcia, a cocaína, o cofre e a bolsa de dinheiro no local.",
-   "Coloque as bolsas no seu veículo.",
-   "Salve o jogo e carregue o save recém-criado para resetar o estoque do armazém.",
-   "Repita o processo e venda os itens em Brian's Lockup (código 7700).",
-   "Deposite ou receba o dinheiro na caixa de correio da casa do Jason."
-  ],
-  "locais": [
-   {
-    "nome": "Apollo Aggregates",
-    "onde": "Leste de Hamlet, South Vice-Dale County",
-    "detalhe": "Armazém com itens de loot"
-   },
-   {
-    "nome": "Brian's Lockup",
-    "onde": "Key Lento",
-    "detalhe": "Local de venda com código 7700"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Variável",
-  "ganho": 1000000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata de um suposto glitch de jogo ainda não lançado oficialmente, tratando-se de conteúdo especulativo ou fake.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pozUFVUCahs",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: $1,000,000 IN MINUTES!!",
-    "video_id": "pozUFVUCahs",
-    "imagem": "https://i.ytimg.com/vi/pozUFVUCahs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=3kCczFnNcLI",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCHES: MAKE $1,000,000 AN HOUR!",
-    "video_id": "3kCczFnNcLI",
-    "imagem": "https://i.ytimg.com/vi/3kCczFnNcLI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=E51b38M3Z6Q",
-    "autor": "Front Runnah",
-    "titulo": "$1.4 MILLION Money Glitch in minutes! 🤯 The GTA 6 Unlimited Money Method!  #gta6 #gta",
-    "video_id": "E51b38M3Z6Q",
-    "imagem": "https://i.ytimg.com/vi/E51b38M3Z6Q/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T20:38:03+00:00",
-  "atualizado": "2026-12-01T06:00:57+00:00",
-  "status": "confirmado"
- },
- {
   "id": "farm-gestao-de-dinheiro-via-atm",
   "titulo": "Gestão de Dinheiro via ATM",
   "categoria": "farm",
@@ -5563,45 +6149,6 @@
   "criado": "2026-11-30T20:38:43+00:00",
   "atualizado": "2026-11-30T20:38:43+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-assalto-ao-delights",
-  "titulo": "Assalto ao Delights",
-  "categoria": "heist",
-  "regiao": "Port Gellhorn",
-  "resumo": "Roubo realizado pela dupla com a ajuda de Vicki, uma dançarina do local.",
-  "resumo_original": "Jason and Lucia begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
-  "passos": [
-   "Conheça Vicki em Delights",
-   "Planeje o roubo",
-   "Execute a ação"
-  ],
-  "locais": [
-   {
-    "nome": "Delights",
-    "onde": "Port Gellhorn",
-    "detalhe": "Clube onde Vicki trabalha"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 2",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-25T13:05:13+00:00",
-  "atualizado": "2026-11-30T20:38:40+00:00",
-  "status": "retido"
  },
  {
   "id": "car-lista-de-veiculos-de-leonida",
@@ -9459,37 +10006,6 @@
   "criado": "2026-11-30T00:44:56+00:00",
   "atualizado": "2026-11-30T00:44:56+00:00",
   "status": "retido"
- },
- {
-  "id": "gun-armas-de-gta-vi",
-  "titulo": "Armas de GTA VI",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Lista completa de armamentos dividida por categorias, confirmada para o estado de Leonida.",
-  "resumo_original": "The following table lists weapons appearing in Grand Theft Auto VI.",
-  "passos": [
-   "Consulte a lista de classificações: Melee, Pistols, Revolvers, Shotguns, SMGs, Assault rifles, Tactical rifles, Sniper rifles, Machine guns, Launchers e Thrown."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI/table",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:28+00:00",
-  "atualizado": "2026-11-29T20:52:09+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-bugatti-divo-gratuita",
