@@ -1,5 +1,507 @@
 [
  {
+  "id": "heist-glitch-de-duplicacao-de-bolsas-de-espolios",
+  "titulo": "Glitch de Duplicação de Bolsas de Espólios",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método de duplicação de bolsas de espólios para maximizar lucros vendendo para NPC's receptadores.",
+  "resumo_original": "Duplicação de bolsas de espólios (stash bags) e venda para Tyrone ou Yasmani.",
+  "passos": [
+   "Obtenha a bolsa de espólios (stash bag).",
+   "Ao soltar a bolsa no chão, não mova o personagem, apenas use a câmera para pegá-la novamente.",
+   "Venda as bolsas duplicadas para Tyrone (narcóticos) ou Yasmani (joias)."
+  ],
+  "locais": [
+   {
+    "nome": "Tyrone ou Yasmani",
+    "onde": "Não especificado",
+    "detalhe": "Compradores de itens (receptadores)"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é um glitch sensacionalista de um jogo que ainda não foi lançado oficialmente na data simulada pelo vídeo; pode se tratar de material especulativo ou fake.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TH2_LYjN7aA",
+    "autor": "Bosco Play",
+    "titulo": "COMO FICAR RICO FÁCIL no GTA 6 (PÓS PATCH)",
+    "video_id": "TH2_LYjN7aA",
+    "imagem": "https://i.ytimg.com/vi/TH2_LYjN7aA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T01:34:22+00:00",
+  "atualizado": "2026-12-02T01:34:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-caminhonete-laranja-vapid",
+  "titulo": "Caminhonete Laranja (Vapid)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo off-road de cor laranja, possivelmente um modelo raro da marca Vapid exibido em cenas do trailer.",
+  "resumo_original": "Caminhonete laranja exibida no trailer do GTA 6.",
+  "passos": [
+   "O vídeo não fornece um método de obtenção ou localização específica."
+  ],
+  "locais": [
+   {
+    "nome": "Não informado",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que apenas exibe um veículo do trailer, sem fornecer localização, método de obtenção ou prova concreta de que o veículo é um item colecionável ou raro capturável.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HPL-bJTrjU0",
+    "autor": "CKX",
+    "titulo": "NÃO PERCA ESSE CARRO RARO NO GTA 6 #gta6 #gta6dicas #gtavi  #gta  #gta6locations",
+    "video_id": "HPL-bJTrjU0",
+    "imagem": "https://i.ytimg.com/vi/HPL-bJTrjU0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T01:34:18+00:00",
+  "atualizado": "2026-12-02T01:34:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-vapid-smuggler-caracara",
+  "titulo": "Vapid Smuggler Caracara",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Veículo disponível no esconderijo Brooks Boatworks que pode ser roubado e vendido.",
+  "resumo_original": "The orange Vapid Smuggler Caracara (worth $6,325).",
+  "passos": [
+   "Durante o assalto ao Brooks Boatworks, capture o veículo no local.",
+   "Utilize a caminhonete para escapar do local caso não haja policiais cercando a área."
+  ],
+  "locais": [
+   {
+    "nome": "Brooks Boatworks",
+    "onde": "Nordeste de Port Gellhorn",
+    "detalhe": "Estacionada no pátio do esconderijo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Não especificado",
+  "ganho": 6325,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=O_4BX8VTuDk",
+    "autor": "XRAY-ED",
+    "titulo": "GTA 6 Easy EARLY Money: Gang Hideout Hit (Chapter 2)",
+    "video_id": "O_4BX8VTuDk",
+    "imagem": "https://i.ytimg.com/vi/O_4BX8VTuDk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UPWQjkVzz1c",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: 5 carros raros em Port Gellhorn (onde achar)",
+    "video_id": "UPWQjkVzz1c",
+    "imagem": "https://i.ytimg.com/vi/UPWQjkVzz1c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T00:46:33+00:00",
+  "atualizado": "2026-12-02T01:34:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-karin-busted-cheater-rebel",
+  "titulo": "Karin Busted Cheater Rebel",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Veículo pichado encontrado em uma área residencial de trailers.",
+  "resumo_original": "Karin Busted Cheater Rebel: quintal de um trailer na Ignatius Rd, no oeste. Todo pichado.",
+  "passos": [
+   "Dirija-se ao oeste de Port Gellhorn e procure no quintal de um trailer na Ignatius Rd."
+  ],
+  "locais": [
+   {
+    "nome": "Ignatius Rd",
+    "onde": "Port Gellhorn",
+    "detalhe": "Quintal de um trailer na parte oeste"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UPWQjkVzz1c",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: 5 carros raros em Port Gellhorn (onde achar)",
+    "video_id": "UPWQjkVzz1c",
+    "imagem": "https://i.ytimg.com/vi/UPWQjkVzz1c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T01:34:15+00:00",
+  "atualizado": "2026-12-02T01:34:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-declasse-fruit-outlet-walton",
+  "titulo": "Declasse Fruit Outlet Walton",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Carro utilitário encontrado na entrada de uma banca de frutas.",
+  "resumo_original": "Declasse Fruit Outlet Walton: na entrada da Leonida Fruit Outlet, banca de frutas na US-9.",
+  "passos": [
+   "Vá até a rodovia US-9 e procure na entrada da Leonida Fruit Outlet."
+  ],
+  "locais": [
+   {
+    "nome": "Leonida Fruit Outlet",
+    "onde": "US-9",
+    "detalhe": "Banca de frutas"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UPWQjkVzz1c",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: 5 carros raros em Port Gellhorn (onde achar)",
+    "video_id": "UPWQjkVzz1c",
+    "imagem": "https://i.ytimg.com/vi/UPWQjkVzz1c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T01:34:15+00:00",
+  "atualizado": "2026-12-02T01:34:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-vapid-truth-justice-caracara",
+  "titulo": "Vapid Truth & Justice Caracara",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Veículo raro sem rastreador, facilitando o roubo sem chamar atenção.",
+  "resumo_original": "Vapid Truth & Justice Caracara: galpão da Kolt & Associates (June Warehouse), na US-9 com a Glenwood Ave.",
+  "passos": [
+   "Vá até o cruzamento da US-9 com a Glenwood Ave.",
+   "Entre no galpão da Kolt & Associates (June Warehouse) para localizar o carro.",
+   "Saia com o veículo, pois ele não possui rastreador."
+  ],
+  "locais": [
+   {
+    "nome": "June Warehouse (Kolt & Associates)",
+    "onde": "US-9 com Glenwood Ave",
+    "detalhe": "Galpão"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UPWQjkVzz1c",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: 5 carros raros em Port Gellhorn (onde achar)",
+    "video_id": "UPWQjkVzz1c",
+    "imagem": "https://i.ytimg.com/vi/UPWQjkVzz1c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T01:34:15+00:00",
+  "atualizado": "2026-12-02T01:34:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-annis-drifter-elegy",
+  "titulo": "Annis Drifter Elegy",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Veículo de corrida guardado em uma garagem no autódromo local.",
+  "resumo_original": "Annis Drifter Elegy: numa garagem do Gellhorn International Raceway, no sul.",
+  "passos": [
+   "Vá até o Gellhorn International Raceway no sul de Port Gellhorn.",
+   "Procure dentro de uma das garagens.",
+   "O veículo pode ser registrado na Watkins Auto Parts por $14.250."
+  ],
+  "locais": [
+   {
+    "nome": "Gellhorn International Raceway",
+    "onde": "Sul de Port Gellhorn",
+    "detalhe": "Dentro de uma garagem"
+   },
+   {
+    "nome": "Watkins Auto Parts",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local de registro"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UPWQjkVzz1c",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: 5 carros raros em Port Gellhorn (onde achar)",
+    "video_id": "UPWQjkVzz1c",
+    "imagem": "https://i.ytimg.com/vi/UPWQjkVzz1c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T01:34:15+00:00",
+  "atualizado": "2026-12-02T01:34:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-ao-aeroporto-vcia-takedown",
+  "titulo": "Roubo ao Aeroporto (VCIA Takedown)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Missão de assalto de Capítulo 4 envolvendo infiltração furtiva no aeroporto, tiroteio e perseguição aérea.",
+  "resumo_original": "Chapter 4 heist, including stealth, combat, and airplane chase.",
+  "passos": [
+   "Obtenha o disfarce",
+   "Faça a escolha de diálogo correta no elevador",
+   "Passe pelo terminal de rede de forma furtiva",
+   "Arrombe o cofre e capture Omar",
+   "Carregue o dinheiro e sobreviva ao tiroteio",
+   "Defenda a posição como Lucia e persiga o avião",
+   "Derrote o chefe no avião e escape da NOOSE"
+  ],
+  "locais": [
+   {
+    "nome": "Aeroporto de Vice City",
+    "onde": "Vice City",
+    "detalhe": "Local principal da missão VCIA Takedown"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Aprox. 8 minutos (baseado no vídeo)",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cGpq5Tmg3_Q",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 -- VCIA TAKEDOWN 100% Guide (Airport Heist)",
+    "video_id": "cGpq5Tmg3_Q",
+    "imagem": "https://i.ytimg.com/vi/cGpq5Tmg3_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T01:34:09+00:00",
+  "atualizado": "2026-12-02T01:34:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-lmg-6-lendaria-de-francisco",
+  "titulo": "LMG-6 Lendária de Francisco",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Arma única e permanentemente perdível encontrada durante a missão do aeroporto.",
+  "resumo_original": "Francisco's Legendary LMG-6, a permanently missable weapon.",
+  "passos": [
+   "Durante a missão VCIA Takedown, avance até a etapa de fuga",
+   "Localize a arma antes de concluir a missão para não perdê-la"
+  ],
+  "locais": [
+   {
+    "nome": "Avião do Roubo",
+    "onde": "Aeroporto de Vice City",
+    "detalhe": "A arma está localizada durante a sequência final da missão"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "Esta arma é permanentemente perdível se não for coletada durante a missão.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cGpq5Tmg3_Q",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 -- VCIA TAKEDOWN 100% Guide (Airport Heist)",
+    "video_id": "cGpq5Tmg3_Q",
+    "imagem": "https://i.ytimg.com/vi/cGpq5Tmg3_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T01:34:09+00:00",
+  "atualizado": "2026-12-02T01:34:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-de-cofres-de-banco",
+  "titulo": "Roubo de Cofres de Banco",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para realizar roubos em cofres de banco para obter lucros rápidos, contornando o tempo de recarga.",
+  "resumo_original": "Robbing Bank Vaults to make $250,000 every 5 minutes by bypassing cooldowns.",
+  "passos": [
+   "Identifique os horários em que os cofres dos bancos estão abertos.",
+   "Realize o roubo quando o cofre estiver com capacidade máxima de dinheiro e itens.",
+   "Utilize o método de pular o tempo de recarga (cooldown) mencionado no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Cofres de Banco",
+    "onde": "",
+    "detalhe": "Interior dos bancos em Leonida."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "5 minutos",
+  "ganho": 250000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui caráter sensacionalista (clickbait). Não há imagens reais de jogabilidade de GTA 6 que comprovem a existência dessa mecânica de roubo de bancos no jogo até o momento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WkT4OVBPejA",
+    "autor": "Fresh Gaming",
+    "titulo": "$250,000 Every 5 MINUTES Robbing Bank Vaults in GTA 6 Money Guide! ($1,000,000/Hour & NO COPS)",
+    "video_id": "WkT4OVBPejA",
+    "imagem": "https://i.ytimg.com/vi/WkT4OVBPejA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T01:34:02+00:00",
+  "atualizado": "2026-12-02T01:34:02+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-desert-eagle-lendaria",
+  "titulo": "Desert Eagle Lendária",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização de uma suposta arma rara Desert Eagle.",
+  "resumo_original": "Legendary Deagle location.",
+  "passos": [
+   "Vá até o local indicado no mapa no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Local desconhecido",
+    "onde": "Sul de Kelly County",
+    "detalhe": "Ponto marcado no mapa exibido no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens genéricas de mapa que não confirmam a existência de armas ou carros raros no GTA 6, tratando-se de conteúdo especulativo ou clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TBoI4fT6kIA",
+    "autor": "Tsamm",
+    "titulo": "RARE Desert Eagle and Car locations in GTA 6 #gta6 #gtavi #gta #grandtheftauto6 #grandtheftautovi",
+    "video_id": "TBoI4fT6kIA",
+    "imagem": "https://i.ytimg.com/vi/TBoI4fT6kIA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T01:33:58+00:00",
+  "atualizado": "2026-12-02T01:33:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-muscle-raro",
+  "titulo": "Carro Muscle Raro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um suposto carro muscle raro.",
+  "resumo_original": "Rare muscle car location.",
+  "passos": [
+   "Vá até o local indicado no mapa no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Local desconhecido",
+    "onde": "Sul de Kelly County",
+    "detalhe": "Ponto marcado no mapa exibido no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens genéricas de mapa que não confirmam a existência de armas ou carros raros no GTA 6, tratando-se de conteúdo especulativo ou clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TBoI4fT6kIA",
+    "autor": "Tsamm",
+    "titulo": "RARE Desert Eagle and Car locations in GTA 6 #gta6 #gtavi #gta #grandtheftauto6 #grandtheftautovi",
+    "video_id": "TBoI4fT6kIA",
+    "imagem": "https://i.ytimg.com/vi/TBoI4fT6kIA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T01:33:58+00:00",
+  "atualizado": "2026-12-02T01:33:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartas-colecionaveis-collectible-cards",
+  "titulo": "Cartas Colecionáveis (Collectible Cards)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "O vídeo é uma introdução a uma série sobre a localização das cartas colecionáveis em GTA 6. Não há locais específicos, métodos ou informações úteis reveladas nesta parte introdutória.",
+  "resumo_original": "Finding every collectible card in GTA 6 so you don't have to.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é apenas um anúncio introdutório de uma série e não fornece nenhuma localização real ou guia de como encontrar as cartas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kLZH6MArWLQ",
+    "autor": "Spiretec",
+    "titulo": "GTA Collectible Cards Guide - Part 1  #gta6 #guide #collectibles",
+    "video_id": "kLZH6MArWLQ",
+    "imagem": "https://i.ytimg.com/vi/kLZH6MArWLQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T01:33:52+00:00",
+  "atualizado": "2026-12-02T01:33:52+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-poupanca-da-familia-buckme",
   "titulo": "Poupança da Família (BuckMe)",
   "categoria": "farm",
@@ -29932,44 +30434,6 @@
   "dificuldade": 2,
   "tempo": "Não especificado",
   "ganho": 13500,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=O_4BX8VTuDk",
-    "autor": "XRAY-ED",
-    "titulo": "GTA 6 Easy EARLY Money: Gang Hideout Hit (Chapter 2)",
-    "video_id": "O_4BX8VTuDk",
-    "imagem": "https://i.ytimg.com/vi/O_4BX8VTuDk/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T00:46:33+00:00",
-  "atualizado": "2026-11-24T00:46:33+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-vapid-smuggler-caracara",
-  "titulo": "Vapid Smuggler Caracara",
-  "categoria": "car",
-  "regiao": "Port Gellhorn",
-  "resumo": "Veículo disponível no esconderijo Brooks Boatworks que pode ser roubado e vendido.",
-  "resumo_original": "The orange Vapid Smuggler Caracara (worth $6,325).",
-  "passos": [
-   "Durante o assalto ao Brooks Boatworks, capture o veículo no local.",
-   "Utilize a caminhonete para escapar do local caso não haja policiais cercando a área."
-  ],
-  "locais": [
-   {
-    "nome": "Brooks Boatworks",
-    "onde": "Nordeste de Port Gellhorn",
-    "detalhe": "Estacionada no pátio do esconderijo"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Não especificado",
-  "ganho": 6325,
   "spoiler": false,
   "confianca": "alta",
   "alerta": "",
