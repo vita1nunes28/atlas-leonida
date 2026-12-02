@@ -1,5 +1,436 @@
 [
  {
+  "id": "car-gauntlet-interceptor-viatura",
+  "titulo": "Gauntlet Interceptor (Viatura)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Viatura policial baseada no modelo Gauntlet Hellfire, utilizada pela Leonida Highway Patrol.",
+  "resumo_original": "Police variant of the Gauntlet Hellfire with a black and tan livery.",
+  "passos": [
+   "Identifique a viatura pelas cores preta e bege (tan) nas rodovias de Leonida."
+  ],
+  "locais": [
+   {
+    "nome": "Rodovias de Leonida",
+    "onde": "Estado de Leonida",
+    "detalhe": "Avistada no primeiro trailer do jogo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Leonida_Highway_Patrol",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Leonida Highway Patrol",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T16:54:14+00:00",
+  "atualizado": "2026-12-02T13:47:59+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carros-de-containers",
+  "titulo": "Carros de Containers",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O autor menciona a existência de carros escondidos em containers no GTA 6, mas não apresenta provas, localizações ou imagens reais do jogo.",
+  "resumo_original": "5 melhores carros de containers que você precisa pegar em GTA 6!!",
+  "passos": [
+   "Nenhum passo foi fornecido pelo autor."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo/clickbait. Não há evidências de que o sistema de 'carros em containers' mencionado exista ou que as imagens utilizadas sejam de gameplay real do GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Y8hmqf8ZcU8",
+    "autor": "Hochmann",
+    "titulo": "5 melhores carros de containers que você precisa pegar em GTA 6!!",
+    "video_id": "Y8hmqf8ZcU8",
+    "imagem": "https://i.ytimg.com/vi/Y8hmqf8ZcU8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T13:47:57+00:00",
+  "atualizado": "2026-12-02T13:47:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-a-richardson-jewelry-diamonds",
+  "titulo": "Roubo à Richardson Jewelry & Diamonds",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto furtivo para os trabalhos de joalheria de Yasmani, visando furtar o anel de diamante sem acionar a polícia.",
+  "resumo_original": "Perfect heist at Richardson Jewelry & Diamonds for Yasmani's jewelry jobs, undetected.",
+  "passos": [
+   "Vá até a Richardson Jewelry & Diamonds à noite com Lucia e Jason.",
+   "Posicione um personagem na entrada e outro no interior da loja.",
+   "Afaste-se para um canto, saque uma arma silenciada e mire nos braços do guarda e do funcionário.",
+   "Nocauteie o último funcionário.",
+   "Quebre o painel de alarme e desative-o imediatamente para evitar a chegada da polícia.",
+   "Destrua o sistema de monitoramento de câmeras.",
+   "Use o código (exemplo: 6815) para abrir o cofre e pegar o anel de diamante.",
+   "Saia quebrando as vitrines, pegue o dinheiro do caixa e fuja rapidamente."
+  ],
+  "locais": [
+   {
+    "nome": "Richardson Jewelry & Diamonds",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Noturno",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "O código do cofre pode variar conforme o jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UofYM0t6zTo",
+    "autor": "Kibbles Gaming",
+    "titulo": "GTA 6 Hit Richardson Jewelry Guide Perfect Heist, Yasmani's Jewelry Jobs, Undetected no Cops",
+    "video_id": "UofYM0t6zTo",
+    "imagem": "https://i.ytimg.com/vi/UofYM0t6zTo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T13:47:53+00:00",
+  "atualizado": "2026-12-02T13:47:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-esconderijo-no-tunel-ferroviario",
+  "titulo": "Esconderijo no Túnel Ferroviário",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Utilize o túnel ferroviário como um local seguro para perder o nível de procurado de 5 estrelas.",
+  "resumo_original": "Use the railway tunnel as a safe location to lose a 5 star wanted level.",
+  "passos": [
+   "Ao atingir 5 estrelas, dirija em direção ao túnel ferroviário mostrado no vídeo.",
+   "Entre no túnel para quebrar a linha de visão dos policiais.",
+   "Permaneça escondido no interior até o nível de procurado desaparecer."
+  ],
+  "locais": [
+   {
+    "nome": "Túnel Ferroviário",
+    "onde": "Trilhos de trem",
+    "detalhe": "Entrada de túnel localizada em área remota, ideal para evadir perseguições."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é genérico e utiliza cenas de um jogo para ilustrar uma dica de sobrevivência; não há provas concretas de que este local específico faz parte do mapa final de GTA 6 ou se a mecânica funcionará exatamente como demonstrado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=z7nq5IvcsSE",
+    "autor": "Unknown Player",
+    "titulo": "GTA 6: How To Escape 5 Stars INSTANTLY! Secret Location To Lose The Cops",
+    "video_id": "z7nq5IvcsSE",
+    "imagem": "https://i.ytimg.com/vi/z7nq5IvcsSE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T13:47:42+00:00",
+  "atualizado": "2026-12-02T13:47:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-esconderijo-de-armas-starfish-island",
+  "titulo": "Esconderijo de Armas: Starfish Island",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Contêiner contendo armas, explosivos, munição e colete balístico.",
+  "resumo_original": "Stash containing guns, explosives, ammo, and body armor.",
+  "passos": [
+   "Vá até Starfish Island.",
+   "Use a ferramenta 'Cut-Off Tool' para remover os obstáculos que bloqueiam o contêiner."
+  ],
+  "locais": [
+   {
+    "nome": "Starfish Island",
+    "onde": "Vice City",
+    "detalhe": "Dentro de um contêiner bloqueado"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O autor do vídeo é rotulado como 'Misleading' pela plataforma, o que coloca em dúvida a veracidade da existência dos itens nestes locais específicos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ma-gXhMw8ZU",
+    "autor": "Misleading",
+    "titulo": "3 GTA 6 Weapon Stashes You NEED to Find!",
+    "video_id": "Ma-gXhMw8ZU",
+    "imagem": "https://i.ytimg.com/vi/Ma-gXhMw8ZU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T13:47:37+00:00",
+  "atualizado": "2026-12-02T13:47:37+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-esconderijo-de-armas-norte-de-ambrosia",
+  "titulo": "Esconderijo de Armas: Norte de Ambrosia",
+  "categoria": "gun",
+  "regiao": "Ambrosia",
+  "resumo": "Contêiner com arsenal completo, incluindo explosivos e proteção corporal.",
+  "resumo_original": "Container with a full arsenal, including explosives and body armor.",
+  "passos": [
+   "Viaje até a área ao norte de Ambrosia.",
+   "Utilize a 'Cut-Off Tool' para abrir o caminho através dos obstáculos."
+  ],
+  "locais": [
+   {
+    "nome": "Norte de Ambrosia",
+    "onde": "Ambrosia",
+    "detalhe": "Dentro de um contêiner bloqueado"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O autor do vídeo é rotulado como 'Misleading', indicando possível conteúdo falso ou enganoso.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ma-gXhMw8ZU",
+    "autor": "Misleading",
+    "titulo": "3 GTA 6 Weapon Stashes You NEED to Find!",
+    "video_id": "Ma-gXhMw8ZU",
+    "imagem": "https://i.ytimg.com/vi/Ma-gXhMw8ZU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T13:47:37+00:00",
+  "atualizado": "2026-12-02T13:47:37+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-esconderijo-de-armas-draper-bay",
+  "titulo": "Esconderijo de Armas: Draper Bay",
+  "categoria": "gun",
+  "regiao": "Port Gellhorn",
+  "resumo": "Esconderijo de suprimentos militares localizado em uma ilha.",
+  "resumo_original": "Military supply stash located on an island.",
+  "passos": [
+   "Vá até a ilha em Draper Bay, a oeste de Port Gellhorn.",
+   "Remova os obstáculos que bloqueiam o contêiner usando a 'Cut-Off Tool'."
+  ],
+  "locais": [
+   {
+    "nome": "Ilha em Draper Bay",
+    "onde": "Oeste de Port Gellhorn",
+    "detalhe": "Dentro de um contêiner bloqueado"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O autor do vídeo é rotulado como 'Misleading'; verifique a localização no jogo com cautela.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ma-gXhMw8ZU",
+    "autor": "Misleading",
+    "titulo": "3 GTA 6 Weapon Stashes You NEED to Find!",
+    "video_id": "Ma-gXhMw8ZU",
+    "imagem": "https://i.ytimg.com/vi/Ma-gXhMw8ZU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T13:47:37+00:00",
+  "atualizado": "2026-12-02T13:47:37+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-fuzil-de-assalto-lendario",
+  "titulo": "Fuzil de Assalto Lendário",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização da arma lendária Clunker Assault Rifle em Brooks Boatworks.",
+  "resumo_original": "Legendary Clunker Assault Rifle location at Brooks Boatworks.",
+  "passos": [
+   "Siga até a área de Brooks Boatworks",
+   "Localize a arma conforme o guia"
+  ],
+  "locais": [
+   {
+    "nome": "Brooks Boatworks",
+    "onde": "Brooks Boatworks",
+    "detalhe": "Local onde a arma está escondida"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo sensacionalista típico de clickbait; não há confirmação oficial da existência de armas 'lendárias' com este método.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=t-g_eeXptaQ",
+    "autor": "VanTrek Gaming",
+    "titulo": "PRESIDENT'S SECRET TANK LOCATION IN GTA 6",
+    "video_id": "t-g_eeXptaQ",
+    "imagem": "https://i.ytimg.com/vi/t-g_eeXptaQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lwzDJFunCRs",
+    "autor": "Jay Dunna ",
+    "titulo": "BROOKS BOATWORKS 100% Loot Locations & Safe Code in GTA 6",
+    "video_id": "lwzDJFunCRs",
+    "imagem": "https://i.ytimg.com/vi/lwzDJFunCRs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T04:58:03+00:00",
+  "atualizado": "2026-12-02T13:47:32+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-lanca-foguetes-gratuito",
+  "titulo": "Lança-foguetes Gratuito",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização de um lança-foguetes que pode ser coletado gratuitamente.",
+  "resumo_original": "Free Rocket Launcher location.",
+  "passos": [
+   "Acesse a área de Brooks Boatworks",
+   "Siga até a localização do item (02:25 no vídeo)"
+  ],
+  "locais": [
+   {
+    "nome": "Brooks Boatworks",
+    "onde": "Brooks Boatworks",
+    "detalhe": "Lança-foguetes gratuito"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lwzDJFunCRs",
+    "autor": "Jay Dunna ",
+    "titulo": "BROOKS BOATWORKS 100% Loot Locations & Safe Code in GTA 6",
+    "video_id": "lwzDJFunCRs",
+    "imagem": "https://i.ytimg.com/vi/lwzDJFunCRs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T13:47:32+00:00",
+  "atualizado": "2026-12-02T13:47:32+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-cofres-de-brooks-boatworks",
+  "titulo": "Cofres de Brooks Boatworks",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização dos dois cofres na instalação e os três códigos necessários para abri-los.",
+  "resumo_original": "Two safe locations and three codes for Brooks Boatworks.",
+  "passos": [
+   "Obtenha os três códigos de segurança",
+   "Localize o cofre principal",
+   "Localize o segundo cofre no prédio adjacente"
+  ],
+  "locais": [
+   {
+    "nome": "Cofre Principal",
+    "onde": "Brooks Boatworks",
+    "detalhe": "Localizado conforme o guia (04:00)"
+   },
+   {
+    "nome": "Segundo Cofre",
+    "onde": "Brooks Boatworks",
+    "detalhe": "Localizado no segundo prédio (05:20)"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lwzDJFunCRs",
+    "autor": "Jay Dunna ",
+    "titulo": "BROOKS BOATWORKS 100% Loot Locations & Safe Code in GTA 6",
+    "video_id": "lwzDJFunCRs",
+    "imagem": "https://i.ytimg.com/vi/lwzDJFunCRs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T13:47:32+00:00",
+  "atualizado": "2026-12-02T13:47:32+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-caminhonete-smuggler-caracara",
+  "titulo": "Caminhonete Smuggler Caracara",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização do veículo exclusivo Smuggler Caracara em Brooks Boatworks.",
+  "resumo_original": "Legendary Smuggler Caracara truck location.",
+  "passos": [
+   "Conclua a exploração em Brooks Boatworks",
+   "Localize o veículo (05:35 no vídeo)"
+  ],
+  "locais": [
+   {
+    "nome": "Brooks Boatworks",
+    "onde": "Brooks Boatworks",
+    "detalhe": "Veículo único para roubo"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lwzDJFunCRs",
+    "autor": "Jay Dunna ",
+    "titulo": "BROOKS BOATWORKS 100% Loot Locations & Safe Code in GTA 6",
+    "video_id": "lwzDJFunCRs",
+    "imagem": "https://i.ytimg.com/vi/lwzDJFunCRs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T13:47:32+00:00",
+  "atualizado": "2026-12-02T13:47:32+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "gun-lista-de-armas-disponiveis",
   "titulo": "Lista de Armas Disponíveis",
   "categoria": "gun",
@@ -6536,43 +6967,6 @@
   "criado": "2026-11-30T20:38:21+00:00",
   "atualizado": "2026-11-30T20:38:21+00:00",
   "status": "retido"
- },
- {
-  "id": "car-gauntlet-interceptor-viatura",
-  "titulo": "Gauntlet Interceptor (Viatura)",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Viatura policial baseada no modelo Gauntlet Hellfire, utilizada pela Leonida Highway Patrol.",
-  "resumo_original": "Police variant of the Gauntlet Hellfire with a black and tan livery.",
-  "passos": [
-   "Identifique a viatura pelas cores preta e bege (tan) nas rodovias de Leonida."
-  ],
-  "locais": [
-   {
-    "nome": "Rodovias de Leonida",
-    "onde": "Estado de Leonida",
-    "detalhe": "Avistada no primeiro trailer do jogo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Leonida_Highway_Patrol",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Leonida Highway Patrol",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-30T16:54:14+00:00",
-  "atualizado": "2026-11-30T16:54:14+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-leonida-penitentiary",
@@ -23438,43 +23832,6 @@
   "spoiler": false,
   "confianca": "baixa",
   "alerta": "O vídeo é um conteúdo de especulação/clickbait comum sobre GTA 6; não há evidências confirmadas no jogo que sustentem a existência deste 'tanque do presidente'.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=t-g_eeXptaQ",
-    "autor": "VanTrek Gaming",
-    "titulo": "PRESIDENT'S SECRET TANK LOCATION IN GTA 6",
-    "video_id": "t-g_eeXptaQ",
-    "imagem": "https://i.ytimg.com/vi/t-g_eeXptaQ/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T04:58:03+00:00",
-  "atualizado": "2026-11-26T04:58:03+00:00",
-  "status": "retido"
- },
- {
-  "id": "gun-fuzil-de-assalto-lendario",
-  "titulo": "Fuzil de Assalto Lendário",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Arma rara obtida durante a busca pelo tanque secreto.",
-  "resumo_original": "Legendary assault rifle",
-  "passos": [
-   "Encontre o bunker secreto para obter o item."
-  ],
-  "locais": [
-   {
-    "nome": "Bunkers Secretos",
-    "onde": "",
-    "detalhe": "Dentro das instalações dos bunkers."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo sensacionalista típico de clickbait; não há confirmação oficial da existência de armas 'lendárias' com este método.",
   "fontes": [
    {
     "tipo": "YouTube",
