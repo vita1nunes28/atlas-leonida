@@ -1,5 +1,137 @@
 [
  {
+  "id": "farm-metodo-de-dinheiro-do-randy",
+  "titulo": "Método de Dinheiro do Randy",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para ganhar dinheiro rapidamente envolvendo um personagem chamado Randy, uma ilha de pessoas ricas e um bônus adicional.",
+  "resumo_original": "Tem a ver com o Randy, uma ilha de gente rica e um detalhe que rende um bônus a mais",
+  "passos": [
+   "Localize o Randy.",
+   "Vá até a ilha de pessoas ricas.",
+   "Execute o método para obter o bônus adicional."
+  ],
+  "locais": [
+   {
+    "nome": "Ilha de gente rica",
+    "onde": "Leonida",
+    "detalhe": "Local mencionado como parte do método de ganho de dinheiro."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista/clickbait sem mostrar imagens concretas ou provas do método dentro do jogo, tratando-se apenas de um comentário vago.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0rGMnHCmY74",
+    "autor": "Fora Do Lobby",
+    "titulo": "O SEGREDO DO DAVY JONES PRA GANHAR DINHEIRO NO GTA 6 💰",
+    "video_id": "0rGMnHCmY74",
+    "imagem": "https://i.ytimg.com/vi/0rGMnHCmY74/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T13:53:02+00:00",
+  "atualizado": "2026-12-03T13:53:02+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartas-colecionaveis-raras",
+  "titulo": "Cartas Colecionáveis Raras",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colecionáveis espalhados pelo mapa de GTA 6 que podem ser vendidos por dinheiro.",
+  "resumo_original": "Rare Collectible Cards found throughout the map that can be sold for cash.",
+  "passos": [
+   "Explore o mapa para encontrar as cartas escondidas",
+   "Colete os itens",
+   "Venda a coleção completa por $6.000"
+  ],
+  "locais": [
+   {
+    "nome": "Hamlet Pahn",
+    "onde": "",
+    "detalhe": "Interface do jogo exibe a coleção 'Vice City Narcos' e o valor de venda de $6.000"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 6000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo parece usar imagens editadas ou de um conceito/mod, pois GTA 6 ainda não foi lançado. Não há evidências confirmadas de que este sistema de cartas existirá no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rhHyMTCQiAU",
+    "autor": "KingAlexHD",
+    "titulo": "How to Find RARE COLLECTIBLE CARDS in GTA 6! (EASY LOCATION GUIDE)",
+    "video_id": "rhHyMTCQiAU",
+    "imagem": "https://i.ytimg.com/vi/rhHyMTCQiAU/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Collectibles",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Collectibles",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=J41sNsEWQPo",
+    "autor": "Lootward",
+    "titulo": "GTA 6: All 480 Collectible Cards Locations – One Optimized Route",
+    "video_id": "J41sNsEWQPo",
+    "imagem": "https://i.ytimg.com/vi/J41sNsEWQPo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T08:54:49+00:00",
+  "atualizado": "2026-12-03T13:52:16+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-venda-de-cartas-em-pawn-shops",
+  "titulo": "Venda de Cartas em Pawn Shops",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Cartas colecionáveis podem ser vendidas em casas de penhores para ganhar dinheiro extra sem perder o progresso da coleção.",
+  "resumo_original": "You can sell collected cards at Pawn Shops for extra cash without losing your progress.",
+  "passos": [
+   "Vá até uma casa de penhores (Pawn Shop).",
+   "Venda as cartas coletadas para obter dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Pawn Shops",
+    "onde": "Leonida",
+    "detalhe": "Locais de comércio espalhados pelo mapa."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=J41sNsEWQPo",
+    "autor": "Lootward",
+    "titulo": "GTA 6: All 480 Collectible Cards Locations – One Optimized Route",
+    "video_id": "J41sNsEWQPo",
+    "imagem": "https://i.ytimg.com/vi/J41sNsEWQPo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T13:52:16+00:00",
+  "atualizado": "2026-12-03T13:52:16+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "heist-final-de-jogo-multiplos",
   "titulo": "Final de Jogo (Múltiplos)",
   "categoria": "heist",
@@ -8946,53 +9078,6 @@
   "criado": "2026-11-30T16:53:29+00:00",
   "atualizado": "2026-11-30T16:53:29+00:00",
   "status": "retido"
- },
- {
-  "id": "col-cartas-colecionaveis-raras",
-  "titulo": "Cartas Colecionáveis Raras",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Colecionáveis espalhados pelo mapa de GTA 6 que podem ser vendidos por dinheiro.",
-  "resumo_original": "Rare Collectible Cards found throughout the map that can be sold for cash.",
-  "passos": [
-   "Explore o mapa para encontrar as cartas escondidas",
-   "Colete os itens",
-   "Venda a coleção completa por $6.000"
-  ],
-  "locais": [
-   {
-    "nome": "Hamlet Pahn",
-    "onde": "",
-    "detalhe": "Interface do jogo exibe a coleção 'Vice City Narcos' e o valor de venda de $6.000"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 6000,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo parece usar imagens editadas ou de um conceito/mod, pois GTA 6 ainda não foi lançado. Não há evidências confirmadas de que este sistema de cartas existirá no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=rhHyMTCQiAU",
-    "autor": "KingAlexHD",
-    "titulo": "How to Find RARE COLLECTIBLE CARDS in GTA 6! (EASY LOCATION GUIDE)",
-    "video_id": "rhHyMTCQiAU",
-    "imagem": "https://i.ytimg.com/vi/rhHyMTCQiAU/hqdefault.jpg"
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Collectibles",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Collectibles",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T08:54:49+00:00",
-  "atualizado": "2026-11-30T16:53:17+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-conjunto-de-cartas-nine1nine-dancers",
