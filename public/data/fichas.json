@@ -1,5 +1,238 @@
 [
  {
+  "id": "col-eventos-aleatorios",
+  "titulo": "Eventos Aleatórios",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Encontros e missões curtas que surgem aleatoriamente pelo mapa de Leonida.",
+  "resumo_original": "Random events are encounters and short missions which spawn randomly throughout the state of Leonida.",
+  "passos": [
+   "Explore o estado de Leonida",
+   "Fique atento a ícones ou situações que surgem espontaneamente"
+  ],
+  "locais": [
+   {
+    "nome": "Leonida",
+    "onde": "Todo o estado",
+    "detalhe": "Eventos aparecem de forma randômica em diversas localizações"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Random_Events_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Random Events in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-03T06:07:24+00:00",
+  "atualizado": "2026-12-03T06:07:24+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-lista-de-armas-disponiveis",
+  "titulo": "Lista de Armas Disponíveis",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O jogo apresenta um arsenal vasto composto por pistolas, fuzis de assalto, escopetas, armas de combate corpo a corpo e explosivos de diversos fabricantes.",
+  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-02T10:26:24+00:00",
+  "atualizado": "2026-12-03T06:07:21+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-inconsistente",
+  "titulo": "Glitch de Dinheiro Infinito (Inconsistente)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo alega um método para obter dinheiro rápido no GTA VI através de um bug, porém não apresenta a execução do procedimento.",
+  "resumo_original": "NUEVO GLITCH DE DINERO INFINITO GTA 6 DESPUES DEL PARCHE / 1 MILLON EN SEGUNDOS",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de 'clickbait'. Não mostra qualquer gameplay real, explicação de localização ou passo a passo do método. O conteúdo foca apenas em promover links externos do autor.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v5OWBixVgFo",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH DE DINERO INFINITO GTA 6 DESPUES DEL PARCHE / 1 MILLON EN SEGUNDOS (método propio)",
+    "video_id": "v5OWBixVgFo",
+    "imagem": "https://i.ytimg.com/vi/v5OWBixVgFo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T06:07:15+00:00",
+  "atualizado": "2026-12-03T06:07:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-clickbait",
+  "titulo": "Glitch de Dinheiro (Clickbait)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo alegando ser um método rápido para ganhar dinheiro no modo história do GTA 6 através de um suposto glitch.",
+  "resumo_original": "GTA 6 Money Glitch that you can use to get money fast in GTA VI.",
+  "passos": [
+   "Não descritos pelo autor no vídeo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait. Não apresenta nenhuma localização, método ou prova visual de como o suposto glitch funciona, sendo uma prática comum de títulos caça-cliques em redes sociais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MA7XY8Yku9c",
+    "autor": "Obese Giraffe",
+    "titulo": "The NEW BEST GTA 6 MONEY GLITCH",
+    "video_id": "MA7XY8Yku9c",
+    "imagem": "https://i.ytimg.com/vi/MA7XY8Yku9c/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yIAqmSP_d-w",
+    "autor": "AnderLyneGames",
+    "titulo": "NOVO GLITCH!! 230.000 DE DINHEIRO EM 1 MINUTO! - VEM FICAR MILIONÁRIO NO GTA 6 AGORA!",
+    "video_id": "yIAqmSP_d-w",
+    "imagem": "https://i.ytimg.com/vi/yIAqmSP_d-w/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T10:29:22+00:00",
+  "atualizado": "2026-12-03T06:07:12+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-localizacoes-de-carros-de-luxo-gta-6",
+  "titulo": "Localizações de Carros de Luxo (GTA 6)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo promete mostrar 06 locais de carros de luxo sem rastreador e chave que podem ser registrados.",
+  "resumo_original": "+06 LOCALIZAÇÕES SECRETAS DE CARROS DE LUXO SEM RASTREADOR E CHAVE E QUE DA PARA REGISTRAR NO GTA 6!",
+  "passos": [
+   "O vídeo não apresenta instruções específicas ou locais dentro do conteúdo fornecido."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de Clickbait/Speculação. Não há imagens de jogabilidade confirmada, mapas, ou métodos explicados que comprovem a existência desses veículos ou mecânicas no jogo GTA 6, que ainda não foi lançado para o público.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nsyxFeVfTbI",
+    "autor": "Luska TM",
+    "titulo": "+06 LOCALIZAÇÕES SECRETAS DE CARROS DE LUXO SEM RASTREADOR E CHAVE E QUE DA PARA REGISTRAR NO GTA 6!",
+    "video_id": "nsyxFeVfTbI",
+    "imagem": "https://i.ytimg.com/vi/nsyxFeVfTbI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T06:07:08+00:00",
+  "atualizado": "2026-12-03T06:07:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-localizacao-de-super-carro",
+  "titulo": "Localização de Super Carro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo promete revelar localizações de super carros em GTA 6, mas não apresenta nenhuma informação específica ou prova visual.",
+  "resumo_original": "NEW SECRET SUPER CAR LOCATIONS in GTA 6!",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; o conteúdo não mostra nenhuma localização de carro, apenas o apresentador falando sem fornecer informações úteis.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7lZamkKAU84",
+    "autor": "Chuck",
+    "titulo": "*NEW* SECRET SUPER CAR LOCATIONS in GTA 6!",
+    "video_id": "7lZamkKAU84",
+    "imagem": "https://i.ytimg.com/vi/7lZamkKAU84/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T06:06:59+00:00",
+  "atualizado": "2026-12-03T06:06:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-veiculos-standout-280-modelos",
+  "titulo": "Veículos Standout (280 modelos)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Guia para localizar os 280 veículos especiais do jogo, divididos em 25 categorias temáticas.",
+  "resumo_original": "All 280 GTA 6 Standout vehicles and exactly where to find every one.",
+  "passos": [
+   "Acesse o vídeo ou o link oficial da lista de veículos para verificar a localização específica de cada conjunto.",
+   "Verifique o horário do jogo ou o progresso na história, caso o veículo não esteja no local."
+  ],
+  "locais": [
+   {
+    "nome": "Mapa global de Leonida",
+    "onde": "Acessar link externo",
+    "detalhe": "https://stateofleonida.org/gta6/vehiclesets"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=fXEx7k7U2Qk",
+    "autor": "Atlas Baudelaire",
+    "titulo": "All 280 GTA 6 Standout Vehicles & Locations",
+    "video_id": "fXEx7k7U2Qk",
+    "imagem": "https://i.ytimg.com/vi/fXEx7k7U2Qk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T06:06:56+00:00",
+  "atualizado": "2026-12-03T06:06:56+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "heist-finais-de-gta-vi",
   "titulo": "Finais de GTA VI",
   "categoria": "heist",
@@ -2447,35 +2680,6 @@
   ],
   "criado": "2026-12-02T13:47:32+00:00",
   "atualizado": "2026-12-02T13:47:32+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-lista-de-armas-disponiveis",
-  "titulo": "Lista de Armas Disponíveis",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "O jogo apresenta um arsenal vasto composto por pistolas, fuzis de assalto, escopetas, armas de combate corpo a corpo e explosivos de diversos fabricantes.",
-  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-02T10:26:24+00:00",
-  "atualizado": "2026-12-02T10:26:24+00:00",
   "status": "confirmado"
  },
  {
@@ -6358,37 +6562,6 @@
   ],
   "criado": "2026-12-01T10:31:08+00:00",
   "atualizado": "2026-12-01T10:31:08+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-glitch-de-dinheiro-clickbait",
-  "titulo": "Glitch de Dinheiro (Clickbait)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Vídeo alegando ser um método rápido para ganhar dinheiro no modo história do GTA 6 através de um suposto glitch.",
-  "resumo_original": "GTA 6 Money Glitch that you can use to get money fast in GTA VI.",
-  "passos": [
-   "Não descritos pelo autor no vídeo."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Indeterminado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo genérico de clickbait. Não apresenta nenhuma localização, método ou prova visual de como o suposto glitch funciona, sendo uma prática comum de títulos caça-cliques em redes sociais.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MA7XY8Yku9c",
-    "autor": "Obese Giraffe",
-    "titulo": "The NEW BEST GTA 6 MONEY GLITCH",
-    "video_id": "MA7XY8Yku9c",
-    "imagem": "https://i.ytimg.com/vi/MA7XY8Yku9c/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T10:29:22+00:00",
-  "atualizado": "2026-12-01T10:29:22+00:00",
   "status": "retido"
  },
  {
