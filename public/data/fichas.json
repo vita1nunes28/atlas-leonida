@@ -1,5 +1,292 @@
 [
  {
+  "id": "heist-final-de-jogo-multiplos",
+  "titulo": "Final de Jogo (Múltiplos)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "O final do jogo é determinado por escolhas de relacionamento, perfil criminal (baixo ou alto), decisões em missões anteriores e o saldo na conta 'Buck Me!'.",
+  "resumo_original": "The game's ending is decided by multiple factors: Buck Me! Family Saving, Jason and Lucia's Relationship System, Criminal Profile, and Story choices.",
+  "passos": [
+   "Mantenha um perfil criminal baixo ou alto conforme o final desejado",
+   "Gerencie o relacionamento entre Jason e Lucia",
+   "Decida sobre o acordo com Mendez",
+   "Alcance a meta de $2.000.000 na conta 'Buck Me!'"
+  ],
+  "locais": [
+   {
+    "nome": "Fleming Key",
+    "onde": "Leonida",
+    "detalhe": "Local onde ocorrem os bloqueios policiais no final da história"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Final de jogo",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O texto cita que os nomes dos finais são não-oficiais e não foram publicados pela Rockstar, tratando-se de conteúdo especulativo da comunidade.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Endings in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-03T10:55:30+00:00",
+  "atualizado": "2026-12-03T10:55:30+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-bug-de-dinheiro-infinito",
+  "titulo": "Bug de dinheiro infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método de duplicação de bolsas de mercadoria utilizando um galpão e uma van para acumular grandes quantias.",
+  "resumo_original": "Método de duplicação de dinheiro no GTA 6 que permite acumular mais de 1,4 milhão de dólares.",
+  "passos": [
+   "Vá até o galpão indicado no mapa.",
+   "Obtenha duas bolsas iniciais.",
+   "Utilize o comando de duplicação para multiplicar as bolsas.",
+   "Armazene 10 bolsas na van e transporte duas com o personagem.",
+   "Faça os itens reaparecerem trocando de personagem.",
+   "Leve o total de 12 bolsas até o contato Tyrone para vender."
+  ],
+  "locais": [
+   {
+    "nome": "Galpão de mercadorias",
+    "onde": "",
+    "detalhe": "Localização específica mencionada no vídeo nos capítulos 00:16."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "A definir",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo sensacionalista (clickbait) que não apresenta demonstração real do método ou das localizações, tratando-se apenas de especulação ou publicidade enganosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s_KhgCmCWgM",
+    "autor": "Braun GTA 6",
+    "titulo": "BUG DE DINHEIRO FÁCIL NO GTA 6! FAÇA ENQUANTO AINDA DÁ!",
+    "video_id": "s_KhgCmCWgM",
+    "imagem": "https://i.ytimg.com/vi/s_KhgCmCWgM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BhtYj8YXkuY",
+    "autor": "VibeWithViceCity",
+    "titulo": "NEW INFINITE MONEY GLITCH TO MAKE A MILLION EVERY MINUTE IN GTA 6! 😲 💸 #gta6 #shorts",
+    "video_id": "BhtYj8YXkuY",
+    "imagem": "https://i.ytimg.com/vi/BhtYj8YXkuY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OV55zYCUZyY",
+    "autor": "ApelaoGamer BR 329",
+    "titulo": "*ATUALIZADO* COMO FAZER O NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6 - GANHE MILHÕES FÁCIL!",
+    "video_id": "OV55zYCUZyY",
+    "imagem": "https://i.ytimg.com/vi/OV55zYCUZyY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qH3Gl3SmJAU",
+    "autor": "Jay Dunna ",
+    "titulo": "UPDATED INFINITE MONEY GLITCH in GTA 6",
+    "video_id": "qH3Gl3SmJAU",
+    "imagem": "https://i.ytimg.com/vi/qH3Gl3SmJAU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VS_MbEQCfpw",
+    "autor": "Ears",
+    "titulo": "*AFTER PATCH* WORKING GTA 6 UNLIMITED MONEY GLITCH! (GTA 6 How To Make Money Fast PS5/XBOX)",
+    "video_id": "VS_MbEQCfpw",
+    "imagem": "https://i.ytimg.com/vi/VS_MbEQCfpw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JssSlh8cOPE",
+    "autor": "AnderLyneGames",
+    "titulo": "O MELHOR GLITCH DE DINHEIRO INFINITO NO GTA 6 FUNCIONANDO APÓS A ATUALIZAÇÃO APROVEITE AGORA!",
+    "video_id": "JssSlh8cOPE",
+    "imagem": "https://i.ytimg.com/vi/JssSlh8cOPE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zLB6VQgoofA",
+    "autor": "Max Vianna",
+    "titulo": "DINHEIRO INFINITO! $1.425.000 FÁCIL E RAPIDO (ATUALIZADO) - GTA 6",
+    "video_id": "zLB6VQgoofA",
+    "imagem": "https://i.ytimg.com/vi/zLB6VQgoofA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6dHp828GRfs",
+    "autor": "RaidAway",
+    "titulo": "*WORKING* GTA 6 UNLIMITED MONEY GLITCH AFTER PATCH! (New $1,000,000 Glitch)",
+    "video_id": "6dHp828GRfs",
+    "imagem": "https://i.ytimg.com/vi/6dHp828GRfs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T16:38:51+00:00",
+  "atualizado": "2026-12-03T10:55:08+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-cartas-de-vice-city-narcos",
+  "titulo": "Colecionáveis: Cartas de Vice City Narcos",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Uma das 18 coleções de cartas disponíveis no jogo, focada no tema Vice City Narcos.",
+  "resumo_original": "One of 18 Collectible Card sets, themed around Vice City Narcos.",
+  "passos": [
+   "Localize e colete as cartas pertencentes ao conjunto Vice City Narcos espalhadas pela cidade."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Espalhadas pela região",
+    "detalhe": "Consulte o mapa do jogo ou guia de vídeo para as posições exatas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=foFgSKFttuM",
+    "autor": "WarbyGaming",
+    "titulo": "GTA 6 - All 480 Collectible Card Locations Guide (Collectible Cards)",
+    "video_id": "foFgSKFttuM",
+    "imagem": "https://i.ytimg.com/vi/foFgSKFttuM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T10:34:30+00:00",
+  "atualizado": "2026-12-03T10:34:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-cartas-de-vice-city-club-de-futbol",
+  "titulo": "Colecionáveis: Cartas de Vice City Club De Futbol",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Conjunto de cartas colecionáveis focado no clube de futebol de Vice City.",
+  "resumo_original": "Collectible card set focused on the Vice City soccer club.",
+  "passos": [
+   "Colete todas as cartas desta série encontradas pela região."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Vários pontos",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=foFgSKFttuM",
+    "autor": "WarbyGaming",
+    "titulo": "GTA 6 - All 480 Collectible Card Locations Guide (Collectible Cards)",
+    "video_id": "foFgSKFttuM",
+    "imagem": "https://i.ytimg.com/vi/foFgSKFttuM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T10:34:30+00:00",
+  "atualizado": "2026-12-03T10:34:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-cartas-tematicas-series-de-liberty-city-los-santos-e-outras",
+  "titulo": "Colecionáveis: Cartas temáticas (Séries de Liberty City, Los Santos e outras)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem ao todo 480 cartas divididas em 18 coleções, abrangendo temas como Liberty City, Los Santos, lutas e dançarinas.",
+  "resumo_original": "There are 480 total cards in 18 sets, covering themes like Liberty City, Los Santos, wrestling, and dancers.",
+  "passos": [
+   "Explore o mapa para encontrar os 480 itens colecionáveis listados no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Mapa geral",
+    "onde": "Variados",
+    "detalhe": "Inclui temas como Liberty City Swingers, Pen, Wrath, Corkers, Los Santos Panic, Pounders, Wrestling, Dancers e mais."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Longo",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=foFgSKFttuM",
+    "autor": "WarbyGaming",
+    "titulo": "GTA 6 - All 480 Collectible Card Locations Guide (Collectible Cards)",
+    "video_id": "foFgSKFttuM",
+    "imagem": "https://i.ytimg.com/vi/foFgSKFttuM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T10:34:30+00:00",
+  "atualizado": "2026-12-03T10:34:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-cartoes-de-colecionador-vice-city-club-de-futbol",
+  "titulo": "Cartões de Colecionador Vice City Club de Futbol",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Coleção de 30 cartas temáticas do time de futebol de Vice City espalhadas pelo mapa.",
+  "resumo_original": "All Collectible Card Locations for the 'Vice City Club de Futbol' Collectible Cards Set.",
+  "passos": [
+   "Explore o mapa para localizar os 30 cartões colecionáveis.",
+   "Use o guia de vídeo para encontrar cada um dos 30 itens específicos da lista."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City (Mapa Geral)",
+    "onde": "Vários locais",
+    "detalhe": "Os 30 cartões estão espalhados pelo cenário conforme timestamps do vídeo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "15 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oLGEY-FsDmk",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Vice City Club de Futbol - All Collectible Cards Locations Guide",
+    "video_id": "oLGEY-FsDmk",
+    "imagem": "https://i.ytimg.com/vi/oLGEY-FsDmk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T10:34:23+00:00",
+  "atualizado": "2026-12-03T10:34:23+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "col-eventos-aleatorios",
   "titulo": "Eventos Aleatórios",
   "categoria": "col",
@@ -418,96 +705,6 @@
   ],
   "criado": "2026-12-03T01:54:55+00:00",
   "atualizado": "2026-12-03T01:54:55+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "farm-bug-de-dinheiro-infinito",
-  "titulo": "Bug de dinheiro infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método de duplicação de bolsas de mercadoria utilizando um galpão e uma van para acumular grandes quantias.",
-  "resumo_original": "Método de duplicação de dinheiro no GTA 6 que permite acumular mais de 1,4 milhão de dólares.",
-  "passos": [
-   "Vá até o galpão indicado no mapa.",
-   "Obtenha duas bolsas iniciais.",
-   "Utilize o comando de duplicação para multiplicar as bolsas.",
-   "Armazene 10 bolsas na van e transporte duas com o personagem.",
-   "Faça os itens reaparecerem trocando de personagem.",
-   "Leve o total de 12 bolsas até o contato Tyrone para vender."
-  ],
-  "locais": [
-   {
-    "nome": "Galpão de mercadorias",
-    "onde": "",
-    "detalhe": "Localização específica mencionada no vídeo nos capítulos 00:16."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "A definir",
-  "ganho": 999999,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo sensacionalista (clickbait) que não apresenta demonstração real do método ou das localizações, tratando-se apenas de especulação ou publicidade enganosa.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=s_KhgCmCWgM",
-    "autor": "Braun GTA 6",
-    "titulo": "BUG DE DINHEIRO FÁCIL NO GTA 6! FAÇA ENQUANTO AINDA DÁ!",
-    "video_id": "s_KhgCmCWgM",
-    "imagem": "https://i.ytimg.com/vi/s_KhgCmCWgM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=BhtYj8YXkuY",
-    "autor": "VibeWithViceCity",
-    "titulo": "NEW INFINITE MONEY GLITCH TO MAKE A MILLION EVERY MINUTE IN GTA 6! 😲 💸 #gta6 #shorts",
-    "video_id": "BhtYj8YXkuY",
-    "imagem": "https://i.ytimg.com/vi/BhtYj8YXkuY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=OV55zYCUZyY",
-    "autor": "ApelaoGamer BR 329",
-    "titulo": "*ATUALIZADO* COMO FAZER O NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6 - GANHE MILHÕES FÁCIL!",
-    "video_id": "OV55zYCUZyY",
-    "imagem": "https://i.ytimg.com/vi/OV55zYCUZyY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=qH3Gl3SmJAU",
-    "autor": "Jay Dunna ",
-    "titulo": "UPDATED INFINITE MONEY GLITCH in GTA 6",
-    "video_id": "qH3Gl3SmJAU",
-    "imagem": "https://i.ytimg.com/vi/qH3Gl3SmJAU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=VS_MbEQCfpw",
-    "autor": "Ears",
-    "titulo": "*AFTER PATCH* WORKING GTA 6 UNLIMITED MONEY GLITCH! (GTA 6 How To Make Money Fast PS5/XBOX)",
-    "video_id": "VS_MbEQCfpw",
-    "imagem": "https://i.ytimg.com/vi/VS_MbEQCfpw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=JssSlh8cOPE",
-    "autor": "AnderLyneGames",
-    "titulo": "O MELHOR GLITCH DE DINHEIRO INFINITO NO GTA 6 FUNCIONANDO APÓS A ATUALIZAÇÃO APROVEITE AGORA!",
-    "video_id": "JssSlh8cOPE",
-    "imagem": "https://i.ytimg.com/vi/JssSlh8cOPE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=zLB6VQgoofA",
-    "autor": "Max Vianna",
-    "titulo": "DINHEIRO INFINITO! $1.425.000 FÁCIL E RAPIDO (ATUALIZADO) - GTA 6",
-    "video_id": "zLB6VQgoofA",
-    "imagem": "https://i.ytimg.com/vi/zLB6VQgoofA/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T16:38:51+00:00",
-  "atualizado": "2026-12-03T01:54:52+00:00",
   "status": "confirmado"
  },
  {
