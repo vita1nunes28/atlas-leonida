@@ -1,5 +1,463 @@
 [
  {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-03T21:46:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltrar-se na organização de Kordell Grant",
+   "Coletar informações sobre a segurança",
+   "Executar o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-03T21:46:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
+  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
+  "passos": [
+   "Ser recrutado pelo criminoso Raul Bautista",
+   "Planejar a operação com a equipe",
+   "Executar o assalto ao banco Sinfrontera"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-03T21:46:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-a-loja-de-emprestimos-payday-loan",
+  "titulo": "Roubo a Loja de Empréstimos (Payday Loan)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Assalto a lojas de empréstimo focando no valor de ganho mencionado.",
+  "resumo_original": "Payday loan store robbery ($17,460)",
+  "passos": [
+   "Entre no estabelecimento.",
+   "Neutralize a segurança ou ameace os funcionários.",
+   "Colete o montante de $17.460."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 17460,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bcBLntak24g",
+    "autor": "BennyCentral",
+    "titulo": "GTA 6 - 50 HUGE Robbery Tips You NEED to Know (Banks, Vaults & Stores)",
+    "video_id": "bcBLntak24g",
+    "imagem": "https://i.ytimg.com/vi/bcBLntak24g/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T20:49:15+00:00",
+  "atualizado": "2026-12-03T21:46:06+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-de-caixa-eletronico",
+  "titulo": "Roubo de Caixa Eletrônico",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para arrancar caixas eletrônicos usando um caminhão com guincho para obter dinheiro rápido.",
+  "resumo_original": "Stealing ATMs is a great way to make money in GTA 6, with each towable ATM containing roughly $6,000 to $10,000 in marked bills.",
+  "passos": [
+   "Obtenha um caminhão equipado com guincho",
+   "Prenda o guincho ao caixa eletrônico e arraste-o",
+   "Desbloqueie o 'Dye Pack Jammer' na missão 'Credit Check' para evitar que as notas sejam marcadas",
+   "Troque as notas com Yasmani por dinheiro utilizável"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo é uma compilação de especulações e clipes de fãs/mods, não confirmando se essa mecânica específica está presente no jogo final ou se é apenas uma demonstração de conceito/modificação de jogo anterior.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MXMw7g_V_E4",
+    "autor": "Gaming with Griff Griffin",
+    "titulo": "25 Hidden Mechanics You Should Know in GTA 6",
+    "video_id": "MXMw7g_V_E4",
+    "imagem": "https://i.ytimg.com/vi/MXMw7g_V_E4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gCmnaPvU070",
+    "autor": "IGN",
+    "titulo": "GTA 6: ATM Robbery Guide – Everything You Need to Know",
+    "video_id": "gCmnaPvU070",
+    "imagem": "https://i.ytimg.com/vi/gCmnaPvU070/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9o8mjN4Ar7o",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 - How To Do Yasmani's ATM ROBBERIES Like A Pro (Max Cash, Clean Getaways)",
+    "video_id": "9o8mjN4Ar7o",
+    "imagem": "https://i.ytimg.com/vi/9o8mjN4Ar7o/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T20:45:12+00:00",
+  "atualizado": "2026-12-03T21:46:01+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-a-joalherias-e-casas-de-penhores",
+  "titulo": "Assalto a Joalherias e Casas de Penhores",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia profissional para roubar joalherias, casas de penhores e centros de empréstimos com segurança.",
+  "resumo_original": "Complete robbery guide for robbing jewelry stores, pawn shops, and payday loan centers.",
+  "passos": [
+   "Desbloqueie a Snap Gun",
+   "Desative os sistemas de segurança",
+   "Evite câmeras de CCTV",
+   "Encontre códigos de cofres",
+   "Planeje a rota de fuga"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait/estratégia sem demonstração de jogabilidade real ou localização geográfica específica dentro do mapa de Leonida, sendo impossível verificar a veracidade das mecânicas citadas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DWUyeuhTtZY",
+    "autor": "Hazard",
+    "titulo": "GTA 6: The ONLY Jewelry Store Heist Guide You'll EVER Need (Professional, No Cops, Easy Getaways)",
+    "video_id": "DWUyeuhTtZY",
+    "imagem": "https://i.ytimg.com/vi/DWUyeuhTtZY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T21:45:49+00:00",
+  "atualizado": "2026-12-03T21:45:49+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-metodo-sentado",
+  "titulo": "Glitch de dinheiro (método sentado)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Um método de duplicação de dinheiro que permanece funcional após a atualização 1.003.",
+  "resumo_original": "The money duplication glitch using the sitting method is still working, even after Update 1.003.",
+  "passos": [
+   "Utilize o método de sentar (sitting method) para duplicar dinheiro."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de 'clickbait' que usa uma imagem de fundo estática (não gameplay real) e não detalha os passos técnicos do método mencionado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=CkLnk7BrJjc",
+    "autor": "Fateh2r Gaming",
+    "titulo": "GTA 6 Money Glitch Patched in New Update 1.003 😳 #gta6 #gtavi #shorts",
+    "video_id": "CkLnk7BrJjc",
+    "imagem": "https://i.ytimg.com/vi/CkLnk7BrJjc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T21:45:29+00:00",
+  "atualizado": "2026-12-03T21:45:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-drogas-em-armazem-corrigido",
+  "titulo": "Glitch de drogas em armazém (Corrigido)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Exploit que permitia coletar drogas repetidamente de vans que renasciam, agora corrigido na atualização 1.003.",
+  "resumo_original": "The warehouse glitch that allowed players to repeatedly collect drugs from respawning vans no longer works after the latest update.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O autor afirma que o glitch foi corrigido, portanto, não é mais um método utilizável.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=CkLnk7BrJjc",
+    "autor": "Fateh2r Gaming",
+    "titulo": "GTA 6 Money Glitch Patched in New Update 1.003 😳 #gta6 #gtavi #shorts",
+    "video_id": "CkLnk7BrJjc",
+    "imagem": "https://i.ytimg.com/vi/CkLnk7BrJjc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T21:45:29+00:00",
+  "atualizado": "2026-12-03T21:45:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-com-bolsas-de-stash",
+  "titulo": "Glitch de Dinheiro Infinito com Bolsas de Stash",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar o valor de bolsas de itens saqueados no modo história.",
+  "resumo_original": "Money glitch using stash bags to multiply loot value in story mode.",
+  "passos": [
+   "Obtenha uma bolsa de saque.",
+   "Agache-se e solte a bolsa através do menu de armas (aba de itens).",
+   "Recolha a bolsa sem se mover do lugar.",
+   "Repita o processo até 8–12 vezes por bolsa, depois troque para outra."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 500000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é sensacionalista, utiliza clickbait e não apresenta evidências concretas ou localização clara, tratando-se provavelmente de um vídeo de exploração de engajamento sobre um jogo ainda não lançado ou em estado de desenvolvimento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UG8HohNJt2s",
+    "autor": "Bubs",
+    "titulo": "DON'T MISS *NEW* 500K EVERY 10 MINS! UNLIMITED MONEY BAG GLITCH! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "UG8HohNJt2s",
+    "imagem": "https://i.ytimg.com/vi/UG8HohNJt2s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VuGbIZJ2wd8",
+    "autor": "6Stars",
+    "titulo": "GTA 6 Patched Today… But This Money Glitch Still Works 😳 #gta6",
+    "video_id": "VuGbIZJ2wd8",
+    "imagem": "https://i.ytimg.com/vi/VuGbIZJ2wd8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:50+00:00",
+  "atualizado": "2026-12-03T21:45:23+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-carro-raro-1",
+  "titulo": "Carro Raro 1",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Localização de um veículo raro na região de Port Gellhorn.",
+  "resumo_original": "Localização de um veículo raro na região de Port Gellhorn.",
+  "passos": [
+   "Vá até a marcação de tempo 0:20 no vídeo para identificar o local."
+  ],
+  "locais": [
+   {
+    "nome": "Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de especulação/clickbait sobre GTA 6, utilizando imagens genéricas de outros jogos ou mods sem comprovação real de jogabilidade ou localização confirmada no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AjY94rEYk3I",
+    "autor": "Efieni",
+    "titulo": "4 Localizações de CARROS RAROS Encondidos no GTA 6!",
+    "video_id": "AjY94rEYk3I",
+    "imagem": "https://i.ytimg.com/vi/AjY94rEYk3I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hfEP0oi3ras",
+    "autor": "Lukster",
+    "titulo": "5 BEST Ways to Make Money FAST in GTA 6!",
+    "video_id": "hfEP0oi3ras",
+    "imagem": "https://i.ytimg.com/vi/hfEP0oi3ras/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T04:59:22+00:00",
+  "atualizado": "2026-12-03T21:45:18+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-metodos-de-ganho-de-dinheiro-geral",
+  "titulo": "Métodos de Ganho de Dinheiro (Geral)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo promete 5 métodos para ganhar dinheiro rápido, incluindo ganhos de $200.000 a cada 20 minutos e até $1.000.000 em 10 minutos.",
+  "resumo_original": "5 BEST ways to make money fast in GTA 6, including $200K every 20 minutes and $1,000,000 in 10 minutes.",
+  "passos": [
+   "Assista ao vídeo para identificar os 5 métodos mencionados."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "10-20 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de clickbait/especulativo típico de pré-lançamento. Não há informações concretas, locais ou métodos reais descritos na transcrição fornecida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hfEP0oi3ras",
+    "autor": "Lukster",
+    "titulo": "5 BEST Ways to Make Money FAST in GTA 6!",
+    "video_id": "hfEP0oi3ras",
+    "imagem": "https://i.ytimg.com/vi/hfEP0oi3ras/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T21:45:18+00:00",
+  "atualizado": "2026-12-03T21:45:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-do-motel-cartas-e-livros",
+  "titulo": "Colecionáveis do Motel (Cartas e Livros)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Guia para localizar todos os colecionáveis, especificamente cartas e livros, espalhados pelo motel no GTA 6.",
+  "resumo_original": "All motel collectible locations, including every card and book you need to find.",
+  "passos": [
+   "Acompanhe o vídeo para encontrar cada carta e livro espalhado pelo motel."
+  ],
+  "locais": [
+   {
+    "nome": "Motel",
+    "onde": "",
+    "detalhe": "Localização geral dos colecionáveis"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é genérico e não fornece os locais específicos (coordenadas ou descrições visuais) no corpo do texto. A confiança é baixa por falta de evidência detalhada na fonte fornecida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WkQvhusqQkc",
+    "autor": "TFGaming",
+    "titulo": "GTA 6: All Motel Collectibles Locations! (Cards & Books)  #gta #gta6 #gaming",
+    "video_id": "WkQvhusqQkc",
+    "imagem": "https://i.ytimg.com/vi/WkQvhusqQkc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T21:45:12+00:00",
+  "atualizado": "2026-12-03T21:45:12+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-metodo-de-dinheiro-do-randy",
   "titulo": "Método de Dinheiro do Randy",
   "categoria": "farm",
@@ -689,84 +1147,6 @@
   ],
   "criado": "2026-12-02T05:59:59+00:00",
   "atualizado": "2026-12-03T01:55:03+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-03T01:55:00+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltrar-se na organização de Kordell Grant",
-   "Coletar informações sobre a segurança",
-   "Executar o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-03T01:55:00+00:00",
   "status": "retido"
  },
  {
@@ -3262,45 +3642,6 @@
   "criado": "2026-12-02T10:21:29+00:00",
   "atualizado": "2026-12-02T10:21:29+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
-  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
-  "passos": [
-   "Ser recrutado pelo criminoso Raul Bautista",
-   "Planejar a operação com a equipe",
-   "Executar o assalto ao banco Sinfrontera"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 3",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-02T05:59:52+00:00",
-  "status": "retido"
  },
  {
   "id": "heist-assalto-ao-delights",
@@ -5922,47 +6263,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-roubo-a-loja-de-emprestimos-payday-loan",
-  "titulo": "Roubo a Loja de Empréstimos (Payday Loan)",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Assalto a lojas de empréstimo focando no valor de ganho mencionado.",
-  "resumo_original": "Payday loan store robbery ($17,460)",
-  "passos": [
-   "Entre no estabelecimento.",
-   "Neutralize a segurança ou ameace os funcionários.",
-   "Colete o montante de $17.460."
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 17460,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=bcBLntak24g",
-    "autor": "BennyCentral",
-    "titulo": "GTA 6 - 50 HUGE Robbery Tips You NEED to Know (Banks, Vaults & Stores)",
-    "video_id": "bcBLntak24g",
-    "imagem": "https://i.ytimg.com/vi/bcBLntak24g/hqdefault.jpg"
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-29T20:49:15+00:00",
-  "atualizado": "2026-12-01T10:32:07+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-heavy-machine-gun",
   "titulo": "Heavy Machine Gun",
   "categoria": "gun",
@@ -8238,48 +8538,6 @@
   ],
   "criado": "2026-11-23T05:06:17+00:00",
   "atualizado": "2026-12-01T01:08:50+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "heist-roubo-de-caixa-eletronico",
-  "titulo": "Roubo de Caixa Eletrônico",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Método para arrancar caixas eletrônicos usando um caminhão com guincho para obter dinheiro rápido.",
-  "resumo_original": "Stealing ATMs is a great way to make money in GTA 6, with each towable ATM containing roughly $6,000 to $10,000 in marked bills.",
-  "passos": [
-   "Obtenha um caminhão equipado com guincho",
-   "Prenda o guincho ao caixa eletrônico e arraste-o",
-   "Desbloqueie o 'Dye Pack Jammer' na missão 'Credit Check' para evitar que as notas sejam marcadas",
-   "Troque as notas com Yasmani por dinheiro utilizável"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo é uma compilação de especulações e clipes de fãs/mods, não confirmando se essa mecânica específica está presente no jogo final ou se é apenas uma demonstração de conceito/modificação de jogo anterior.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MXMw7g_V_E4",
-    "autor": "Gaming with Griff Griffin",
-    "titulo": "25 Hidden Mechanics You Should Know in GTA 6",
-    "video_id": "MXMw7g_V_E4",
-    "imagem": "https://i.ytimg.com/vi/MXMw7g_V_E4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=gCmnaPvU070",
-    "autor": "IGN",
-    "titulo": "GTA 6: ATM Robbery Guide – Everything You Need to Know",
-    "video_id": "gCmnaPvU070",
-    "imagem": "https://i.ytimg.com/vi/gCmnaPvU070/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T20:45:12+00:00",
-  "atualizado": "2026-12-01T01:08:21+00:00",
   "status": "confirmado"
  },
  {
@@ -16311,44 +16569,6 @@
   ],
   "criado": "2026-11-29T04:57:10+00:00",
   "atualizado": "2026-11-29T04:57:10+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-com-bolsas-de-stash",
-  "titulo": "Glitch de Dinheiro Infinito com Bolsas de Stash",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Um método de exploração de falhas (glitch) que promete ganhos rápidos de dinheiro ao interagir repetidamente com bolsas de itens.",
-  "resumo_original": "Unlimited money glitch using stash bags to make 500k every 10 minutes.",
-  "passos": [
-   "Localize a área de interação com as bolsas de stash.",
-   "Interaja repetidamente com a opção 'Take Stash Bag ($ Infinite)'."
-  ],
-  "locais": [
-   {
-    "nome": "Local não especificado",
-    "onde": "Não indicado na fonte",
-    "detalhe": "O vídeo não detalha a localização exata no mapa de Leonida."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "10 minutos",
-  "ganho": 500000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O conteúdo é sensacionalista, utiliza clickbait e não apresenta evidências concretas ou localização clara, tratando-se provavelmente de um vídeo de exploração de engajamento sobre um jogo ainda não lançado ou em estado de desenvolvimento.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=UG8HohNJt2s",
-    "autor": "Bubs",
-    "titulo": "DON'T MISS *NEW* 500K EVERY 10 MINS! UNLIMITED MONEY BAG GLITCH! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
-    "video_id": "UG8HohNJt2s",
-    "imagem": "https://i.ytimg.com/vi/UG8HohNJt2s/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T04:56:50+00:00",
-  "atualizado": "2026-11-29T04:56:50+00:00",
   "status": "retido"
  },
  {
@@ -24852,43 +25072,6 @@
   ],
   "criado": "2026-11-26T04:59:26+00:00",
   "atualizado": "2026-11-26T04:59:26+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-carro-raro-1",
-  "titulo": "Carro Raro 1",
-  "categoria": "car",
-  "regiao": "Port Gellhorn",
-  "resumo": "Localização de um veículo raro na região de Port Gellhorn.",
-  "resumo_original": "Localização de um veículo raro na região de Port Gellhorn.",
-  "passos": [
-   "Vá até a marcação de tempo 0:20 no vídeo para identificar o local."
-  ],
-  "locais": [
-   {
-    "nome": "Port Gellhorn",
-    "onde": "Port Gellhorn",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata de especulação/clickbait sobre GTA 6, utilizando imagens genéricas de outros jogos ou mods sem comprovação real de jogabilidade ou localização confirmada no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=AjY94rEYk3I",
-    "autor": "Efieni",
-    "titulo": "4 Localizações de CARROS RAROS Encondidos no GTA 6!",
-    "video_id": "AjY94rEYk3I",
-    "imagem": "https://i.ytimg.com/vi/AjY94rEYk3I/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T04:59:22+00:00",
-  "atualizado": "2026-11-26T04:59:22+00:00",
   "status": "retido"
  },
  {
