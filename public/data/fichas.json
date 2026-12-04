@@ -1,5 +1,777 @@
 [
  {
+  "id": "heist-hospedagem-no-y-hotel",
+  "titulo": "Hospedagem no Y Hotel",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Após o Assalto ao Cartel, Valentina providencia acomodação e contatos para a dupla.",
+  "resumo_original": "After the Cartel Heist, Valentina arranges for Jason and Lucia to stay in room 701 at the Y Hotel in Ocean Beach.",
+  "passos": [
+   "Concluir o Assalto ao Cartel",
+   "Encontrar Valentina no lobby do hotel",
+   "Falar com o concierge Santino"
+  ],
+  "locais": [
+   {
+    "nome": "Y Hotel",
+    "onde": "Ocean Beach",
+    "detalhe": "Quarto 701"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Valentina",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Valentina",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T13:05:11+00:00",
+  "atualizado": "2026-12-04T13:05:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-aquisicao-de-veiculos-status-auto-imports",
+  "titulo": "Aquisição de Veículos (Status Auto Imports)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Valentina organiza a obtenção de novos veículos para Jason e Lucia.",
+  "resumo_original": "She also arranges for them to obtain new vehicles from Status Auto Imports, which the pair collect.",
+  "passos": [
+   "Aguardar o contato de Valentina após o Assalto ao Cartel",
+   "Coletar os veículos na Status Auto Imports"
+  ],
+  "locais": [
+   {
+    "nome": "Status Auto Imports",
+    "onde": "Vice City",
+    "detalhe": "Concessionária indicada por Valentina"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Valentina",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Valentina",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T13:05:11+00:00",
+  "atualizado": "2026-12-04T13:05:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-finais-de-gta-vi",
+  "titulo": "Finais de GTA VI",
+  "categoria": "heist",
+  "regiao": "Leonida Keys",
+  "resumo": "O desfecho do jogo depende de escolhas morais, histórico criminal e economias da família.",
+  "resumo_original": "The game's ending is decided by multiple factors: Family Savings, Relationship System, Criminal Profile and Story Choices.",
+  "passos": [
+   "Mantenha um perfil criminoso baixo ou alto para influenciar a agressividade da polícia.",
+   "Gerencie o relacionamento entre Jason e Lucia através de atividades e escolhas.",
+   "Acumule $2.000.000 na conta 'BuckMe' para desbloquear finais otimistas.",
+   "Decida entre aceitar ou recusar o acordo de Mendez."
+  ],
+  "locais": [
+   {
+    "nome": "Fleming Key",
+    "onde": "Bloqueio policial",
+    "detalhe": "Local onde ocorrem os confrontos finais do jogo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Final do jogo",
+  "ganho": 2000000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "A fonte afirma se tratar de especulações não oficiais, já que a Rockstar não confirmou os nomes ou requisitos dos finais.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Endings in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-02T05:59:59+00:00",
+  "atualizado": "2026-12-04T13:05:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-conta-poupanca-buckme",
+  "titulo": "Conta Poupança BuckMe",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Depositar $2.000.000 na conta familiar influencia diretamente o epílogo e o futuro dos protagonistas.",
+  "resumo_original": "Money deposited into the family savings account for Tomás affects the epilogue.",
+  "passos": [
+   "Deposite dinheiro na conta BuckMe Family Savings",
+   "Alcance a meta de $2.000.000 antes das missões finais para desbloquear finais alternativos"
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Ao longo do jogo",
+  "ganho": 2000000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Endings in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T13:05:05+00:00",
+  "atualizado": "2026-12-04T13:05:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-04T13:05:02+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltrar-se na organização de Kordell Grant",
+   "Coletar informações sobre a segurança",
+   "Executar o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-04T13:05:02+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
+  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
+  "passos": [
+   "Ser recrutado pelo criminoso Raul Bautista",
+   "Planejar a operação com a equipe",
+   "Executar o assalto ao banco Sinfrontera"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-04T13:05:02+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-brancas-melee",
+  "titulo": "Armas Brancas (Melee)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lista de armas brancas disponíveis em Leonida.",
+  "resumo_original": "List of melee weapons appearing in Grand Theft Auto VI.",
+  "passos": [
+   "Localize equipamentos de combate corporal como Baseball Bat, Baton, Brass Knuckles, facas (Bushcraft, Combat, Diving, EDC, Hunting, Survival, Switchblade), Crowbar, Hammer, Golf Club, Pipe Wrench, Pool Cue e o Coil Shocker."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T16:38:56+00:00",
+  "atualizado": "2026-12-04T13:04:53+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-arsenal-de-armas-de-fogo-e-explosivos",
+  "titulo": "Arsenal de Armas de Fogo e Explosivos",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lista de armas disponíveis em GTA VI, abrangendo pistolas, revólveres, rifles, metralhadoras e explosivos.",
+  "resumo_original": "Grand Theft Auto VI features a variety of weapons, including handguns, submachine guns, shotguns, assault rifles, sniper rifles, machine guns, projectile launchers, melee weapons, and throwables.",
+  "passos": [
+   "Obtenha armas através de fabricantes como Duke, Girardi, Hawk & Little, entre outros.",
+   "Utilize modificações como acessórios, miras e acabamentos customizados para personalizar seu armamento."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T01:56:17+00:00",
+  "atualizado": "2026-12-04T13:04:53+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-personalizacao-de-armas",
+  "titulo": "Personalização de Armas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Sistema de customização que permite adicionar acessórios, miras, supressores e modificar o visual (acabamentos e componentes).",
+  "resumo_original": "Weapon Customization: Attachments, Finishes and Components.",
+  "passos": [
+   "Utilize dispositivos de boca, supressores, empunhaduras, miras e escopos para melhorar o desempenho.",
+   "Aplique acabamentos cosméticos para alterar cores e materiais."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T13:04:53+00:00",
+  "atualizado": "2026-12-04T13:04:53+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-metodo-de-dinheiro-rapido-clickbait",
+  "titulo": "Método de dinheiro rápido (clickbait)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo afirma ensinar um método para ganhar $1.000.000 em um minuto, mas não apresenta qualquer conteúdo prático ou prova visual.",
+  "resumo_original": "Fastest way to make money in GTA 6.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e não contém nenhuma informação real sobre o jogo, servindo apenas como clickbait sem demonstrar locais, métodos ou gameplay.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RxeajXRD2N4",
+    "autor": "Caspahz",
+    "titulo": "How to Make $1,000,000 in 1 Minute in GTA 6",
+    "video_id": "RxeajXRD2N4",
+    "imagem": "https://i.ytimg.com/vi/RxeajXRD2N4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oTEUR9y8OeI",
+    "autor": "realtese",
+    "titulo": "A MANEIRA MAIS FÁCIL DE FICAR RICO NO GTA 6!!",
+    "video_id": "oTEUR9y8OeI",
+    "imagem": "https://i.ytimg.com/vi/oTEUR9y8OeI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T04:52:17+00:00",
+  "atualizado": "2026-12-04T13:04:40+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "heist-roubo-a-joalheria-metodo-fuga-perfeita",
+  "titulo": "Roubo à Joalheria (Método Fuga Perfeita)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para realizar o roubo da joalheria sem ser detectado pela polícia.",
+  "resumo_original": "How to Do PERFECT Jewellery Store HEIST Without Getting Caught in GTA 6",
+  "passos": [
+   "Siga a rota e o timing demonstrados no vídeo para escapar da polícia."
+  ],
+  "locais": [
+   {
+    "nome": "Joalheria",
+    "onde": "Leonida",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um 'Short' de conteúdo especulativo ou genérico, não detalhando a localização específica ou o nome da missão no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qIHJAGpXMZQ",
+    "autor": "HELLOO",
+    "titulo": "How to Do PERFECT Jewellery Store HEIST Without Getting Caught in GTA 6",
+    "video_id": "qIHJAGpXMZQ",
+    "imagem": "https://i.ytimg.com/vi/qIHJAGpXMZQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T13:04:30+00:00",
+  "atualizado": "2026-12-04T13:04:30+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-a-joalheria",
+  "titulo": "Roubo a Joalheria",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia de 10 passos para otimizar o roubo a joalherias, abordando desde a preparação e vigilância até a fuga da polícia.",
+  "resumo_original": "10 Advanced Jewelry Store Heist Tips",
+  "passos": [
+   "Realize a preparação do roubo (Jewel Heist Prep).",
+   "Faça o reconhecimento da loja (Scout the Store).",
+   "Estacione o veículo de fuga no local recomendado.",
+   "Gerencie testemunhas e guardas.",
+   "Execute procedimentos de segurança antes de iniciar o assalto.",
+   "Identifique e acesse os cofres.",
+   "Utilize técnicas eficientes de saque.",
+   "Gerencie o nível de procurado (Police Heat).",
+   "Utilize métodos para limpar o nível de procurado.",
+   "Escolha os melhores pontos para realizar o roubo."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 17000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9OsRCr6Zgdc",
+    "autor": "WantedGator",
+    "titulo": "GTA 6 Money Methods RANKED: ATMs, Jewelry Stores & Banks",
+    "video_id": "9OsRCr6Zgdc",
+    "imagem": "https://i.ytimg.com/vi/9OsRCr6Zgdc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wXjNQeurE20",
+    "autor": "TheUntouchableWolf",
+    "titulo": "GTA 6 How To Rob A Jewelry Store Ultimate Guide!",
+    "video_id": "wXjNQeurE20",
+    "imagem": "https://i.ytimg.com/vi/wXjNQeurE20/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=10gME4kQYjY",
+    "autor": "No Fast Travel",
+    "titulo": "GTA 6 Robbery Guide: How to Make Money and Get Away Clean",
+    "video_id": "10gME4kQYjY",
+    "imagem": "https://i.ytimg.com/vi/10gME4kQYjY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pqt5g9DgLO4",
+    "autor": "Riot Clipping | GTA 6 News, Clips & Viral Moments",
+    "titulo": "How to Rob a Jewelry Store in GTA 6 (Up to $25K) 💎",
+    "video_id": "pqt5g9DgLO4",
+    "imagem": "https://i.ytimg.com/vi/pqt5g9DgLO4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iiZ2HHcmXfU",
+    "autor": "Sleepy Drago",
+    "titulo": "10 Advanced Jewelry Store Heist Tips GTA 6 Doesn't Tell You",
+    "video_id": "iiZ2HHcmXfU",
+    "imagem": "https://i.ytimg.com/vi/iiZ2HHcmXfU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T02:58:57+00:00",
+  "atualizado": "2026-12-04T13:04:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-tunel-secreto-de-fuga-da-prisao",
+  "titulo": "Túnel Secreto de Fuga da Prisão",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um túnel subterrâneo escondido sob uma cabana abandonada próxima à prisão estadual.",
+  "resumo_original": "Secret underground prison escape tunnel.",
+  "passos": [
+   "Procure pela cabana abandonada perto da Leonida State Prison.",
+   "Encontre a entrada do túnel escondido no local."
+  ],
+  "locais": [
+   {
+    "nome": "Cabana abandonada",
+    "onde": "Perto da Leonida State Prison",
+    "detalhe": "Ponto de entrada para o túnel de fuga"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait comum sobre GTA 6; não há evidências confirmadas de que o conteúdo exista no jogo, dado que ele ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AVz5HhaMLTQ",
+    "autor": "GameDrop Media",
+    "titulo": "GTA 6 Secret Prison Tunnel Leads to a Hidden Nitrous Car! #gta6clips #gtavicecity",
+    "video_id": "AVz5HhaMLTQ",
+    "imagem": "https://i.ytimg.com/vi/AVz5HhaMLTQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T13:03:54+00:00",
+  "atualizado": "2026-12-04T13:03:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-desert-eagle",
+  "titulo": "Desert Eagle",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma rara escondida descrita como um item lendário no jogo.",
+  "resumo_original": "Legendary Desert Eagle.",
+  "passos": [
+   "Siga as pistas indicadas pelo jogo para localizar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Desconhecido",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Localização não especificada"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6; a existência deste item não é oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AVz5HhaMLTQ",
+    "autor": "GameDrop Media",
+    "titulo": "GTA 6 Secret Prison Tunnel Leads to a Hidden Nitrous Car! #gta6clips #gtavicecity",
+    "video_id": "AVz5HhaMLTQ",
+    "imagem": "https://i.ytimg.com/vi/AVz5HhaMLTQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T13:03:54+00:00",
+  "atualizado": "2026-12-04T13:03:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-classique-emancipator-stallion-com-nitro",
+  "titulo": "Classique Emancipator Stallion com Nitro",
+  "categoria": "car",
+  "regiao": "Ambrosia",
+  "resumo": "Carro muscle raro equipado com nitro, sem rastreador e com dirigibilidade aprimorada, escondido em uma garagem secreta.",
+  "resumo_original": "Rare Classique Emancipator Stallion with nitrous, no tracker and impressive handling.",
+  "passos": [
+   "Vá até Frogswater, a leste de Ambrosia.",
+   "Localize a garagem secreta.",
+   "Use o código 120113 para abrir o local."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem Secreta",
+    "onde": "Frogswater, leste de Ambrosia",
+    "detalhe": "Requer o código 120113 para acesso"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo baseado em boatos de internet; não há confirmação da existência desse veículo ou local no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AVz5HhaMLTQ",
+    "autor": "GameDrop Media",
+    "titulo": "GTA 6 Secret Prison Tunnel Leads to a Hidden Nitrous Car! #gta6clips #gtavicecity",
+    "video_id": "AVz5HhaMLTQ",
+    "imagem": "https://i.ytimg.com/vi/AVz5HhaMLTQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T13:03:54+00:00",
+  "atualizado": "2026-12-04T13:03:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-1922-build-semi-auto",
+  "titulo": "Pistola 1922 (Build Semi-Auto)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma das melhores opções de pistola semiautomática com silenciador no jogo.",
+  "resumo_original": "Best Semi-Auto Pistol Build - 1922",
+  "passos": [
+   "Obtenha a pistola 1922",
+   "Equipe acessórios de silenciador para otimizar o uso como arma profissional."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um jogo que ainda não foi lançado. As informações são especulativas ou baseadas em material de marketing/vazamentos, não em gameplay real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iOKP5ip-E7A",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - BEST Silenced Pistols & Builds to Become a PROFESSIONAL!",
+    "video_id": "iOKP5ip-E7A",
+    "imagem": "https://i.ytimg.com/vi/iOKP5ip-E7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T13:03:29+00:00",
+  "atualizado": "2026-12-04T13:03:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-chromium-w-10-arma-lendaria",
+  "titulo": "Chromium W-10 (Arma Lendária)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização secreta da arma lendária Chromium W-10.",
+  "resumo_original": "Chromium W-10 Location",
+  "passos": [
+   "Vá até a localização secreta específica para coletar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Chromium W-10",
+    "onde": "",
+    "detalhe": "Localização secreta"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6; a existência dessa arma no jogo final não é confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iOKP5ip-E7A",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - BEST Silenced Pistols & Builds to Become a PROFESSIONAL!",
+    "video_id": "iOKP5ip-E7A",
+    "imagem": "https://i.ytimg.com/vi/iOKP5ip-E7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T13:03:29+00:00",
+  "atualizado": "2026-12-04T13:03:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-es9-quarter-mile-arma-lendaria",
+  "titulo": "ES9 Quarter Mile (Arma Lendária)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização secreta da arma lendária ES9 Quarter Mile.",
+  "resumo_original": "ES9 Quarter Mile Location",
+  "passos": [
+   "Vá até a localização secreta da arma no mapa."
+  ],
+  "locais": [
+   {
+    "nome": "ES9 Quarter Mile",
+    "onde": "",
+    "detalhe": "Localização secreta"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6; a existência dessa arma no jogo final não é confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iOKP5ip-E7A",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - BEST Silenced Pistols & Builds to Become a PROFESSIONAL!",
+    "video_id": "iOKP5ip-E7A",
+    "imagem": "https://i.ytimg.com/vi/iOKP5ip-E7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T13:03:29+00:00",
+  "atualizado": "2026-12-04T13:03:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-38-assassin-nipper-arma-lendaria",
+  "titulo": ".38 Assassin Nipper (Arma Lendária)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização secreta da arma lendária .38 Assassin Nipper.",
+  "resumo_original": ".38 Assassin Nipper Location",
+  "passos": [
+   "Vá até a localização secreta indicada para encontrar a arma."
+  ],
+  "locais": [
+   {
+    "nome": ".38 Assassin Nipper",
+    "onde": "",
+    "detalhe": "Localização secreta"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6; a existência dessa arma no jogo final não é confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iOKP5ip-E7A",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - BEST Silenced Pistols & Builds to Become a PROFESSIONAL!",
+    "video_id": "iOKP5ip-E7A",
+    "imagem": "https://i.ytimg.com/vi/iOKP5ip-E7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T13:03:29+00:00",
+  "atualizado": "2026-12-04T13:03:29+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-assalto-ao-sinfrontera-national-bank",
   "titulo": "Assalto ao Sinfrontera National Bank",
   "categoria": "heist",
@@ -1151,77 +1923,6 @@
   "status": "retido"
  },
  {
-  "id": "gun-armas-brancas-melee",
-  "titulo": "Armas Brancas (Melee)",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Lista de armas brancas disponíveis em Leonida.",
-  "resumo_original": "List of melee weapons appearing in Grand Theft Auto VI.",
-  "passos": [
-   "Localize equipamentos de combate corporal como Baseball Bat, Baton, Brass Knuckles, facas (Bushcraft, Combat, Diving, EDC, Hunting, Survival, Switchblade), Crowbar, Hammer, Golf Club, Pipe Wrench, Pool Cue e o Coil Shocker."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI/table",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-29T16:38:56+00:00",
-  "atualizado": "2026-12-04T01:56:17+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-arsenal-de-armas-de-fogo-e-explosivos",
-  "titulo": "Arsenal de Armas de Fogo e Explosivos",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Lista de armas disponíveis em GTA VI, abrangendo pistolas, revólveres, rifles, metralhadoras e explosivos.",
-  "resumo_original": "Grand Theft Auto VI features a variety of weapons, including handguns, submachine guns, shotguns, assault rifles, sniper rifles, machine guns, projectile launchers, melee weapons, and throwables.",
-  "passos": [
-   "Obtenha armas através de fabricantes como Duke, Girardi, Hawk & Little, entre outros.",
-   "Utilize modificações como acessórios, miras e acabamentos customizados para personalizar seu armamento."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-04T01:56:17+00:00",
-  "atualizado": "2026-12-04T01:56:17+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-equipamentos-e-acessorios",
   "titulo": "Equipamentos e Acessórios",
   "categoria": "gun",
@@ -2206,123 +2907,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-03T21:46:06+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltrar-se na organização de Kordell Grant",
-   "Coletar informações sobre a segurança",
-   "Executar o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-03T21:46:06+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
-  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
-  "passos": [
-   "Ser recrutado pelo criminoso Raul Bautista",
-   "Planejar a operação com a equipe",
-   "Executar o assalto ao banco Sinfrontera"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 3",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-03T21:46:06+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-roubo-de-caixa-eletronico",
   "titulo": "Roubo de Caixa Eletrônico",
   "categoria": "heist",
@@ -3273,46 +3857,6 @@
   "criado": "2026-12-03T06:06:56+00:00",
   "atualizado": "2026-12-03T06:06:56+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-finais-de-gta-vi",
-  "titulo": "Finais de GTA VI",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "O desfecho do jogo depende de escolhas morais, histórico criminal e economias da família.",
-  "resumo_original": "The game's ending is decided by multiple factors: Family Savings, Relationship System, Criminal Profile and Story Choices.",
-  "passos": [
-   "Mantenha um perfil criminoso baixo ou alto para influenciar a agressividade da polícia.",
-   "Gerencie o relacionamento entre Jason e Lucia através de atividades e escolhas.",
-   "Acumule $2.000.000 na conta 'BuckMe' para desbloquear finais otimistas.",
-   "Decida entre aceitar ou recusar o acordo de Mendez."
-  ],
-  "locais": [
-   {
-    "nome": "Fleming Key",
-    "onde": "Bloqueio policial",
-    "detalhe": "Local onde ocorrem os confrontos finais do jogo."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Final do jogo",
-  "ganho": 2000000,
-  "spoiler": true,
-  "confianca": "baixa",
-  "alerta": "A fonte afirma se tratar de especulações não oficiais, já que a Rockstar não confirmou os nomes ou requisitos dos finais.",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Endings in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-02T05:59:59+00:00",
-  "atualizado": "2026-12-03T01:55:03+00:00",
-  "status": "retido"
  },
  {
   "id": "gun-lista-de-armas-de-gta-vi",
@@ -19589,35 +20133,6 @@
   "status": "retido"
  },
  {
-  "id": "farm-metodo-de-dinheiro-rapido-clickbait",
-  "titulo": "Método de dinheiro rápido (clickbait)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "O vídeo afirma ensinar um método para ganhar $1.000.000 em um minuto, mas não apresenta qualquer conteúdo prático ou prova visual.",
-  "resumo_original": "Fastest way to make money in GTA 6.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "1 minuto",
-  "ganho": 1000000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é sensacionalista e não contém nenhuma informação real sobre o jogo, servindo apenas como clickbait sem demonstrar locais, métodos ou gameplay.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RxeajXRD2N4",
-    "autor": "Caspahz",
-    "titulo": "How to Make $1,000,000 in 1 Minute in GTA 6",
-    "video_id": "RxeajXRD2N4",
-    "imagem": "https://i.ytimg.com/vi/RxeajXRD2N4/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T04:52:17+00:00",
-  "atualizado": "2026-11-28T04:52:17+00:00",
-  "status": "retido"
- },
- {
   "id": "col-cartas-colecionaveis-port-gellhorn-e-key-lento",
   "titulo": "Cartas Colecionáveis: Port Gellhorn e Key Lento",
   "categoria": "col",
@@ -24925,71 +25440,6 @@
   "criado": "2026-11-26T13:07:12+00:00",
   "atualizado": "2026-11-26T13:07:12+00:00",
   "status": "retido"
- },
- {
-  "id": "heist-roubo-a-joalheria",
-  "titulo": "Roubo a Joalheria",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Execução de roubo a joalheria focando em acesso por entrada dos fundos e saque de vitrines.",
-  "resumo_original": "Jewelry store robbery walkthrough including the back entrance, security, safe, display cases.",
-  "passos": [
-   "Acesse a loja pela entrada dos fundos.",
-   "Neutralize a segurança.",
-   "Limpe as vitrines de exposição.",
-   "Abra o cofre.",
-   "Realize a fuga para obter a notificação de 'Clean Getaway'."
-  ],
-  "locais": [
-   {
-    "nome": "Joalheria",
-    "onde": "Leonida",
-    "detalhe": "Possui vitrines, cofres e entrada pelos fundos."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Aprox. 4 minutos",
-  "ganho": 17000,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=9OsRCr6Zgdc",
-    "autor": "WantedGator",
-    "titulo": "GTA 6 Money Methods RANKED: ATMs, Jewelry Stores & Banks",
-    "video_id": "9OsRCr6Zgdc",
-    "imagem": "https://i.ytimg.com/vi/9OsRCr6Zgdc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=wXjNQeurE20",
-    "autor": "TheUntouchableWolf",
-    "titulo": "GTA 6 How To Rob A Jewelry Store Ultimate Guide!",
-    "video_id": "wXjNQeurE20",
-    "imagem": "https://i.ytimg.com/vi/wXjNQeurE20/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=10gME4kQYjY",
-    "autor": "No Fast Travel",
-    "titulo": "GTA 6 Robbery Guide: How to Make Money and Get Away Clean",
-    "video_id": "10gME4kQYjY",
-    "imagem": "https://i.ytimg.com/vi/10gME4kQYjY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pqt5g9DgLO4",
-    "autor": "Riot Clipping | GTA 6 News, Clips & Viral Moments",
-    "titulo": "How to Rob a Jewelry Store in GTA 6 (Up to $25K) 💎",
-    "video_id": "pqt5g9DgLO4",
-    "imagem": "https://i.ytimg.com/vi/pqt5g9DgLO4/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T02:58:57+00:00",
-  "atualizado": "2026-11-26T13:07:06+00:00",
-  "status": "confirmado"
  },
  {
   "id": "farm-farm-de-dinheiro-com-vans-teddy-bear-vans",
