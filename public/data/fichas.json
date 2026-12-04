@@ -1,5 +1,1060 @@
 [
  {
+  "id": "gun-armas-brancas-melee",
+  "titulo": "Armas Brancas (Melee)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lista de armas brancas disponíveis em Leonida.",
+  "resumo_original": "List of melee weapons appearing in Grand Theft Auto VI.",
+  "passos": [
+   "Localize equipamentos de combate corporal como Baseball Bat, Baton, Brass Knuckles, facas (Bushcraft, Combat, Diving, EDC, Hunting, Survival, Switchblade), Crowbar, Hammer, Golf Club, Pipe Wrench, Pool Cue e o Coil Shocker."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/table",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T16:38:56+00:00",
+  "atualizado": "2026-12-04T01:56:17+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-arsenal-de-armas-de-fogo-e-explosivos",
+  "titulo": "Arsenal de Armas de Fogo e Explosivos",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lista de armas disponíveis em GTA VI, abrangendo pistolas, revólveres, rifles, metralhadoras e explosivos.",
+  "resumo_original": "Grand Theft Auto VI features a variety of weapons, including handguns, submachine guns, shotguns, assault rifles, sniper rifles, machine guns, projectile launchers, melee weapons, and throwables.",
+  "passos": [
+   "Obtenha armas através de fabricantes como Duke, Girardi, Hawk & Little, entre outros.",
+   "Utilize modificações como acessórios, miras e acabamentos customizados para personalizar seu armamento."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T01:56:17+00:00",
+  "atualizado": "2026-12-04T01:56:17+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-equipamentos-e-acessorios",
+  "titulo": "Equipamentos e Acessórios",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Itens utilitários e acessórios de personalização para armas.",
+  "resumo_original": "Equipment and sports items are listed separately; their presence in the data does not establish combat use or player availability.",
+  "passos": [
+   "Utilize equipamentos como binóculos ou detectores de metal conforme a necessidade.",
+   "Aplique acessórios como silenciadores e miras através do sistema de customização."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "A fonte indica que a presença de itens esportivos nos arquivos não confirma necessariamente o uso em combate.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T01:56:17+00:00",
+  "atualizado": "2026-12-04T01:56:17+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-venda-de-veiculos-roubados",
+  "titulo": "Venda de Veículos Roubados",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método de geração de renda inicial através do roubo e venda de veículos.",
+  "resumo_original": "Discover a money-making method involving stolen cars, vehicle sales, and repeatable earnings.",
+  "passos": [
+   "Roube veículos pela cidade.",
+   "Realize a venda dos veículos para obter lucro."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo é um conteúdo genérico de estilo clickbait que não mostra imagens de gameplay real, mecânicas confirmadas ou locais específicos do mapa. Não há prova visual de que esse método exista conforme descrito.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uDZBWyYZTyo",
+    "autor": "GTA 6 Unleashed",
+    "titulo": "GTA 6 Money Guide 💰 How to Make Money FAST! #shorts",
+    "video_id": "uDZBWyYZTyo",
+    "imagem": "https://i.ytimg.com/vi/uDZBWyYZTyo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=10gME4kQYjY",
+    "autor": "No Fast Travel",
+    "titulo": "GTA 6 Robbery Guide: How to Make Money and Get Away Clean",
+    "video_id": "10gME4kQYjY",
+    "imagem": "https://i.ytimg.com/vi/10gME4kQYjY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dCEn-2g6SDg",
+    "autor": "GSF - GTA VI",
+    "titulo": "GTA 6: 5 jeitos de ganhar DINHEIRO rápido 💰 (do pior ao melhor)",
+    "video_id": "dCEn-2g6SDg",
+    "imagem": "https://i.ytimg.com/vi/dCEn-2g6SDg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:04:45+00:00",
+  "atualizado": "2026-12-04T01:56:12+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-assaltar-lojas",
+  "titulo": "Assaltar Lojas",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método básico para obter dinheiro realizando assaltos em estabelecimentos comerciais.",
+  "resumo_original": "Assaltar lojinhas",
+  "passos": [
+   "Localize uma loja",
+   "Anuncie o assalto",
+   "Colete o dinheiro da caixa"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait. O GTA 6 ainda não foi lançado e não há confirmação dessas mecânicas específicas ou valores para o modo história.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dCEn-2g6SDg",
+    "autor": "GSF - GTA VI",
+    "titulo": "GTA 6: 5 jeitos de ganhar DINHEIRO rápido 💰 (do pior ao melhor)",
+    "video_id": "dCEn-2g6SDg",
+    "imagem": "https://i.ytimg.com/vi/dCEn-2g6SDg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:56:12+00:00",
+  "atualizado": "2026-12-04T01:56:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-caca-a-tesouros-submarinos",
+  "titulo": "Caça a Tesouros Submarinos",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Explore o fundo do mar em busca de tesouros escondidos.",
+  "resumo_original": "Tesouros no fundo do mar",
+  "passos": [
+   "Explore áreas submersas",
+   "Colete os itens de tesouro"
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre o mapa do jogo que ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dCEn-2g6SDg",
+    "autor": "GSF - GTA VI",
+    "titulo": "GTA 6: 5 jeitos de ganhar DINHEIRO rápido 💰 (do pior ao melhor)",
+    "video_id": "dCEn-2g6SDg",
+    "imagem": "https://i.ytimg.com/vi/dCEn-2g6SDg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:56:12+00:00",
+  "atualizado": "2026-12-04T01:56:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-garagem-e-entregas-de-veiculos",
+  "titulo": "Garagem e Entregas de Veículos",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Utilize garagens para gerenciar e realizar entregas de veículos para ganho financeiro.",
+  "resumo_original": "Garagem e entregas de carros",
+  "passos": [
+   "Obtenha veículos",
+   "Realize a entrega conforme solicitado"
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação genérica e especulativa sem confirmação oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dCEn-2g6SDg",
+    "autor": "GSF - GTA VI",
+    "titulo": "GTA 6: 5 jeitos de ganhar DINHEIRO rápido 💰 (do pior ao melhor)",
+    "video_id": "dCEn-2g6SDg",
+    "imagem": "https://i.ytimg.com/vi/dCEn-2g6SDg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:56:12+00:00",
+  "atualizado": "2026-12-04T01:56:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubos-da-historia",
+  "titulo": "Roubos da História",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Participe de missões de roubo da trama principal, como o assalto à joalheria.",
+  "resumo_original": "Os roubos da história (joalheria de 10 a 25 mil)",
+  "passos": [
+   "Avance na campanha principal",
+   "Execute os roubos conforme a história"
+  ],
+  "locais": [
+   {
+    "nome": "Joalheria",
+    "onde": "",
+    "detalhe": "Local do roubo mencionado"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 25000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Os valores e o próprio roubo são especulações sobre o modo história do GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dCEn-2g6SDg",
+    "autor": "GSF - GTA VI",
+    "titulo": "GTA 6: 5 jeitos de ganhar DINHEIRO rápido 💰 (do pior ao melhor)",
+    "video_id": "dCEn-2g6SDg",
+    "imagem": "https://i.ytimg.com/vi/dCEn-2g6SDg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:56:12+00:00",
+  "atualizado": "2026-12-04T01:56:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-hot-rod-verde-com-chamas",
+  "titulo": "Hot Rod verde com chamas",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um veículo raro, estilo hot rod na cor verde com detalhes de chamas na lateral.",
+  "resumo_original": "LOCALIZAÇÃO de carro RARO NO GTA 6",
+  "passos": [
+   "Localize o veículo estacionado em uma área arborizada próxima a uma estrada de terra ou cascalho."
+  ],
+  "locais": [
+   {
+    "nome": "Local desconhecido",
+    "onde": "",
+    "detalhe": "O veículo está estacionado à beira de uma via, cercado por vegetação."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não exibe o mapa nem coordenadas precisas para a localização, sendo impossível identificar a região exata dentro do mapa de Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nFjt3K9fHG8",
+    "autor": "sdgamerX0",
+    "titulo": "LOCALIZAÇÃO  de carro RARO NO GTA 6 #gta #localização #carro #viral",
+    "video_id": "nFjt3K9fHG8",
+    "imagem": "https://i.ytimg.com/vi/nFjt3K9fHG8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:56:01+00:00",
+  "atualizado": "2026-12-04T01:56:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-a-bancos",
+  "titulo": "Assalto a Bancos",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia para roubar bancos e maximizar lucros, incluindo cofres, caixas e depósitos.",
+  "resumo_original": "Learn how to rob banks in GTA 6 and steal up to $200,000 per bank robbery.",
+  "passos": [
+   "Esgueire-se para dentro do banco",
+   "Roube os caixas",
+   "Obtenha o código do cofre para roubá-lo",
+   "Roube o cofre principal e as caixas de depósito de segurança",
+   "Fuja da polícia"
+  ],
+  "locais": [
+   {
+    "nome": "Lombank",
+    "onde": "Downtown",
+    "detalhe": "Local do assalto de exemplo no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 140000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=in0rg1FNcGA",
+    "autor": "Vice City Dispatch",
+    "titulo": "15 Ways to Make Money in GTA 6, Ranked Worst to Best",
+    "video_id": "in0rg1FNcGA",
+    "imagem": "https://i.ytimg.com/vi/in0rg1FNcGA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
+    "video_id": "5IAL9lWCN-A",
+    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LSBjOyZpSTg",
+    "autor": "Hazard",
+    "titulo": "The ONLY Bank Robbery Guide You'll EVER Need in GTA 6 (No BS Guide)",
+    "video_id": "LSBjOyZpSTg",
+    "imagem": "https://i.ytimg.com/vi/LSBjOyZpSTg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3mbhwpJD3Xc",
+    "autor": "Hazard",
+    "titulo": "The BEST Ways to Make Money in EVERY CHAPTER of GTA 6 (Ultimate Money Guide)",
+    "video_id": "3mbhwpJD3Xc",
+    "imagem": "https://i.ytimg.com/vi/3mbhwpJD3Xc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RGVTcvbi_0M",
+    "autor": "Misleading",
+    "titulo": "How to Rob Banks in GTA 6! $126,900 Heist Guide",
+    "video_id": "RGVTcvbi_0M",
+    "imagem": "https://i.ytimg.com/vi/RGVTcvbi_0M/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZRtV2PTZG2s",
+    "autor": "IKONation",
+    "titulo": "Here's the EASIEST way to rob LARGE BANKS in GTA 6!  #gta6 #gta #gaming #grandtheftauto",
+    "video_id": "ZRtV2PTZG2s",
+    "imagem": "https://i.ytimg.com/vi/ZRtV2PTZG2s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:04:35+00:00",
+  "atualizado": "2026-12-04T01:55:51+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-ao-cartel-cofre-perfeito",
+  "titulo": "Roubo ao Cartel - Cofre Perfeito",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia para realizar o minijogo do cofre durante o Roubo ao Cartel no Capítulo 3, garantindo o tempo máximo de 55 segundos e o saque de $10 milhões.",
+  "resumo_original": "Guide to perfectly open the vault during the Cartel Heist in Chapter 3, getting the 55-second timer and $10M payout.",
+  "passos": [
+   "Evite configurações específicas mencionadas para não atrapalhar o minijogo.",
+   "Execute o minijogo do cofre sem cometer erros.",
+   "Priorize pilhas de dinheiro específicas para maximizar o pagamento.",
+   "Reinicie o checkpoint caso a tentativa não seja considerada perfeita pelo jogo."
+  ],
+  "locais": [
+   {
+    "nome": "Cofre do Roubo ao Cartel",
+    "onde": "Capítulo 3 da campanha",
+    "detalhe": "Local onde ocorre o minijogo de abertura do cofre."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "55 segundos",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nzqHry-jks8",
+    "autor": "Jay Dunna ",
+    "titulo": "How to PERFECTLY Open the Vault in GTA 6 Cartel Heist (55 Seconds & $10M)",
+    "video_id": "nzqHry-jks8",
+    "imagem": "https://i.ytimg.com/vi/nzqHry-jks8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:55:47+00:00",
+  "atualizado": "2026-12-04T01:55:47+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-lendarias-ocultas",
+  "titulo": "Armas Lendárias Ocultas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O vídeo alega listar diversas armas secretas e lendárias espalhadas pelo mapa de GTA 6, incluindo pistolas, espingardas e rifles de precisão com supressores.",
+  "resumo_original": "There are a ton of secret legendary unique weapons hidden around the map in GTA 6, so here are the best weapons out of those, and their locations.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza clickbait comum sobre um jogo que ainda não foi lançado. As imagens parecem ser manipulações ou conteúdos de outros jogos, não havendo evidências reais de gameplay de GTA 6 ou da existência dessas armas no título ainda não publicado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QgbFm0SIeAE",
+    "autor": "Astrosive",
+    "titulo": "Secret Legendary Weapons Everyone Should Be Using in GTA 6",
+    "video_id": "QgbFm0SIeAE",
+    "imagem": "https://i.ytimg.com/vi/QgbFm0SIeAE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:55:42+00:00",
+  "atualizado": "2026-12-04T01:55:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-internal-affairs-ff-sr",
+  "titulo": "Internal Affairs FF-SR",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Fuzil de precisão de combate com silenciador, ideal para abordagens furtivas.",
+  "resumo_original": "Internal Affairs FF-SR — a combat sniper rifle with a suppressor fitted.",
+  "passos": [
+   "Vá até o estacionamento em Washington Beach durante a noite.",
+   "Ative o encontro especial de assassinato relacionado ao UFO.",
+   "Siga para os telhados indicados durante o evento para coletar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Washington Beach",
+    "onde": "Vice City",
+    "detalhe": "Encontro ocorre em um estacionamento durante o período noturno"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Noturno",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo e o texto descrevem um conteúdo de GTA 6 que ainda não foi confirmado ou lançado oficialmente. A fonte parece ser clickbait sobre rumores ou mods.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tbscfE5hCMU",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - HIDDEN Legendary Sniper Locations! (UFO Assassin Easter Egg)",
+    "video_id": "tbscfE5hCMU",
+    "imagem": "https://i.ytimg.com/vi/tbscfE5hCMU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+    "autor": "KhrazeGaming",
+    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
+    "video_id": "2px8YpdTxzI",
+    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:49:57+00:00",
+  "atualizado": "2026-12-04T01:55:36+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-black-eagle-import-m306-tmr-rifle",
+  "titulo": "Black Eagle Import M306 TMR Rifle",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Rifle de precisão (Marksman) exclusivo que permanece no inventário após a morte.",
+  "resumo_original": "Black Eagle Import M306 TMR Rifle (Marksman) 00:00",
+  "passos": [
+   "Vá até o local indicado no guia em 00:00.",
+   "Colete o rifle para adicioná-lo permanentemente ao seu inventário."
+  ],
+  "locais": [
+   {
+    "nome": "Black Eagle Import M306",
+    "onde": "Consultar timestamp 00:00",
+    "detalhe": "Variante lendária de Marksman Rifle"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo se apresenta como guia de GTA 6, mas o conteúdo pode ser mod ou clickbait, dado que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kSByFdB_KQ8",
+    "autor": "100% Guides",
+    "titulo": "GTA 6 10 Unique Weapon Locations (Legendary Weapon Variants)",
+    "video_id": "kSByFdB_KQ8",
+    "imagem": "https://i.ytimg.com/vi/kSByFdB_KQ8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B68Nfjm8Tjk",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - MUST HAVE Black Eagle Rifle Location!",
+    "video_id": "B68Nfjm8Tjk",
+    "imagem": "https://i.ytimg.com/vi/B68Nfjm8Tjk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
+    "autor": "Caspahz",
+    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
+    "video_id": "-3sXgmXlubI",
+    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
+    "autor": "TheGigaDad",
+    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
+    "video_id": "MeqaTaCGIHs",
+    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+    "autor": "KhrazeGaming",
+    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
+    "video_id": "2px8YpdTxzI",
+    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:04:54+00:00",
+  "atualizado": "2026-12-04T01:55:36+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-mercenary-lmg-6",
+  "titulo": "Mercenary LMG 6",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma variante lendária e única da LMG, pronta para uso imediato sem necessidade de modificações.",
+  "resumo_original": "Legendary Mercenary LMG 6, unique variant that doesn't need modifications.",
+  "passos": [
+   "Localize a arma no mapa conforme indicado.",
+   "Colete o item gratuitamente para usar como arma principal."
+  ],
+  "locais": [
+   {
+    "nome": "Local da LMG",
+    "onde": "",
+    "detalhe": "Localização não especificada no texto ou na imagem fornecida."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo falso/clickbait sobre armas inexistentes no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9QT0iokTZe0",
+    "autor": "Lucky Ghost",
+    "titulo": "Don't Miss The BEST Gold Weapons for FREE!! ( All Locations )",
+    "video_id": "9QT0iokTZe0",
+    "imagem": "https://i.ytimg.com/vi/9QT0iokTZe0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=We7sqBog0Ig",
+    "autor": "Caspahz",
+    "titulo": "FREE Legendary LMG in GTA 6! (Best Weapon) Mercenary LMG 6 Location",
+    "video_id": "We7sqBog0Ig",
+    "imagem": "https://i.ytimg.com/vi/We7sqBog0Ig/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+    "autor": "KhrazeGaming",
+    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
+    "video_id": "2px8YpdTxzI",
+    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:57:15+00:00",
+  "atualizado": "2026-12-04T01:55:36+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-chromium-w-10",
+  "titulo": "Chromium W-10",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Submetralhadora lendária encontrada dentro de uma maleta em um quarto.",
+  "resumo_original": "Chromium W-10 SMG",
+  "passos": [
+   "Procure pela maleta aberta sobre a cama."
+  ],
+  "locais": [
+   {
+    "nome": "Quarto",
+    "onde": "",
+    "detalhe": "Sobre a cama, dentro de uma maleta rígida."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
+    "autor": "Caspahz",
+    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
+    "video_id": "-3sXgmXlubI",
+    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8T84MoOrd5c",
+    "autor": "FlayHQ",
+    "titulo": "3 SECRET Legendary Gun Locations in GTA 6!",
+    "video_id": "8T84MoOrd5c",
+    "imagem": "https://i.ytimg.com/vi/8T84MoOrd5c/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+    "autor": "KhrazeGaming",
+    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
+    "video_id": "2px8YpdTxzI",
+    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T00:47:19+00:00",
+  "atualizado": "2026-12-04T01:55:36+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-guardia-brothers-vf5",
+  "titulo": "Guardia Brothers VF5",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Submetralhadora (SMG) com silenciador.",
+  "resumo_original": "Silenced SMG.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
+    "autor": "Caspahz",
+    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
+    "video_id": "-3sXgmXlubI",
+    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+    "autor": "KhrazeGaming",
+    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
+    "video_id": "2px8YpdTxzI",
+    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T00:47:19+00:00",
+  "atualizado": "2026-12-04T01:55:36+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-quarter-mile-es9",
+  "titulo": "Quarter Mile ES9",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola equipada com silenciador.",
+  "resumo_original": "Silenced pistol.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+    "autor": "KhrazeGaming",
+    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
+    "video_id": "2px8YpdTxzI",
+    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T00:47:19+00:00",
+  "atualizado": "2026-12-04T01:55:36+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-gil-s-kalinga-50",
+  "titulo": "Gil's Kalinga .50",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola de alto dano.",
+  "resumo_original": "Highest Damage Pistol",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+    "autor": "KhrazeGaming",
+    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
+    "video_id": "2px8YpdTxzI",
+    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:55:36+00:00",
+  "atualizado": "2026-12-04T01:55:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-la-polilla-negra-vf-g1-e-cockroach-xtreme-556",
+  "titulo": "La Polilla Negra VF-G1 e Cockroach Xtreme 556",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Fuzis de assalto silenciados.",
+  "resumo_original": "Best Silenced Assault Rifles",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+    "autor": "KhrazeGaming",
+    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
+    "video_id": "2px8YpdTxzI",
+    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:55:36+00:00",
+  "atualizado": "2026-12-04T01:55:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-island-poacher-ff50",
+  "titulo": "Island Poacher FF50",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Fuzil de precisão de alto dano.",
+  "resumo_original": "Highest Damage Sniper Rifle",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+    "autor": "KhrazeGaming",
+    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
+    "video_id": "2px8YpdTxzI",
+    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:55:36+00:00",
+  "atualizado": "2026-12-04T01:55:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-hostile-super-400",
+  "titulo": "Hostile Super 400",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Escopeta de longo alcance.",
+  "resumo_original": "Best Long-Range Shotgun",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+    "autor": "KhrazeGaming",
+    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
+    "video_id": "2px8YpdTxzI",
+    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:55:36+00:00",
+  "atualizado": "2026-12-04T01:55:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-registrar-carros-raros-na-garagem-do-moses",
+  "titulo": "Registrar Carros Raros na Garagem do Moses",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Método para registrar veículos raros encontrados no jogo para que eles permaneçam na sua coleção pessoal.",
+  "resumo_original": "How to register them at Moses' garage so you keep them!",
+  "passos": [
+   "Encontre um dos carros raros espalhados pelo mapa",
+   "Leve o veículo até a garagem do Moses",
+   "Siga as instruções para registrar o carro"
+  ],
+  "locais": [
+   {
+    "nome": "Garagem do Moses",
+    "onde": "",
+    "detalhe": "Local de registro para manter veículos raros"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e não apresenta imagens de gameplay reais ou provas concretas sobre a existência dessa garagem ou de um sistema de registro em GTA 6. Informação duvidosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=aYXd9DkjpUU",
+    "autor": "Beans World",
+    "titulo": "Get 5 RARE Cars AND Keep Them FREE in GTA 6! (Secret Locations)",
+    "video_id": "aYXd9DkjpUU",
+    "imagem": "https://i.ytimg.com/vi/aYXd9DkjpUU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:55:29+00:00",
+  "atualizado": "2026-12-04T01:55:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-dodge-viper-gt",
+  "titulo": "Dodge Viper GT",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo secreto disponível no jogo.",
+  "resumo_original": "Dodge Viper GT secret car.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não fornece localizações, métodos ou provas de gameplay dentro do GTA 6, tratando-se apenas de uma alegação sensacionalista.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3TeFCYOcolI",
+    "autor": "FlayHQ",
+    "titulo": "3 INSANE Secret Car Locations in GTA 6!",
+    "video_id": "3TeFCYOcolI",
+    "imagem": "https://i.ytimg.com/vi/3TeFCYOcolI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:55:25+00:00",
+  "atualizado": "2026-12-04T01:55:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-1964-corvette",
+  "titulo": "1964 Corvette",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo secreto disponível no jogo.",
+  "resumo_original": "1964 Corvette secret car.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não fornece localizações, métodos ou provas de gameplay dentro do GTA 6, tratando-se apenas de uma alegação sensacionalista.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3TeFCYOcolI",
+    "autor": "FlayHQ",
+    "titulo": "3 INSANE Secret Car Locations in GTA 6!",
+    "video_id": "3TeFCYOcolI",
+    "imagem": "https://i.ytimg.com/vi/3TeFCYOcolI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:55:25+00:00",
+  "atualizado": "2026-12-04T01:55:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-mercedes-amg-com-nitrous",
+  "titulo": "Mercedes AMG com Nitrous",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo secreto que já vem equipado com nitro.",
+  "resumo_original": "Mercedes AMG that already has nitrous.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não fornece localizações, métodos ou provas de gameplay dentro do GTA 6, tratando-se apenas de uma alegação sensacionalista.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3TeFCYOcolI",
+    "autor": "FlayHQ",
+    "titulo": "3 INSANE Secret Car Locations in GTA 6!",
+    "video_id": "3TeFCYOcolI",
+    "imagem": "https://i.ytimg.com/vi/3TeFCYOcolI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:55:25+00:00",
+  "atualizado": "2026-12-04T01:55:25+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-coleta-no-grassrivers-visitor-center",
   "titulo": "Coleta no Grassrivers Visitor Center",
   "categoria": "heist",
@@ -5149,118 +6204,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-assalto-a-bancos",
-  "titulo": "Assalto a Bancos",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Guia para roubar bancos e maximizar lucros, incluindo cofres, caixas e depósitos.",
-  "resumo_original": "Learn how to rob banks in GTA 6 and steal up to $200,000 per bank robbery.",
-  "passos": [
-   "Esgueire-se para dentro do banco",
-   "Roube os caixas",
-   "Obtenha o código do cofre para roubá-lo",
-   "Roube o cofre principal e as caixas de depósito de segurança",
-   "Fuja da polícia"
-  ],
-  "locais": [
-   {
-    "nome": "Lombank",
-    "onde": "Downtown",
-    "detalhe": "Local do assalto de exemplo no vídeo"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 140000,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=in0rg1FNcGA",
-    "autor": "Vice City Dispatch",
-    "titulo": "15 Ways to Make Money in GTA 6, Ranked Worst to Best",
-    "video_id": "in0rg1FNcGA",
-    "imagem": "https://i.ytimg.com/vi/in0rg1FNcGA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
-    "video_id": "5IAL9lWCN-A",
-    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=LSBjOyZpSTg",
-    "autor": "Hazard",
-    "titulo": "The ONLY Bank Robbery Guide You'll EVER Need in GTA 6 (No BS Guide)",
-    "video_id": "LSBjOyZpSTg",
-    "imagem": "https://i.ytimg.com/vi/LSBjOyZpSTg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=3mbhwpJD3Xc",
-    "autor": "Hazard",
-    "titulo": "The BEST Ways to Make Money in EVERY CHAPTER of GTA 6 (Ultimate Money Guide)",
-    "video_id": "3mbhwpJD3Xc",
-    "imagem": "https://i.ytimg.com/vi/3mbhwpJD3Xc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RGVTcvbi_0M",
-    "autor": "Misleading",
-    "titulo": "How to Rob Banks in GTA 6! $126,900 Heist Guide",
-    "video_id": "RGVTcvbi_0M",
-    "imagem": "https://i.ytimg.com/vi/RGVTcvbi_0M/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:04:35+00:00",
-  "atualizado": "2026-12-01T21:50:00+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-internal-affairs-ff-sr",
-  "titulo": "Internal Affairs FF-SR",
-  "categoria": "gun",
-  "regiao": "Vice City",
-  "resumo": "Fuzil de precisão de combate com silenciador, ideal para abordagens furtivas.",
-  "resumo_original": "Internal Affairs FF-SR — a combat sniper rifle with a suppressor fitted.",
-  "passos": [
-   "Vá até o estacionamento em Washington Beach durante a noite.",
-   "Ative o encontro especial de assassinato relacionado ao UFO.",
-   "Siga para os telhados indicados durante o evento para coletar a arma."
-  ],
-  "locais": [
-   {
-    "nome": "Washington Beach",
-    "onde": "Vice City",
-    "detalhe": "Encontro ocorre em um estacionamento durante o período noturno"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Noturno",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo e o texto descrevem um conteúdo de GTA 6 que ainda não foi confirmado ou lançado oficialmente. A fonte parece ser clickbait sobre rumores ou mods.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tbscfE5hCMU",
-    "autor": "CovertMF",
-    "titulo": "GTA 6 - HIDDEN Legendary Sniper Locations! (UFO Assassin Easter Egg)",
-    "video_id": "tbscfE5hCMU",
-    "imagem": "https://i.ytimg.com/vi/tbscfE5hCMU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T21:49:57+00:00",
-  "atualizado": "2026-12-01T21:49:57+00:00",
-  "status": "retido"
- },
- {
   "id": "gun-iaa-sms-01",
   "titulo": "IAA SMS-01",
   "categoria": "gun",
@@ -5337,76 +6280,6 @@
   "criado": "2026-12-01T21:49:57+00:00",
   "atualizado": "2026-12-01T21:49:57+00:00",
   "status": "retido"
- },
- {
-  "id": "gun-black-eagle-import-m306-tmr-rifle",
-  "titulo": "Black Eagle Import M306 TMR Rifle",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Rifle de precisão (Marksman) exclusivo que permanece no inventário após a morte.",
-  "resumo_original": "Black Eagle Import M306 TMR Rifle (Marksman) 00:00",
-  "passos": [
-   "Vá até o local indicado no guia em 00:00.",
-   "Colete o rifle para adicioná-lo permanentemente ao seu inventário."
-  ],
-  "locais": [
-   {
-    "nome": "Black Eagle Import M306",
-    "onde": "Consultar timestamp 00:00",
-    "detalhe": "Variante lendária de Marksman Rifle"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "curto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo se apresenta como guia de GTA 6, mas o conteúdo pode ser mod ou clickbait, dado que o jogo ainda não foi lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kSByFdB_KQ8",
-    "autor": "100% Guides",
-    "titulo": "GTA 6 10 Unique Weapon Locations (Legendary Weapon Variants)",
-    "video_id": "kSByFdB_KQ8",
-    "imagem": "https://i.ytimg.com/vi/kSByFdB_KQ8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=B68Nfjm8Tjk",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - MUST HAVE Black Eagle Rifle Location!",
-    "video_id": "B68Nfjm8Tjk",
-    "imagem": "https://i.ytimg.com/vi/B68Nfjm8Tjk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
-    "autor": "Caspahz",
-    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
-    "video_id": "-3sXgmXlubI",
-    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
-    "autor": "TheGigaDad",
-    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
-    "video_id": "MeqaTaCGIHs",
-    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:04:54+00:00",
-  "atualizado": "2026-12-01T21:49:52+00:00",
-  "status": "confirmado"
  },
  {
   "id": "gun-la-polilla-negra-vf-g1",
@@ -10414,52 +11287,6 @@
   "status": "retido"
  },
  {
-  "id": "gun-mercenary-lmg-6",
-  "titulo": "Mercenary LMG 6",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Uma variante lendária e única da LMG, pronta para uso imediato sem necessidade de modificações.",
-  "resumo_original": "Legendary Mercenary LMG 6, unique variant that doesn't need modifications.",
-  "passos": [
-   "Localize a arma no mapa conforme indicado.",
-   "Colete o item gratuitamente para usar como arma principal."
-  ],
-  "locais": [
-   {
-    "nome": "Local da LMG",
-    "onde": "",
-    "detalhe": "Localização não especificada no texto ou na imagem fornecida."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo falso/clickbait sobre armas inexistentes no GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=9QT0iokTZe0",
-    "autor": "Lucky Ghost",
-    "titulo": "Don't Miss The BEST Gold Weapons for FREE!! ( All Locations )",
-    "video_id": "9QT0iokTZe0",
-    "imagem": "https://i.ytimg.com/vi/9QT0iokTZe0/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=We7sqBog0Ig",
-    "autor": "Caspahz",
-    "titulo": "FREE Legendary LMG in GTA 6! (Best Weapon) Mercenary LMG 6 Location",
-    "video_id": "We7sqBog0Ig",
-    "imagem": "https://i.ytimg.com/vi/We7sqBog0Ig/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T04:57:15+00:00",
-  "atualizado": "2026-11-30T09:21:37+00:00",
-  "status": "aguardando"
- },
- {
   "id": "car-bugatti-raro",
   "titulo": "Bugatti raro",
   "categoria": "car",
@@ -14160,37 +14987,6 @@
   "status": "confirmado"
  },
  {
-  "id": "gun-armas-brancas-melee",
-  "titulo": "Armas Brancas (Melee)",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Lista de armas brancas disponíveis em Leonida.",
-  "resumo_original": "List of melee weapons appearing in Grand Theft Auto VI.",
-  "passos": [
-   "Localize equipamentos de combate corporal como Baseball Bat, Baton, Brass Knuckles, facas (Bushcraft, Combat, Diving, EDC, Hunting, Survival, Switchblade), Crowbar, Hammer, Golf Club, Pipe Wrench, Pool Cue e o Coil Shocker."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/table",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI/table",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-29T16:38:56+00:00",
-  "atualizado": "2026-11-29T16:38:56+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-escopetas",
   "titulo": "Escopetas",
   "categoria": "gun",
@@ -16482,59 +17278,6 @@
   "status": "retido"
  },
  {
-  "id": "gun-chromium-w-10",
-  "titulo": "Chromium W-10",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Submetralhadora lendária encontrada dentro de uma maleta em um quarto.",
-  "resumo_original": "Chromium W-10 SMG",
-  "passos": [
-   "Procure pela maleta aberta sobre a cama."
-  ],
-  "locais": [
-   {
-    "nome": "Quarto",
-    "onde": "",
-    "detalhe": "Sobre a cama, dentro de uma maleta rígida."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
-    "autor": "Caspahz",
-    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
-    "video_id": "-3sXgmXlubI",
-    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8T84MoOrd5c",
-    "autor": "FlayHQ",
-    "titulo": "3 SECRET Legendary Gun Locations in GTA 6!",
-    "video_id": "8T84MoOrd5c",
-    "imagem": "https://i.ytimg.com/vi/8T84MoOrd5c/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T00:47:19+00:00",
-  "atualizado": "2026-11-29T04:57:10+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-black-eagle-import-kalinga-50-cal",
   "titulo": "Black Eagle Import Kalinga .50 Cal",
   "categoria": "gun",
@@ -17046,43 +17789,6 @@
   "criado": "2026-11-23T02:38:31+00:00",
   "atualizado": "2026-11-28T20:38:23+00:00",
   "status": "confirmado"
- },
- {
-  "id": "gun-guardia-brothers-vf5",
-  "titulo": "Guardia Brothers VF5",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Submetralhadora (SMG) com silenciador.",
-  "resumo_original": "Silenced SMG.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
-    "autor": "Caspahz",
-    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
-    "video_id": "-3sXgmXlubI",
-    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T00:47:19+00:00",
-  "atualizado": "2026-11-28T20:38:19+00:00",
-  "status": "aguardando"
  },
  {
   "id": "gun-copperheads-w-14-rifle",
@@ -31856,46 +32562,6 @@
   "status": "retido"
  },
  {
-  "id": "farm-venda-de-veiculos-roubados",
-  "titulo": "Venda de Veículos Roubados",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método de geração de renda inicial através do roubo e venda de veículos.",
-  "resumo_original": "Discover a money-making method involving stolen cars, vehicle sales, and repeatable earnings.",
-  "passos": [
-   "Roube veículos pela cidade.",
-   "Realize a venda dos veículos para obter lucro."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo é um conteúdo genérico de estilo clickbait que não mostra imagens de gameplay real, mecânicas confirmadas ou locais específicos do mapa. Não há prova visual de que esse método exista conforme descrito.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=uDZBWyYZTyo",
-    "autor": "GTA 6 Unleashed",
-    "titulo": "GTA 6 Money Guide 💰 How to Make Money FAST! #shorts",
-    "video_id": "uDZBWyYZTyo",
-    "imagem": "https://i.ytimg.com/vi/uDZBWyYZTyo/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=10gME4kQYjY",
-    "autor": "No Fast Travel",
-    "titulo": "GTA 6 Robbery Guide: How to Make Money and Get Away Clean",
-    "video_id": "10gME4kQYjY",
-    "imagem": "https://i.ytimg.com/vi/10gME4kQYjY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:04:45+00:00",
-  "atualizado": "2026-11-24T04:56:46+00:00",
-  "status": "confirmado"
- },
- {
   "id": "heist-roubo-a-casas-de-penhores",
   "titulo": "Roubo a Casas de Penhores",
   "categoria": "heist",
@@ -32432,35 +33098,6 @@
   "criado": "2026-11-23T05:04:54+00:00",
   "atualizado": "2026-11-24T00:47:19+00:00",
   "status": "aguardando"
- },
- {
-  "id": "gun-quarter-mile-es9",
-  "titulo": "Quarter Mile ES9",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Pistola equipada com silenciador.",
-  "resumo_original": "Silenced pistol.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T00:47:19+00:00",
-  "atualizado": "2026-11-24T00:47:19+00:00",
-  "status": "retido"
  },
  {
   "id": "gun-dazzler-dw-9",
