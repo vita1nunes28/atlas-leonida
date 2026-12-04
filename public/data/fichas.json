@@ -1,5 +1,298 @@
 [
  {
+  "id": "heist-dye-pack-jammer",
+  "titulo": "Dye Pack Jammer",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Dispositivo para desativar pacotes de tinta em roubos a banco.",
+  "resumo_original": "Unlock the Dye Pack Jammer & Bank Robberies",
+  "passos": [
+   "Encontre a equipe de Raul na missão 'Credit Check'."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
+    "video_id": "MfcSb8pM4oQ",
+    "imagem": "https://i.ytimg.com/vi/MfcSb8pM4oQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B8T0lsVPXG8",
+    "autor": "IGN",
+    "titulo": "GTA 6: How to Stealthily Rob a Bank (No Wanted Level)",
+    "video_id": "B8T0lsVPXG8",
+    "imagem": "https://i.ytimg.com/vi/B8T0lsVPXG8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:48:08+00:00",
+  "atualizado": "2026-12-04T05:00:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-snap-gun",
+  "titulo": "Snap Gun",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Desbloqueio da arma Snap Gun durante a progressão do capítulo.",
+  "resumo_original": "Unlock the Snap Gun",
+  "passos": [
+   "Prossiga com as missões de assalto a joalherias de Yasmani para desbloqueá-la."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
+    "video_id": "MfcSb8pM4oQ",
+    "imagem": "https://i.ytimg.com/vi/MfcSb8pM4oQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B8T0lsVPXG8",
+    "autor": "IGN",
+    "titulo": "GTA 6: How to Stealthily Rob a Bank (No Wanted Level)",
+    "video_id": "B8T0lsVPXG8",
+    "imagem": "https://i.ytimg.com/vi/B8T0lsVPXG8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:48:07+00:00",
+  "atualizado": "2026-12-04T05:00:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-furtivo-ao-downtown-fleeca-bank",
+  "titulo": "Roubo furtivo ao Downtown Fleeca Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Método para realizar um assalto ao banco Fleeca no centro da cidade sem acionar o nível de procurado.",
+  "resumo_original": "How to stealthily rob banks in GTA 6 without earning a single Wanted Level.",
+  "passos": [
+   "Obtenha o equipamento necessário: Snap Gun e Dye Pack Jammer.",
+   "Escolha o banco (Downtown Fleeca Bank).",
+   "Utilize o modo de foco (Focus Mode).",
+   "Localize os códigos do cofre.",
+   "Realize o roubo e efetue uma fuga limpa."
+  ],
+  "locais": [
+   {
+    "nome": "Downtown Fleeca Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco utilizado no exemplo de roubo furtivo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B8T0lsVPXG8",
+    "autor": "IGN",
+    "titulo": "GTA 6: How to Stealthily Rob a Bank (No Wanted Level)",
+    "video_id": "B8T0lsVPXG8",
+    "imagem": "https://i.ytimg.com/vi/B8T0lsVPXG8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T05:00:25+00:00",
+  "atualizado": "2026-12-04T05:00:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-joias-e-itens-secretos-na-cabana-de-lake-tallaloko",
+  "titulo": "Joias e Itens Secretos na Cabana de Lake Tallaloko",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Cabana escondida contendo joias no valor de $67.200, além de uma faca única, um meteorito e um colecionável.",
+  "resumo_original": "Secret cabin in Lake Tallaloko hiding $67,200 in jewelry, a unique knife, a meteorite and a hidden collectible.",
+  "passos": [
+   "Vá até a região de Lake Tallaloko.",
+   "Localize a cabana secreta.",
+   "Destranque o cômodo escondido para coletar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Cabana Secreta",
+    "onde": "Lake Tallaloko",
+    "detalhe": "Cômodo interno trancado"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 67200,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se apresenta como um guia de GTA 6, porém, como o jogo ainda não foi lançado, o conteúdo é especulativo ou utiliza mods/edições para simular o jogo, não sendo uma informação oficial ou confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cKgVHC3edng",
+    "autor": "THE Patman Studios",
+    "titulo": "This SECRET Cabin in GTA 6 Has $67,200 Hidden Inside!",
+    "video_id": "cKgVHC3edng",
+    "imagem": "https://i.ytimg.com/vi/cKgVHC3edng/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T05:00:20+00:00",
+  "atualizado": "2026-12-04T05:00:20+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-la-polilla-negra-vf-g1",
+  "titulo": "La Polilla Negra VF-G1",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Variante exclusiva da pistola VF-G1.",
+  "resumo_original": "La Polilla Negra VF-G1",
+  "passos": [
+   "Vá até o ponto de coleta detalhado pelo criador no minuto 11:40."
+  ],
+  "locais": [
+   {
+    "nome": "Localização VF-G1",
+    "onde": "Consultar vídeo no minuto 11:40",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
+    "autor": "TheGigaDad",
+    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
+    "video_id": "MeqaTaCGIHs",
+    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lb9mRL3PuEA",
+    "autor": "Sleepy Drago",
+    "titulo": "3 SECRET Legendary Gun Locations In GTA 6  #gaming #gta6",
+    "video_id": "lb9mRL3PuEA",
+    "imagem": "https://i.ytimg.com/vi/lb9mRL3PuEA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T00:47:19+00:00",
+  "atualizado": "2026-12-04T05:00:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-quarter-mile-es9-pistol",
+  "titulo": "Quarter Mile ES9 Pistol",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma pistola lendária para adicionar à coleção.",
+  "resumo_original": "Quarter Mile ES9 Pistol",
+  "passos": [
+   "Procure pela pistola no local indicado no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Local não especificado",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte lista a arma, mas não diz como pegá-la.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
+    "autor": "Caspahz",
+    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
+    "video_id": "-3sXgmXlubI",
+    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lb9mRL3PuEA",
+    "autor": "Sleepy Drago",
+    "titulo": "3 SECRET Legendary Gun Locations In GTA 6  #gaming #gta6",
+    "video_id": "lb9mRL3PuEA",
+    "imagem": "https://i.ytimg.com/vi/lb9mRL3PuEA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T20:38:19+00:00",
+  "atualizado": "2026-12-04T05:00:15+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-guardia-brothers-fra-assault-rifle",
+  "titulo": "Guardia Brothers FRA Assault Rifle",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um fuzil de assalto lendário para o seu arsenal.",
+  "resumo_original": "Guardia Brothers FRA Assault Rifle",
+  "passos": [
+   "Acesse o local indicado para encontrar o fuzil em uma maleta."
+  ],
+  "locais": [
+   {
+    "nome": "Local não especificado",
+    "onde": "",
+    "detalhe": "A arma aparece dentro de uma maleta de transporte preta."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de GTA V e rotula como GTA 6. Não há evidências de que esta arma ou o local existam em Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lb9mRL3PuEA",
+    "autor": "Sleepy Drago",
+    "titulo": "3 SECRET Legendary Gun Locations In GTA 6  #gaming #gta6",
+    "video_id": "lb9mRL3PuEA",
+    "imagem": "https://i.ytimg.com/vi/lb9mRL3PuEA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T05:00:15+00:00",
+  "atualizado": "2026-12-04T05:00:15+00:00",
+  "status": "retido"
+ },
+ {
   "id": "gun-armas-brancas-melee",
   "titulo": "Armas Brancas (Melee)",
   "categoria": "gun",
@@ -6280,51 +6573,6 @@
   "criado": "2026-12-01T21:49:57+00:00",
   "atualizado": "2026-12-01T21:49:57+00:00",
   "status": "retido"
- },
- {
-  "id": "gun-la-polilla-negra-vf-g1",
-  "titulo": "La Polilla Negra VF-G1",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Variante exclusiva da pistola VF-G1.",
-  "resumo_original": "La Polilla Negra VF-G1",
-  "passos": [
-   "Vá até o ponto de coleta detalhado pelo criador no minuto 11:40."
-  ],
-  "locais": [
-   {
-    "nome": "Localização VF-G1",
-    "onde": "Consultar vídeo no minuto 11:40",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
-    "autor": "TheGigaDad",
-    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
-    "video_id": "MeqaTaCGIHs",
-    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T00:47:19+00:00",
-  "atualizado": "2026-12-01T21:49:52+00:00",
-  "status": "aguardando"
  },
  {
   "id": "gun-unpacked-comshot-12",
@@ -15748,37 +15996,6 @@
   "status": "confirmado"
  },
  {
-  "id": "heist-dye-pack-jammer",
-  "titulo": "Dye Pack Jammer",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Dispositivo para desativar pacotes de tinta em roubos a banco.",
-  "resumo_original": "Unlock the Dye Pack Jammer & Bank Robberies",
-  "passos": [
-   "Encontre a equipe de Raul na missão 'Credit Check'."
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
-    "autor": "Jay Dunna ",
-    "titulo": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
-    "video_id": "MfcSb8pM4oQ",
-    "imagem": "https://i.ytimg.com/vi/MfcSb8pM4oQ/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T12:48:08+00:00",
-  "atualizado": "2026-11-29T12:48:08+00:00",
-  "status": "confirmado"
- },
- {
   "id": "heist-roubo-ao-cartel",
   "titulo": "Roubo ao Cartel",
   "categoria": "heist",
@@ -15900,37 +16117,6 @@
    }
   ],
   "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
-    "autor": "Jay Dunna ",
-    "titulo": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
-    "video_id": "MfcSb8pM4oQ",
-    "imagem": "https://i.ytimg.com/vi/MfcSb8pM4oQ/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T12:48:07+00:00",
-  "atualizado": "2026-11-29T12:48:07+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-snap-gun",
-  "titulo": "Snap Gun",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Desbloqueio da arma Snap Gun durante a progressão do capítulo.",
-  "resumo_original": "Unlock the Snap Gun",
-  "passos": [
-   "Prossiga com as missões de assalto a joalherias de Yasmani para desbloqueá-la."
-  ],
-  "locais": [],
-  "dificuldade": 2,
   "tempo": "",
   "ganho": 0,
   "spoiler": false,
@@ -17892,35 +18078,6 @@
   "spoiler": false,
   "confianca": "baixa",
   "alerta": "Informação incompleta; não detalha a localização.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
-    "autor": "Caspahz",
-    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
-    "video_id": "-3sXgmXlubI",
-    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T20:38:19+00:00",
-  "atualizado": "2026-11-28T20:38:19+00:00",
-  "status": "retido"
- },
- {
-  "id": "gun-quarter-mile-es9-pistol",
-  "titulo": "Quarter Mile ES9 Pistol",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Pistola silenciada de precisão.",
-  "resumo_original": "Silenced precision pistol.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "A fonte lista a arma, mas não diz como pegá-la.",
   "fontes": [
    {
     "tipo": "YouTube",
