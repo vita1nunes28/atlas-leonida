@@ -1,5 +1,783 @@
 [
  {
+  "id": "gun-armamento-de-gta-vi",
+  "titulo": "Armamento de GTA VI",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lista de armas confirmadas oficialmente em trailers e material promocional de GTA VI.",
+  "resumo_original": "List of weapons appearing in Grand Theft Auto VI.",
+  "passos": [
+   "Equipe armas de fogo como a Mustang .357, pistolas (Capo, Polímero) ou fuzis (Duke carbine).",
+   "Utilize armas brancas como bastão de beisebol, martelo ou tacos de golfe conforme disponível no inventário."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "A lista inclui armas vistas em material oficial. Itens marcados como vazamentos na fonte original foram omitidos desta ficha.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T02:59:48+00:00",
+  "atualizado": "2026-12-04T16:52:55+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-status-auto-imports",
+  "titulo": "Status Auto Imports",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Concessionária de luxo onde é possível obter veículos apenas através de roubo, pois não há sistema de compra.",
+  "resumo_original": "o jogo tem concessionária (a Status Auto Imports, em Vice City), mas ela não vende carro. O único jeito de levar um de lá é roubando do pátio.",
+  "passos": [
+   "Vá até a concessionária Status Auto Imports em Vice City.",
+   "Entre no pátio e roube o veículo desejado."
+  ],
+  "locais": [
+   {
+    "nome": "Status Auto Imports",
+    "onde": "Vice City",
+    "detalhe": "Pátio da concessionária"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O autor afirma que o dinheiro no jogo tem utilidade limitada, pois não é possível adquirir casas, empresas ou veículos, sendo a única propriedade funcional uma garagem.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0fOcnyArhck",
+    "autor": "Grand Gabe",
+    "titulo": "Por que o dinheiro do GTA 6 não serve pra NADA",
+    "video_id": "0fOcnyArhck",
+    "imagem": "https://i.ytimg.com/vi/0fOcnyArhck/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:52:52+00:00",
+  "atualizado": "2026-12-04T16:52:52+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-ao-banco-nacional-de-sinfrontera-the-cartel-heist",
+  "titulo": "Assalto ao Banco Nacional de Sinfrontera (The Cartel Heist)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto no capítulo final do Capítulo 3 onde Lucia deve invadir o cofre do banco. O sucesso perfeito garante o pagamento máximo de $150.000 e a sobrevivência de Nicole.",
+  "resumo_original": "The Cartel Heist at Sinfrontera National Bank, Chapter 3 finale. Perfect run grants $150,000 max payout and saves Nicole.",
+  "passos": [
+   "Use o gatilho adaptável do DualSense para perfurar o painel do cofre.",
+   "Guie o cabo de fibra ótica pelo mecanismo interno seguindo o fio vermelho e branco.",
+   "Evite tocar nos sensores (luzes azuis) ou paredes para não disparar o alarme.",
+   "Enganche o gatilho de segurança (failsafe) para ouvir o 'Perfect Run Chime'."
+  ],
+  "locais": [
+   {
+    "nome": "Banco Nacional de Sinfrontera",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto do Capítulo 3."
+   },
+   {
+    "nome": "Sala de planejamento de Raul Bautista",
+    "onde": "Stockyard, Vice City",
+    "detalhe": "Local para praticar o minigame do cofre no cofre do Gil."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "60 segundos (tempo total dentro do cofre)",
+  "ganho": 150000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O texto provém de um vídeo de YouTube com características de 'clickbait' e desinformação comum sobre o lançamento do GTA 6, que ainda não foi confirmado com este conteúdo específico até a data de hoje.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ByZ-NbLDN3g",
+    "autor": "pgp",
+    "titulo": "GTA 6 Cartel Heist: How to Solve the Hardest Failsafe Trigger with Perfect Run Chime 🔔🔥",
+    "video_id": "ByZ-NbLDN3g",
+    "imagem": "https://i.ytimg.com/vi/ByZ-NbLDN3g/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:52:48+00:00",
+  "atualizado": "2026-12-04T16:52:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-banco-rota-de-alta-rentabilidade",
+  "titulo": "Assalto ao Banco (Rota de Alta Rentabilidade)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Uma rota estratégica para realizar roubos a bancos maximizando o lucro, evitando caixas menores que atraem a polícia precocemente.",
+  "resumo_original": "Here's the GTA 6 bank robbery route that gets you $180K.",
+  "passos": [
+   "Acesse o computador do banco para obter o código do cofre.",
+   "Abra o cofre principal para coletar $25K.",
+   "Saque o cofre (vault) para obter $140K.",
+   "Colete o conteúdo das caixas de depósito ($15K).",
+   "Separe os personagens Jason e Lucia para realizar a fuga."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 180000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de especulações sobre mecânicas do GTA 6, que ainda não foi lançado. As informações podem não refletir o produto final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=XVsGNh_HQOU",
+    "autor": "GTA 6 Journal",
+    "titulo": "How to Rob Banks in GTA 6 (Don't Skip This)  #gta6 #gta #gtarobbery",
+    "video_id": "XVsGNh_HQOU",
+    "imagem": "https://i.ytimg.com/vi/XVsGNh_HQOU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:52:42+00:00",
+  "atualizado": "2026-12-04T16:52:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-cartel-heist-roubo-do-cartel",
+  "titulo": "Cartel Heist (Roubo do Cartel)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Uma missão de roubo de alto valor envolvendo o resgate de uma personagem chamada Nicole.",
+  "resumo_original": "A high value heist mission involving saving a character named Nicole.",
+  "passos": [
+   "Complete as missões preparatórias (Prep Missions 01, 02 e 03)",
+   "Pratique a abertura do cofre",
+   "Inicie a missão do roubo",
+   "Use a rota mais rápida para o banco",
+   "Nocauteie o guarda infiltrado",
+   "Desative o alarme",
+   "Limpe os inimigos no telhado e no terminal"
+  ],
+  "locais": [
+   {
+    "nome": "Banco",
+    "onde": "Não especificado",
+    "detalhe": "Local do cofre de $10.552.400"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 10552400,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza clickbait comum em canais de GTA. Como o GTA 6 ainda não foi lançado, este conteúdo é provavelmente uma simulação, mod ou criação de ficção, não representando gameplay real do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rgYLZxwcF74",
+    "autor": "Xcel Blaze ",
+    "titulo": "GTA 6 - PERFECT $10 Million Cartel Heist + Save Nicole (Full Guide)",
+    "video_id": "rgYLZxwcF74",
+    "imagem": "https://i.ytimg.com/vi/rgYLZxwcF74/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bEVk0fqKKuc",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: PERFECT $11,000,000 Cartel Heist Guide (Missables & Good Ending)",
+    "video_id": "bEVk0fqKKuc",
+    "imagem": "https://i.ytimg.com/vi/bEVk0fqKKuc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e5MHRtFHKMA",
+    "autor": "GhillieMaster",
+    "titulo": "GTA 6: The Cartel Heist PERFECT RUN In Depth Guide! ($10.5 MILLION, Secret Ending)",
+    "video_id": "e5MHRtFHKMA",
+    "imagem": "https://i.ytimg.com/vi/e5MHRtFHKMA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:44:42+00:00",
+  "atualizado": "2026-12-04T16:52:33+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-cartel-resgate-de-nicole",
+  "titulo": "Roubo ao Cartel (Resgate de Nicole)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Missão de roubo onde é possível resgatar a personagem Nicole e obter um prêmio de $10,5 milhões ao completar sem erros.",
+  "resumo_original": "GTA 6 cartel heist: the one mistake that gets Nicole killed, and how to get the full $10.5M.",
+  "passos": [
+   "Evite o erro que causa a morte de Nicole para garantir o desfecho positivo.",
+   "Conclua a execução perfeita do roubo para obter o valor máximo."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "desconhecido",
+  "ganho": 10500000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um Short genérico sem imagens reais de gameplay que confirmem a existência desta missão ou valor no jogo, tratando-se de conteúdo especulativo ou clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wKBAJgs0cvk",
+    "autor": "Vicero",
+    "titulo": "GTA 6 Cartel Heist: Save Nicole + Get $10M (Perfect Run)",
+    "video_id": "wKBAJgs0cvk",
+    "imagem": "https://i.ytimg.com/vi/wKBAJgs0cvk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:52:27+00:00",
+  "atualizado": "2026-12-04T16:52:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-cartel-cartel-heist",
+  "titulo": "Assalto ao Cartel (Cartel Heist)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto ao Sinfrontera National Bank onde é possível obter o pagamento máximo de $10.583.000.",
+  "resumo_original": "The full Chapter 3 bank heist in Grand Theft Auto 6 at Sinfrontera National Bank in Vice City, with a max payout of $10,583,000.",
+  "passos": [
+   "Faça um salvamento manual antes de chamar Raul, pois não há repetição de missão.",
+   "Exploda as torres de celular usando as cargas escondidas (Hidden Charges).",
+   "Domine o saguão do banco com Jason e Lucia.",
+   "Supere Lex e a sala de segurança.",
+   "Combata a equipe de segurança do cartel até o terminal no telhado.",
+   "Perfure o cofre e colete o valor máximo possível."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto do Capítulo 3"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo se apresenta como um guia de GTA 6, mas o autor é conhecido por guias de Red Dead Redemption e não há provas visuais de que este assalto específico exista no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AdriZjl3Pgw",
+    "autor": "Dirty Tyler",
+    "titulo": "GTA 6 Cartel Heist Perfect Score: How to Get ALL $10 MILLION!",
+    "video_id": "AdriZjl3Pgw",
+    "imagem": "https://i.ytimg.com/vi/AdriZjl3Pgw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tkLWcZSKzwA",
+    "autor": "Bobsta",
+    "titulo": "GTA 6 Cartel Heist MAX TAKE ($10,583,000) - Full Heist Gameplay",
+    "video_id": "tkLWcZSKzwA",
+    "imagem": "https://i.ytimg.com/vi/tkLWcZSKzwA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SVEBQMfMlDE",
+    "autor": "Lobby Hopper",
+    "titulo": "Never Start The Cartel Heist In GTA 6 Before",
+    "video_id": "SVEBQMfMlDE",
+    "imagem": "https://i.ytimg.com/vi/SVEBQMfMlDE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T16:58:05+00:00",
+  "atualizado": "2026-12-04T16:52:19+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cofre-do-trailer-e-pistola-dead-ringer",
+  "titulo": "Cofre do Trailer e Pistola Dead Ringer",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localize um cofre dentro de um trailer e obtenha a arma lendária Dead Ringer.",
+  "resumo_original": "Caravan Safe & Legendary Dead Ringer Pistol",
+  "passos": [
+   "Vá até o local do trailer.",
+   "Encontre o cofre e pegue a pistola lendária."
+  ],
+  "locais": [
+   {
+    "nome": "Caravan",
+    "onde": "",
+    "detalhe": "Dentro do trailer"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clique-bait sobre um jogo que ainda não foi lançado, portanto as localizações e itens podem não ser reais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B6RyC77bQ5s",
+    "autor": "TheThirdMeteorite",
+    "titulo": "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!",
+    "video_id": "B6RyC77bQ5s",
+    "imagem": "https://i.ytimg.com/vi/B6RyC77bQ5s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:52:10+00:00",
+  "atualizado": "2026-12-04T16:52:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-serraria-de-stone-hills",
+  "titulo": "Serraria de Stone Hills",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Explore a serraria em busca de itens escondidos.",
+  "resumo_original": "Stone Hills Sawmill",
+  "passos": [
+   "Dirija-se à área da serraria de Stone Hills para coletar itens."
+  ],
+  "locais": [
+   {
+    "nome": "Serraria",
+    "onde": "Stone Hills",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B6RyC77bQ5s",
+    "autor": "TheThirdMeteorite",
+    "titulo": "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!",
+    "video_id": "B6RyC77bQ5s",
+    "imagem": "https://i.ytimg.com/vi/B6RyC77bQ5s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:52:10+00:00",
+  "atualizado": "2026-12-04T16:52:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-tau-loco-lakeside-resort-e-sala-de-ritual",
+  "titulo": "Tau Loco Lakeside Resort e Sala de Ritual",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Visite o resort e encontre a sala secreta do ritual dos Quatro Cavaleiros.",
+  "resumo_original": "Tau Loco Lakeside Resort & Secret Ritual Room",
+  "passos": [
+   "Explore o Tau Loco Lakeside Resort.",
+   "Localize a sala de ritual secreta."
+  ],
+  "locais": [
+   {
+    "nome": "Tau Loco Lakeside Resort",
+    "onde": "",
+    "detalhe": "Sala de ritual secreta"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B6RyC77bQ5s",
+    "autor": "TheThirdMeteorite",
+    "titulo": "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!",
+    "video_id": "B6RyC77bQ5s",
+    "imagem": "https://i.ytimg.com/vi/B6RyC77bQ5s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:52:10+00:00",
+  "atualizado": "2026-12-04T16:52:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-cinco-cofres-em-cabanas",
+  "titulo": "Cinco Cofres em Cabanas",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Encontre cinco cofres escondidos em cabanas próximas.",
+  "resumo_original": "Five Cabin Safes Nearby",
+  "passos": [
+   "Procure por cinco cabanas individuais.",
+   "Abra os cofres localizados dentro delas."
+  ],
+  "locais": [
+   {
+    "nome": "Cabanas",
+    "onde": "",
+    "detalhe": "Cinco cofres localizados em cabanas"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B6RyC77bQ5s",
+    "autor": "TheThirdMeteorite",
+    "titulo": "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!",
+    "video_id": "B6RyC77bQ5s",
+    "imagem": "https://i.ytimg.com/vi/B6RyC77bQ5s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:52:10+00:00",
+  "atualizado": "2026-12-04T16:52:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-motel-big-day",
+  "titulo": "Motel Big Day",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Encontre a arma Stoner K17 e explore o quarto 115 no motel.",
+  "resumo_original": "Big Day Motel (Stoner K17 & Room 115)",
+  "passos": [
+   "Vá ao Motel Big Day.",
+   "Recupere a arma Stoner K17 e explore o quarto 115."
+  ],
+  "locais": [
+   {
+    "nome": "Motel Big Day",
+    "onde": "",
+    "detalhe": "Quarto 115"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B6RyC77bQ5s",
+    "autor": "TheThirdMeteorite",
+    "titulo": "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!",
+    "video_id": "B6RyC77bQ5s",
+    "imagem": "https://i.ytimg.com/vi/B6RyC77bQ5s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:52:10+00:00",
+  "atualizado": "2026-12-04T16:52:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-cofre-do-country-club",
+  "titulo": "Cofre do Country Club",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Abra o cofre do Country Club utilizando a senha 1818.",
+  "resumo_original": "Country Club Safe (Code 1818)",
+  "passos": [
+   "Vá ao Country Club.",
+   "Insira a combinação 1818 para abrir o cofre."
+  ],
+  "locais": [
+   {
+    "nome": "Country Club",
+    "onde": "",
+    "detalhe": "Cofre com senha 1818"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B6RyC77bQ5s",
+    "autor": "TheThirdMeteorite",
+    "titulo": "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!",
+    "video_id": "B6RyC77bQ5s",
+    "imagem": "https://i.ytimg.com/vi/B6RyC77bQ5s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:52:10+00:00",
+  "atualizado": "2026-12-04T16:52:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-armazem-apollo-of-greats",
+  "titulo": "Armazém Apollo of Greats",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localize itens escondidos dentro do armazém.",
+  "resumo_original": "Apollo of Greats Warehouse",
+  "passos": [
+   "Entre no armazém Apollo of Greats e saqueie a área."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém Apollo of Greats",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B6RyC77bQ5s",
+    "autor": "TheThirdMeteorite",
+    "titulo": "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!",
+    "video_id": "B6RyC77bQ5s",
+    "imagem": "https://i.ytimg.com/vi/B6RyC77bQ5s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:52:10+00:00",
+  "atualizado": "2026-12-04T16:52:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-mercenary-lmg-6",
+  "titulo": "Mercenary LMG 6",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma variante lendária e única da LMG, pronta para uso imediato sem necessidade de modificações.",
+  "resumo_original": "Legendary Mercenary LMG 6, unique variant that doesn't need modifications.",
+  "passos": [
+   "Localize a arma no mapa conforme indicado.",
+   "Colete o item gratuitamente para usar como arma principal."
+  ],
+  "locais": [
+   {
+    "nome": "Local da LMG",
+    "onde": "",
+    "detalhe": "Localização não especificada no texto ou na imagem fornecida."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo falso/clickbait sobre armas inexistentes no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9QT0iokTZe0",
+    "autor": "Lucky Ghost",
+    "titulo": "Don't Miss The BEST Gold Weapons for FREE!! ( All Locations )",
+    "video_id": "9QT0iokTZe0",
+    "imagem": "https://i.ytimg.com/vi/9QT0iokTZe0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=We7sqBog0Ig",
+    "autor": "Caspahz",
+    "titulo": "FREE Legendary LMG in GTA 6! (Best Weapon) Mercenary LMG 6 Location",
+    "video_id": "We7sqBog0Ig",
+    "imagem": "https://i.ytimg.com/vi/We7sqBog0Ig/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+    "autor": "KhrazeGaming",
+    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
+    "video_id": "2px8YpdTxzI",
+    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v3GgAFh37H4",
+    "autor": "Misleading",
+    "titulo": "5 GTA 6 Crates You NEED to Open! Hidden Cars & Weapons",
+    "video_id": "v3GgAFh37H4",
+    "imagem": "https://i.ytimg.com/vi/v3GgAFh37H4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:57:15+00:00",
+  "atualizado": "2026-12-04T16:51:48+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-black-widow-emerus",
+  "titulo": "Black Widow Emerus",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo exclusivo encontrado dentro de um contêiner bloqueado.",
+  "resumo_original": "Black Widow Emerus inside a locked container.",
+  "passos": [
+   "Leve a ferramenta de corte (Cut-Off Tool).",
+   "Abra o contêiner.",
+   "Pague a taxa de registro do veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner bloqueado",
+    "onde": "Leonida",
+    "detalhe": "Localização específica conforme mapa no vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de vídeo caça-cliques com título sensacionalista; a veracidade dos nomes dos itens e locais não foi confirmada oficialmente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v3GgAFh37H4",
+    "autor": "Misleading",
+    "titulo": "5 GTA 6 Crates You NEED to Open! Hidden Cars & Weapons",
+    "video_id": "v3GgAFh37H4",
+    "imagem": "https://i.ytimg.com/vi/v3GgAFh37H4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:51:48+00:00",
+  "atualizado": "2026-12-04T16:51:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-smokescreen-carbon-rs",
+  "titulo": "Smokescreen Carbon RS",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Motocicleta ou carro esportivo escondido em contêiner.",
+  "resumo_original": "Smokescreen Carbon RS inside a container.",
+  "passos": [
+   "Use a ferramenta de corte (Cut-Off Tool) no contêiner.",
+   "Realize o registro do veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner bloqueado",
+    "onde": "Leonida",
+    "detalhe": "Localização conforme mapa no vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Fonte de baixa confiabilidade.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v3GgAFh37H4",
+    "autor": "Misleading",
+    "titulo": "5 GTA 6 Crates You NEED to Open! Hidden Cars & Weapons",
+    "video_id": "v3GgAFh37H4",
+    "imagem": "https://i.ytimg.com/vi/v3GgAFh37H4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:51:48+00:00",
+  "atualizado": "2026-12-04T16:51:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-oubliette-coquette",
+  "titulo": "Oubliette Coquette",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo trancado em contêiner de armazenamento.",
+  "resumo_original": "Oubliette Coquette inside a locked container.",
+  "passos": [
+   "Utilize a Cut-Off Tool.",
+   "Abra o contêiner e registre o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner bloqueado",
+    "onde": "Leonida",
+    "detalhe": "Localização conforme mapa no vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Fonte de baixa confiabilidade.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v3GgAFh37H4",
+    "autor": "Misleading",
+    "titulo": "5 GTA 6 Crates You NEED to Open! Hidden Cars & Weapons",
+    "video_id": "v3GgAFh37H4",
+    "imagem": "https://i.ytimg.com/vi/v3GgAFh37H4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:51:48+00:00",
+  "atualizado": "2026-12-04T16:51:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-lancador-h-at",
+  "titulo": "Lançador H-AT",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma pesada encontrada próxima a um naufrágio.",
+  "resumo_original": "H-AT launcher found beside the Meerwunder shipwreck.",
+  "passos": [
+   "Vá até o local do naufrágio Meerwunder.",
+   "Procure pelo lançador ao lado dos destroços."
+  ],
+  "locais": [
+   {
+    "nome": "Naufrágio Meerwunder",
+    "onde": "Leonida",
+    "detalhe": "Próximo aos destroços do navio"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Fonte de baixa confiabilidade.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v3GgAFh37H4",
+    "autor": "Misleading",
+    "titulo": "5 GTA 6 Crates You NEED to Open! Hidden Cars & Weapons",
+    "video_id": "v3GgAFh37H4",
+    "imagem": "https://i.ytimg.com/vi/v3GgAFh37H4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:51:48+00:00",
+  "atualizado": "2026-12-04T16:51:48+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-hospedagem-no-y-hotel",
   "titulo": "Hospedagem no Y Hotel",
   "categoria": "heist",
@@ -2450,60 +3228,6 @@
   "status": "confirmado"
  },
  {
-  "id": "gun-mercenary-lmg-6",
-  "titulo": "Mercenary LMG 6",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Uma variante lendária e única da LMG, pronta para uso imediato sem necessidade de modificações.",
-  "resumo_original": "Legendary Mercenary LMG 6, unique variant that doesn't need modifications.",
-  "passos": [
-   "Localize a arma no mapa conforme indicado.",
-   "Colete o item gratuitamente para usar como arma principal."
-  ],
-  "locais": [
-   {
-    "nome": "Local da LMG",
-    "onde": "",
-    "detalhe": "Localização não especificada no texto ou na imagem fornecida."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo falso/clickbait sobre armas inexistentes no GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=9QT0iokTZe0",
-    "autor": "Lucky Ghost",
-    "titulo": "Don't Miss The BEST Gold Weapons for FREE!! ( All Locations )",
-    "video_id": "9QT0iokTZe0",
-    "imagem": "https://i.ytimg.com/vi/9QT0iokTZe0/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=We7sqBog0Ig",
-    "autor": "Caspahz",
-    "titulo": "FREE Legendary LMG in GTA 6! (Best Weapon) Mercenary LMG 6 Location",
-    "video_id": "We7sqBog0Ig",
-    "imagem": "https://i.ytimg.com/vi/We7sqBog0Ig/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
-    "autor": "KhrazeGaming",
-    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
-    "video_id": "2px8YpdTxzI",
-    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T04:57:15+00:00",
-  "atualizado": "2026-12-04T01:55:36+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-chromium-w-10",
   "titulo": "Chromium W-10",
   "categoria": "gun",
@@ -3888,57 +4612,6 @@
   "criado": "2026-12-03T01:54:55+00:00",
   "atualizado": "2026-12-03T01:54:55+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-cartel-heist-roubo-do-cartel",
-  "titulo": "Cartel Heist (Roubo do Cartel)",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Uma missão de roubo de alto valor envolvendo o resgate de uma personagem chamada Nicole.",
-  "resumo_original": "A high value heist mission involving saving a character named Nicole.",
-  "passos": [
-   "Complete as missões preparatórias (Prep Missions 01, 02 e 03)",
-   "Pratique a abertura do cofre",
-   "Inicie a missão do roubo",
-   "Use a rota mais rápida para o banco",
-   "Nocauteie o guarda infiltrado",
-   "Desative o alarme",
-   "Limpe os inimigos no telhado e no terminal"
-  ],
-  "locais": [
-   {
-    "nome": "Banco",
-    "onde": "Não especificado",
-    "detalhe": "Local do cofre de $10.552.400"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 10552400,
-  "spoiler": true,
-  "confianca": "baixa",
-  "alerta": "O vídeo utiliza clickbait comum em canais de GTA. Como o GTA 6 ainda não foi lançado, este conteúdo é provavelmente uma simulação, mod ou criação de ficção, não representando gameplay real do jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=rgYLZxwcF74",
-    "autor": "Xcel Blaze ",
-    "titulo": "GTA 6 - PERFECT $10 Million Cartel Heist + Save Nicole (Full Guide)",
-    "video_id": "rgYLZxwcF74",
-    "imagem": "https://i.ytimg.com/vi/rgYLZxwcF74/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=bEVk0fqKKuc",
-    "autor": "BreeZe GTA",
-    "titulo": "GTA 6: PERFECT $11,000,000 Cartel Heist Guide (Missables & Good Ending)",
-    "video_id": "bEVk0fqKKuc",
-    "imagem": "https://i.ytimg.com/vi/bEVk0fqKKuc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:44:42+00:00",
-  "atualizado": "2026-12-03T01:54:47+00:00",
-  "status": "retido"
  },
  {
   "id": "gun-gil-s-galinga-arma-perdivel",
@@ -17279,56 +17952,6 @@
   "criado": "2026-11-29T12:48:07+00:00",
   "atualizado": "2026-11-29T12:48:07+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-assalto-ao-cartel-cartel-heist",
-  "titulo": "Assalto ao Cartel (Cartel Heist)",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Assalto ao Sinfrontera National Bank onde é possível obter o pagamento máximo de $10.583.000.",
-  "resumo_original": "The full Chapter 3 bank heist in Grand Theft Auto 6 at Sinfrontera National Bank in Vice City, with a max payout of $10,583,000.",
-  "passos": [
-   "Faça um salvamento manual antes de chamar Raul, pois não há repetição de missão.",
-   "Exploda as torres de celular usando as cargas escondidas (Hidden Charges).",
-   "Domine o saguão do banco com Jason e Lucia.",
-   "Supere Lex e a sala de segurança.",
-   "Combata a equipe de segurança do cartel até o terminal no telhado.",
-   "Perfure o cofre e colete o valor máximo possível."
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Local do assalto do Capítulo 3"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Variável",
-  "ganho": 10000000,
-  "spoiler": true,
-  "confianca": "baixa",
-  "alerta": "O vídeo se apresenta como um guia de GTA 6, mas o autor é conhecido por guias de Red Dead Redemption e não há provas visuais de que este assalto específico exista no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=AdriZjl3Pgw",
-    "autor": "Dirty Tyler",
-    "titulo": "GTA 6 Cartel Heist Perfect Score: How to Get ALL $10 MILLION!",
-    "video_id": "AdriZjl3Pgw",
-    "imagem": "https://i.ytimg.com/vi/AdriZjl3Pgw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tkLWcZSKzwA",
-    "autor": "Bobsta",
-    "titulo": "GTA 6 Cartel Heist MAX TAKE ($10,583,000) - Full Heist Gameplay",
-    "video_id": "tkLWcZSKzwA",
-    "imagem": "https://i.ytimg.com/vi/tkLWcZSKzwA/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T16:58:05+00:00",
-  "atualizado": "2026-11-29T12:47:42+00:00",
-  "status": "retido"
  },
  {
   "id": "heist-roubo-de-shopping-em-stealth",
@@ -39139,38 +39762,6 @@
   "criado": "2026-11-23T02:59:51+00:00",
   "atualizado": "2026-11-23T02:59:51+00:00",
   "status": "aguardando"
- },
- {
-  "id": "gun-armamento-de-gta-vi",
-  "titulo": "Armamento de GTA VI",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Lista de armas confirmadas oficialmente em trailers e material promocional de GTA VI.",
-  "resumo_original": "List of weapons appearing in Grand Theft Auto VI.",
-  "passos": [
-   "Equipe armas de fogo como a Mustang .357, pistolas (Capo, Polímero) ou fuzis (Duke carbine).",
-   "Utilize armas brancas como bastão de beisebol, martelo ou tacos de golfe conforme disponível no inventário."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "A lista inclui armas vistas em material oficial. Itens marcados como vazamentos na fonte original foram omitidos desta ficha.",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T02:59:48+00:00",
-  "atualizado": "2026-11-23T02:59:48+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-carro-inspirado-no-mercury-cougar",
