@@ -1,5 +1,447 @@
 [
  {
+  "id": "car-aquisicao-de-veiculos-status-auto-imports",
+  "titulo": "Aquisição de Veículos (Status Auto Imports)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Valentina organiza a obtenção de novos veículos para Jason e Lucia.",
+  "resumo_original": "She also arranges for them to obtain new vehicles from Status Auto Imports, which the pair collect.",
+  "passos": [
+   "Aguardar o contato de Valentina após o Assalto ao Cartel",
+   "Coletar os veículos na Status Auto Imports"
+  ],
+  "locais": [
+   {
+    "nome": "Status Auto Imports",
+    "onde": "Vice City",
+    "detalhe": "Concessionária indicada por Valentina"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Valentina",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Valentina",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T13:05:11+00:00",
+  "atualizado": "2026-12-04T20:42:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-hospedagem-no-y-hotel",
+  "titulo": "Hospedagem no Y Hotel",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Alojamento seguro providenciado por Valentina após o Golpe do Cartel.",
+  "resumo_original": "Valentina arranges for Jason and Lucia to stay in room 701 at the Y Hotel in Ocean Beach.",
+  "passos": [
+   "Conclua o Golpe do Cartel (Cartel Heist)",
+   "Vá até a recepção do Y Hotel em Ocean Beach"
+  ],
+  "locais": [
+   {
+    "nome": "Y Hotel",
+    "onde": "Ocean Beach",
+    "detalhe": "Quarto 701"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Pós-missão",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Valentina",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Valentina",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T20:42:54+00:00",
+  "atualizado": "2026-12-04T20:42:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-assistencia-juridica-abe-gonzalez",
+  "titulo": "Assistência Jurídica (Abe Gonzalez)",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Contato com o advogado Abe Gonzalez para criação de novas identidades, intermediado por Valentina.",
+  "resumo_original": "She also offers to put them in contact with lawyer Abe Gonzalez , who may be able to help them establish new identities.",
+  "passos": [
+   "Encontre Valentina no lobby do Y Hotel",
+   "Aguarde o contato de Valentina sobre o advogado"
+  ],
+  "locais": [
+   {
+    "nome": "Y Hotel",
+    "onde": "Ocean Beach",
+    "detalhe": "Lobby do hotel"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Pós-Golpe do Cartel",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Valentina",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Valentina",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T20:42:54+00:00",
+  "atualizado": "2026-12-04T20:42:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-aplicativo-buckme",
+  "titulo": "Aplicativo BuckMe",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Ferramenta financeira que permite depositar dinheiro, mantendo o saldo após a morte do personagem e possibilitando transferências para uma reserva familiar.",
+  "resumo_original": "The player can now deposit money into a shared BuckMe account, allowing the player to keep that money on death and use the deposited money on legitimate purchases.",
+  "passos": [
+   "Abra o celular no jogo.",
+   "Acesse o aplicativo BuckMe.",
+   "Deposite fundos na conta pessoal ou transfira para a 'Family Savings'."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Buck_Me",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Buck Me",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/BuckMe",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "BuckMe",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T16:58:29+00:00",
+  "atualizado": "2026-12-04T20:42:51+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carros-esportivos-em-containers",
+  "titulo": "Carros esportivos em containers",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Dois veículos de luxo estão escondidos dentro de containers no mapa de GTA 6.",
+  "resumo_original": "Dois carros esportivos escondidos em containers no GTA 6.",
+  "passos": [
+   "Procure por containers espalhados pelo mapa para encontrar os veículos escondidos."
+  ],
+  "locais": [
+   {
+    "nome": "Containers",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Veículos escondidos dentro de containers"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de redes sociais sem nenhuma prova visual, localização específica no mapa ou identificação dos modelos dos carros.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2phpHWQHqnQ",
+    "autor": "Auto six",
+    "titulo": "2 carros de luxo escondidos no GTA 6 😱 #gta6 #dicas",
+    "video_id": "2phpHWQHqnQ",
+    "imagem": "https://i.ytimg.com/vi/2phpHWQHqnQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T20:42:48+00:00",
+  "atualizado": "2026-12-04T20:42:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-do-cartel-cartel-heist",
+  "titulo": "Roubo do Cartel (Cartel Heist)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Missão principal do Capítulo 3. Siga este guia para obter o pagamento máximo de 11 milhões e salvar a personagem Nicole.",
+  "resumo_original": "Complete the Cartel Heist perfectly to get the maximum $11 million payout and save Nicole from dying in Chapter 3.",
+  "passos": [
+   "Complete as 4 missões de preparação: Company Property, Safe Word, The Missing Link e Hidden Charges.",
+   "Reúna os reféns conforme instruído.",
+   "Evite o erro do elevador de Raul e abra o portão de segurança.",
+   "Posicione Jason no telhado.",
+   "Realize o minijogo de abertura do cofre com perfeição.",
+   "Colete o valor máximo de 11 milhões."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 11000000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "O vídeo faz alegações sobre o conteúdo de GTA 6 que ainda não foi lançado oficialmente ou confirmado pela Rockstar Games. Pode tratar-se de conteúdo especulativo ou modificado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0zkiPTVjyX0",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 Cartel Heist Guide – Perfect Run, Save Nicole & Get $11 Million Max Money",
+    "video_id": "0zkiPTVjyX0",
+    "imagem": "https://i.ytimg.com/vi/0zkiPTVjyX0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PdZyY65hBmY",
+    "autor": "Jay Dunna ",
+    "titulo": "How to Do The PERFECT CARTEL HEIST in GTA 6 ($10M+ & Save Everyone)",
+    "video_id": "PdZyY65hBmY",
+    "imagem": "https://i.ytimg.com/vi/PdZyY65hBmY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Omo7AhcJshI",
+    "autor": "Spawn Szn",
+    "titulo": "GTA 6 Cartel Heist: How to Get All $10,000,000 & Save Nicole (Chapter 3)",
+    "video_id": "Omo7AhcJshI",
+    "imagem": "https://i.ytimg.com/vi/Omo7AhcJshI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-WhJiYwrQbo",
+    "autor": "GTA BOOM",
+    "titulo": "GTA 6 Cartel Heist - MAX PAYOUT & Save Nicole (Full Walkthrough) | GTA BOOM",
+    "video_id": "-WhJiYwrQbo",
+    "imagem": "https://i.ytimg.com/vi/-WhJiYwrQbo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_BFMnZQssKA",
+    "autor": "Dan Allen Gaming",
+    "titulo": "GTA 6 - How to Save Nicole & Complete the Perfect Cartel Heist",
+    "video_id": "_BFMnZQssKA",
+    "imagem": "https://i.ytimg.com/vi/_BFMnZQssKA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-27T04:58:03+00:00",
+  "atualizado": "2026-12-04T20:42:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-tesouro-da-baleia-300-000",
+  "titulo": "Tesouro da Baleia ($300.000)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Uma suposta localização secreta de uma baleia na praia que concede $300.000 em dinheiro.",
+  "resumo_original": "Hidden $300,000 treasure in GTA 6 whale loot.",
+  "passos": [
+   "Vá até a praia indicada na imagem.",
+   "Localize a carcaça da baleia na areia."
+  ],
+  "locais": [
+   {
+    "nome": "Praia (Localização não especificada)",
+    "onde": "Litoral de Leonida",
+    "detalhe": "Procure pela carcaça de uma baleia encalhada na areia."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Desconhecido",
+  "ganho": 300000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é sensacionalista e típico de clickbait. Não há evidências reais de que o GTA 6 possua esse local ou essa mecânica de recompensa, visto que o jogo ainda não foi lançado para o público geral.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EDmAKojDjPo",
+    "autor": "Termite Gamer",
+    "titulo": "Hidden $300K Treasure in GTA 6! 🤯🪎",
+    "video_id": "EDmAKojDjPo",
+    "imagem": "https://i.ytimg.com/vi/EDmAKojDjPo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T20:42:35+00:00",
+  "atualizado": "2026-12-04T20:42:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-em-loja",
+  "titulo": "Glitch de Dinheiro Infinito em Loja",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para farmar cerca de $300 mil utilizando o respawn de espólio em três vans dentro de um galpão.",
+  "resumo_original": "Glitch de dinheiro infinito no GTA 6, versão turbinada: agora dá pra fazer uns $300 mil por run usando 3 vans.",
+  "passos": [
+   "Vá até o galpão localizado após a ponte de Kilento.",
+   "Posicione as três vans dentro do galpão.",
+   "Afaste a personagem Lucia para longe do local.",
+   "Troque de personagem para forçar o respawn do espólio nas vans.",
+   "Mova as vans, feche as portas traseiras e encha seus carros e as mochilas do Jason com o conteúdo.",
+   "Venda o espólio para o personagem Tyrone."
+  ],
+  "locais": [
+   {
+    "nome": "Galpão de Kilento",
+    "onde": "Após a ponte de Kilento",
+    "detalhe": "Local onde o glitch deve ser executado."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 100000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é altamente sensacionalista, utiliza clickbait e não apresenta prova real de gameplay, já que o GTA 6 ainda não foi lançado. O conteúdo é enganoso.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=D5R2wovnPPA",
+    "autor": "JoeyRahmz",
+    "titulo": "*EASY* ✅ New SOLO MONEY GLITCH IN GTA 6! 100k/HOUR (UNLIMITED MONEY GLITCH GTA VI) #gta6 #gta6glitch",
+    "video_id": "D5R2wovnPPA",
+    "imagem": "https://i.ytimg.com/vi/D5R2wovnPPA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=x1wCiWSXrp4",
+    "autor": "RageGamingVideos",
+    "titulo": "GTA 6 - WARNING: Don't Make These Chapter 2 Mistakes - Best Missable Nitro Car & INFINITE Money!",
+    "video_id": "x1wCiWSXrp4",
+    "imagem": "https://i.ytimg.com/vi/x1wCiWSXrp4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vBVvxeOY4yc",
+    "autor": "GAMERLLIL Games",
+    "titulo": "ACABOU a Graça... MILIONÁRIO Desde o INÍCIO! Glitch de DINHEIRO INFINITO Quebra GTA 6",
+    "video_id": "vBVvxeOY4yc",
+    "imagem": "https://i.ytimg.com/vi/vBVvxeOY4yc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LBWpJ3gUYP0",
+    "autor": "OllMS",
+    "titulo": "EARLY GAME | NEW 5X FASTER UNLIMITED MONEY GLITCH in GTA 6 🤑👀",
+    "video_id": "LBWpJ3gUYP0",
+    "imagem": "https://i.ytimg.com/vi/LBWpJ3gUYP0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0r_sceEDQxQ",
+    "autor": "Jay Dunna ",
+    "titulo": "UPDATED INFINITE MONEY GLITCH in GTA 6 ($500k/Hour)",
+    "video_id": "0r_sceEDQxQ",
+    "imagem": "https://i.ytimg.com/vi/0r_sceEDQxQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Cb01QWmVGwk",
+    "autor": "O Porão",
+    "titulo": "O melhor GLITCH de DINHEIRO INFINITO no GTA 6! #gta #gta6 #grandtheftauto #jogos",
+    "video_id": "Cb01QWmVGwk",
+    "imagem": "https://i.ytimg.com/vi/Cb01QWmVGwk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DC6o8H4PfBs",
+    "autor": "Silent Nine",
+    "titulo": "NEW UNLIMITED MONEY GLITCH IN GTA 6! EASY 500K MONEY DUPLICATION IN CHAPTER 2!",
+    "video_id": "DC6o8H4PfBs",
+    "imagem": "https://i.ytimg.com/vi/DC6o8H4PfBs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8ISXouc1cV8",
+    "autor": "Ikoma Games",
+    "titulo": "GTA 6: Glitch de Dinheiro INFINITO, Versão Turbinada 💰",
+    "video_id": "8ISXouc1cV8",
+    "imagem": "https://i.ytimg.com/vi/8ISXouc1cV8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=K2nwq31rJZg",
+    "autor": "Caveman 2ez",
+    "titulo": "*NEW* MONEY BAG GLITCH MASSIVE GTA 6 MONEY GLITCH",
+    "video_id": "K2nwq31rJZg",
+    "imagem": "https://i.ytimg.com/vi/K2nwq31rJZg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:04:06+00:00",
+  "atualizado": "2026-12-04T20:42:31+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-meteorito-no-lar-de-idosos",
+  "titulo": "Meteorito no Lar de Idosos",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colecionável do tipo meteorito encontrado em um lar de idosos.",
+  "resumo_original": "Collectible Metoerite At Old People’s Home Location",
+  "passos": [
+   "Vá até o local do lar de idosos",
+   "Procure pelo item colecionável"
+  ],
+  "locais": [
+   {
+    "nome": "Lar de Idosos (Old People's Home)",
+    "onde": "Leonida",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo foca em cenas de ação/combate com enfermeiras e não exibe claramente o local exato ou o item coletável no mapa, tornando a localização vaga.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RReo67-5BBI",
+    "autor": "Claps",
+    "titulo": "Collectible Metoerite At Old People’s Home Location🫡  #gta6",
+    "video_id": "RReo67-5BBI",
+    "imagem": "https://i.ytimg.com/vi/RReo67-5BBI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T20:42:26+00:00",
+  "atualizado": "2026-12-04T20:42:26+00:00",
+  "status": "aguardando"
+ },
+ {
   "id": "gun-armamento-de-gta-vi",
   "titulo": "Armamento de GTA VI",
   "categoria": "gun",
@@ -794,44 +1236,6 @@
     "nome": "Y Hotel",
     "onde": "Ocean Beach",
     "detalhe": "Quarto 701"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Curto",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Valentina",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Valentina",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-04T13:05:11+00:00",
-  "atualizado": "2026-12-04T13:05:11+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-aquisicao-de-veiculos-status-auto-imports",
-  "titulo": "Aquisição de Veículos (Status Auto Imports)",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Valentina organiza a obtenção de novos veículos para Jason e Lucia.",
-  "resumo_original": "She also arranges for them to obtain new vehicles from Status Auto Imports, which the pair collect.",
-  "passos": [
-   "Aguardar o contato de Valentina após o Assalto ao Cartel",
-   "Coletar os veículos na Status Auto Imports"
-  ],
-  "locais": [
-   {
-    "nome": "Status Auto Imports",
-    "onde": "Vice City",
-    "detalhe": "Concessionária indicada por Valentina"
    }
   ],
   "dificuldade": 1,
@@ -8589,47 +8993,6 @@
   "status": "confirmado"
  },
  {
-  "id": "farm-aplicativo-buckme",
-  "titulo": "Aplicativo BuckMe",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Ferramenta financeira que permite depositar dinheiro, mantendo o saldo após a morte do personagem e possibilitando transferências para uma reserva familiar.",
-  "resumo_original": "The player can now deposit money into a shared BuckMe account, allowing the player to keep that money on death and use the deposited money on legitimate purchases.",
-  "passos": [
-   "Abra o celular no jogo.",
-   "Acesse o aplicativo BuckMe.",
-   "Deposite fundos na conta pessoal ou transfira para a 'Family Savings'."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Buck_Me",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Buck Me",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/BuckMe",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "BuckMe",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T16:58:29+00:00",
-  "atualizado": "2026-12-01T17:45:38+00:00",
-  "status": "confirmado"
- },
- {
   "id": "farm-trafico-com-brian-s-boat-works-marina",
   "titulo": "Tráfico com Brian's Boat Works & Marina",
   "categoria": "farm",
@@ -11236,66 +11599,6 @@
   ],
   "criado": "2026-12-01T01:09:25+00:00",
   "atualizado": "2026-12-01T01:09:25+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-do-cartel-cartel-heist",
-  "titulo": "Roubo do Cartel (Cartel Heist)",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Missão principal do Capítulo 3. Siga este guia para obter o pagamento máximo de 11 milhões e salvar a personagem Nicole.",
-  "resumo_original": "Complete the Cartel Heist perfectly to get the maximum $11 million payout and save Nicole from dying in Chapter 3.",
-  "passos": [
-   "Complete as 4 missões de preparação: Company Property, Safe Word, The Missing Link e Hidden Charges.",
-   "Reúna os reféns conforme instruído.",
-   "Evite o erro do elevador de Raul e abra o portão de segurança.",
-   "Posicione Jason no telhado.",
-   "Realize o minijogo de abertura do cofre com perfeição.",
-   "Colete o valor máximo de 11 milhões."
-  ],
-  "locais": [],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 11000000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "O vídeo faz alegações sobre o conteúdo de GTA 6 que ainda não foi lançado oficialmente ou confirmado pela Rockstar Games. Pode tratar-se de conteúdo especulativo ou modificado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0zkiPTVjyX0",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 Cartel Heist Guide – Perfect Run, Save Nicole & Get $11 Million Max Money",
-    "video_id": "0zkiPTVjyX0",
-    "imagem": "https://i.ytimg.com/vi/0zkiPTVjyX0/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=PdZyY65hBmY",
-    "autor": "Jay Dunna ",
-    "titulo": "How to Do The PERFECT CARTEL HEIST in GTA 6 ($10M+ & Save Everyone)",
-    "video_id": "PdZyY65hBmY",
-    "imagem": "https://i.ytimg.com/vi/PdZyY65hBmY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Omo7AhcJshI",
-    "autor": "Spawn Szn",
-    "titulo": "GTA 6 Cartel Heist: How to Get All $10,000,000 & Save Nicole (Chapter 3)",
-    "video_id": "Omo7AhcJshI",
-    "imagem": "https://i.ytimg.com/vi/Omo7AhcJshI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-WhJiYwrQbo",
-    "autor": "GTA BOOM",
-    "titulo": "GTA 6 Cartel Heist - MAX PAYOUT & Save Nicole (Full Walkthrough) | GTA BOOM",
-    "video_id": "-WhJiYwrQbo",
-    "imagem": "https://i.ytimg.com/vi/-WhJiYwrQbo/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-27T04:58:03+00:00",
-  "atualizado": "2026-12-01T01:09:18+00:00",
   "status": "retido"
  },
  {
@@ -23768,104 +24071,6 @@
   ],
   "criado": "2026-11-26T16:58:13+00:00",
   "atualizado": "2026-11-27T00:53:02+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-em-loja",
-  "titulo": "Glitch de Dinheiro Infinito em Loja",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para farmar cerca de $300 mil utilizando o respawn de espólio em três vans dentro de um galpão.",
-  "resumo_original": "Glitch de dinheiro infinito no GTA 6, versão turbinada: agora dá pra fazer uns $300 mil por run usando 3 vans.",
-  "passos": [
-   "Vá até o galpão localizado após a ponte de Kilento.",
-   "Posicione as três vans dentro do galpão.",
-   "Afaste a personagem Lucia para longe do local.",
-   "Troque de personagem para forçar o respawn do espólio nas vans.",
-   "Mova as vans, feche as portas traseiras e encha seus carros e as mochilas do Jason com o conteúdo.",
-   "Venda o espólio para o personagem Tyrone."
-  ],
-  "locais": [
-   {
-    "nome": "Galpão de Kilento",
-    "onde": "Após a ponte de Kilento",
-    "detalhe": "Local onde o glitch deve ser executado."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 100000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é altamente sensacionalista, utiliza clickbait e não apresenta prova real de gameplay, já que o GTA 6 ainda não foi lançado. O conteúdo é enganoso.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=D5R2wovnPPA",
-    "autor": "JoeyRahmz",
-    "titulo": "*EASY* ✅ New SOLO MONEY GLITCH IN GTA 6! 100k/HOUR (UNLIMITED MONEY GLITCH GTA VI) #gta6 #gta6glitch",
-    "video_id": "D5R2wovnPPA",
-    "imagem": "https://i.ytimg.com/vi/D5R2wovnPPA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=x1wCiWSXrp4",
-    "autor": "RageGamingVideos",
-    "titulo": "GTA 6 - WARNING: Don't Make These Chapter 2 Mistakes - Best Missable Nitro Car & INFINITE Money!",
-    "video_id": "x1wCiWSXrp4",
-    "imagem": "https://i.ytimg.com/vi/x1wCiWSXrp4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vBVvxeOY4yc",
-    "autor": "GAMERLLIL Games",
-    "titulo": "ACABOU a Graça... MILIONÁRIO Desde o INÍCIO! Glitch de DINHEIRO INFINITO Quebra GTA 6",
-    "video_id": "vBVvxeOY4yc",
-    "imagem": "https://i.ytimg.com/vi/vBVvxeOY4yc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=LBWpJ3gUYP0",
-    "autor": "OllMS",
-    "titulo": "EARLY GAME | NEW 5X FASTER UNLIMITED MONEY GLITCH in GTA 6 🤑👀",
-    "video_id": "LBWpJ3gUYP0",
-    "imagem": "https://i.ytimg.com/vi/LBWpJ3gUYP0/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0r_sceEDQxQ",
-    "autor": "Jay Dunna ",
-    "titulo": "UPDATED INFINITE MONEY GLITCH in GTA 6 ($500k/Hour)",
-    "video_id": "0r_sceEDQxQ",
-    "imagem": "https://i.ytimg.com/vi/0r_sceEDQxQ/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Cb01QWmVGwk",
-    "autor": "O Porão",
-    "titulo": "O melhor GLITCH de DINHEIRO INFINITO no GTA 6! #gta #gta6 #grandtheftauto #jogos",
-    "video_id": "Cb01QWmVGwk",
-    "imagem": "https://i.ytimg.com/vi/Cb01QWmVGwk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=DC6o8H4PfBs",
-    "autor": "Silent Nine",
-    "titulo": "NEW UNLIMITED MONEY GLITCH IN GTA 6! EASY 500K MONEY DUPLICATION IN CHAPTER 2!",
-    "video_id": "DC6o8H4PfBs",
-    "imagem": "https://i.ytimg.com/vi/DC6o8H4PfBs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8ISXouc1cV8",
-    "autor": "Ikoma Games",
-    "titulo": "GTA 6: Glitch de Dinheiro INFINITO, Versão Turbinada 💰",
-    "video_id": "8ISXouc1cV8",
-    "imagem": "https://i.ytimg.com/vi/8ISXouc1cV8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:04:06+00:00",
-  "atualizado": "2026-11-26T20:45:15+00:00",
   "status": "confirmado"
  },
  {
