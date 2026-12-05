@@ -1,5 +1,1176 @@
 [
  {
+  "id": "car-aquisicao-de-veiculos-status-auto-imports",
+  "titulo": "Aquisição de Veículos (Status Auto Imports)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Valentina organiza a obtenção de novos veículos para Jason e Lucia através da Status Auto Imports.",
+  "resumo_original": "She also arranges for them to obtain new vehicles from Status Auto Imports, which the pair collect.",
+  "passos": [
+   "Aguarde a organização por Valentina",
+   "Vá até a Status Auto Imports",
+   "Colete os veículos"
+  ],
+  "locais": [
+   {
+    "nome": "Status Auto Imports",
+    "onde": "Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Valentina",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Valentina",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T13:05:11+00:00",
+  "atualizado": "2026-12-05T04:53:23+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-hospedagem-no-y-hotel",
+  "titulo": "Hospedagem no Y Hotel",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Após o Assalto ao Cartel, Valentina providencia acomodação e contatos para a dupla.",
+  "resumo_original": "After the Cartel Heist, Valentina arranges for Jason and Lucia to stay in room 701 at the Y Hotel in Ocean Beach.",
+  "passos": [
+   "Concluir o Assalto ao Cartel",
+   "Encontrar Valentina no lobby do hotel",
+   "Falar com o concierge Santino"
+  ],
+  "locais": [
+   {
+    "nome": "Y Hotel",
+    "onde": "Ocean Beach",
+    "detalhe": "Quarto 701"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Valentina",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Valentina",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T13:05:11+00:00",
+  "atualizado": "2026-12-05T04:53:23+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-arsenal-de-armas-de-leonida",
+  "titulo": "Arsenal de Armas de Leonida",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O jogo apresenta um vasto arsenal que inclui pistolas, revólveres, submetralhadoras, escopetas, fuzis de assalto, rifles de precisão, metralhadoras, lançadores, armas brancas e explosivos.",
+  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
+  "passos": [
+   "Obtenha armas através de fabricantes como Duke, Girardi, Hawk & Little, Klose, Kozlov, Schlamm, Shrewsbury, Vom Feuer e Wortham.",
+   "Personalize seu equipamento com diferentes acessórios, acabamentos e componentes.",
+   "Utilize variantes customizadas com visuais únicos e engravings."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-05T04:53:19+00:00",
+  "atualizado": "2026-12-05T04:53:19+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-vapid-montagne-policial",
+  "titulo": "Vapid Montagne (Policial)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "SUV policial de quatro portas utilizada pelas forças da lei em Leonida, incluindo versões com e sem caracterização.",
+  "resumo_original": "A Vapid Montagne police SUV is due to appear in Grand Theft Auto VI.",
+  "passos": [
+   "Pode ser encontrada em patrulhamento nas estradas do Condado de Leonard.",
+   "Versões descaracterizadas (sem pintura oficial) também circulam pelo mapa.",
+   "Variantes da POACH (Proteção de Animais e Caça Controlada) operam na região de Grassrivers."
+  ],
+  "locais": [
+   {
+    "nome": "Condado de Leonard",
+    "onde": "Estradas da região",
+    "detalhe": "Avistada em patrulha no trailer"
+   },
+   {
+    "nome": "Grassrivers",
+    "onde": "Áreas rurais",
+    "detalhe": "Operada pela POACH para perseguir caçadores"
+   },
+   {
+    "nome": "Vice City",
+    "onde": "Área urbana",
+    "detalhe": "Versão VCPD presente em screenshots oficiais"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vapid_police_SUV",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Unnamed GTA VI Vapid police SUV",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T00:53:32+00:00",
+  "atualizado": "2026-12-05T04:53:16+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-caca-ao-jacare-albino",
+  "titulo": "Caça ao Jacaré Albino",
+  "categoria": "col",
+  "regiao": "Grassrivers",
+  "resumo": "Atividade de caça focada em jacarés, incluindo a variante albina.",
+  "resumo_original": "não faz sentido GANHAR dinheiro no GTA 6",
+  "passos": [
+   "Localize o jacaré no ambiente de pântano",
+   "Mire com a arma",
+   "Abata o animal"
+  ],
+  "locais": [
+   {
+    "nome": "Pântano",
+    "onde": "Grassrivers",
+    "detalhe": "Área pantanosa com vegetação densa"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=XV-cBdSMka0",
+    "autor": "RyckReys",
+    "titulo": "não faz sentido GANHAR dinheiro no GTA 6",
+    "video_id": "XV-cBdSMka0",
+    "imagem": "https://i.ytimg.com/vi/XV-cBdSMka0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:53:13+00:00",
+  "atualizado": "2026-12-05T04:53:13+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-localizacao-de-carros-raros",
+  "titulo": "Localização de Carros Raros",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Guia visual para localizar veículos raros e secretos espalhados pelo mapa de Mariana County.",
+  "resumo_original": "How to find and get rare vehicles, hidden cars, and special vehicle locations throughout Grand Theft Auto 6.",
+  "passos": [
+   "Siga os marcadores indicados no mapa fornecido no vídeo para encontrar os veículos raros."
+  ],
+  "locais": [
+   {
+    "nome": "Mariana County",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Diversos pontos de spawn de veículos marcados com ícones de carro na imagem."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de um mapa não oficial ou editado, e GTA VI ainda não foi lançado. O conteúdo é especulativo ou baseado em mods/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pPQWH2ELkgc",
+    "autor": "KingAlexHD",
+    "titulo": "How to Find & Get ALL SECRET RARE CARS in GTA 6! (Rare Vehicle Locations)",
+    "video_id": "pPQWH2ELkgc",
+    "imagem": "https://i.ytimg.com/vi/pPQWH2ELkgc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8Ost1vByu3s",
+    "autor": "Nerpah",
+    "titulo": "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)",
+    "video_id": "8Ost1vByu3s",
+    "imagem": "https://i.ytimg.com/vi/8Ost1vByu3s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=F3Ugdyj288I",
+    "autor": "Amassa Frangos",
+    "titulo": "Localização dos Carros Raros no GTA 6 !",
+    "video_id": "F3Ugdyj288I",
+    "imagem": "https://i.ytimg.com/vi/F3Ugdyj288I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mwodu-cOA4s",
+    "autor": "MIYAMOTO 7",
+    "titulo": "localização de carro raro GTA 6 !📩 #gta6 #gtavi #gta6clips #shorts #viral #rockstargames",
+    "video_id": "mwodu-cOA4s",
+    "imagem": "https://i.ytimg.com/vi/mwodu-cOA4s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T02:38:31+00:00",
+  "atualizado": "2026-12-05T04:53:08+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-convict-kalimba-50-pistol",
+  "titulo": "Convict Kalimba .50 Pistol",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola rara encontrada em um túnel subterrâneo.",
+  "resumo_original": "Legendary Dessert Eagle",
+  "passos": [
+   "Explore o túnel subterrâneo oculto."
+  ],
+  "locais": [
+   {
+    "nome": "Túnel subterrâneo",
+    "onde": "Leonida",
+    "detalhe": "Localização não especificada no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui baixa credibilidade; não há prova clara de que as imagens são de GTA 6 ou de conteúdo oficial, podendo tratar-se de mods ou outro jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=L9X04gsiGpc",
+    "autor": "jjanakofficial",
+    "titulo": "INSANE HIDDEN UNDERGROUND LOOT SPOT EASTER EGG IN GTA 6???",
+    "video_id": "L9X04gsiGpc",
+    "imagem": "https://i.ytimg.com/vi/L9X04gsiGpc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:53:04+00:00",
+  "atualizado": "2026-12-05T04:53:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-cutlass-muscle-car",
+  "titulo": "Cutlass Muscle Car",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro localizado no túnel subterrâneo secreto.",
+  "resumo_original": "Rare Cutlass Muscle Car",
+  "passos": [
+   "Localize o túnel subterrâneo oculto para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Túnel subterrâneo",
+    "onde": "Leonida",
+    "detalhe": "Localização não especificada no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui baixa credibilidade; não há prova clara de que as imagens são de GTA 6 ou de conteúdo oficial, podendo tratar-se de mods ou outro jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=L9X04gsiGpc",
+    "autor": "jjanakofficial",
+    "titulo": "INSANE HIDDEN UNDERGROUND LOOT SPOT EASTER EGG IN GTA 6???",
+    "video_id": "L9X04gsiGpc",
+    "imagem": "https://i.ytimg.com/vi/L9X04gsiGpc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:53:04+00:00",
+  "atualizado": "2026-12-05T04:53:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-vapid-70-ganado-carro-do-jason",
+  "titulo": "Vapid '70 Ganado (Carro do Jason)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo utilizado por Jason no Capítulo 1, disponível para desbloqueio sem necessidade de lidar com rastreadores ou segurança.",
+  "resumo_original": "Jason's Vapid '70 Ganado, unlocked with no security or tracker",
+  "passos": [
+   "Localize o veículo para desbloqueá-lo diretamente."
+  ],
+  "locais": [
+   {
+    "nome": "Vapid '70 Ganado",
+    "onde": "",
+    "detalhe": "Carro do Capítulo 1 do Jason"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo se baseia em suposições ou mods de GTA 6, uma vez que o jogo ainda não foi lançado. As informações sobre itens específicos e suas localizações não possuem veracidade confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EdIXR-pF6PM",
+    "autor": "ZoneX",
+    "titulo": "Don't Miss This FREE Garage & Unique Pistol In GTA 6",
+    "video_id": "EdIXR-pF6PM",
+    "imagem": "https://i.ytimg.com/vi/EdIXR-pF6PM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:59+00:00",
+  "atualizado": "2026-12-05T04:52:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-mcclane-garage",
+  "titulo": "McClane Garage",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Garagem gratuita disponível no Hamlet que oferece uma vaga de estacionamento extra.",
+  "resumo_original": "McClane Garage in Hamlet, adds a free parking spot for it",
+  "passos": [
+   "Dirija-se à região de Hamlet para encontrar a garagem."
+  ],
+  "locais": [
+   {
+    "nome": "McClane Garage",
+    "onde": "Hamlet",
+    "detalhe": "Garagem gratuita para estacionamento"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é especulativo, pois o jogo ainda não foi lançado publicamente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EdIXR-pF6PM",
+    "autor": "ZoneX",
+    "titulo": "Don't Miss This FREE Garage & Unique Pistol In GTA 6",
+    "video_id": "EdIXR-pF6PM",
+    "imagem": "https://i.ytimg.com/vi/EdIXR-pF6PM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:59+00:00",
+  "atualizado": "2026-12-05T04:52:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-unica-brians-1922",
+  "titulo": "Pistola Única (Brians 1922)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma única identificada como Brians 1922 disponível para coleta.",
+  "resumo_original": "Brians 1922 Unique Pistol",
+  "passos": [
+   "Encontre a arma no local indicado."
+  ],
+  "locais": [
+   {
+    "nome": "Brians 1922 Unique Pistol",
+    "onde": "",
+    "detalhe": "Arma única"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em especulação de pré-lançamento de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EdIXR-pF6PM",
+    "autor": "ZoneX",
+    "titulo": "Don't Miss This FREE Garage & Unique Pistol In GTA 6",
+    "video_id": "EdIXR-pF6PM",
+    "imagem": "https://i.ytimg.com/vi/EdIXR-pF6PM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:59+00:00",
+  "atualizado": "2026-12-05T04:52:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-secretas-em-gta-vi",
+  "titulo": "Armas secretas em GTA VI",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O vídeo promete revelar a localização de 5 armas secretas no GTA VI, mas não apresenta nenhum conteúdo real sobre o jogo.",
+  "resumo_original": "Top 5 secret weapon location in GTA-6",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um 'clickbait' que utiliza o título de GTA VI, mas o conteúdo não mostra nenhuma localização real, dica ou gameplay do jogo mencionado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3tVhGHEoVvQ",
+    "autor": "122PritamYT",
+    "titulo": "Top 5 secret weapon location in GTA-6",
+    "video_id": "3tVhGHEoVvQ",
+    "imagem": "https://i.ytimg.com/vi/3tVhGHEoVvQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:52+00:00",
+  "atualizado": "2026-12-05T04:52:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-rapido-em-gta-6",
+  "titulo": "Glitch de dinheiro rápido em GTA 6",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo promete métodos de dinheiro infinito através de um suposto glitch, exibindo montagens de valores em tela, mas não demonstra nenhum processo real ou funcional.",
+  "resumo_original": "Claims of a fast money glitch with no demonstration or actual proof.",
+  "passos": [
+   "Nenhum passo concreto é apresentado no conteúdo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo caça-cliques (clickbait) que utiliza imagens de edição para prometer dinheiro infinito sem apresentar qualquer método legítimo ou real dentro do jogo. Não há provas de que o método funcione.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qzfi48YEIeY",
+    "autor": "Musty Sky",
+    "titulo": "*NEW* GTA 6 FAST MONEY GLITCH! *Simple Method!* (It's Back Now)",
+    "video_id": "qzfi48YEIeY",
+    "imagem": "https://i.ytimg.com/vi/qzfi48YEIeY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:47+00:00",
+  "atualizado": "2026-12-05T04:52:47+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-a-casas-de-penhores",
+  "titulo": "Roubo a Casas de Penhores",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para roubar casas de penhores como fonte confiável de renda.",
+  "resumo_original": "How to rob pawn shops and jewelry stores for money.",
+  "passos": [
+   "Identifique a casa de penhores.",
+   "Realize o assalto e colete os itens de valor."
+  ],
+  "locais": [
+   {
+    "nome": "Casa de Penhores",
+    "onde": "Leonida",
+    "detalhe": "Estabelecimento comercial de alta confiabilidade para roubos."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Aprox. 2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=10gME4kQYjY",
+    "autor": "No Fast Travel",
+    "titulo": "GTA 6 Robbery Guide: How to Make Money and Get Away Clean",
+    "video_id": "10gME4kQYjY",
+    "imagem": "https://i.ytimg.com/vi/10gME4kQYjY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EreLumcRgBQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Way to Make EASY Money in GTA 6 (Early Game)",
+    "video_id": "EreLumcRgBQ",
+    "imagem": "https://i.ytimg.com/vi/EreLumcRgBQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T04:56:46+00:00",
+  "atualizado": "2026-12-05T04:52:43+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-caca-de-animais-raros",
+  "titulo": "Caça de Animais Raros",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método de baixo risco para ganhar dinheiro através da caça e venda de animais únicos.",
+  "resumo_original": "Hunting Rare Unique Animals (Low Risk)",
+  "passos": [
+   "Desbloqueie a habilidade de caça no Capítulo 2.",
+   "Obtenha o Rifle de Precisão (Marksman Rifle) de alto nível.",
+   "Rastreie e cace animais raros pelo mapa."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait. O GTA 6 ainda não foi lançado e as mecânicas descritas não condizem com a realidade do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EreLumcRgBQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Way to Make EASY Money in GTA 6 (Early Game)",
+    "video_id": "EreLumcRgBQ",
+    "imagem": "https://i.ytimg.com/vi/EreLumcRgBQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:43+00:00",
+  "atualizado": "2026-12-05T04:52:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-venda-de-carros-para-o-moses",
+  "titulo": "Venda de Carros para o Moses",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Venda veículos capturados para o contato chamado Moses.",
+  "resumo_original": "Selling Cars to Moses",
+  "passos": [
+   "Obtenha veículos desejados.",
+   "Entregue-os para o NPC Moses para obter lucro."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EreLumcRgBQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Way to Make EASY Money in GTA 6 (Early Game)",
+    "video_id": "EreLumcRgBQ",
+    "imagem": "https://i.ytimg.com/vi/EreLumcRgBQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:43+00:00",
+  "atualizado": "2026-12-05T04:52:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-saque-de-complexos-de-gangues",
+  "titulo": "Saque de Complexos de Gangues",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Invasão de alto risco em áreas controladas por gangues para coletar espólios.",
+  "resumo_original": "Gang Compounds (High Risk)",
+  "passos": [
+   "Infiltre-se em complexos de gangues.",
+   "Elimine os inimigos e saqueie os itens de valor."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EreLumcRgBQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Way to Make EASY Money in GTA 6 (Early Game)",
+    "video_id": "EreLumcRgBQ",
+    "imagem": "https://i.ytimg.com/vi/EreLumcRgBQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:43+00:00",
+  "atualizado": "2026-12-05T04:52:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-rifle-de-precisao-lendario",
+  "titulo": "Rifle de Precisão Lendário",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Rifle recomendado para maximizar os lucros na atividade de caça.",
+  "resumo_original": "Best Legendary Marksman Rifle for Hunting",
+  "passos": [
+   "Adquira o rifle específico para caça disponível a partir do Capítulo 2."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EreLumcRgBQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Way to Make EASY Money in GTA 6 (Early Game)",
+    "video_id": "EreLumcRgBQ",
+    "imagem": "https://i.ytimg.com/vi/EreLumcRgBQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:43+00:00",
+  "atualizado": "2026-12-05T04:52:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bmw-m2",
+  "titulo": "BMW M2",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um carro esportivo dentro de contêineres de transporte.",
+  "resumo_original": "BMW M2 in scoop containers.",
+  "passos": [
+   "Procure por contêineres de transporte (scoop containers) para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêineres de transporte",
+    "onde": "",
+    "detalhe": "Localização genérica citada como \"Scoop Containers\""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é genérico e não mostra os locais, métodos de obtenção ou as imagens reais dos carros mencionados no jogo. O conteúdo parece ser clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8uMlBfUz9-I",
+    "autor": "Schlayer",
+    "titulo": "How to find the Spider-Man Corvette in GTA 6! 🕷️🚗 #gta6 #secret",
+    "video_id": "8uMlBfUz9-I",
+    "imagem": "https://i.ytimg.com/vi/8uMlBfUz9-I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LBUE2ruzGzI",
+    "autor": "View",
+    "titulo": "SECRET CAR LOCATIONS IN GTA 6 (Scoop Containers)",
+    "video_id": "LBUE2ruzGzI",
+    "imagem": "https://i.ytimg.com/vi/LBUE2ruzGzI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:50:10+00:00",
+  "atualizado": "2026-12-05T04:52:37+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-nissan-skyline-gt-r",
+  "titulo": "Nissan Skyline GT-R",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "O icônico carro tunado de Brian O'Conner.",
+  "resumo_original": "Nissan Skyline GT-R (Brian O'Conner)",
+  "passos": [
+   "Vá até a localização indicada no marcador de 7:19 do vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "Localização específica conforme timestamp 7:19"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O conteúdo é baseado em gameplay de um canal, a confiabilidade depende da verificação visual dos locais no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=n25U6ZIHl1Y",
+    "autor": "Southern Vice",
+    "titulo": "I Found 6 Secret Fast & Furious Cars in GTA 6",
+    "video_id": "n25U6ZIHl1Y",
+    "imagem": "https://i.ytimg.com/vi/n25U6ZIHl1Y/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LBUE2ruzGzI",
+    "autor": "View",
+    "titulo": "SECRET CAR LOCATIONS IN GTA 6 (Scoop Containers)",
+    "video_id": "LBUE2ruzGzI",
+    "imagem": "https://i.ytimg.com/vi/LBUE2ruzGzI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T20:47:24+00:00",
+  "atualizado": "2026-12-05T04:52:37+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-mitsubishi-eclipse",
+  "titulo": "Mitsubishi Eclipse",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um carro esportivo dentro de contêineres de transporte.",
+  "resumo_original": "Mitsubishi Eclipse in scoop containers.",
+  "passos": [
+   "Procure por contêineres de transporte (scoop containers) para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêineres de transporte",
+    "onde": "",
+    "detalhe": "Localização genérica citada como \"Scoop Containers\""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de outros jogos (como Need for Speed ou Forza) e não apresenta gameplay real de GTA 6. A informação é especulativa ou baseada em mods/fakes.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LBUE2ruzGzI",
+    "autor": "View",
+    "titulo": "SECRET CAR LOCATIONS IN GTA 6 (Scoop Containers)",
+    "video_id": "LBUE2ruzGzI",
+    "imagem": "https://i.ytimg.com/vi/LBUE2ruzGzI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:37+00:00",
+  "atualizado": "2026-12-05T04:52:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-raros-localizacoes",
+  "titulo": "Carros Raros (Localizações)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo menciona a existência de 6 carros raros espalhados pelo mapa, citando Peacock Estates e La Perle como áreas de busca.",
+  "resumo_original": "6 rare car locations in GTA 6, from Peacock Estates to La Perle.",
+  "passos": [
+   "Procure por veículos raros nas regiões de Peacock Estates e La Perle.",
+   "Identifique quais veículos possuem rastreador para definir as opções de venda."
+  ],
+  "locais": [
+   {
+    "nome": "Peacock Estates",
+    "onde": "Leonida",
+    "detalhe": "Área citada como local de busca para carros raros."
+   },
+   {
+    "nome": "La Perle",
+    "onde": "Leonida",
+    "detalhe": "Área citada como local de busca para carros raros."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de rede social (Shorts) que não mostra o gameplay real ou a localização exata dos veículos, utilizando apenas imagens genéricas e texto vago, sem comprovar as informações apresentadas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=46RMFARunLE",
+    "autor": "GTA Leonida",
+    "titulo": "6 more rare cars in GTA 6 and where to find them",
+    "video_id": "46RMFARunLE",
+    "imagem": "https://i.ytimg.com/vi/46RMFARunLE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:32+00:00",
+  "atualizado": "2026-12-05T04:52:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-mamba-gt-racing-edition",
+  "titulo": "Mamba GT Racing Edition",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro de corrida clássico (número 36) que deve ser restaurado após encontrar quatro carcaças espalhadas pelo estado.",
+  "resumo_original": "Unlock the rare Mamba GT Racing Edition by scanning all four wreck locations and returning to Wyman.",
+  "passos": [
+   "Encontre e escaneie as quatro carcaças do veículo",
+   "Retorne até Wyman para finalizar a restauração"
+  ],
+  "locais": [
+   {
+    "nome": "Ponte quebrada",
+    "onde": "Leonida",
+    "detalhe": "Local de uma das carcaças"
+   },
+   {
+    "nome": "Garagem privada",
+    "onde": "Ambrosia",
+    "detalhe": "Próximo a Ambrosia; local de uma das carcaças"
+   },
+   {
+    "nome": "Parque de lama de Grogswater",
+    "onde": "Leonida",
+    "detalhe": "Local de uma das carcaças"
+   },
+   {
+    "nome": "Garagem oculta final",
+    "onde": "Leonida",
+    "detalhe": "Local de uma das carcaças"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8Vdm7XzBLws",
+    "autor": "GameDrop Media",
+    "titulo": "GTA 6: How to Unlock the Rare Mamba GT (All 4 Locations)",
+    "video_id": "8Vdm7XzBLws",
+    "imagem": "https://i.ytimg.com/vi/8Vdm7XzBLws/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:27+00:00",
+  "atualizado": "2026-12-05T04:52:27+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-annis-pixel-elegy",
+  "titulo": "Annis Pixel Elegy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
+  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
+  "passos": [
+   "Vá ao local indicado",
+   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
+  ],
+  "locais": [
+   {
+    "nome": "Annis Pixel Elegy",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA",
+    "autor": "AlibiGator",
+    "titulo": "DON’T Waste Cash on Cars in GTA 6 Until You Find These 8 Secret Rides…",
+    "video_id": "1yL-x37Z1kA",
+    "imagem": "https://i.ytimg.com/vi/1yL-x37Z1kA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:43:58+00:00",
+  "atualizado": "2026-12-05T04:52:22+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-drifter-elegy",
+  "titulo": "Drifter Elegy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro de drift escondido.",
+  "resumo_original": "Secret Drifter Elegy Location",
+  "passos": [
+   "Vá até o local secreto indicado."
+  ],
+  "locais": [
+   {
+    "nome": "Drifter Elegy",
+    "onde": "",
+    "detalhe": "Localização no vídeo aos 2:43."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
+    "video_id": "0NIez05L0YE",
+    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA",
+    "autor": "AlibiGator",
+    "titulo": "DON’T Waste Cash on Cars in GTA 6 Until You Find These 8 Secret Rides…",
+    "video_id": "1yL-x37Z1kA",
+    "imagem": "https://i.ytimg.com/vi/1yL-x37Z1kA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:56:56+00:00",
+  "atualizado": "2026-12-05T04:52:22+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-truffade-thrax-de-andrew-node",
+  "titulo": "Truffade Thrax de Andrew Node",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro localizado no estado de Leonida, identificado como 'Andrew Node's Thrax'.",
+  "resumo_original": "Truffade Andrew Node's Thrax",
+  "passos": [
+   "Localize o veículo conforme mostrado na imagem do menu de acesso."
+  ],
+  "locais": [
+   {
+    "nome": "Desconhecido",
+    "onde": "Estado de Leonida",
+    "detalhe": "A fonte não fornece a localização exata, apenas a captura de tela do menu de status do veículo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait que não apresenta gameplays reais de GTA 6, locais ou métodos de obtenção. As imagens exibidas aparentam ser montagens ou mods de GTA 5, não refletindo o jogo real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=CVwIDMweRzU",
+    "autor": "xApplezz",
+    "titulo": "ALL RAREST CAR Locations in GTA 6! (Bugatti, Ferrari, McLaren & More)",
+    "video_id": "CVwIDMweRzU",
+    "imagem": "https://i.ytimg.com/vi/CVwIDMweRzU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA",
+    "autor": "AlibiGator",
+    "titulo": "DON’T Waste Cash on Cars in GTA 6 Until You Find These 8 Secret Rides…",
+    "video_id": "1yL-x37Z1kA",
+    "imagem": "https://i.ytimg.com/vi/1yL-x37Z1kA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:44:00+00:00",
+  "atualizado": "2026-12-05T04:52:22+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-progen-emerus-royal-ruby-purple-drank",
+  "titulo": "Progen Emerus (Royal Ruby & Purple Drank)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Dois hipercarros da marca Progen que não possuem rastreador.",
+  "resumo_original": "Stealing two tracker-free Progen Emerus hypercars (Royal Ruby & Purple Drank).",
+  "passos": [
+   "Localize os veículos (não especificado no texto)."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "03:08",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se apresenta como guia para GTA 6, mas o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA",
+    "autor": "AlibiGator",
+    "titulo": "DON’T Waste Cash on Cars in GTA 6 Until You Find These 8 Secret Rides…",
+    "video_id": "1yL-x37Z1kA",
+    "imagem": "https://i.ytimg.com/vi/1yL-x37Z1kA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:22+00:00",
+  "atualizado": "2026-12-05T04:52:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bravado-banshee-sunrise-premium-autos",
+  "titulo": "Bravado Banshee (Sunrise Premium Autos)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro esportivo obtido ao quebrar o vidro da concessionária Sunrise Premium Autos.",
+  "resumo_original": "Smashing through the glass at Sunrise Premium Autos for the Bravado Banshee.",
+  "passos": [
+   "Vá até a concessionária Sunrise Premium Autos.",
+   "Quebre o vidro para acessar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Sunrise Premium Autos",
+    "onde": "",
+    "detalhe": "Dentro da vitrine da loja."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "06:04",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se apresenta como guia para GTA 6, mas o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA",
+    "autor": "AlibiGator",
+    "titulo": "DON’T Waste Cash on Cars in GTA 6 Until You Find These 8 Secret Rides…",
+    "video_id": "1yL-x37Z1kA",
+    "imagem": "https://i.ytimg.com/vi/1yL-x37Z1kA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:22+00:00",
+  "atualizado": "2026-12-05T04:52:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-colecao-de-carros-classicos-de-wyman",
+  "titulo": "Coleção de Carros Clássicos de Wyman",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Quatro carros clássicos que podem ser restaurados ao encontrar 15 sucatas (exclusivo Ultimate Edition).",
+  "resumo_original": "Wyman's Classic Car Collection (scan 15 wrecks to restore 4 classics, Ultimate Edition only).",
+  "passos": [
+   "Escaneie 15 carcaças de carros espalhadas pelo mapa."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "07:30",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se apresenta como guia para GTA 6, mas o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA",
+    "autor": "AlibiGator",
+    "titulo": "DON’T Waste Cash on Cars in GTA 6 Until You Find These 8 Secret Rides…",
+    "video_id": "1yL-x37Z1kA",
+    "imagem": "https://i.ytimg.com/vi/1yL-x37Z1kA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:22+00:00",
+  "atualizado": "2026-12-05T04:52:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-restauracao-de-carros-abandonados",
+  "titulo": "Restauração de Carros Abandonados",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Guia para localizar e restaurar veículos abandonados, transformando sucatas enferrujadas em carros potentes.",
+  "resumo_original": "Discover how to fully restore abandoned vehicles in GTA 6! From rusty wrecks to stunning muscle cars.",
+  "passos": [
+   "Localize um veículo abandonado (exemplo: Martha's Vamos)",
+   "Realize o processo de reparo",
+   "Aplique melhorias e personalizações"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista ou de exibição visual (clickbait). Não há confirmação oficial ou prova de jogabilidade real no GTA 6 sobre a mecânica de restauração detalhada; o conteúdo pode ser mod ou arte gerada por IA.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jCmEW2lzQrg",
+    "autor": "GameRiot",
+    "titulo": "GTA 6 – How to Find & Restore Abandoned Cars (Martha's Vamos)",
+    "video_id": "jCmEW2lzQrg",
+    "imagem": "https://i.ytimg.com/vi/jCmEW2lzQrg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:14+00:00",
+  "atualizado": "2026-12-05T04:52:14+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-canis-kamacho",
   "titulo": "Canis Kamacho",
   "categoria": "car",
@@ -552,44 +1723,6 @@
   "criado": "2026-11-25T00:49:41+00:00",
   "atualizado": "2026-12-05T00:57:52+00:00",
   "status": "confirmado"
- },
- {
-  "id": "car-aquisicao-de-veiculos-status-auto-imports",
-  "titulo": "Aquisição de Veículos (Status Auto Imports)",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Valentina organiza a obtenção de novos veículos para Jason e Lucia.",
-  "resumo_original": "She also arranges for them to obtain new vehicles from Status Auto Imports, which the pair collect.",
-  "passos": [
-   "Aguardar o contato de Valentina após o Assalto ao Cartel",
-   "Coletar os veículos na Status Auto Imports"
-  ],
-  "locais": [
-   {
-    "nome": "Status Auto Imports",
-    "onde": "Vice City",
-    "detalhe": "Concessionária indicada por Valentina"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Curto",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Valentina",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Valentina",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-04T13:05:11+00:00",
-  "atualizado": "2026-12-04T20:42:54+00:00",
-  "status": "retido"
  },
  {
   "id": "col-hospedagem-no-y-hotel",
@@ -1771,45 +2904,6 @@
   ],
   "criado": "2026-12-04T16:51:48+00:00",
   "atualizado": "2026-12-04T16:51:48+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-hospedagem-no-y-hotel",
-  "titulo": "Hospedagem no Y Hotel",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Após o Assalto ao Cartel, Valentina providencia acomodação e contatos para a dupla.",
-  "resumo_original": "After the Cartel Heist, Valentina arranges for Jason and Lucia to stay in room 701 at the Y Hotel in Ocean Beach.",
-  "passos": [
-   "Concluir o Assalto ao Cartel",
-   "Encontrar Valentina no lobby do hotel",
-   "Falar com o concierge Santino"
-  ],
-  "locais": [
-   {
-    "nome": "Y Hotel",
-    "onde": "Ocean Beach",
-    "detalhe": "Quarto 701"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Curto",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Valentina",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Valentina",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-04T13:05:11+00:00",
-  "atualizado": "2026-12-04T13:05:11+00:00",
   "status": "retido"
  },
  {
@@ -8978,35 +10072,6 @@
  {
   "id": "car-amg",
   "titulo": "AMG",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo de alta performance mencionado pelo autor como parte de um guia de localização.",
-  "resumo_original": "Spider-Man Corvette, a sleek AMG, and a BMW M2.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é genérico e não mostra os locais, métodos de obtenção ou as imagens reais dos carros mencionados no jogo. O conteúdo parece ser clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8uMlBfUz9-I",
-    "autor": "Schlayer",
-    "titulo": "How to find the Spider-Man Corvette in GTA 6! 🕷️🚗 #gta6 #secret",
-    "video_id": "8uMlBfUz9-I",
-    "imagem": "https://i.ytimg.com/vi/8uMlBfUz9-I/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T21:50:10+00:00",
-  "atualizado": "2026-12-01T21:50:10+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-bmw-m2",
-  "titulo": "BMW M2",
   "categoria": "car",
   "regiao": "",
   "resumo": "Veículo de alta performance mencionado pelo autor como parte de um guia de localização.",
@@ -17195,43 +18260,6 @@
   "status": "aguardando"
  },
  {
-  "id": "car-nissan-skyline-gt-r",
-  "titulo": "Nissan Skyline GT-R",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "O icônico carro tunado de Brian O'Conner.",
-  "resumo_original": "Nissan Skyline GT-R (Brian O'Conner)",
-  "passos": [
-   "Vá até a localização indicada no marcador de 7:19 do vídeo."
-  ],
-  "locais": [
-   {
-    "nome": "Vice City",
-    "onde": "Mapa de GTA 6",
-    "detalhe": "Localização específica conforme timestamp 7:19"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "2 minutos",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "media",
-  "alerta": "O conteúdo é baseado em gameplay de um canal, a confiabilidade depende da verificação visual dos locais no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=n25U6ZIHl1Y",
-    "autor": "Southern Vice",
-    "titulo": "I Found 6 Secret Fast & Furious Cars in GTA 6",
-    "video_id": "n25U6ZIHl1Y",
-    "imagem": "https://i.ytimg.com/vi/n25U6ZIHl1Y/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T20:47:24+00:00",
-  "atualizado": "2026-11-29T20:47:24+00:00",
-  "status": "aguardando"
- },
- {
   "id": "col-base-secreta-submarina-de-pesquisa",
   "titulo": "Base Secreta Submarina de Pesquisa",
   "categoria": "col",
@@ -20427,59 +21455,6 @@
   "criado": "2026-11-28T20:38:39+00:00",
   "atualizado": "2026-11-28T20:38:39+00:00",
   "status": "retido"
- },
- {
-  "id": "car-localizacao-de-carros-raros",
-  "titulo": "Localização de Carros Raros",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Guia visual para localizar veículos raros e secretos espalhados pelo mapa de Mariana County.",
-  "resumo_original": "How to find and get rare vehicles, hidden cars, and special vehicle locations throughout Grand Theft Auto 6.",
-  "passos": [
-   "Siga os marcadores indicados no mapa fornecido no vídeo para encontrar os veículos raros."
-  ],
-  "locais": [
-   {
-    "nome": "Mariana County",
-    "onde": "Mapa de Leonida",
-    "detalhe": "Diversos pontos de spawn de veículos marcados com ícones de carro na imagem."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo utiliza imagens de um mapa não oficial ou editado, e GTA VI ainda não foi lançado. O conteúdo é especulativo ou baseado em mods/clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pPQWH2ELkgc",
-    "autor": "KingAlexHD",
-    "titulo": "How to Find & Get ALL SECRET RARE CARS in GTA 6! (Rare Vehicle Locations)",
-    "video_id": "pPQWH2ELkgc",
-    "imagem": "https://i.ytimg.com/vi/pPQWH2ELkgc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8Ost1vByu3s",
-    "autor": "Nerpah",
-    "titulo": "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)",
-    "video_id": "8Ost1vByu3s",
-    "imagem": "https://i.ytimg.com/vi/8Ost1vByu3s/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=F3Ugdyj288I",
-    "autor": "Amassa Frangos",
-    "titulo": "Localização dos Carros Raros no GTA 6 !",
-    "video_id": "F3Ugdyj288I",
-    "imagem": "https://i.ytimg.com/vi/F3Ugdyj288I/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T02:38:31+00:00",
-  "atualizado": "2026-11-28T20:38:23+00:00",
-  "status": "confirmado"
  },
  {
   "id": "gun-copperheads-w-14-rifle",
@@ -24072,55 +25047,6 @@
   "status": "retido"
  },
  {
-  "id": "car-vapid-montagne-policial",
-  "titulo": "Vapid Montagne (Policial)",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "SUV policial de quatro portas utilizada pelas forças da lei em Leonida, incluindo versões com e sem caracterização.",
-  "resumo_original": "A Vapid Montagne police SUV is due to appear in Grand Theft Auto VI.",
-  "passos": [
-   "Pode ser encontrada em patrulhamento nas estradas do Condado de Leonard.",
-   "Versões descaracterizadas (sem pintura oficial) também circulam pelo mapa.",
-   "Variantes da POACH (Proteção de Animais e Caça Controlada) operam na região de Grassrivers."
-  ],
-  "locais": [
-   {
-    "nome": "Condado de Leonard",
-    "onde": "Estradas da região",
-    "detalhe": "Avistada em patrulha no trailer"
-   },
-   {
-    "nome": "Grassrivers",
-    "onde": "Áreas rurais",
-    "detalhe": "Operada pela POACH para perseguir caçadores"
-   },
-   {
-    "nome": "Vice City",
-    "onde": "Área urbana",
-    "detalhe": "Versão VCPD presente em screenshots oficiais"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Vapid_police_SUV",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Unnamed GTA VI Vapid police SUV",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T00:53:32+00:00",
-  "atualizado": "2026-11-27T00:53:32+00:00",
-  "status": "confirmado"
- },
- {
   "id": "farm-roubo-a-furgoes-de-seguranca",
   "titulo": "Roubo a Furgões de Segurança",
   "categoria": "farm",
@@ -25394,44 +26320,6 @@
   "criado": "2026-11-26T20:43:58+00:00",
   "atualizado": "2026-11-26T20:43:58+00:00",
   "status": "retido"
- },
- {
-  "id": "car-annis-pixel-elegy",
-  "titulo": "Annis Pixel Elegy",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Annis Pixel Elegy",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:43:58+00:00",
-  "atualizado": "2026-11-26T20:43:58+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-colecionaveis-de-motel-capitulo-2",
@@ -31956,43 +32844,6 @@
   "status": "retido"
  },
  {
-  "id": "car-drifter-elegy",
-  "titulo": "Drifter Elegy",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Carro de drift escondido.",
-  "resumo_original": "Secret Drifter Elegy Location",
-  "passos": [
-   "Vá até o local secreto indicado."
-  ],
-  "locais": [
-   {
-    "nome": "Drifter Elegy",
-    "onde": "",
-    "detalhe": "Localização no vídeo aos 2:43."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
-    "video_id": "0NIez05L0YE",
-    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:56:56+00:00",
-  "atualizado": "2026-11-25T08:56:56+00:00",
-  "status": "retido"
- },
- {
   "id": "car-anarchist-dominator",
   "titulo": "Anarchist Dominator",
   "categoria": "car",
@@ -33553,43 +34404,6 @@
   "status": "retido"
  },
  {
-  "id": "car-truffade-thrax-de-andrew-node",
-  "titulo": "Truffade Thrax de Andrew Node",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo raro localizado no estado de Leonida, identificado como 'Andrew Node's Thrax'.",
-  "resumo_original": "Truffade Andrew Node's Thrax",
-  "passos": [
-   "Localize o veículo conforme mostrado na imagem do menu de acesso."
-  ],
-  "locais": [
-   {
-    "nome": "Desconhecido",
-    "onde": "Estado de Leonida",
-    "detalhe": "A fonte não fornece a localização exata, apenas a captura de tela do menu de status do veículo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo genérico de clickbait que não apresenta gameplays reais de GTA 6, locais ou métodos de obtenção. As imagens exibidas aparentam ser montagens ou mods de GTA 5, não refletindo o jogo real.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=CVwIDMweRzU",
-    "autor": "xApplezz",
-    "titulo": "ALL RAREST CAR Locations in GTA 6! (Bugatti, Ferrari, McLaren & More)",
-    "video_id": "CVwIDMweRzU",
-    "imagem": "https://i.ytimg.com/vi/CVwIDMweRzU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:44:00+00:00",
-  "atualizado": "2026-11-24T20:44:00+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-trabalho-de-seguranca-privada-megamundo",
   "titulo": "Trabalho de Segurança Privada (Megamundo)",
   "categoria": "heist",
@@ -34824,44 +35638,6 @@
   "criado": "2026-11-24T04:56:56+00:00",
   "atualizado": "2026-11-24T04:56:56+00:00",
   "status": "retido"
- },
- {
-  "id": "heist-roubo-a-casas-de-penhores",
-  "titulo": "Roubo a Casas de Penhores",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Método para roubar casas de penhores como fonte confiável de renda.",
-  "resumo_original": "How to rob pawn shops and jewelry stores for money.",
-  "passos": [
-   "Identifique a casa de penhores.",
-   "Realize o assalto e colete os itens de valor."
-  ],
-  "locais": [
-   {
-    "nome": "Casa de Penhores",
-    "onde": "Leonida",
-    "detalhe": "Estabelecimento comercial de alta confiabilidade para roubos."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Aprox. 2 minutos",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=10gME4kQYjY",
-    "autor": "No Fast Travel",
-    "titulo": "GTA 6 Robbery Guide: How to Make Money and Get Away Clean",
-    "video_id": "10gME4kQYjY",
-    "imagem": "https://i.ytimg.com/vi/10gME4kQYjY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T04:56:46+00:00",
-  "atualizado": "2026-11-24T04:56:46+00:00",
-  "status": "confirmado"
  },
  {
   "id": "heist-roubo-a-pequenos-estabelecimentos",
