@@ -1,5 +1,802 @@
 [
  {
+  "id": "farm-aplicativo-buckme",
+  "titulo": "Aplicativo BuckMe",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Ferramenta financeira que permite depositar dinheiro, mantendo o saldo após a morte do personagem e possibilitando transferências para uma reserva familiar.",
+  "resumo_original": "The player can now deposit money into a shared BuckMe account, allowing the player to keep that money on death and use the deposited money on legitimate purchases.",
+  "passos": [
+   "Abra o celular no jogo.",
+   "Acesse o aplicativo BuckMe.",
+   "Deposite fundos na conta pessoal ou transfira para a 'Family Savings'."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Buck_Me",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Buck Me",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/BuckMe",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "BuckMe",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T16:58:29+00:00",
+  "atualizado": "2026-12-05T20:41:31+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-suposto-glitch-de-dinheiro-infinito",
+  "titulo": "Suposto Glitch de Dinheiro Infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método descrito como um glitch de dinheiro infinito, prometendo ganhos rápidos de $133.200 sem fornecer detalhes práticos no vídeo.",
+  "resumo_original": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
+  "passos": [
+   "Não especificados no conteúdo fornecido."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 50000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
+    "autor": "Bubs",
+    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
+    "video_id": "NbplulUtnVk",
+    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
+    "autor": "Bubs",
+    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
+    "video_id": "cokySke2MBg",
+    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
+    "autor": "Xee Gaming",
+    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
+    "video_id": "4dWeuiLuqTA",
+    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
+    "autor": "YTLukeyy",
+    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
+    "video_id": "si_oAlgehIU",
+    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
+    "autor": "Universo Paralelo",
+    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
+    "video_id": "phZPrGW2230",
+    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
+    "autor": "Bosco Play",
+    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
+    "video_id": "UPJhDcC4LD8",
+    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
+    "autor": "MrDalekJD",
+    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
+    "video_id": "Xq7sZpES60w",
+    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
+    "autor": "MrRoflWaffles",
+    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
+    "video_id": "MLYmcKdmpcM",
+    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
+    "video_id": "vMDeoayejkY",
+    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SExkjeDWKls",
+    "autor": "Gugaralho",
+    "titulo": "COMO GANHAR MILHÕES COM ESSE NOVO GLITCH DE DINHEIRO NO GTA 6 (EM MENOS DE 5 MINUTOS)",
+    "video_id": "SExkjeDWKls",
+    "imagem": "https://i.ytimg.com/vi/SExkjeDWKls/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2ZYFiCWQdd4",
+    "autor": "Mercena",
+    "titulo": "GTA 6 - O MELHOR GLITCH DE DINHEIRO INFINITO!!! NOVO após atualização",
+    "video_id": "2ZYFiCWQdd4",
+    "imagem": "https://i.ytimg.com/vi/2ZYFiCWQdd4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IEZ3VkYK7g8",
+    "autor": "AnderLyneGames",
+    "titulo": "O GLITCH DE DINHEIRO INFINITO MAIS TOP DE TODOS! - 1 MILHÃO EM POUCOS MINUTOS APÓS A ATUALIZAÇÃO!",
+    "video_id": "IEZ3VkYK7g8",
+    "imagem": "https://i.ytimg.com/vi/IEZ3VkYK7g8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:47:13+00:00",
+  "atualizado": "2026-12-05T20:41:28+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carros-classicos-do-wyman-ultimate-edition",
+  "titulo": "Carros Clássicos do Wyman (Ultimate Edition)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Cinco veículos clássicos exclusivos da edição Ultimate.",
+  "resumo_original": "Wyman's five Ultimate Edition classics.",
+  "passos": [
+   "Adquira a versão Ultimate Edition do jogo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "-",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em vídeo de especulação/clickbait sobre GTA 6; não há confirmação oficial de mecânica de restauração de carros no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sNGXqk67-fQ",
+    "autor": "Gta Pilot",
+    "titulo": "Every Abandoned Car You Can Restore in GTA 6 (Dom's Charger, Skyline & More)",
+    "video_id": "sNGXqk67-fQ",
+    "imagem": "https://i.ytimg.com/vi/sNGXqk67-fQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TRwxUpSl3uk",
+    "autor": "Detonetionn ",
+    "titulo": "GTA 6: TODOS OS CARROS RAROS DO WYMAN DA ULTIMATE EDITION (LOCALIZAÇÃO)",
+    "video_id": "TRwxUpSl3uk",
+    "imagem": "https://i.ytimg.com/vi/TRwxUpSl3uk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:06+00:00",
+  "atualizado": "2026-12-05T20:41:21+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "heist-guia-de-assalto-a-banco-gta-vi",
+  "titulo": "Guia de Assalto a Banco GTA VI",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Vídeo sobre estratégias para não ser capturado em assaltos a banco no GTA VI.",
+  "resumo_original": "I show you how to never get caught or fail a bank heist in GTA VI again.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; o conteúdo da fonte descreve apenas o canal do autor e não contém nenhuma informação real sobre mecânicas de jogo ou localizações de GTA VI, já que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=o43K2gVtWXg",
+    "autor": "Tylarious",
+    "titulo": "GTA VI Never Get Caught Bank Heist Guide!",
+    "video_id": "o43K2gVtWXg",
+    "imagem": "https://i.ytimg.com/vi/o43K2gVtWXg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:41:17+00:00",
+  "atualizado": "2026-12-05T20:41:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-banco-do-cartel-sinfrontera",
+  "titulo": "Assalto ao Banco do Cartel Sinfrontera",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia passo a passo para realizar o assalto ao banco do cartel de forma rápida, segura e com o pagamento máximo.",
+  "resumo_original": "Here's how to do the Cartel Bank Heist in GTA 6 FAST and EASY, with NO deaths and the MAXIMUM payout!",
+  "passos": [
+   "Siga as dicas de configuração do assalto (setup) no início do vídeo.",
+   "Localize as cargas escondidas antes de iniciar.",
+   "Proceda com a execução da missão Sinfrontera Cartel Bank Heist.",
+   "Acesse o cofre (vault) para coletar todo o saque."
+  ],
+  "locais": [
+   {
+    "nome": "Banco do Cartel Sinfrontera",
+    "onde": "",
+    "detalhe": "Local do cofre mencionado nos timestamps"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo parece ser um conteúdo de clickbait/especulação, já que o GTA 6 ainda não foi lançado e não existem registros oficiais de missões chamadas 'Sinfrontera Cartel Bank Heist' com mecânicas de cofre descritas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rbUbVctpR9M",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 - Sinfrontera Cartel Bank Heist Fast, Easy Guide (Perfect Run, Everyone Lives)",
+    "video_id": "rbUbVctpR9M",
+    "imagem": "https://i.ytimg.com/vi/rbUbVctpR9M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:41:13+00:00",
+  "atualizado": "2026-12-05T20:41:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-localizacao-de-sniper-lendaria",
+  "titulo": "Localização de Sniper Lendária",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Vídeo alega mostrar a localização de uma sniper lendária em uma área de serviço interna.",
+  "resumo_original": "Legendary Sniper Secret Location in GTA 6",
+  "passos": [
+   "Vá até o cômodo de serviço com lavanderia."
+  ],
+  "locais": [
+   {
+    "nome": "Cômodo de serviço",
+    "onde": "Interior de um prédio",
+    "detalhe": "Perto de uma máquina de lavar e prateleiras com toalhas e papel higiênico."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de redes sociais sem prova concreta de que o jogo é GTA 6 ou que tal item existe. O GTA 6 ainda não foi lançado para jogadores, tornando qualquer alegação de 'localização secreta' falsa ou baseada em mods/outros jogos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=F0WDe3zRF60",
+    "autor": "IAMSR7 GAMING",
+    "titulo": "Legendary Sniper Secret Location in GTA 6 😮🔥| #shorts #gta6",
+    "video_id": "F0WDe3zRF60",
+    "imagem": "https://i.ytimg.com/vi/F0WDe3zRF60/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=F3BD90m7zFs",
+    "autor": "Ultimate Survival",
+    "titulo": "3 SECRET Legendary Sniper Locations in GTA 6!",
+    "video_id": "F3BD90m7zFs",
+    "imagem": "https://i.ytimg.com/vi/F3BD90m7zFs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T13:04:35+00:00",
+  "atualizado": "2026-12-05T20:41:09+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-bau-com-saque-em-leonida",
+  "titulo": "Baú com saque em Leonida",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Encontre um baú de madeira contendo itens de loot valiosos em um local secreto no mapa.",
+  "resumo_original": "GTA 6 Secret Location has INSANE LOOT!",
+  "passos": [
+   "Localize o baú de madeira em uma área aberta.",
+   "Interaja com a tampa do baú para coletar o saque."
+  ],
+  "locais": [
+   {
+    "nome": "Local secreto",
+    "onde": "Não especificado",
+    "detalhe": "Um terreno baldio com terra batida."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto e genérico sem qualquer indicação visual de localização específica no mapa de Leonida, tornando a informação impossível de verificar ou replicar.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dXOdJwEAstg",
+    "autor": "Monolithic",
+    "titulo": "GTA 6 Secret Location has INSANE LOOT!",
+    "video_id": "dXOdJwEAstg",
+    "imagem": "https://i.ytimg.com/vi/dXOdJwEAstg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:41:04+00:00",
+  "atualizado": "2026-12-05T20:41:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-67-transgressor",
+  "titulo": "Carro: 67 Transgressor",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo oculto para a lista de Wyman, parte da 'Ultimate Edition'.",
+  "resumo_original": "67 Transgressor Car location",
+  "passos": [
+   "Localize o veículo para o serviço de Wyman."
+  ],
+  "locais": [
+   {
+    "nome": "67 Transgressor",
+    "onde": "Desconhecido",
+    "detalhe": "Localização detalhada no vídeo aos 1:32"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bpYstyP7d9E",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 Wyman Car Fence: ALL Hidden Car Locations (Ultimate Edition)",
+    "video_id": "bpYstyP7d9E",
+    "imagem": "https://i.ytimg.com/vi/bpYstyP7d9E/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:40:59+00:00",
+  "atualizado": "2026-12-05T20:40:59+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-70-riata",
+  "titulo": "Carro: 70 Riata",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo oculto para a lista de Wyman, parte da 'Ultimate Edition'.",
+  "resumo_original": "70 Riata Car location",
+  "passos": [
+   "Localize o veículo para o serviço de Wyman."
+  ],
+  "locais": [
+   {
+    "nome": "70 Riata",
+    "onde": "Desconhecido",
+    "detalhe": "Localização detalhada no vídeo aos 3:22"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bpYstyP7d9E",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 Wyman Car Fence: ALL Hidden Car Locations (Ultimate Edition)",
+    "video_id": "bpYstyP7d9E",
+    "imagem": "https://i.ytimg.com/vi/bpYstyP7d9E/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:40:59+00:00",
+  "atualizado": "2026-12-05T20:40:59+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-64-mamba",
+  "titulo": "Carro: 64 Mamba",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo oculto para a lista de Wyman, parte da 'Ultimate Edition'.",
+  "resumo_original": "64 Mamba GTA Car location",
+  "passos": [
+   "Localize o veículo para o serviço de Wyman."
+  ],
+  "locais": [
+   {
+    "nome": "64 Mamba",
+    "onde": "Desconhecido",
+    "detalhe": "Localização detalhada no vídeo aos 4:45"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bpYstyP7d9E",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 Wyman Car Fence: ALL Hidden Car Locations (Ultimate Edition)",
+    "video_id": "bpYstyP7d9E",
+    "imagem": "https://i.ytimg.com/vi/bpYstyP7d9E/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:40:59+00:00",
+  "atualizado": "2026-12-05T20:40:59+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-reynolds-kit-car",
+  "titulo": "Carro: Reynolds Kit Car",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo oculto para a lista de Wyman, parte da 'Ultimate Edition'.",
+  "resumo_original": "Reynolds Kit Car location",
+  "passos": [
+   "Localize o veículo para o serviço de Wyman."
+  ],
+  "locais": [
+   {
+    "nome": "Reynolds Kit Car",
+    "onde": "Desconhecido",
+    "detalhe": "Localização detalhada no vídeo aos 8:30"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bpYstyP7d9E",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 Wyman Car Fence: ALL Hidden Car Locations (Ultimate Edition)",
+    "video_id": "bpYstyP7d9E",
+    "imagem": "https://i.ytimg.com/vi/bpYstyP7d9E/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:40:59+00:00",
+  "atualizado": "2026-12-05T20:40:59+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-schyster-born-free-deviant",
+  "titulo": "Carro: Schyster Born Free Deviant",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo oculto para a lista de Wyman, parte da 'Ultimate Edition'.",
+  "resumo_original": "Schyster Born Free Deviant",
+  "passos": [
+   "Localize o veículo para o serviço de Wyman."
+  ],
+  "locais": [
+   {
+    "nome": "Schyster Born Free Deviant",
+    "onde": "Desconhecido",
+    "detalhe": "Localização detalhada no vídeo aos 10:58"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bpYstyP7d9E",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 Wyman Car Fence: ALL Hidden Car Locations (Ultimate Edition)",
+    "video_id": "bpYstyP7d9E",
+    "imagem": "https://i.ytimg.com/vi/bpYstyP7d9E/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:40:59+00:00",
+  "atualizado": "2026-12-05T20:40:59+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-veiculo-militar-raro",
+  "titulo": "Veículo Militar Raro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um veículo militar blindado (modelo semelhante ao Humvee) pode ser encontrado em uma base ou pista de pouso em Leonida.",
+  "resumo_original": "Rare military vehicle location in GTA 6.",
+  "passos": [
+   "Vá até a localização especificada no mapa",
+   "Siga os requisitos específicos (não detalhados no vídeo) para fazer o veículo aparecer"
+  ],
+  "locais": [
+   {
+    "nome": "Pista de pouso/Base militar",
+    "onde": "",
+    "detalhe": "Local de spawn do veículo blindado"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo clickbait usando cenas de outro jogo (Far Cry 6, que possui veículos idênticos ao mostrado). Não há evidências reais de que este veículo ou localização existam no GTA 6 atual.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=92TIX1kLbjY",
+    "autor": "CtrlAltPlay",
+    "titulo": "Rare Military Vehicle Location in GTA 6!",
+    "video_id": "92TIX1kLbjY",
+    "imagem": "https://i.ytimg.com/vi/92TIX1kLbjY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:40:53+00:00",
+  "atualizado": "2026-12-05T20:40:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-ashes-of-glory-colecionavel",
+  "titulo": "Ashes of Glory (Colecionável)",
+  "categoria": "col",
+  "regiao": "Leonida Keys",
+  "resumo": "Um livro colecionável localizado dentro do quarto de Jason.",
+  "resumo_original": "Ashes of Glory – Bedroom, next to the bed.",
+  "passos": [
+   "Entre na casa de Jason em Key Lento.",
+   "Vá até o quarto.",
+   "Pegue o livro próximo à cama."
+  ],
+  "locais": [
+   {
+    "nome": "Casa do Jason",
+    "onde": "Key Lento",
+    "detalhe": "Dentro do quarto, ao lado da cama"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "A casa torna-se inacessível após o Capítulo 1; colete antes de avançar na história.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6ihkqp3tt1s",
+    "autor": "DICEplays",
+    "titulo": "GTA 6: How To Find All 5 Collectible Magazines & Books at Jason's House Key Lentos!",
+    "video_id": "6ihkqp3tt1s",
+    "imagem": "https://i.ytimg.com/vi/6ihkqp3tt1s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:40:48+00:00",
+  "atualizado": "2026-12-05T20:40:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-lethal-by-design-colecionavel",
+  "titulo": "Lethal By Design (Colecionável)",
+  "categoria": "col",
+  "regiao": "Leonida Keys",
+  "resumo": "Uma revista/livro colecionável encontrada na sala de estar de Jason.",
+  "resumo_original": "Lethal By Design – Living room table.",
+  "passos": [
+   "Vá até a sala de estar na casa de Jason.",
+   "Localize o item sobre a mesa."
+  ],
+  "locais": [
+   {
+    "nome": "Casa do Jason",
+    "onde": "Key Lento",
+    "detalhe": "Sobre a mesa da sala de estar"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "A casa torna-se inacessível após o Capítulo 1; colete antes de avançar na história.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6ihkqp3tt1s",
+    "autor": "DICEplays",
+    "titulo": "GTA 6: How To Find All 5 Collectible Magazines & Books at Jason's House Key Lentos!",
+    "video_id": "6ihkqp3tt1s",
+    "imagem": "https://i.ytimg.com/vi/6ihkqp3tt1s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:40:48+00:00",
+  "atualizado": "2026-12-05T20:40:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-orca-a-whole-different-animal-colecionavel",
+  "titulo": "Orca: A Whole Different Animal (Colecionável)",
+  "categoria": "col",
+  "regiao": "Leonida Keys",
+  "resumo": "Colecionável localizado na sala de estar, próximo à janela leste.",
+  "resumo_original": "Orca: A Whole Different Animal – Living room, near the east window.",
+  "passos": [
+   "Procure na sala de estar da casa de Jason.",
+   "Vá até a área da janela leste para encontrar o item."
+  ],
+  "locais": [
+   {
+    "nome": "Casa do Jason",
+    "onde": "Key Lento",
+    "detalhe": "Sala de estar, próximo à janela leste"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "A casa torna-se inacessível após o Capítulo 1; colete antes de avançar na história.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6ihkqp3tt1s",
+    "autor": "DICEplays",
+    "titulo": "GTA 6: How To Find All 5 Collectible Magazines & Books at Jason's House Key Lentos!",
+    "video_id": "6ihkqp3tt1s",
+    "imagem": "https://i.ytimg.com/vi/6ihkqp3tt1s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:40:48+00:00",
+  "atualizado": "2026-12-05T20:40:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-off-the-hook-colecionavel",
+  "titulo": "Off the Hook (Colecionável)",
+  "categoria": "col",
+  "regiao": "Leonida Keys",
+  "resumo": "Um item colecionável escondido na oficina sob a casa.",
+  "resumo_original": "Off the Hook – Workbench in the shed underneath the house.",
+  "passos": [
+   "Vá para a área externa da casa de Jason.",
+   "Entre no galpão (shed) localizado sob a estrutura da casa.",
+   "Procure na bancada de trabalho."
+  ],
+  "locais": [
+   {
+    "nome": "Casa do Jason",
+    "onde": "Key Lento",
+    "detalhe": "Bancada de trabalho no galpão sob a casa"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "A casa torna-se inacessível após o Capítulo 1; colete antes de avançar na história.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6ihkqp3tt1s",
+    "autor": "DICEplays",
+    "titulo": "GTA 6: How To Find All 5 Collectible Magazines & Books at Jason's House Key Lentos!",
+    "video_id": "6ihkqp3tt1s",
+    "imagem": "https://i.ytimg.com/vi/6ihkqp3tt1s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:40:48+00:00",
+  "atualizado": "2026-12-05T20:40:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-body-copy-colecionavel",
+  "titulo": "Body Copy (Colecionável)",
+  "categoria": "col",
+  "regiao": "Leonida Keys",
+  "resumo": "Colecionável localizado no deck traseiro da casa.",
+  "resumo_original": "Body Copy – Back deck, beside the workout equipment.",
+  "passos": [
+   "Vá para o deck traseiro da casa de Jason.",
+   "Encontre o item ao lado dos equipamentos de ginástica."
+  ],
+  "locais": [
+   {
+    "nome": "Casa do Jason",
+    "onde": "Key Lento",
+    "detalhe": "Deck traseiro, ao lado do equipamento de treino"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "A casa torna-se inacessível após o Capítulo 1; colete antes de avançar na história.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6ihkqp3tt1s",
+    "autor": "DICEplays",
+    "titulo": "GTA 6: How To Find All 5 Collectible Magazines & Books at Jason's House Key Lentos!",
+    "video_id": "6ihkqp3tt1s",
+    "imagem": "https://i.ytimg.com/vi/6ihkqp3tt1s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:40:48+00:00",
+  "atualizado": "2026-12-05T20:40:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-17-relogios-da-lucia",
+  "titulo": "17 Relógios da Lúcia",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colecionável composto por 17 relógios escondidos para a personagem Lúcia.",
+  "resumo_original": "17 hidden watches for Lucia in GTA 6",
+  "passos": [
+   "A fonte não fornece método, mapa ou localização específica para encontrar os itens."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é vago, não apresenta gameplay, locais ou provas de que esses colecionáveis existem de fato no jogo; aparenta ser conteúdo clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yDI-5l54N9o",
+    "autor": "Misleading",
+    "titulo": "How to find all 17 watches for Lucia in GTA 6 ⌚",
+    "video_id": "yDI-5l54N9o",
+    "imagem": "https://i.ytimg.com/vi/yDI-5l54N9o/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T20:40:42+00:00",
+  "atualizado": "2026-12-05T20:40:42+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-coleta-no-grassrivers-visitor-center",
   "titulo": "Coleta no Grassrivers Visitor Center",
   "categoria": "heist",
@@ -572,117 +1369,6 @@
   "criado": "2026-11-30T16:53:13+00:00",
   "atualizado": "2026-12-05T16:41:21+00:00",
   "status": "aguardando"
- },
- {
-  "id": "farm-suposto-glitch-de-dinheiro-infinito",
-  "titulo": "Suposto Glitch de Dinheiro Infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método descrito como um glitch de dinheiro infinito, prometendo ganhos rápidos de $133.200 sem fornecer detalhes práticos no vídeo.",
-  "resumo_original": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
-  "passos": [
-   "Não especificados no conteúdo fornecido."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 50000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
-    "autor": "Bubs",
-    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
-    "video_id": "NbplulUtnVk",
-    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
-    "autor": "Bubs",
-    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
-    "video_id": "cokySke2MBg",
-    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
-    "autor": "Xee Gaming",
-    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
-    "video_id": "4dWeuiLuqTA",
-    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
-    "autor": "YTLukeyy",
-    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
-    "video_id": "si_oAlgehIU",
-    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
-    "autor": "Universo Paralelo",
-    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
-    "video_id": "phZPrGW2230",
-    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
-    "autor": "Bosco Play",
-    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
-    "video_id": "UPJhDcC4LD8",
-    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
-    "autor": "MrDalekJD",
-    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
-    "video_id": "Xq7sZpES60w",
-    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
-    "autor": "MrRoflWaffles",
-    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
-    "video_id": "MLYmcKdmpcM",
-    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
-    "video_id": "vMDeoayejkY",
-    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=SExkjeDWKls",
-    "autor": "Gugaralho",
-    "titulo": "COMO GANHAR MILHÕES COM ESSE NOVO GLITCH DE DINHEIRO NO GTA 6 (EM MENOS DE 5 MINUTOS)",
-    "video_id": "SExkjeDWKls",
-    "imagem": "https://i.ytimg.com/vi/SExkjeDWKls/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2ZYFiCWQdd4",
-    "autor": "Mercena",
-    "titulo": "GTA 6 - O MELHOR GLITCH DE DINHEIRO INFINITO!!! NOVO após atualização",
-    "video_id": "2ZYFiCWQdd4",
-    "imagem": "https://i.ytimg.com/vi/2ZYFiCWQdd4/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:47:13+00:00",
-  "atualizado": "2026-12-05T16:41:17+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-restauracao-de-veiculos-declasse-transgressor-canis-riata-e-declasse-mamba-g",
@@ -3280,47 +3966,6 @@
   "criado": "2026-12-04T20:42:54+00:00",
   "atualizado": "2026-12-04T20:42:54+00:00",
   "status": "retido"
- },
- {
-  "id": "farm-aplicativo-buckme",
-  "titulo": "Aplicativo BuckMe",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Ferramenta financeira que permite depositar dinheiro, mantendo o saldo após a morte do personagem e possibilitando transferências para uma reserva familiar.",
-  "resumo_original": "The player can now deposit money into a shared BuckMe account, allowing the player to keep that money on death and use the deposited money on legitimate purchases.",
-  "passos": [
-   "Abra o celular no jogo.",
-   "Acesse o aplicativo BuckMe.",
-   "Deposite fundos na conta pessoal ou transfira para a 'Family Savings'."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Buck_Me",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Buck Me",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/BuckMe",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "BuckMe",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T16:58:29+00:00",
-  "atualizado": "2026-12-04T20:42:51+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-carros-esportivos-em-containers",
@@ -17206,37 +17851,6 @@
   "dificuldade": 1,
   "tempo": "-",
   "ganho": 1800,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo baseado em vídeo de especulação/clickbait sobre GTA 6; não há confirmação oficial de mecânica de restauração de carros no jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=sNGXqk67-fQ",
-    "autor": "Gta Pilot",
-    "titulo": "Every Abandoned Car You Can Restore in GTA 6 (Dom's Charger, Skyline & More)",
-    "video_id": "sNGXqk67-fQ",
-    "imagem": "https://i.ytimg.com/vi/sNGXqk67-fQ/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-30T05:04:06+00:00",
-  "atualizado": "2026-11-30T05:04:06+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-carros-classicos-do-wyman-ultimate-edition",
-  "titulo": "Carros Clássicos do Wyman (Ultimate Edition)",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Cinco veículos clássicos exclusivos da edição Ultimate.",
-  "resumo_original": "Wyman's five Ultimate Edition classics.",
-  "passos": [
-   "Adquira a versão Ultimate Edition do jogo."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "-",
-  "ganho": 0,
   "spoiler": false,
   "confianca": "baixa",
   "alerta": "Conteúdo baseado em vídeo de especulação/clickbait sobre GTA 6; não há confirmação oficial de mecânica de restauração de carros no jogo.",
@@ -32466,43 +33080,6 @@
   ],
   "criado": "2026-11-25T13:04:44+00:00",
   "atualizado": "2026-11-25T13:04:44+00:00",
-  "status": "retido"
- },
- {
-  "id": "gun-localizacao-de-sniper-lendaria",
-  "titulo": "Localização de Sniper Lendária",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Vídeo alega mostrar a localização de uma sniper lendária em uma área de serviço interna.",
-  "resumo_original": "Legendary Sniper Secret Location in GTA 6",
-  "passos": [
-   "Vá até o cômodo de serviço com lavanderia."
-  ],
-  "locais": [
-   {
-    "nome": "Cômodo de serviço",
-    "onde": "Interior de um prédio",
-    "detalhe": "Perto de uma máquina de lavar e prateleiras com toalhas e papel higiênico."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo genérico de redes sociais sem prova concreta de que o jogo é GTA 6 ou que tal item existe. O GTA 6 ainda não foi lançado para jogadores, tornando qualquer alegação de 'localização secreta' falsa ou baseada em mods/outros jogos.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=F0WDe3zRF60",
-    "autor": "IAMSR7 GAMING",
-    "titulo": "Legendary Sniper Secret Location in GTA 6 😮🔥| #shorts #gta6",
-    "video_id": "F0WDe3zRF60",
-    "imagem": "https://i.ytimg.com/vi/F0WDe3zRF60/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T13:04:35+00:00",
-  "atualizado": "2026-11-25T13:04:35+00:00",
   "status": "retido"
  },
  {
