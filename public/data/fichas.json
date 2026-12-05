@@ -1,5 +1,592 @@
 [
  {
+  "id": "heist-hospedagem-no-y-hotel",
+  "titulo": "Hospedagem no Y Hotel",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Após o Assalto ao Cartel, Valentina providencia acomodação e contatos para a dupla.",
+  "resumo_original": "After the Cartel Heist, Valentina arranges for Jason and Lucia to stay in room 701 at the Y Hotel in Ocean Beach.",
+  "passos": [
+   "Concluir o Assalto ao Cartel",
+   "Encontrar Valentina no lobby do hotel",
+   "Falar com o concierge Santino"
+  ],
+  "locais": [
+   {
+    "nome": "Y Hotel",
+    "onde": "Ocean Beach",
+    "detalhe": "Quarto 701"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Valentina",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Valentina",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T13:05:11+00:00",
+  "atualizado": "2026-12-05T12:49:16+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-aquisicao-de-novos-veiculos",
+  "titulo": "Aquisição de novos veículos",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Valentina organiza a obtenção de novos veículos para Jason e Lucia através da Status Auto Imports.",
+  "resumo_original": "She also arranges for them to obtain new vehicles from Status Auto Imports, which the pair collect.",
+  "passos": [
+   "Siga as instruções de Valentina após os eventos iniciais",
+   "Vá até a Status Auto Imports",
+   "Retire os veículos"
+  ],
+  "locais": [
+   {
+    "nome": "Status Auto Imports",
+    "onde": "Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Valentina",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Valentina",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-05T12:49:16+00:00",
+  "atualizado": "2026-12-05T12:49:16+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-contato-com-abe-gonzalez",
+  "titulo": "Contato com Abe Gonzalez",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Valentina oferece contato com o advogado Abe Gonzalez para criação de novas identidades.",
+  "resumo_original": "She also offers to put them in contact with lawyer Abe Gonzalez, who may be able to help them establish new identities.",
+  "passos": [
+   "Encontre Valentina no Y Hotel",
+   "Solicite o contato com o advogado",
+   "Participe da reunião organizada por ela"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Leonida",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Valentina",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Valentina",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-05T12:49:16+00:00",
+  "atualizado": "2026-12-05T12:49:16+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-05T12:49:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
+  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
+  "passos": [
+   "Ser recrutado pelo criminoso Raul Bautista",
+   "Planejar a operação com a equipe",
+   "Executar o assalto ao banco Sinfrontera"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-05T12:49:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-de-vice-city",
+  "titulo": "Assalto ao Aeroporto de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto a uma organização criminosa liderada por Kordell Grant instalada no aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant , whose operations involve Vice City International Airport .",
+  "passos": [
+   "Infiltre-se na organização de Kordell Grant.",
+   "Colete informações.",
+   "Execute o roubo no aeroporto."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T09:03:22+00:00",
+  "atualizado": "2026-12-05T12:49:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-com-rastreador-avancado",
+  "titulo": "Carro raro com rastreador avançado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um supercarro raro escondido em uma propriedade vigiada, equipado com um rastreador avançado que exige um método específico para ser registrado.",
+  "resumo_original": "This beauty is one of the rarest cars in GTA 6! It's hidden inside a guarded property, and the car comes with an advanced tracker.",
+  "passos": [
+   "Infiltre-se na propriedade vigiada.",
+   "Localize o carro.",
+   "Leve o veículo até a oficina sem alertar a polícia.",
+   "Registre o carro em seu nome usando Lucia ou Jason."
+  ],
+  "locais": [
+   {
+    "nome": "Propriedade vigiada",
+    "onde": "Desconhecido",
+    "detalhe": "Local onde o veículo está escondido."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait (típico de 'shorts' de GTA 6) que não mostra o mapa, as coordenadas ou o processo real no jogo. As informações são vagas e não há prova visual de que este veículo ou missão existam na versão atual do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2ZiJfyQGwzE",
+    "autor": "LETO⚔️",
+    "titulo": "HOW TO GET ONE OF THE RAREST CARS IN GTA 6! 🏎️🔥",
+    "video_id": "2ZiJfyQGwzE",
+    "imagem": "https://i.ytimg.com/vi/2ZiJfyQGwzE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T12:49:08+00:00",
+  "atualizado": "2026-12-05T12:49:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-banco-fleeca-downtown",
+  "titulo": "Roubo ao Banco Fleeca (Downtown)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia para realizar o roubo ao banco Fleeca em Downtown sem atrair a polícia, maximizando o lucro ao coletar dinheiro e abrir o cofre.",
+  "resumo_original": "Complete Fleeca Bank Downtown heist guide in GTA 6, showing how to steal cash, empty the safe and rob the bank vault without alerting the police.",
+  "passos": [
+   "Acesse o cofre do banco.",
+   "Abra o cofre principal.",
+   "Colete o dinheiro (notas marcadas) e limpe o cofre.",
+   "Realize a fuga sem chamar a atenção das autoridades."
+  ],
+  "locais": [
+   {
+    "nome": "Banco Fleeca",
+    "onde": "Downtown",
+    "detalhe": "Local onde se encontram o cofre e o carrinho com dinheiro."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui características de 'clickbait'. Não há confirmação oficial ou evidência factual de que GTA 6 contenha roubos ao banco Fleeca desta forma, sendo o conteúdo provavelmente montagem ou mod de outros jogos (como GTA 5/FiveM).",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4GrNCd2Iba0",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 – How to Rob Fleeca Bank Downtown (Cash, Safe, Vault & No Cops)",
+    "video_id": "4GrNCd2Iba0",
+    "imagem": "https://i.ytimg.com/vi/4GrNCd2Iba0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T12:49:03+00:00",
+  "atualizado": "2026-12-05T12:49:03+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-tunel-secreto-com-saque",
+  "titulo": "Túnel secreto com saque",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Um suposto túnel escondido contendo itens valiosos para ganhar dinheiro extra no jogo.",
+  "resumo_original": "Secret tunnel in GTA 6 filled with insane loot.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Túnel secreto",
+    "onde": "Não especificado",
+    "detalhe": "O vídeo não mostra a localização real no mapa, apenas uma cena genérica de um interior."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait. Não apresenta imagens reais do mapa, coordenadas ou um método comprovável para encontrar tal túnel. A existência do local e do loot conforme descrito não é confirmada pela fonte.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=XKyuXJJkbzs",
+    "autor": "MayhemRocker",
+    "titulo": "SECRET TUNNEL IN GTA 6 WITH INSANE LOOT #gta6",
+    "video_id": "XKyuXJJkbzs",
+    "imagem": "https://i.ytimg.com/vi/XKyuXJJkbzs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T12:48:58+00:00",
+  "atualizado": "2026-12-05T12:48:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-registro-de-veiculos-roubados",
+  "titulo": "Registro de Veículos Roubados",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Método para manter veículos roubados permanentemente na garagem.",
+  "resumo_original": "How to keep stolen cars: scan the car with your phone, then register it.",
+  "passos": [
+   "Escaneie o carro com o celular",
+   "Registre o veículo",
+   "Use o serviço de Moses (primeiro registro gratuito) ou Pay 'n' Spray (após Capítulo 3)"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre mecânicas de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tIhITbexG0I",
+    "autor": "Hydra BR",
+    "titulo": "GTA 6: GUIA COMPLETO DE GARAGENS! Como Comprar, Guardar e Registrar Carros no Capítulo 2.",
+    "video_id": "tIhITbexG0I",
+    "imagem": "https://i.ytimg.com/vi/tIhITbexG0I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=V_4lvUyGI_Y",
+    "autor": "TiiME ",
+    "titulo": "25 Secret Rare Cars You NEED To Steal in GTA 6 (There's a Hidden TANK)",
+    "video_id": "V_4lvUyGI_Y",
+    "imagem": "https://i.ytimg.com/vi/V_4lvUyGI_Y/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T09:21:57+00:00",
+  "atualizado": "2026-12-05T12:48:54+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-tanque-hauners-ridgway",
+  "titulo": "Tanque Hauners Ridgway",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo militar escondido guardado atrás de bunkers com códigos de acesso.",
+  "resumo_original": "The hidden tank is the Hauners Ridgway. It sits behind two secret bunkers and three codes.",
+  "passos": [
+   "Localize os dois bunkers secretos",
+   "Obtenha os três códigos de acesso",
+   "Acesse a área para encontrar o tanque"
+  ],
+  "locais": [
+   {
+    "nome": "Bunkers secretos",
+    "onde": "Não especificado",
+    "detalhe": "Protegido por três códigos"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Aprox. 2 minutos de vídeo",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se refere a um jogo (GTA 6) que não possui registros oficiais de tais veículos ou mecânicas de bunker/códigos, sugerindo conteúdo especulativo ou modificado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=V_4lvUyGI_Y",
+    "autor": "TiiME ",
+    "titulo": "25 Secret Rare Cars You NEED To Steal in GTA 6 (There's a Hidden TANK)",
+    "video_id": "V_4lvUyGI_Y",
+    "imagem": "https://i.ytimg.com/vi/V_4lvUyGI_Y/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T12:48:54+00:00",
+  "atualizado": "2026-12-05T12:48:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecao-de-cartas-liberty-city-wrath",
+  "titulo": "Coleção de Cartas: Liberty City Wrath",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Conjunto de 24 cartas colecionáveis temáticas \"Liberty City Wrath\" espalhadas pelo jogo.",
+  "resumo_original": "All Collectible Card Locations for the \"Liberty City Wrath\" Collectible Cards Set.",
+  "passos": [
+   "Localize as 24 cartas espalhadas pelo mapa seguindo a ordem do guia em vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Vários",
+    "onde": "Leonida",
+    "detalhe": "Consulte o registro temporal do vídeo para a localização exata de cada uma das 24 cartas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Aproximadamente 12 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=H3ZxwxxfMHg",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Liberty City Wrath - All Collectible Cards Locations Guide",
+    "video_id": "H3ZxwxxfMHg",
+    "imagem": "https://i.ytimg.com/vi/H3ZxwxxfMHg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T12:48:50+00:00",
+  "atualizado": "2026-12-05T12:48:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-vice-city-flamingos-cards",
+  "titulo": "Colecionáveis: Vice City Flamingos (Cards)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 24 cartas colecionáveis da série 'Vice City Flamingos' espalhadas pelo jogo.",
+  "resumo_original": "There are a total of 24 Vice City Flamingos to find",
+  "passos": [
+   "Localize e colete todas as 24 cartas individuais espalhadas pelo mapa conforme as coordenadas de tempo do vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Angel Cienfuegos (Pink)",
+    "onde": "0:00",
+    "detalhe": "Primeiro item da lista de 24 cartas."
+   },
+   {
+    "nome": "Jude Flores",
+    "onde": "0:23",
+    "detalhe": ""
+   },
+   {
+    "nome": "Julian Cruz (Silver)",
+    "onde": "0:45",
+    "detalhe": ""
+   },
+   {
+    "nome": "Mateo Caballero (Gold)",
+    "onde": "1:21",
+    "detalhe": ""
+   },
+   {
+    "nome": "Elias Delgado (Silver)",
+    "onde": "2:04",
+    "detalhe": ""
+   },
+   {
+    "nome": "Bill Norton",
+    "onde": "2:36",
+    "detalhe": ""
+   },
+   {
+    "nome": "Harold Toye (Blue)",
+    "onde": "3:02",
+    "detalhe": ""
+   },
+   {
+    "nome": "Ulysses Whitlock (Silver)",
+    "onde": "3:29",
+    "detalhe": ""
+   },
+   {
+    "nome": "Charlie Spears",
+    "onde": "4:44",
+    "detalhe": ""
+   },
+   {
+    "nome": "Julian Cruz (Gold)",
+    "onde": "5:17",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Aprox. 12 minutos de vídeo",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VxbNFM8-Q5I",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Vice City Flamingos - All Collectible Cards Locations Guide",
+    "video_id": "VxbNFM8-Q5I",
+    "imagem": "https://i.ytimg.com/vi/VxbNFM8-Q5I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T12:48:43+00:00",
+  "atualizado": "2026-12-05T12:48:43+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-voo-de-faca-knife-flights",
+  "titulo": "Voo de Faca (Knife Flights)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Desafios de acrobacia aérea onde você deve voar de lado com um avião através de vãos estreitos entre prédios.",
+  "resumo_original": "Knife Flights require flying sideways between specific buildings using a plane.",
+  "passos": [
+   "Obtenha um avião.",
+   "Voe de lado (lateralmente) através dos vãos estreitos localizados entre os edifícios listados.",
+   "Complete todos os 40 desafios para progredir nos 300 desafios necessários para 100% de conclusão."
+  ],
+  "locais": [
+   {
+    "nome": "Lista de Locais",
+    "onde": "40 locais em Leonida",
+    "detalhe": "Inclui locais como Peacock Bay, The Fitz-Gerald, Grand Majestic, One Stracathro, entre outros listados no cronograma da fonte."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "13 minutos (total da lista)",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hj31Dm1o3EM",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Knife Flights Locations",
+    "video_id": "hj31Dm1o3EM",
+    "imagem": "https://i.ytimg.com/vi/hj31Dm1o3EM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T12:48:37+00:00",
+  "atualizado": "2026-12-05T12:48:37+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "heist-exploit-de-dinheiro-infinito-stash-bag",
   "titulo": "Exploit de Dinheiro Infinito (Stash Bag)",
   "categoria": "heist",
@@ -180,45 +767,6 @@
     "nome": "Status Auto Imports",
     "onde": "Vice City",
     "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Curto",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Valentina",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Valentina",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-04T13:05:11+00:00",
-  "atualizado": "2026-12-05T04:53:23+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-hospedagem-no-y-hotel",
-  "titulo": "Hospedagem no Y Hotel",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Após o Assalto ao Cartel, Valentina providencia acomodação e contatos para a dupla.",
-  "resumo_original": "After the Cartel Heist, Valentina arranges for Jason and Lucia to stay in room 701 at the Y Hotel in Ocean Beach.",
-  "passos": [
-   "Concluir o Assalto ao Cartel",
-   "Encontrar Valentina no lobby do hotel",
-   "Falar com o concierge Santino"
-  ],
-  "locais": [
-   {
-    "nome": "Y Hotel",
-    "onde": "Ocean Beach",
-    "detalhe": "Quarto 701"
    }
   ],
   "dificuldade": 1,
@@ -3143,45 +3691,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-04T13:05:02+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
   "titulo": "Assalto ao Aeroporto Internacional de Vice City",
   "categoria": "heist",
@@ -3202,45 +3711,6 @@
   ],
   "dificuldade": 3,
   "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-04T13:05:02+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
-  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
-  "passos": [
-   "Ser recrutado pelo criminoso Raul Bautista",
-   "Planejar a operação com a equipe",
-   "Executar o assalto ao banco Sinfrontera"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 3",
   "ganho": 0,
   "spoiler": true,
   "confianca": "alta",
@@ -15076,43 +15546,6 @@
   "status": "retido"
  },
  {
-  "id": "car-registro-de-veiculos-roubados",
-  "titulo": "Registro de Veículos Roubados",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Processo para registrar veículos obtidos através de roubo para mantê-los na garagem.",
-  "resumo_original": "Como Registrar Carros Roubados no GTA 6",
-  "passos": [
-   "Leve o veículo ao local indicado no capítulo 04:41 para realizar o registro."
-  ],
-  "locais": [
-   {
-    "nome": "Local de Registro",
-    "onde": "Vice City",
-    "detalhe": "Consulte o vídeo para identificar o ponto de registro."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre mecânicas de GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tIhITbexG0I",
-    "autor": "Hydra BR",
-    "titulo": "GTA 6: GUIA COMPLETO DE GARAGENS! Como Comprar, Guardar e Registrar Carros no Capítulo 2.",
-    "video_id": "tIhITbexG0I",
-    "imagem": "https://i.ytimg.com/vi/tIhITbexG0I/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-30T09:21:57+00:00",
-  "atualizado": "2026-11-30T09:21:57+00:00",
-  "status": "retido"
- },
- {
   "id": "col-bonus-ultimate-edition",
   "titulo": "Bônus Ultimate Edition",
   "categoria": "col",
@@ -21424,45 +21857,6 @@
   ],
   "criado": "2026-11-29T00:39:34+00:00",
   "atualizado": "2026-11-29T00:39:34+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-de-vice-city",
-  "titulo": "Assalto ao Aeroporto de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Assalto a uma organização criminosa liderada por Kordell Grant instalada no aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant , whose operations involve Vice City International Airport .",
-  "passos": [
-   "Infiltre-se na organização de Kordell Grant.",
-   "Colete informações.",
-   "Execute o roubo no aeroporto."
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-25T09:03:22+00:00",
-  "atualizado": "2026-11-28T20:38:47+00:00",
   "status": "retido"
  },
  {
