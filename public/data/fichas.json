@@ -1,5 +1,559 @@
 [
  {
+  "id": "car-canis-kamacho",
+  "titulo": "Canis Kamacho",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo off-road disponível como um dos carros secretos do jogo.",
+  "resumo_original": "Canis Kamacho",
+  "passos": [
+   "Localize o veículo no esconderijo",
+   "Elimine os guardas",
+   "Capture o veículo"
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JWY02UpZcEY",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - The BEST Robbery Vehicles & Where to Find Them! (Chapter 3 Tips & Tricks)",
+    "video_id": "JWY02UpZcEY",
+    "imagem": "https://i.ytimg.com/vi/JWY02UpZcEY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zEf0jp_X2SA",
+    "autor": "Top Mods BR",
+    "titulo": "3 CARROS SECRETOS que DÃO DINHEIRO em GTA 6!",
+    "video_id": "zEf0jp_X2SA",
+    "imagem": "https://i.ytimg.com/vi/zEf0jp_X2SA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:04:42+00:00",
+  "atualizado": "2026-12-05T00:58:27+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-lamborghini-urus-dourada",
+  "titulo": "Lamborghini Urus Dourada",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro de luxo dourado localizado no estacionamento do Crimson Palms.",
+  "resumo_original": "Lamborghini Dourada · Washington Beach (Vice-Dale) · estacionamento do Crimson Palms · precisa do clonador de chave",
+  "passos": [
+   "Consiga um clonador de chave",
+   "Vá até Washington Beach em Vice-Dale",
+   "Procure no estacionamento do Crimson Palms"
+  ],
+  "locais": [
+   {
+    "nome": "Crimson Palms",
+    "onde": "Washington Beach (Vice-Dale)",
+    "detalhe": "No estacionamento; requer clonador de chave"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte não descreve os locais no texto, apenas menciona que estão presentes nos capítulos do vídeo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eaQnrDX6tKQ",
+    "autor": "HELLOO",
+    "titulo": "Where to Find 7 Rare Cars in GTA 6 | SF90, Urus & More",
+    "video_id": "eaQnrDX6tKQ",
+    "imagem": "https://i.ytimg.com/vi/eaQnrDX6tKQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mEv5GiFz4Uk",
+    "autor": "GTA Radar",
+    "titulo": "5 carros LENDÁRIOS escondidos no GTA 6 (e onde achar) 🔥 #gta6 #lamborghini #shorts",
+    "video_id": "mEv5GiFz4Uk",
+    "imagem": "https://i.ytimg.com/vi/mEv5GiFz4Uk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zEf0jp_X2SA",
+    "autor": "Top Mods BR",
+    "titulo": "3 CARROS SECRETOS que DÃO DINHEIRO em GTA 6!",
+    "video_id": "zEf0jp_X2SA",
+    "imagem": "https://i.ytimg.com/vi/zEf0jp_X2SA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:57:48+00:00",
+  "atualizado": "2026-12-05T00:58:27+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-buckingham-windsor-drop",
+  "titulo": "Buckingham Windsor Drop",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de luxo que pode ser obtido como um carro secreto.",
+  "resumo_original": "Buckingham Windsor",
+  "passos": [
+   "Localize o veículo no esconderijo",
+   "Elimine os guardas",
+   "Capture o veículo"
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AMUGcVcyE2g",
+    "autor": "Ceccoti",
+    "titulo": "10 CARROS RAROS E SECRETOS NO GTA 6 (LOCALIZAÇÃO + COMO PEGAR) 💰",
+    "video_id": "AMUGcVcyE2g",
+    "imagem": "https://i.ytimg.com/vi/AMUGcVcyE2g/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zEf0jp_X2SA",
+    "autor": "Top Mods BR",
+    "titulo": "3 CARROS SECRETOS que DÃO DINHEIRO em GTA 6!",
+    "video_id": "zEf0jp_X2SA",
+    "imagem": "https://i.ytimg.com/vi/zEf0jp_X2SA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T00:50:17+00:00",
+  "atualizado": "2026-12-05T00:58:27+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-esconderijo-com-dinheiro-e-itens",
+  "titulo": "Esconderijo com dinheiro e itens",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Local de exploração contendo dinheiro, mercadorias e armamento.",
+  "resumo_original": "dinheiro e mercadorias",
+  "passos": [
+   "Explore o local",
+   "Elimine os guardas",
+   "Recolha o dinheiro, as mercadorias e a submetralhadora"
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 22000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou conteúdo de mods, não havendo evidências confirmadas de que esses valores e itens existam desta forma no GTA 6 oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zEf0jp_X2SA",
+    "autor": "Top Mods BR",
+    "titulo": "3 CARROS SECRETOS que DÃO DINHEIRO em GTA 6!",
+    "video_id": "zEf0jp_X2SA",
+    "imagem": "https://i.ytimg.com/vi/zEf0jp_X2SA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T00:58:27+00:00",
+  "atualizado": "2026-12-05T00:58:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-preparacao-para-o-golpe-do-capitulo-3",
+  "titulo": "Preparação para o Golpe do Capítulo 3",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Realize quatro missões de preparação específicas antes de iniciar o assalto do Capítulo 3 para garantir a execução perfeita.",
+  "resumo_original": "The perfect run on the Chapter 3 heist in GTA 6 is set up before the heist starts, by four prep jobs.",
+  "passos": [
+   "Complete as 4 missões de preparação antes de iniciar o golpe principal."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait (canal não oficial) que não detalha o que são os 4 trabalhos, seus nomes ou locais. A informação é vaga e não oferece valor prático real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=U2kSBwxzdKg",
+    "autor": "GTA6 SOL",
+    "titulo": "How to Get the Perfect Chapter 3 Heist in GTA 6 (No Spoilers)",
+    "video_id": "U2kSBwxzdKg",
+    "imagem": "https://i.ytimg.com/vi/U2kSBwxzdKg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T00:58:21+00:00",
+  "atualizado": "2026-12-05T00:58:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-de-brian",
+  "titulo": "Pistola de Brian",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma arma legendária encontrada sobre uma mesa em um escritório.",
+  "resumo_original": "Brian's 1922 Pistol.",
+  "passos": [
+   "Localize a mesa com diversos objetos e papéis."
+  ],
+  "locais": [
+   {
+    "nome": "Escritório",
+    "onde": "Sobre a mesa de trabalho",
+    "detalhe": "Pode ser identificada pelo prompt de interação 'Brian's 1922 Pistol'"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui apenas um item (a pistola) e não fornece coordenadas específicas ou contexto geográfico claro no estado de Leonida, sendo apenas um corte curto de jogabilidade.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mRvZ0BWTt0k",
+    "autor": "JayWayyGaming",
+    "titulo": "6 SECRET Legendary Item Locations in GTA 6",
+    "video_id": "mRvZ0BWTt0k",
+    "imagem": "https://i.ytimg.com/vi/mRvZ0BWTt0k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T00:58:09+00:00",
+  "atualizado": "2026-12-05T00:58:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-localizacao-secreta-bairro-da-familia-de-lucia",
+  "titulo": "Localização Secreta: Bairro da Família de Lucia",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Área residencial de Liberty State visível apenas em cenas de corte do final do jogo, onde moram os tios de Lucia.",
+  "resumo_original": "Lucia’s aunt and uncle neighborhood in Liberty State, only seen in cutscenes.",
+  "passos": [
+   "Utilize mods para acessar a área fora das cenas de corte."
+  ],
+  "locais": [
+   {
+    "nome": "Bairro da família de Lucia",
+    "onde": "Liberty State",
+    "detalhe": "Ambiente com temática de outono"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O autor afirma ter usado mods para acessar áreas que normalmente não estão disponíveis ao jogador, tratando-se de conteúdo de bastidores ou cenas de corte, não uma área jogável do mapa oficial de Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DbngsZgtXZo",
+    "autor": "ZacCoxTV",
+    "titulo": "I Went to Liberty City in GTA 6! (SECRET LOCATION)",
+    "video_id": "DbngsZgtXZo",
+    "imagem": "https://i.ytimg.com/vi/DbngsZgtXZo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T00:58:04+00:00",
+  "atualizado": "2026-12-05T00:58:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-diner-de-liberty-state",
+  "titulo": "Diner de Liberty State",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Lanchonete localizada fora da cidade de Liberty City, visível em cenas de corte do final.",
+  "resumo_original": "Diner located outside Liberty City, seen in ending cutscenes.",
+  "passos": [
+   "Acesso via modificações externas."
+  ],
+  "locais": [
+   {
+    "nome": "Diner",
+    "onde": "Fora de Liberty City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O acesso a este local foi obtido através de mods, não fazendo parte do gameplay padrão em Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DbngsZgtXZo",
+    "autor": "ZacCoxTV",
+    "titulo": "I Went to Liberty City in GTA 6! (SECRET LOCATION)",
+    "video_id": "DbngsZgtXZo",
+    "imagem": "https://i.ytimg.com/vi/DbngsZgtXZo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T00:58:04+00:00",
+  "atualizado": "2026-12-05T00:58:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-minigame-street-trash-iii",
+  "titulo": "Minigame Street Trash III",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Easter egg contido no minigame 'Street Trash III' que permite explorar Freedom City.",
+  "resumo_original": "Street Trash III minigame containing a version of Freedom City.",
+  "passos": [
+   "Inicie o minigame Street Trash III dentro do jogo."
+  ],
+  "locais": [
+   {
+    "nome": "Freedom City",
+    "onde": "Dentro do minigame Street Trash III",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte é um vídeo de um canal de conteúdo especulativo/modding; a existência funcional como 'local secreto' explorável fora do minigame não é confirmada no jogo base.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DbngsZgtXZo",
+    "autor": "ZacCoxTV",
+    "titulo": "I Went to Liberty City in GTA 6! (SECRET LOCATION)",
+    "video_id": "DbngsZgtXZo",
+    "imagem": "https://i.ytimg.com/vi/DbngsZgtXZo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T00:58:04+00:00",
+  "atualizado": "2026-12-05T00:58:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-metodo-de-dinheiro-rapido-clickbait",
+  "titulo": "Método de dinheiro rápido (clickbait)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo afirma ensinar um método para ganhar $1.000.000 em um minuto, mas não apresenta qualquer conteúdo prático ou prova visual.",
+  "resumo_original": "Fastest way to make money in GTA 6.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e não contém nenhuma informação real sobre o jogo, servindo apenas como clickbait sem demonstrar locais, métodos ou gameplay.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RxeajXRD2N4",
+    "autor": "Caspahz",
+    "titulo": "How to Make $1,000,000 in 1 Minute in GTA 6",
+    "video_id": "RxeajXRD2N4",
+    "imagem": "https://i.ytimg.com/vi/RxeajXRD2N4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oTEUR9y8OeI",
+    "autor": "realtese",
+    "titulo": "A MANEIRA MAIS FÁCIL DE FICAR RICO NO GTA 6!!",
+    "video_id": "oTEUR9y8OeI",
+    "imagem": "https://i.ytimg.com/vi/oTEUR9y8OeI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B7Gn9E5fygE",
+    "autor": "Thuck",
+    "titulo": "*EASY* GTA 6 NEW MONEY GLITCH - After Patch Working Now!! (Simple Method FAST)",
+    "video_id": "B7Gn9E5fygE",
+    "imagem": "https://i.ytimg.com/vi/B7Gn9E5fygE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T04:52:17+00:00",
+  "atualizado": "2026-12-05T00:58:00+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-suposto-glitch-de-dinheiro-infinito",
+  "titulo": "Suposto Glitch de Dinheiro Infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método descrito como um glitch de dinheiro infinito, prometendo ganhos rápidos de $133.200 sem fornecer detalhes práticos no vídeo.",
+  "resumo_original": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
+  "passos": [
+   "Não especificados no conteúdo fornecido."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 50000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
+    "autor": "Bubs",
+    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
+    "video_id": "NbplulUtnVk",
+    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
+    "autor": "Bubs",
+    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
+    "video_id": "cokySke2MBg",
+    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
+    "autor": "Xee Gaming",
+    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
+    "video_id": "4dWeuiLuqTA",
+    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
+    "autor": "YTLukeyy",
+    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
+    "video_id": "si_oAlgehIU",
+    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
+    "autor": "Universo Paralelo",
+    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
+    "video_id": "phZPrGW2230",
+    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
+    "autor": "Bosco Play",
+    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
+    "video_id": "UPJhDcC4LD8",
+    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
+    "autor": "MrDalekJD",
+    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
+    "video_id": "Xq7sZpES60w",
+    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
+    "autor": "MrRoflWaffles",
+    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
+    "video_id": "MLYmcKdmpcM",
+    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
+    "video_id": "vMDeoayejkY",
+    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:47:13+00:00",
+  "atualizado": "2026-12-05T00:57:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-cartoes-delights-dancers",
+  "titulo": "Colecionáveis: Cartões Delights Dancers",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 18 cartas colecionáveis da coleção 'Delights Dancers' espalhadas pelo estado de Leonida.",
+  "resumo_original": "GTA 6 features 480 Collectible Cards across 18 sets scattered throughout Leonida.",
+  "passos": [
+   "Explore o mapa de Leonida para encontrar as 18 cartas específicas do conjunto Delights Dancers.",
+   "Armazene as cartas em seu esconderijo ou venda-as individualmente ou como conjunto completo em Casas de Penhores (Pawn Shops).",
+   "O valor de venda depende da cor e da raridade de cada carta."
+  ],
+  "locais": [
+   {
+    "nome": "Leonida",
+    "onde": "Estado de Leonida",
+    "detalhe": "As 18 cartas do conjunto estão espalhadas por diversas localidades do estado."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iGVrRx1XUOE",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Delights Dancers - All Collectible Cards Locations Guide",
+    "video_id": "iGVrRx1XUOE",
+    "imagem": "https://i.ytimg.com/vi/iGVrRx1XUOE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2tvTfhodrcY",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 18 Delights Dancers Card Locations (Collectibles Guide)",
+    "video_id": "2tvTfhodrcY",
+    "imagem": "https://i.ytimg.com/vi/2tvTfhodrcY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T00:49:41+00:00",
+  "atualizado": "2026-12-05T00:57:52+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "car-aquisicao-de-veiculos-status-auto-imports",
   "titulo": "Aquisição de Veículos (Status Auto Imports)",
   "categoria": "car",
@@ -1549,43 +2103,6 @@
   "criado": "2026-12-04T13:04:53+00:00",
   "atualizado": "2026-12-04T13:04:53+00:00",
   "status": "confirmado"
- },
- {
-  "id": "farm-metodo-de-dinheiro-rapido-clickbait",
-  "titulo": "Método de dinheiro rápido (clickbait)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "O vídeo afirma ensinar um método para ganhar $1.000.000 em um minuto, mas não apresenta qualquer conteúdo prático ou prova visual.",
-  "resumo_original": "Fastest way to make money in GTA 6.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "1 minuto",
-  "ganho": 1000000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é sensacionalista e não contém nenhuma informação real sobre o jogo, servindo apenas como clickbait sem demonstrar locais, métodos ou gameplay.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RxeajXRD2N4",
-    "autor": "Caspahz",
-    "titulo": "How to Make $1,000,000 in 1 Minute in GTA 6",
-    "video_id": "RxeajXRD2N4",
-    "imagem": "https://i.ytimg.com/vi/RxeajXRD2N4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oTEUR9y8OeI",
-    "autor": "realtese",
-    "titulo": "A MANEIRA MAIS FÁCIL DE FICAR RICO NO GTA 6!!",
-    "video_id": "oTEUR9y8OeI",
-    "imagem": "https://i.ytimg.com/vi/oTEUR9y8OeI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T04:52:17+00:00",
-  "atualizado": "2026-12-04T13:04:40+00:00",
-  "status": "aguardando"
  },
  {
   "id": "heist-roubo-a-joalheria-metodo-fuga-perfeita",
@@ -14033,41 +14550,6 @@
   "status": "retido"
  },
  {
-  "id": "car-canis-kamacho",
-  "titulo": "Canis Kamacho",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Caminhonete útil para realizar roubos a caixas eletrônicos (ATM).",
-  "resumo_original": "Pickup truck useful for robbing ATMs.",
-  "passos": [],
-  "locais": [
-   {
-    "nome": "",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=JWY02UpZcEY",
-    "autor": "CovertMF",
-    "titulo": "GTA 6 - The BEST Robbery Vehicles & Where to Find Them! (Chapter 3 Tips & Tricks)",
-    "video_id": "JWY02UpZcEY",
-    "imagem": "https://i.ytimg.com/vi/JWY02UpZcEY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-30T05:04:42+00:00",
-  "atualizado": "2026-11-30T05:04:42+00:00",
-  "status": "retido"
- },
- {
   "id": "car-vapid-caracara",
   "titulo": "Vapid Caracara",
   "categoria": "car",
@@ -17931,53 +18413,6 @@
   "status": "aguardando"
  },
  {
-  "id": "car-lamborghini-urus-dourada",
-  "titulo": "Lamborghini Urus Dourada",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Carro de luxo dourado localizado no estacionamento do Crimson Palms.",
-  "resumo_original": "Lamborghini Dourada · Washington Beach (Vice-Dale) · estacionamento do Crimson Palms · precisa do clonador de chave",
-  "passos": [
-   "Consiga um clonador de chave",
-   "Vá até Washington Beach em Vice-Dale",
-   "Procure no estacionamento do Crimson Palms"
-  ],
-  "locais": [
-   {
-    "nome": "Crimson Palms",
-    "onde": "Washington Beach (Vice-Dale)",
-    "detalhe": "No estacionamento; requer clonador de chave"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "A fonte não descreve os locais no texto, apenas menciona que estão presentes nos capítulos do vídeo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=eaQnrDX6tKQ",
-    "autor": "HELLOO",
-    "titulo": "Where to Find 7 Rare Cars in GTA 6 | SF90, Urus & More",
-    "video_id": "eaQnrDX6tKQ",
-    "imagem": "https://i.ytimg.com/vi/eaQnrDX6tKQ/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=mEv5GiFz4Uk",
-    "autor": "GTA Radar",
-    "titulo": "5 carros LENDÁRIOS escondidos no GTA 6 (e onde achar) 🔥 #gta6 #lamborghini #shorts",
-    "video_id": "mEv5GiFz4Uk",
-    "imagem": "https://i.ytimg.com/vi/mEv5GiFz4Uk/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:57:48+00:00",
-  "atualizado": "2026-11-29T12:48:14+00:00",
-  "status": "aguardando"
- },
- {
   "id": "car-ferrari-grotti-rsx",
   "titulo": "Ferrari Grotti RSX",
   "categoria": "car",
@@ -20599,93 +21034,6 @@
   "status": "retido"
  },
  {
-  "id": "farm-suposto-glitch-de-dinheiro-infinito",
-  "titulo": "Suposto Glitch de Dinheiro Infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método descrito como um glitch de dinheiro infinito, prometendo ganhos rápidos de $133.200 sem fornecer detalhes práticos no vídeo.",
-  "resumo_original": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
-  "passos": [
-   "Não especificados no conteúdo fornecido."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 50000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
-    "autor": "Bubs",
-    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
-    "video_id": "NbplulUtnVk",
-    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
-    "autor": "Bubs",
-    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
-    "video_id": "cokySke2MBg",
-    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
-    "autor": "Xee Gaming",
-    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
-    "video_id": "4dWeuiLuqTA",
-    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
-    "autor": "YTLukeyy",
-    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
-    "video_id": "si_oAlgehIU",
-    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
-    "autor": "Universo Paralelo",
-    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
-    "video_id": "phZPrGW2230",
-    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
-    "autor": "Bosco Play",
-    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
-    "video_id": "UPJhDcC4LD8",
-    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
-    "autor": "MrDalekJD",
-    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
-    "video_id": "Xq7sZpES60w",
-    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
-    "autor": "MrRoflWaffles",
-    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
-    "video_id": "MLYmcKdmpcM",
-    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:47:13+00:00",
-  "atualizado": "2026-11-28T08:43:40+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-aluguel-de-carro-emerus",
   "titulo": "Aluguel de Carro - Emerus",
   "categoria": "car",
@@ -21307,43 +21655,6 @@
   "dificuldade": 1,
   "tempo": "",
   "ganho": 15550,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre um jogo não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=AMUGcVcyE2g",
-    "autor": "Ceccoti",
-    "titulo": "10 CARROS RAROS E SECRETOS NO GTA 6 (LOCALIZAÇÃO + COMO PEGAR) 💰",
-    "video_id": "AMUGcVcyE2g",
-    "imagem": "https://i.ytimg.com/vi/AMUGcVcyE2g/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T00:50:17+00:00",
-  "atualizado": "2026-11-28T00:50:17+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-buckingham-windsor-drop",
-  "titulo": "Buckingham Windsor Drop",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Rolls-Royce conversível raro, disponível para coleta.",
-  "resumo_original": "Buckingham Windsor Drop",
-  "passos": [
-   "Localize o veículo seguindo as coordenadas do vídeo no timestamp 2:47."
-  ],
-  "locais": [
-   {
-    "nome": "Não especificado",
-    "onde": "Leonida",
-    "detalhe": "Localização apresentada no vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
   "spoiler": false,
   "confianca": "baixa",
   "alerta": "Conteúdo especulativo sobre um jogo não lançado.",
@@ -32441,88 +32752,6 @@
   "criado": "2026-11-25T00:49:46+00:00",
   "atualizado": "2026-11-25T00:49:46+00:00",
   "status": "retido"
- },
- {
-  "id": "col-colecionaveis-cartoes-delights-dancers",
-  "titulo": "Colecionáveis: Cartões Delights Dancers",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Conjunto de 18 cartões colecionáveis chamados 'Delights Dancers' espalhados pelo mapa de Leonida.",
-  "resumo_original": "All Collectible Card Locations for the 'Delight Dancers' Collectible Cards Set.",
-  "passos": [
-   "Explore o mapa de Leonida para encontrar os 18 cartões colecionáveis."
-  ],
-  "locais": [
-   {
-    "nome": "Thelma",
-    "onde": "Leonida",
-    "detalhe": ""
-   },
-   {
-    "nome": "Nicole",
-    "onde": "Leonida",
-    "detalhe": ""
-   },
-   {
-    "nome": "Chip",
-    "onde": "Leonida",
-    "detalhe": ""
-   },
-   {
-    "nome": "Vicki",
-    "onde": "Leonida",
-    "detalhe": ""
-   },
-   {
-    "nome": "Mario",
-    "onde": "Leonida",
-    "detalhe": ""
-   },
-   {
-    "nome": "Cyrus",
-    "onde": "Leonida",
-    "detalhe": ""
-   },
-   {
-    "nome": "Tracy",
-    "onde": "Leonida",
-    "detalhe": ""
-   },
-   {
-    "nome": "Kandi",
-    "onde": "Leonida",
-    "detalhe": ""
-   },
-   {
-    "nome": "Crystal",
-    "onde": "Leonida",
-    "detalhe": ""
-   },
-   {
-    "nome": "Lance",
-    "onde": "Leonida",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=iGVrRx1XUOE",
-    "autor": "HarryNinetyFour",
-    "titulo": "GTA 6 - Delights Dancers - All Collectible Cards Locations Guide",
-    "video_id": "iGVrRx1XUOE",
-    "imagem": "https://i.ytimg.com/vi/iGVrRx1XUOE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T00:49:41+00:00",
-  "atualizado": "2026-11-25T00:49:41+00:00",
-  "status": "confirmado"
  },
  {
   "id": "farm-mecanica-de-morte-em-leonida",
