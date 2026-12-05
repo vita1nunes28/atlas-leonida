@@ -1,5 +1,947 @@
 [
  {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-05T16:41:34+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
+  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
+  "passos": [
+   "Ser recrutado pelo criminoso Raul Bautista",
+   "Planejar a operação com a equipe",
+   "Executar o assalto ao banco Sinfrontera"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-05T16:41:34+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltrar-se na organização de Kordell Grant",
+   "Coletar informações sobre a segurança",
+   "Executar o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-05T16:41:34+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-delights",
+  "titulo": "Assalto ao Delights",
+  "categoria": "heist",
+  "regiao": "Port Gellhorn",
+  "resumo": "Roubo realizado pela dupla com a ajuda de Vicki, uma dançarina do local.",
+  "resumo_original": "Jason and Lucia begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
+  "passos": [
+   "Conheça Vicki em Delights",
+   "Planeje o roubo",
+   "Execute a ação"
+  ],
+  "locais": [
+   {
+    "nome": "Delights",
+    "onde": "Port Gellhorn",
+    "detalhe": "Clube onde Vicki trabalha"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 2",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T13:05:13+00:00",
+  "atualizado": "2026-12-05T16:41:34+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-dinka-enduro",
+  "titulo": "Dinka Enduro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo exclusivo disponível apenas durante o Capítulo 1.",
+  "resumo_original": "Dinka Enduro available only in Chapter 1.",
+  "passos": [
+   "Acesse a lista de bônus no jogo",
+   "Resgate o veículo durante o Capítulo 1"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Capítulo 1",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo é de um canal de fãs e as informações sobre o jogo GTA 6 parecem ser especulativas ou baseadas em mods/fan-fiction, dado que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pheD80KhVn4",
+    "autor": "Dante Vega",
+    "titulo": "GTA 6 Ultimate Edition: How to Claim All 16 Bonuses",
+    "video_id": "pheD80KhVn4",
+    "imagem": "https://i.ytimg.com/vi/pheD80KhVn4/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T02:37:48+00:00",
+  "atualizado": "2026-12-05T16:41:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-ganado-retro-build",
+  "titulo": "Ganado Retro Build",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo personalizado disponível apenas durante o Capítulo 1.",
+  "resumo_original": "Ganado Retro Build available only in Chapter 1.",
+  "passos": [
+   "Acesse a lista de bônus no jogo",
+   "Resgate o veículo durante o Capítulo 1"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Capítulo 1",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo ou fictício sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pheD80KhVn4",
+    "autor": "Dante Vega",
+    "titulo": "GTA 6 Ultimate Edition: How to Claim All 16 Bonuses",
+    "video_id": "pheD80KhVn4",
+    "imagem": "https://i.ytimg.com/vi/pheD80KhVn4/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T02:37:48+00:00",
+  "atualizado": "2026-12-05T16:41:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-shitzu-squalo",
+  "titulo": "Shitzu Squalo",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Lancha de alta velocidade exclusiva da edição.",
+  "resumo_original": "Shitzu Squalo",
+  "passos": [
+   "Acesse através dos conteúdos da Ultimate Edition."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T03:02:40+00:00",
+  "atualizado": "2026-12-05T16:41:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-vapid-dominator-buggy",
+  "titulo": "Vapid Dominator Buggy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo off-road baseado no Vapid Dominator.",
+  "resumo_original": "Vapid Dominator Buggy",
+  "passos": [
+   "Acesse através dos conteúdos da Ultimate Edition."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T03:02:40+00:00",
+  "atualizado": "2026-12-05T16:41:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-vapid-stanier-sedan",
+  "titulo": "Vapid Stanier Sedan",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo bônus de pré-venda da Ultimate Edition.",
+  "resumo_original": "Vapid Stanier Sedan",
+  "passos": [
+   "Realize a compra antecipada (pre-order) antes de 20 de novembro de 2026."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T03:02:40+00:00",
+  "atualizado": "2026-12-05T16:41:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-crest-kayak",
+  "titulo": "Crest Kayak",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Item de transporte disponível apenas durante o Capítulo 1.",
+  "resumo_original": "Crest Kayak available only in Chapter 1.",
+  "passos": [
+   "Acesse a lista de bônus no jogo",
+   "Resgate o item durante o Capítulo 1"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Capítulo 1",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo ou fictício sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pheD80KhVn4",
+    "autor": "Dante Vega",
+    "titulo": "GTA 6 Ultimate Edition: How to Claim All 16 Bonuses",
+    "video_id": "pheD80KhVn4",
+    "imagem": "https://i.ytimg.com/vi/pheD80KhVn4/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T02:37:48+00:00",
+  "atualizado": "2026-12-05T16:41:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-grotti-cheetah-95",
+  "titulo": "Grotti Cheetah '95",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo clássico desbloqueável ao atingir o Capítulo 5.",
+  "resumo_original": "'95 Grotti Cheetah available in Chapter 5.",
+  "passos": [
+   "Avance a história até o Capítulo 5",
+   "Resgate o veículo na lista de bônus"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Capítulo 5",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pheD80KhVn4",
+    "autor": "Dante Vega",
+    "titulo": "GTA 6 Ultimate Edition: How to Claim All 16 Bonuses",
+    "video_id": "pheD80KhVn4",
+    "imagem": "https://i.ytimg.com/vi/pheD80KhVn4/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T02:37:48+00:00",
+  "atualizado": "2026-12-05T16:41:30+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartas-colecionaveis-raras",
+  "titulo": "Cartas Colecionáveis Raras",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colecionáveis espalhados pelo mapa de GTA 6 que podem ser vendidos por dinheiro.",
+  "resumo_original": "Rare Collectible Cards found throughout the map that can be sold for cash.",
+  "passos": [
+   "Explore o mapa para encontrar as cartas escondidas",
+   "Colete os itens",
+   "Venda a coleção completa por $6.000"
+  ],
+  "locais": [
+   {
+    "nome": "Hamlet Pahn",
+    "onde": "",
+    "detalhe": "Interface do jogo exibe a coleção 'Vice City Narcos' e o valor de venda de $6.000"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 6000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo parece usar imagens editadas ou de um conceito/mod, pois GTA 6 ainda não foi lançado. Não há evidências confirmadas de que este sistema de cartas existirá no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rhHyMTCQiAU",
+    "autor": "KingAlexHD",
+    "titulo": "How to Find RARE COLLECTIBLE CARDS in GTA 6! (EASY LOCATION GUIDE)",
+    "video_id": "rhHyMTCQiAU",
+    "imagem": "https://i.ytimg.com/vi/rhHyMTCQiAU/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Collectibles",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Collectibles",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=J41sNsEWQPo",
+    "autor": "Lootward",
+    "titulo": "GTA 6: All 480 Collectible Cards Locations – One Optimized Route",
+    "video_id": "J41sNsEWQPo",
+    "imagem": "https://i.ytimg.com/vi/J41sNsEWQPo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T08:54:49+00:00",
+  "atualizado": "2026-12-05T16:41:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-conjunto-de-cartas-nine1nine-dancers",
+  "titulo": "Conjunto de Cartas: NINE1NINE Dancers",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Este conjunto específico contém 36 cartas colecionáveis que fazem parte das 18 coleções espalhadas pelo estado.",
+  "resumo_original": "There are 36 cards of NINE1NINE Dancers spread across the state.",
+  "passos": [
+   "Procure pelas cartas específicas da coleção NINE1NINE Dancers pelo mapa de Leonida."
+  ],
+  "locais": [
+   {
+    "nome": "Estado de Leonida",
+    "onde": "Espalhadas pela região",
+    "detalhe": "36 cartas no total"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Collectibles",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Collectibles",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T16:53:17+00:00",
+  "atualizado": "2026-12-05T16:41:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-saltos-acrobaticos-stunt-jumps",
+  "titulo": "Saltos Acrobáticos (Stunt Jumps)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Realize saltos de longa distância com veículos terrestres. É necessário atingir o ponto de início e o de conclusão para completar o salto.",
+  "resumo_original": "Stunt Jumps are high-speed, long-distance stunts the player must perform in a ground vehicle.",
+  "passos": [
+   "Encontre rampas ou locais de salto",
+   "Acelere o veículo e complete o salto entre o ponto de partida e o de chegada."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Collectibles",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Collectibles",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-05T16:41:25+00:00",
+  "atualizado": "2026-12-05T16:41:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-da-bolsa-infinita",
+  "titulo": "Glitch da Bolsa Infinita",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para farmar dinheiro utilizando bolsas, dispensando a etapa de guardá-las dentro de um veículo antes de trocar de personagem.",
+  "resumo_original": "O GLITCH DA BOLSA INFINITA FICOU AINDA MAIS FÁCIL NO GTA 6!",
+  "passos": [
+   "Realize o procedimento de coleta de bolsas",
+   "Não é mais necessário guardar as bolsas dentro do veículo",
+   "Troque de personagem diretamente para efetivar o glitch"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um clickbait, uma vez que o GTA 6 ainda não foi lançado. O conteúdo é especulativo ou falso.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sqqVYMcABCo",
+    "autor": "Guedes Games",
+    "titulo": "O MELHOR E MAIS RÁPIDO GLITCH DE DINHEIRO DO GTA 6!",
+    "video_id": "sqqVYMcABCo",
+    "imagem": "https://i.ytimg.com/vi/sqqVYMcABCo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZD_6LiXgYxk",
+    "autor": "Guedes Games",
+    "titulo": "O MELHOR GLITCH DO GTA 6  AINDA MAIS APELÃO!!",
+    "video_id": "ZD_6LiXgYxk",
+    "imagem": "https://i.ytimg.com/vi/ZD_6LiXgYxk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T16:53:13+00:00",
+  "atualizado": "2026-12-05T16:41:21+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-suposto-glitch-de-dinheiro-infinito",
+  "titulo": "Suposto Glitch de Dinheiro Infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método descrito como um glitch de dinheiro infinito, prometendo ganhos rápidos de $133.200 sem fornecer detalhes práticos no vídeo.",
+  "resumo_original": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
+  "passos": [
+   "Não especificados no conteúdo fornecido."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 50000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
+    "autor": "Bubs",
+    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
+    "video_id": "NbplulUtnVk",
+    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
+    "autor": "Bubs",
+    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
+    "video_id": "cokySke2MBg",
+    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
+    "autor": "Xee Gaming",
+    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
+    "video_id": "4dWeuiLuqTA",
+    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
+    "autor": "YTLukeyy",
+    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
+    "video_id": "si_oAlgehIU",
+    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
+    "autor": "Universo Paralelo",
+    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
+    "video_id": "phZPrGW2230",
+    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
+    "autor": "Bosco Play",
+    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
+    "video_id": "UPJhDcC4LD8",
+    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
+    "autor": "MrDalekJD",
+    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
+    "video_id": "Xq7sZpES60w",
+    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
+    "autor": "MrRoflWaffles",
+    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
+    "video_id": "MLYmcKdmpcM",
+    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
+    "video_id": "vMDeoayejkY",
+    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SExkjeDWKls",
+    "autor": "Gugaralho",
+    "titulo": "COMO GANHAR MILHÕES COM ESSE NOVO GLITCH DE DINHEIRO NO GTA 6 (EM MENOS DE 5 MINUTOS)",
+    "video_id": "SExkjeDWKls",
+    "imagem": "https://i.ytimg.com/vi/SExkjeDWKls/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2ZYFiCWQdd4",
+    "autor": "Mercena",
+    "titulo": "GTA 6 - O MELHOR GLITCH DE DINHEIRO INFINITO!!! NOVO após atualização",
+    "video_id": "2ZYFiCWQdd4",
+    "imagem": "https://i.ytimg.com/vi/2ZYFiCWQdd4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:47:13+00:00",
+  "atualizado": "2026-12-05T16:41:17+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-restauracao-de-veiculos-declasse-transgressor-canis-riata-e-declasse-mamba-g",
+  "titulo": "Restauração de Veículos (Declasse Transgressor, Canis Riata e Declasse Mamba GT)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Atividade de restauração de três carros clássicos raros através de pedidos do personagem Wyman.",
+  "resumo_original": "Restore three rare classic cars and add them to your personal collection.",
+  "passos": [
+   "Desbloqueie a atividade de restauração do Wyman.",
+   "Visite os locais dos destroços para escanear os veículos danificados.",
+   "Efetue os pagamentos de restauração solicitados.",
+   "Colete os carros totalmente restaurados na garagem do Wyman."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem do Wyman",
+    "onde": "Leonida",
+    "detalhe": "Local onde os pedidos são iniciados e os veículos restaurados são coletados."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é um vídeo de clickbait genérico que menciona nomes de carros possivelmente fictícios ou não confirmados oficialmente para GTA 6, utilizando imagens estáticas que não provam a existência da mecânica no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-3VATAVUd-M",
+    "autor": "Anubis_RD",
+    "titulo": "GTA 6 - HOW TO RESTORE 3 RARE CARS   #gta6 #viralshrotvideo #shortsvideo",
+    "video_id": "-3VATAVUd-M",
+    "imagem": "https://i.ytimg.com/vi/-3VATAVUd-M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T16:41:09+00:00",
+  "atualizado": "2026-12-05T16:41:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-do-cartel-cartel-heist-minijogo-do-cofre",
+  "titulo": "Roubo do Cartel (Cartel Heist) - Minijogo do Cofre",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "O tempo disponível para saquear o cofre na missão 'Cartel Heist' é determinado pela precisão e velocidade no minijogo do gancho da câmera.",
+  "resumo_original": "The vault timer in The Cartel Heist is set in the vault mini game, in the step where you guide a camera hook to the failsafe trigger.",
+  "passos": [
+   "Inicie o minijogo do cofre durante a missão Cartel Heist.",
+   "Guie o gancho da câmera até o gatilho de segurança (failsafe trigger) de forma rápida e precisa."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "55 segundos (se executado de forma rápida e limpa)",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oBWcEualkiQ",
+    "autor": "Preferred by Pete",
+    "titulo": "GTA 6 Cartel Heist: the hook step of the vault mini game sets your vault time",
+    "video_id": "oBWcEualkiQ",
+    "imagem": "https://i.ytimg.com/vi/oBWcEualkiQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T16:41:04+00:00",
+  "atualizado": "2026-12-05T16:41:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-mercedes-amg-tunado",
+  "titulo": "Mercedes AMG tunado",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um carro de estilo esportivo Mercedes AMG que pode ser encontrado dentro de um contêiner.",
+  "resumo_original": "A tuned Mercedes AMG style car in a Vice Beach container",
+  "passos": [
+   "Vá até Vice Beach",
+   "Procure dentro de um contêiner de carga"
+  ],
+  "locais": [
+   {
+    "nome": "Vice Beach",
+    "onde": "Vice Beach",
+    "detalhe": "Dentro de um contêiner"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra gameplay real do jogo, apenas cenas genéricas de carros; não há confirmação visual da existência desse veículo específico em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=b8ylwePbzxQ",
+    "autor": "GTA 6 Facts",
+    "titulo": "3 RARE Cars In GTA 6 Most Players Never Find 🚗🔥 (+ A $5,000 Card) #gta6",
+    "video_id": "b8ylwePbzxQ",
+    "imagem": "https://i.ytimg.com/vi/b8ylwePbzxQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T16:40:53+00:00",
+  "atualizado": "2026-12-05T16:40:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-muscle-car-estilo-hellcat-e-colecionavel-de-5-000",
+  "titulo": "Muscle Car estilo Hellcat e Colecionável de $5.000",
+  "categoria": "car",
+  "regiao": "Ambrosia",
+  "resumo": "Um muscle car estilo Hellcat guardado em uma garagem, com um item colecionável de valor em dinheiro na prateleira.",
+  "resumo_original": "A Hellcat style muscle car in an Ambrosia garage with a $5,000 collectible card on the shelf",
+  "passos": [
+   "Localize a garagem na região de Ambrosia",
+   "Entre para encontrar o carro",
+   "Procure na prateleira pelo cartão colecionável"
+  ],
+  "locais": [
+   {
+    "nome": "Garagem em Ambrosia",
+    "onde": "Ambrosia",
+    "detalhe": "Garagem residencial"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 5000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não apresenta evidências concretas ou imagens reais do jogo dentro de GTA 6 para comprovar esta localização ou o item mencionado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=b8ylwePbzxQ",
+    "autor": "GTA 6 Facts",
+    "titulo": "3 RARE Cars In GTA 6 Most Players Never Find 🚗🔥 (+ A $5,000 Card) #gta6",
+    "video_id": "b8ylwePbzxQ",
+    "imagem": "https://i.ytimg.com/vi/b8ylwePbzxQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T16:40:53+00:00",
+  "atualizado": "2026-12-05T16:40:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-eclipse-de-corrida-com-nitro",
+  "titulo": "Eclipse de corrida com nitro",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Um carro estilo Eclipse preparado para corridas, equipado com sistema de nitro.",
+  "resumo_original": "A racing Eclipse with nitrous at the Gellhorn race track",
+  "passos": [
+   "Vá até a pista de corrida em Port Gellhorn",
+   "Procure pelo veículo preparado no local"
+  ],
+  "locais": [
+   {
+    "nome": "Pista de corrida de Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": "Pista de corrida"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte é especulativa e não fornece imagens reais do jogo; a existência deste carro no local indicado não está confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=b8ylwePbzxQ",
+    "autor": "GTA 6 Facts",
+    "titulo": "3 RARE Cars In GTA 6 Most Players Never Find 🚗🔥 (+ A $5,000 Card) #gta6",
+    "video_id": "b8ylwePbzxQ",
+    "imagem": "https://i.ytimg.com/vi/b8ylwePbzxQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T16:40:53+00:00",
+  "atualizado": "2026-12-05T16:40:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-de-alto-valor-e-raros",
+  "titulo": "Carros de Alto Valor e Raros",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Coletânea de 10 veículos de alto valor, incluindo superesportivos, veículos de gangues e modelos com pinturas exclusivas.",
+  "resumo_original": "Top 10 best and most valuable cars in GTA 6, including rare supercars, secret gang compound vehicles, unique liveries, and hidden vehicle locations.",
+  "passos": [
+   "Localizar veículos em compostos de gangues e locais secretos",
+   "Registrar carros roubados para não perdê-los"
+  ],
+  "locais": [
+   {
+    "nome": "Compostos de gangues",
+    "onde": "",
+    "detalhe": "Locais secretos que abrigam veículos de alto valor"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma especulação/clickbait sobre um jogo que ainda não foi lançado. Não há evidências concretas no conteúdo de que esses recursos existam ou de como funcionam.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Jv1wG4gzmWA",
+    "autor": "Hazard",
+    "titulo": "GTA 6's Best Cars Are Hidden Where You'd NEVER Look...",
+    "video_id": "Jv1wG4gzmWA",
+    "imagem": "https://i.ytimg.com/vi/Jv1wG4gzmWA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T16:40:47+00:00",
+  "atualizado": "2026-12-05T16:40:47+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-cerca-de-veiculos-moses-watkins-e-randy",
+  "titulo": "Cerca de Veículos (Moses Watkins e Randy)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Sistema de receptadores de veículos para comercializar carros roubados no jogo.",
+  "resumo_original": "How to unlock Moses Watkins' and Randy's vehicle fences",
+  "passos": [
+   "Progredir no jogo para desbloquear os contatos de Moses Watkins e Randy",
+   "Utilizar os serviços de cerca para vender ou processar carros roubados"
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é especulativo e refere-se a funcionalidades não confirmadas oficialmente para o GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Jv1wG4gzmWA",
+    "autor": "Hazard",
+    "titulo": "GTA 6's Best Cars Are Hidden Where You'd NEVER Look...",
+    "video_id": "Jv1wG4gzmWA",
+    "imagem": "https://i.ytimg.com/vi/Jv1wG4gzmWA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T16:40:47+00:00",
+  "atualizado": "2026-12-05T16:40:47+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-hospedagem-no-y-hotel",
   "titulo": "Hospedagem no Y Hotel",
   "categoria": "heist",
@@ -114,84 +1056,6 @@
   ],
   "criado": "2026-12-05T12:49:16+00:00",
   "atualizado": "2026-12-05T12:49:16+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-05T12:49:12+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
-  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
-  "passos": [
-   "Ser recrutado pelo criminoso Raul Bautista",
-   "Planejar a operação com a equipe",
-   "Executar o assalto ao banco Sinfrontera"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 3",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-05T12:49:12+00:00",
   "status": "retido"
  },
  {
@@ -2295,101 +3159,6 @@
   "status": "confirmado"
  },
  {
-  "id": "farm-suposto-glitch-de-dinheiro-infinito",
-  "titulo": "Suposto Glitch de Dinheiro Infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método descrito como um glitch de dinheiro infinito, prometendo ganhos rápidos de $133.200 sem fornecer detalhes práticos no vídeo.",
-  "resumo_original": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
-  "passos": [
-   "Não especificados no conteúdo fornecido."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 50000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
-    "autor": "Bubs",
-    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
-    "video_id": "NbplulUtnVk",
-    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
-    "autor": "Bubs",
-    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
-    "video_id": "cokySke2MBg",
-    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
-    "autor": "Xee Gaming",
-    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
-    "video_id": "4dWeuiLuqTA",
-    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
-    "autor": "YTLukeyy",
-    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
-    "video_id": "si_oAlgehIU",
-    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
-    "autor": "Universo Paralelo",
-    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
-    "video_id": "phZPrGW2230",
-    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
-    "autor": "Bosco Play",
-    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
-    "video_id": "UPJhDcC4LD8",
-    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
-    "autor": "MrDalekJD",
-    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
-    "video_id": "Xq7sZpES60w",
-    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
-    "autor": "MrRoflWaffles",
-    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
-    "video_id": "MLYmcKdmpcM",
-    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
-    "video_id": "vMDeoayejkY",
-    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:47:13+00:00",
-  "atualizado": "2026-12-05T00:57:56+00:00",
-  "status": "confirmado"
- },
- {
   "id": "col-colecionaveis-cartoes-delights-dancers",
   "titulo": "Colecionáveis: Cartões Delights Dancers",
   "categoria": "col",
@@ -3688,45 +4457,6 @@
   ],
   "criado": "2026-12-04T13:05:05+00:00",
   "atualizado": "2026-12-04T13:05:05+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltrar-se na organização de Kordell Grant",
-   "Coletar informações sobre a segurança",
-   "Executar o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-04T13:05:02+00:00",
   "status": "retido"
  },
  {
@@ -6619,61 +7349,6 @@
   "status": "retido"
  },
  {
-  "id": "col-cartas-colecionaveis-raras",
-  "titulo": "Cartas Colecionáveis Raras",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Colecionáveis espalhados pelo mapa de GTA 6 que podem ser vendidos por dinheiro.",
-  "resumo_original": "Rare Collectible Cards found throughout the map that can be sold for cash.",
-  "passos": [
-   "Explore o mapa para encontrar as cartas escondidas",
-   "Colete os itens",
-   "Venda a coleção completa por $6.000"
-  ],
-  "locais": [
-   {
-    "nome": "Hamlet Pahn",
-    "onde": "",
-    "detalhe": "Interface do jogo exibe a coleção 'Vice City Narcos' e o valor de venda de $6.000"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 6000,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo parece usar imagens editadas ou de um conceito/mod, pois GTA 6 ainda não foi lançado. Não há evidências confirmadas de que este sistema de cartas existirá no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=rhHyMTCQiAU",
-    "autor": "KingAlexHD",
-    "titulo": "How to Find RARE COLLECTIBLE CARDS in GTA 6! (EASY LOCATION GUIDE)",
-    "video_id": "rhHyMTCQiAU",
-    "imagem": "https://i.ytimg.com/vi/rhHyMTCQiAU/hqdefault.jpg"
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Collectibles",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Collectibles",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=J41sNsEWQPo",
-    "autor": "Lootward",
-    "titulo": "GTA 6: All 480 Collectible Cards Locations – One Optimized Route",
-    "video_id": "J41sNsEWQPo",
-    "imagem": "https://i.ytimg.com/vi/J41sNsEWQPo/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T08:54:49+00:00",
-  "atualizado": "2026-12-03T13:52:16+00:00",
-  "status": "confirmado"
- },
- {
   "id": "farm-venda-de-cartas-em-pawn-shops",
   "titulo": "Venda de Cartas em Pawn Shops",
   "categoria": "farm",
@@ -9541,45 +10216,6 @@
   "criado": "2026-12-02T10:21:29+00:00",
   "atualizado": "2026-12-02T10:21:29+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-assalto-ao-delights",
-  "titulo": "Assalto ao Delights",
-  "categoria": "heist",
-  "regiao": "Port Gellhorn",
-  "resumo": "Roubo realizado pela dupla com a ajuda de Vicki, uma dançarina do local.",
-  "resumo_original": "Jason and Lucia begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
-  "passos": [
-   "Conheça Vicki em Delights",
-   "Planeje o roubo",
-   "Execute a ação"
-  ],
-  "locais": [
-   {
-    "nome": "Delights",
-    "onde": "Port Gellhorn",
-    "detalhe": "Clube onde Vicki trabalha"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 2",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-25T13:05:13+00:00",
-  "atualizado": "2026-12-02T05:59:52+00:00",
-  "status": "retido"
  },
  {
   "id": "gun-armas-de-gta-vi",
@@ -14831,76 +15467,6 @@
   ],
   "criado": "2026-11-30T16:53:29+00:00",
   "atualizado": "2026-11-30T16:53:29+00:00",
-  "status": "retido"
- },
- {
-  "id": "col-conjunto-de-cartas-nine1nine-dancers",
-  "titulo": "Conjunto de Cartas: NINE1NINE Dancers",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Este conjunto específico contém 36 cartas colecionáveis que fazem parte das 18 coleções espalhadas pelo estado.",
-  "resumo_original": "There are 36 cards of NINE1NINE Dancers spread across the state.",
-  "passos": [
-   "Procure pelas cartas específicas da coleção NINE1NINE Dancers pelo mapa de Leonida."
-  ],
-  "locais": [
-   {
-    "nome": "Estado de Leonida",
-    "onde": "Espalhadas pela região",
-    "detalhe": "36 cartas no total"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Indeterminado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Collectibles",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Collectibles",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-30T16:53:17+00:00",
-  "atualizado": "2026-11-30T16:53:17+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "farm-glitch-da-bolsa-infinita",
-  "titulo": "Glitch da Bolsa Infinita",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para farmar dinheiro utilizando bolsas, dispensando a etapa de guardá-las dentro de um veículo antes de trocar de personagem.",
-  "resumo_original": "O GLITCH DA BOLSA INFINITA FICOU AINDA MAIS FÁCIL NO GTA 6!",
-  "passos": [
-   "Realize o procedimento de coleta de bolsas",
-   "Não é mais necessário guardar as bolsas dentro do veículo",
-   "Troque de personagem diretamente para efetivar o glitch"
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um clickbait, uma vez que o GTA 6 ainda não foi lançado. O conteúdo é especulativo ou falso.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=sqqVYMcABCo",
-    "autor": "Guedes Games",
-    "titulo": "O MELHOR E MAIS RÁPIDO GLITCH DE DINHEIRO DO GTA 6!",
-    "video_id": "sqqVYMcABCo",
-    "imagem": "https://i.ytimg.com/vi/sqqVYMcABCo/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-30T16:53:13+00:00",
-  "atualizado": "2026-11-30T16:53:13+00:00",
   "status": "retido"
  },
  {
@@ -40473,179 +41039,12 @@
   "status": "confirmado"
  },
  {
-  "id": "car-dinka-enduro",
-  "titulo": "Dinka Enduro",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo exclusivo disponível apenas durante o Capítulo 1.",
-  "resumo_original": "Dinka Enduro available only in Chapter 1.",
-  "passos": [
-   "Acesse a lista de bônus no jogo",
-   "Resgate o veículo durante o Capítulo 1"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Capítulo 1",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo é de um canal de fãs e as informações sobre o jogo GTA 6 parecem ser especulativas ou baseadas em mods/fan-fiction, dado que o jogo ainda não foi lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pheD80KhVn4",
-    "autor": "Dante Vega",
-    "titulo": "GTA 6 Ultimate Edition: How to Claim All 16 Bonuses",
-    "video_id": "pheD80KhVn4",
-    "imagem": "https://i.ytimg.com/vi/pheD80KhVn4/hqdefault.jpg"
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI: Ultimate Edition",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T02:37:48+00:00",
-  "atualizado": "2026-11-23T03:02:40+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-ganado-retro-build",
-  "titulo": "Ganado Retro Build",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo personalizado disponível apenas durante o Capítulo 1.",
-  "resumo_original": "Ganado Retro Build available only in Chapter 1.",
-  "passos": [
-   "Acesse a lista de bônus no jogo",
-   "Resgate o veículo durante o Capítulo 1"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Capítulo 1",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "Conteúdo especulativo ou fictício sobre um jogo ainda não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pheD80KhVn4",
-    "autor": "Dante Vega",
-    "titulo": "GTA 6 Ultimate Edition: How to Claim All 16 Bonuses",
-    "video_id": "pheD80KhVn4",
-    "imagem": "https://i.ytimg.com/vi/pheD80KhVn4/hqdefault.jpg"
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI: Ultimate Edition",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T02:37:48+00:00",
-  "atualizado": "2026-11-23T03:02:40+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-95-grotti-cheetah",
   "titulo": "'95 Grotti Cheetah",
   "categoria": "car",
   "regiao": "",
   "resumo": "Veículo esportivo clássico incluído na Ultimate Edition.",
   "resumo_original": "'95 Grotti Cheetah",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI: Ultimate Edition",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T03:02:40+00:00",
-  "atualizado": "2026-11-23T03:02:40+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-shitzu-squalo",
-  "titulo": "Shitzu Squalo",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Embarcação de alta velocidade da Ultimate Edition.",
-  "resumo_original": "Shitzu Squalo",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI: Ultimate Edition",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T03:02:40+00:00",
-  "atualizado": "2026-11-23T03:02:40+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-vapid-dominator-buggy",
-  "titulo": "Vapid Dominator Buggy",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo todo-terreno modelo '67 disponível no pacote.",
-  "resumo_original": "'67 Vapid Dominator Buggy",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI: Ultimate Edition",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T03:02:40+00:00",
-  "atualizado": "2026-11-23T03:02:40+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-vapid-stanier-sedan",
-  "titulo": "Vapid Stanier Sedan",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Sedã bônus de pré-venda da Ultimate Edition.",
-  "resumo_original": "Vapid Stanier Sedan",
   "passos": [],
   "locais": [],
   "dificuldade": 1,
@@ -42570,69 +42969,5 @@
   "criado": "2026-11-23T02:37:50+00:00",
   "atualizado": "2026-11-23T02:37:50+00:00",
   "status": "confirmado"
- },
- {
-  "id": "car-crest-kayak",
-  "titulo": "Crest Kayak",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Item de transporte disponível apenas durante o Capítulo 1.",
-  "resumo_original": "Crest Kayak available only in Chapter 1.",
-  "passos": [
-   "Acesse a lista de bônus no jogo",
-   "Resgate o item durante o Capítulo 1"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Capítulo 1",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo ou fictício sobre um jogo ainda não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pheD80KhVn4",
-    "autor": "Dante Vega",
-    "titulo": "GTA 6 Ultimate Edition: How to Claim All 16 Bonuses",
-    "video_id": "pheD80KhVn4",
-    "imagem": "https://i.ytimg.com/vi/pheD80KhVn4/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T02:37:48+00:00",
-  "atualizado": "2026-11-23T02:37:48+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-grotti-cheetah-95",
-  "titulo": "Grotti Cheetah '95",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo clássico desbloqueável ao atingir o Capítulo 5.",
-  "resumo_original": "'95 Grotti Cheetah available in Chapter 5.",
-  "passos": [
-   "Avance a história até o Capítulo 5",
-   "Resgate o veículo na lista de bônus"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Capítulo 5",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pheD80KhVn4",
-    "autor": "Dante Vega",
-    "titulo": "GTA 6 Ultimate Edition: How to Claim All 16 Bonuses",
-    "video_id": "pheD80KhVn4",
-    "imagem": "https://i.ytimg.com/vi/pheD80KhVn4/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T02:37:48+00:00",
-  "atualizado": "2026-11-23T02:37:48+00:00",
-  "status": "retido"
  }
 ]
