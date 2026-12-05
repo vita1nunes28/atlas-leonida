@@ -1,5 +1,169 @@
 [
  {
+  "id": "heist-exploit-de-dinheiro-infinito-stash-bag",
+  "titulo": "Exploit de Dinheiro Infinito (Stash Bag)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Um método de duplicação de bolsas de saque (stash bags) para venda repetida a cada 30 segundos.",
+  "resumo_original": "Duplicate your stash bags and sell them every 30 seconds for an easy way to make tons of money.",
+  "passos": [
+   "Realize a configuração de duplicação de itens de sacolas de saque conforme demonstrado no vídeo.",
+   "Execute o processo de duplicação.",
+   "Venda as bolsas duplicadas a cada 30 segundos."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Desconhecido",
+    "detalhe": "O vídeo não mostra a localização geográfica exata do mapa de Leonida para realizar o glitch."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "30 segundos por ciclo",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é um vídeo sensacionalista de 'clickbait' sobre supostos glitches. Não há provas concretas de que este método funcione no jogo, e vídeos desse tipo costumam utilizar mods ou edições para enganar espectadores.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iy0P9wTHnpw",
+    "autor": "Caveman 2ez",
+    "titulo": "NEW GTA 6 Unlimited Money Glitch!",
+    "video_id": "iy0P9wTHnpw",
+    "imagem": "https://i.ytimg.com/vi/iy0P9wTHnpw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T08:43:30+00:00",
+  "atualizado": "2026-12-05T08:43:30+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-stash-bag",
+  "titulo": "Glitch de Duplicação de Stash Bag",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar sacos de espólio (stash bags) e vendê-los repetidamente para ganhar dinheiro rápido.",
+  "resumo_original": "Duplicate your stash bags and sell them every 30 seconds for an easy way to make tons of money.",
+  "passos": [
+   "Prepare a duplicação dos itens da stash bag conforme o tutorial",
+   "Duplique as stash bags",
+   "Venda os itens a cada 30 segundos"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "30 segundos por venda",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de 'clickbait' sensacionalista sobre um jogo que ainda não foi lançado. Não há evidências reais de que o método funcione em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=g80bNqMA1kM",
+    "autor": "Caveman 2ez",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH! Make Millions in a few mins!",
+    "video_id": "g80bNqMA1kM",
+    "imagem": "https://i.ytimg.com/vi/g80bNqMA1kM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T08:43:26+00:00",
+  "atualizado": "2026-12-05T08:43:26+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-rota-de-loot-de-vice-city",
+  "titulo": "Rota de Loot de Vice City",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Rota otimizada para coletar suprimentos, dinheiro, armas e itens valiosos rapidamente no jogo.",
+  "resumo_original": "The BEST loot route in GTA 6 to stack up on weapons, supplies, cash, and valuable loot.",
+  "passos": [
+   "Siga a rota indicada no vídeo para encontrar suprimentos e itens de valor",
+   "Utilize os locais de loot para equipar-se precocemente"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Mapa principal",
+    "detalhe": "Locais de spawn de armas e loot dentro de ambientes internos"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de 'clickbait' promocional. Não há informações específicas, localizações no mapa ou métodos reais detalhados no texto ou na imagem, tratando-se apenas de uma alegação genérica sobre uma rota de loot.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NZJ2oRXlhIE",
+    "autor": "VibeWithViceCity",
+    "titulo": "The BEST LOOT Route In GTA 6! 🤯💵 #gta6 #shorts",
+    "video_id": "NZJ2oRXlhIE",
+    "imagem": "https://i.ytimg.com/vi/NZJ2oRXlhIE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=fcWZT1_UJHg",
+    "autor": "VibeWithViceCity",
+    "titulo": "THE NEW BEST LOOT ROUTE IN GTA 6! #gta6 #gaming #shorts",
+    "video_id": "fcWZT1_UJHg",
+    "imagem": "https://i.ytimg.com/vi/fcWZT1_UJHg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T04:57:46+00:00",
+  "atualizado": "2026-12-05T08:43:19+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-colecionaveis-ed-comics-universe",
+  "titulo": "Colecionáveis Ed Comics Universe",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 36 cartas da coleção 'ED Comic Universe' espalhadas pelo mapa de Grand Theft Auto 6.",
+  "resumo_original": "There are a total of 36 ED Comic Universe cards to find.",
+  "passos": [
+   "Explore o mundo aberto para encontrar as 36 cartas da coleção.",
+   "Colete as cartas: Femi-Nemesis, Right Wing, Diagnosis, Funny Bones, Ratface, Vaccerine, General Surgeon, Capsule, Dr Placebo, Fornicator, Mr.I e Side Effect em suas diversas variantes de cor (Bronze, Prata, Ouro, Laranja, Rosa, Azul)."
+  ],
+  "locais": [
+   {
+    "nome": "Localizações variadas",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "As 36 cartas estão distribuídas em pontos específicos conforme o guia em vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8ABpn-MEU64",
+    "autor": "WarbyGaming",
+    "titulo": "GTA 6 - All 36 Ed Comics Universe Card Locations (Collectible Cards)",
+    "video_id": "8ABpn-MEU64",
+    "imagem": "https://i.ytimg.com/vi/8ABpn-MEU64/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ci3XigPinnM",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - ED Comic Universe - All Collectible Cards Locations Guide",
+    "video_id": "ci3XigPinnM",
+    "imagem": "https://i.ytimg.com/vi/ci3XigPinnM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:25+00:00",
+  "atualizado": "2026-12-05T08:43:15+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "car-aquisicao-de-veiculos-status-auto-imports",
   "titulo": "Aquisição de Veículos (Status Auto Imports)",
   "categoria": "car",
@@ -21200,43 +21364,6 @@
   "status": "retido"
  },
  {
-  "id": "col-colecionaveis-ed-comics-universe",
-  "titulo": "Colecionáveis Ed Comics Universe",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Existem 36 cartas colecionáveis da Ed Comics Universe espalhadas pelo mapa de GTA 6.",
-  "resumo_original": "There is a total of 36 Ed Comics Universe Cards to collect in GTA 6.",
-  "passos": [
-   "Localize as 36 cartas seguindo a ordem cronológica do vídeo para obter todos os itens colecionáveis."
-  ],
-  "locais": [
-   {
-    "nome": "Todas as 36 cartas",
-    "onde": "Espalhadas pelo mapa",
-    "detalhe": "As localizações específicas de cada carta (Femi-Nemesis, Right Wing, Diagnosis, etc.) estão detalhadas ao longo da linha do tempo do vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Aprox. 17 minutos",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8ABpn-MEU64",
-    "autor": "WarbyGaming",
-    "titulo": "GTA 6 - All 36 Ed Comics Universe Card Locations (Collectible Cards)",
-    "video_id": "8ABpn-MEU64",
-    "imagem": "https://i.ytimg.com/vi/8ABpn-MEU64/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T04:56:25+00:00",
-  "atualizado": "2026-11-29T04:56:25+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-armas-lista-completa",
   "titulo": "Armas (Lista Completa)",
   "categoria": "gun",
@@ -29803,44 +29930,6 @@
   "criado": "2026-11-24T00:47:19+00:00",
   "atualizado": "2026-11-26T04:57:52+00:00",
   "status": "confirmado"
- },
- {
-  "id": "farm-rota-de-loot-de-vice-city",
-  "titulo": "Rota de Loot de Vice City",
-  "categoria": "farm",
-  "regiao": "Vice City",
-  "resumo": "Rota otimizada para coletar suprimentos, dinheiro, armas e itens valiosos rapidamente no jogo.",
-  "resumo_original": "The BEST loot route in GTA 6 to stack up on weapons, supplies, cash, and valuable loot.",
-  "passos": [
-   "Siga a rota indicada no vídeo para encontrar suprimentos e itens de valor",
-   "Utilize os locais de loot para equipar-se precocemente"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City",
-    "onde": "Mapa principal",
-    "detalhe": "Locais de spawn de armas e loot dentro de ambientes internos"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Curto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo de 'clickbait' promocional. Não há informações específicas, localizações no mapa ou métodos reais detalhados no texto ou na imagem, tratando-se apenas de uma alegação genérica sobre uma rota de loot.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=NZJ2oRXlhIE",
-    "autor": "VibeWithViceCity",
-    "titulo": "The BEST LOOT Route In GTA 6! 🤯💵 #gta6 #shorts",
-    "video_id": "NZJ2oRXlhIE",
-    "imagem": "https://i.ytimg.com/vi/NZJ2oRXlhIE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T04:57:46+00:00",
-  "atualizado": "2026-11-26T04:57:46+00:00",
-  "status": "retido"
  },
  {
   "id": "farm-metodo-de-dinheiro-infinito",
