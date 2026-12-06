@@ -1,5 +1,544 @@
 [
  {
+  "id": "heist-hospedagem-no-y-hotel",
+  "titulo": "Hospedagem no Y Hotel",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Após o Assalto ao Cartel, Valentina providencia acomodação e contatos para a dupla.",
+  "resumo_original": "After the Cartel Heist, Valentina arranges for Jason and Lucia to stay in room 701 at the Y Hotel in Ocean Beach.",
+  "passos": [
+   "Concluir o Assalto ao Cartel",
+   "Encontrar Valentina no lobby do hotel",
+   "Falar com o concierge Santino"
+  ],
+  "locais": [
+   {
+    "nome": "Y Hotel",
+    "onde": "Ocean Beach",
+    "detalhe": "Quarto 701"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Valentina",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Valentina",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T13:05:11+00:00",
+  "atualizado": "2026-12-06T20:40:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-veiculos-de-status-auto-imports",
+  "titulo": "Veículos de Status Auto Imports",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Valentina providencia novos veículos para a dupla, que devem ser buscados na Status Auto Imports.",
+  "resumo_original": "She also arranges for them to obtain new vehicles from Status Auto Imports, which the pair collect.",
+  "passos": [
+   "Aguarde o contato de Valentina",
+   "Vá até a Status Auto Imports"
+  ],
+  "locais": [
+   {
+    "nome": "Status Auto Imports",
+    "onde": "Vice City",
+    "detalhe": "Local de retirada de veículos"
+   },
+   {
+    "nome": "Y Hotel",
+    "onde": "Ocean Beach",
+    "detalhe": "Ponto de encontro com Valentina"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Pós-missão",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Valentina",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Valentina",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-06T04:55:57+00:00",
+  "atualizado": "2026-12-06T20:40:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-lista-de-armas-de-fogo-e-equipamentos-de-gta-vi",
+  "titulo": "Lista de Armas de Fogo e Equipamentos de GTA VI",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O guia cataloga diversas classes de armamento presentes em Leonida, incluindo pistolas, revólveres, submetralhadoras, escopetas, rifles e explosivos.",
+  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
+  "passos": [
+   "Consulte o catálogo de fabricantes como Duke, Girardi, Hawk & Little e Vom Feuer para identificar modelos específicos.",
+   "Utilize bancadas de personalização para aplicar acessórios, miras, silenciadores e acabamentos customizados."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T08:59:08+00:00",
+  "atualizado": "2026-12-06T20:40:23+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carros-secretos-em-gta-6",
+  "titulo": "Carros Secretos em GTA 6",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "O vídeo menciona a suposta existência de 6 carros secretos no jogo, incluindo modelos como Lamborghini Urus, Skyline e Eclipse.",
+  "resumo_original": "Descubra a localização exata de 6 carros secretos absurdos no mapa de GTA 6!",
+  "passos": [
+   "Assista ao vídeo para identificar as localizações mencionadas pelo autor."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "Localização geral mencionada no título e descrição."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "não informado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait. O GTA 6 ainda não foi lançado, portanto, a existência de 'carros secretos' ou localizações exatas de veículos no jogo final não pode ser confirmada através desta fonte.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dsLKjmEWjQ4",
+    "autor": "PlayBr Games",
+    "titulo": "6 CARROS SECRETOS NO GTA 6! (Localização exata no mapa)",
+    "video_id": "dsLKjmEWjQ4",
+    "imagem": "https://i.ytimg.com/vi/dsLKjmEWjQ4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T20:40:14+00:00",
+  "atualizado": "2026-12-06T20:40:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-estrategia-de-fuga-e-assalto-cooperativo",
+  "titulo": "Estratégia de Fuga e Assalto Cooperativo",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para realizar assaltos a bancos e lojas de joias utilizando Jason e Lucia em conjunto para distrair a polícia e garantir uma fuga limpa.",
+  "resumo_original": "A professional getaway method using both Jason and Lucia to rob banks and jewelry stores and escape the police.",
+  "passos": [
+   "Posicione o veículo de fuga estrategicamente antes do assalto.",
+   "Utilize o comando 'You Drive' para coordenar a fuga.",
+   "Faça seu parceiro distrair a polícia enquanto você escapa.",
+   "Troque de roupas e descarte as armas para perder o nível de procurado."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo do vídeo é genérico e sensacionalista; não apresenta localizações específicas, nomes de bancos ou mecânicas comprovadas do jogo, funcionando apenas como uma sugestão teórica de gameplay sem evidências concretas no material fornecido.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QD0IluCuyzE",
+    "autor": "ColdBwoyy",
+    "titulo": "HOW TO ROB BANKS & LOSE THE COPS EVERY TIME in GTA 6!",
+    "video_id": "QD0IluCuyzE",
+    "imagem": "https://i.ytimg.com/vi/QD0IluCuyzE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T20:40:09+00:00",
+  "atualizado": "2026-12-06T20:40:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-relogio-de-luxo-de-2-milhoes",
+  "titulo": "Relógio de luxo de 2 milhões",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Vídeo especulativo que alega a existência de um relógio colecionável raro no GTA 6, sem mostrar a localização real ou método de obtenção.",
+  "resumo_original": "Rare Watch How to Get in GTA 6 | Secret Location",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Não informado",
+    "onde": "",
+    "detalhe": "O vídeo não revela a localização, sendo apenas um conteúdo sensacionalista."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "desconhecido",
+  "ganho": 2000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo caça-cliques (clickbait) que não fornece nenhuma prova real, localização geográfica ou método funcional dentro do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=w3qIH6c3cy0",
+    "autor": "Zeckod Gaming",
+    "titulo": "Rare Watch How to Get in GTA 6 | Secret Location ☠️🥶 | #gta6shorts #gta6",
+    "video_id": "w3qIH6c3cy0",
+    "imagem": "https://i.ytimg.com/vi/w3qIH6c3cy0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T20:40:06+00:00",
+  "atualizado": "2026-12-06T20:40:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-localizacao-secreta-de-dinheiro",
+  "titulo": "Localização Secreta de Dinheiro",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo genérico com título caça-clique que não exibe nenhuma localização, método ou recompensa comprovável no jogo.",
+  "resumo_original": "GTA 6 Secret Location Makes Millions..",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de clickbait. Não há qualquer informação, localização ou método de farming presente no conteúdo fornecido.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JU3QPnrxIPE",
+    "autor": "Monolithic",
+    "titulo": "GTA 6 Secret Location Makes Millions..",
+    "video_id": "JU3QPnrxIPE",
+    "imagem": "https://i.ytimg.com/vi/JU3QPnrxIPE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T20:40:01+00:00",
+  "atualizado": "2026-12-06T20:40:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-faca-de-combate-do-soldado",
+  "titulo": "Faca de Combate do Soldado",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma branca para combate corpo a corpo.",
+  "resumo_original": "Melee weapon for close quarters combat.",
+  "passos": [
+   "Vá até o local indicado no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Local não especificado no texto",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Consulte o timestamp 2:46."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo usa Clickbait. Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VpoJELcX5_E",
+    "autor": "Aiming4Gaming",
+    "titulo": "13 Secret Weapon Locations You NEED To Find In GTA 6!",
+    "video_id": "VpoJELcX5_E",
+    "imagem": "https://i.ytimg.com/vi/VpoJELcX5_E/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wNEG09dzUeo",
+    "autor": "GameDrop Media",
+    "titulo": "5 Secret Weapon Locations You Should Visit in GTA 6 #gta6 #gta #gtaglitch",
+    "video_id": "wNEG09dzUeo",
+    "imagem": "https://i.ytimg.com/vi/wNEG09dzUeo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T01:54:33+00:00",
+  "atualizado": "2026-12-06T20:39:57+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-turnt-nipper-38",
+  "titulo": "Turnt Nipper .38",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola variante Turnt Nipper.",
+  "resumo_original": "Turnt Nipper .38 (Pistol) 09:36",
+  "passos": [
+   "Vá até o local indicado no guia em 09:36.",
+   "Colete a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Turnt Nipper .38",
+    "onde": "Consultar timestamp 09:36",
+    "detalhe": "Pistola única"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de procedência duvidosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kSByFdB_KQ8",
+    "autor": "100% Guides",
+    "titulo": "GTA 6 10 Unique Weapon Locations (Legendary Weapon Variants)",
+    "video_id": "kSByFdB_KQ8",
+    "imagem": "https://i.ytimg.com/vi/kSByFdB_KQ8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wNEG09dzUeo",
+    "autor": "GameDrop Media",
+    "titulo": "5 Secret Weapon Locations You Should Visit in GTA 6 #gta6 #gta #gtaglitch",
+    "video_id": "wNEG09dzUeo",
+    "imagem": "https://i.ytimg.com/vi/wNEG09dzUeo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:04:54+00:00",
+  "atualizado": "2026-12-06T20:39:57+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-comshot-12",
+  "titulo": "Comshot-12",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma escopeta secreta escondida no mapa.",
+  "resumo_original": "Comshot-12 shotgun",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait. Não há evidências visuais, mapas ou métodos descritos na fonte sobre a localização real desses itens em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wNEG09dzUeo",
+    "autor": "GameDrop Media",
+    "titulo": "5 Secret Weapon Locations You Should Visit in GTA 6 #gta6 #gta #gtaglitch",
+    "video_id": "wNEG09dzUeo",
+    "imagem": "https://i.ytimg.com/vi/wNEG09dzUeo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T20:39:57+00:00",
+  "atualizado": "2026-12-06T20:39:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-kingpin-heathen",
+  "titulo": "Kingpin Heathen",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um rifle de assalto secreto.",
+  "resumo_original": "Kingpin Heathen Assault Rifle",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait. Não há evidências visuais, mapas ou métodos descritos na fonte sobre a localização real desses itens em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wNEG09dzUeo",
+    "autor": "GameDrop Media",
+    "titulo": "5 Secret Weapon Locations You Should Visit in GTA 6 #gta6 #gta #gtaglitch",
+    "video_id": "wNEG09dzUeo",
+    "imagem": "https://i.ytimg.com/vi/wNEG09dzUeo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T20:39:57+00:00",
+  "atualizado": "2026-12-06T20:39:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-taco-de-beisebol-de-ouro",
+  "titulo": "Taco de Beisebol de Ouro",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um item raro com acabamento em ouro.",
+  "resumo_original": "Rare gold bat",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait. Não há evidências visuais, mapas ou métodos descritos na fonte sobre a localização real desses itens em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wNEG09dzUeo",
+    "autor": "GameDrop Media",
+    "titulo": "5 Secret Weapon Locations You Should Visit in GTA 6 #gta6 #gta #gtaglitch",
+    "video_id": "wNEG09dzUeo",
+    "imagem": "https://i.ytimg.com/vi/wNEG09dzUeo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T20:39:57+00:00",
+  "atualizado": "2026-12-06T20:39:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-emerus-ruby-red",
+  "titulo": "Emerus Ruby Red",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um veículo raro que pode ser encontrado em uma mansão escondida.",
+  "resumo_original": "Ruby red Emerus worth $30,000",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Mansão escondida",
+    "onde": "",
+    "detalhe": "Local onde se encontra o veículo e loot valioso."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 30000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait. Não há evidências visuais, mapas ou métodos descritos na fonte sobre a localização real desses itens em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wNEG09dzUeo",
+    "autor": "GameDrop Media",
+    "titulo": "5 Secret Weapon Locations You Should Visit in GTA 6 #gta6 #gta #gtaglitch",
+    "video_id": "wNEG09dzUeo",
+    "imagem": "https://i.ytimg.com/vi/wNEG09dzUeo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T20:39:57+00:00",
+  "atualizado": "2026-12-06T20:39:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-com-sacos-de-saque-stash-bags",
+  "titulo": "Glitch de Dinheiro com Sacos de Saque (Stash Bags)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar sacos de dinheiro utilizando salvamentos manuais e armazenamento em van.",
+  "resumo_original": "GTA 6 stash bag money glitch using manual saves and cargo van storage.",
+  "passos": [
+   "Obtenha um saco de saque parcialmente cheio.",
+   "Realize a duplicação utilizando salvamentos manuais.",
+   "Armazene os sacos extras dentro de uma van de carga."
+  ],
+  "locais": [
+   {
+    "nome": "Local de farm de sacos",
+    "onde": "",
+    "detalhe": "Fase final do Capítulo 2"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "30-40 minutos",
+  "ganho": 1000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista sobre GTA 6, jogo que ainda não foi lançado. O título e a descrição contêm informações falsas, pois o jogo ainda não está disponível para o público.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UqQeoqAlraM",
+    "autor": "Zany",
+    "titulo": "GTA 6 Money Glitch STILL WORKS! How to Make $800K+ in Chapter 2 (After Patch)",
+    "video_id": "UqQeoqAlraM",
+    "imagem": "https://i.ytimg.com/vi/UqQeoqAlraM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T20:39:52+00:00",
+  "atualizado": "2026-12-06T20:39:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-escondido",
+  "titulo": "Carro raro escondido",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um veículo raro que pode ser encontrado e customizado nas ruas de Vice City.",
+  "resumo_original": "Hidden rare car that can be found and customized in the streets of Vice City.",
+  "passos": [
+   "Explore o mapa para encontrar o veículo",
+   "Realize a customização do carro"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Ruas de Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo consiste em uma montagem de gameplay genérica (possivelmente de outro jogo ou mod) sem mostrar uma localização real ou um método comprovado de obtenção no GTA 6, tratando-se de conteúdo clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tGNghe1S2RU",
+    "autor": "CtrlAltPlay",
+    "titulo": "Hidden Rare Car Location in GTA 6!",
+    "video_id": "tGNghe1S2RU",
+    "imagem": "https://i.ytimg.com/vi/tGNghe1S2RU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T20:39:48+00:00",
+  "atualizado": "2026-12-06T20:39:48+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-roubo-ao-sinfrontera-national-bank",
   "titulo": "Roubo ao Sinfrontera National Bank",
   "categoria": "heist",
@@ -1600,88 +2139,6 @@
   "criado": "2026-12-06T08:43:16+00:00",
   "atualizado": "2026-12-06T08:43:16+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-hospedagem-no-y-hotel",
-  "titulo": "Hospedagem no Y Hotel",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Após o Assalto ao Cartel, Valentina providencia acomodação e contatos para a dupla.",
-  "resumo_original": "After the Cartel Heist, Valentina arranges for Jason and Lucia to stay in room 701 at the Y Hotel in Ocean Beach.",
-  "passos": [
-   "Concluir o Assalto ao Cartel",
-   "Encontrar Valentina no lobby do hotel",
-   "Falar com o concierge Santino"
-  ],
-  "locais": [
-   {
-    "nome": "Y Hotel",
-    "onde": "Ocean Beach",
-    "detalhe": "Quarto 701"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Curto",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Valentina",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Valentina",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-04T13:05:11+00:00",
-  "atualizado": "2026-12-06T04:55:57+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-veiculos-de-status-auto-imports",
-  "titulo": "Veículos de Status Auto Imports",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Valentina providencia novos veículos para a dupla, que devem ser buscados na Status Auto Imports.",
-  "resumo_original": "She also arranges for them to obtain new vehicles from Status Auto Imports, which the pair collect.",
-  "passos": [
-   "Aguarde o contato de Valentina",
-   "Vá até a Status Auto Imports"
-  ],
-  "locais": [
-   {
-    "nome": "Status Auto Imports",
-    "onde": "Vice City",
-    "detalhe": "Local de retirada de veículos"
-   },
-   {
-    "nome": "Y Hotel",
-    "onde": "Ocean Beach",
-    "detalhe": "Ponto de encontro com Valentina"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Pós-missão",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Valentina",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Valentina",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-06T04:55:57+00:00",
-  "atualizado": "2026-12-06T04:55:57+00:00",
-  "status": "retido"
  },
  {
   "id": "car-mclaren-senna",
@@ -9058,37 +9515,6 @@
   "status": "retido"
  },
  {
-  "id": "gun-lista-de-armas-de-fogo-e-equipamentos-de-gta-vi",
-  "titulo": "Lista de Armas de Fogo e Equipamentos de GTA VI",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "O jogo apresenta um vasto arsenal que inclui pistolas, revólveres, submetralhadoras, escopetas, rifles de assalto, rifles táticos, snipers, metralhadoras e explosivos.",
-  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
-  "passos": [
-   "Explore o arsenal de fabricantes como Duke, Girardi, Hawk & Little, Klose, Kozlov, Schlamm, Shrewsbury, Vom Feuer e Wortham."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-04T08:59:08+00:00",
-  "atualizado": "2026-12-04T08:59:08+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-armas-brancas-em-leonida",
   "titulo": "Armas Brancas em Leonida",
   "categoria": "gun",
@@ -11827,43 +12253,6 @@
     "nome": "Local não especificado no texto",
     "onde": "Mapa de Leonida",
     "detalhe": "Consulte o timestamp 2:19."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo usa Clickbait. Conteúdo especulativo sobre GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=VpoJELcX5_E",
-    "autor": "Aiming4Gaming",
-    "titulo": "13 Secret Weapon Locations You NEED To Find In GTA 6!",
-    "video_id": "VpoJELcX5_E",
-    "imagem": "https://i.ytimg.com/vi/VpoJELcX5_E/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-03T01:54:33+00:00",
-  "atualizado": "2026-12-03T01:54:33+00:00",
-  "status": "retido"
- },
- {
-  "id": "gun-faca-de-combate-do-soldado",
-  "titulo": "Faca de Combate do Soldado",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Arma branca para combate corpo a corpo.",
-  "resumo_original": "Melee weapon for close quarters combat.",
-  "passos": [
-   "Vá até o local indicado no vídeo."
-  ],
-  "locais": [
-   {
-    "nome": "Local não especificado no texto",
-    "onde": "Mapa de Leonida",
-    "detalhe": "Consulte o timestamp 2:46."
    }
   ],
   "dificuldade": 1,
@@ -43093,44 +43482,6 @@
     "nome": "Soldier's Combat Knife",
     "onde": "Consultar timestamp 07:48",
     "detalhe": "Faca única"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "curto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo de procedência duvidosa.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kSByFdB_KQ8",
-    "autor": "100% Guides",
-    "titulo": "GTA 6 10 Unique Weapon Locations (Legendary Weapon Variants)",
-    "video_id": "kSByFdB_KQ8",
-    "imagem": "https://i.ytimg.com/vi/kSByFdB_KQ8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:04:54+00:00",
-  "atualizado": "2026-11-23T05:04:54+00:00",
-  "status": "retido"
- },
- {
-  "id": "gun-turnt-nipper-38",
-  "titulo": "Turnt Nipper .38",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Pistola variante Turnt Nipper.",
-  "resumo_original": "Turnt Nipper .38 (Pistol) 09:36",
-  "passos": [
-   "Vá até o local indicado no guia em 09:36.",
-   "Colete a arma."
-  ],
-  "locais": [
-   {
-    "nome": "Turnt Nipper .38",
-    "onde": "Consultar timestamp 09:36",
-    "detalhe": "Pistola única"
    }
   ],
   "dificuldade": 1,
