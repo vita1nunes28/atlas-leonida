@@ -1,5 +1,418 @@
 [
  {
+  "id": "car-supercarro-grotti-cheeta-desafio-secreto",
+  "titulo": "Supercarro Grotti Cheeta (Desafio Secreto)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um supercarro exclusivo que pode ser obtido gratuitamente ao completar um desafio de caça a murais espalhados pelo mapa.",
+  "resumo_original": "Desafio escondido no GTA 6 que recompensa você com um supercarro totalmente grátis, já registrado no seu nome e com garagem própria.",
+  "passos": [
+   "Ative o desafio através de um anúncio na rede social dentro do jogo.",
+   "Fotografe cinco murais espalhados pelo mapa.",
+   "Localize o trem grafitado (conforme indicado no vídeo do autor).",
+   "Desbloqueie a garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Cinco murais",
+    "onde": "Espalhados pelo mapa",
+    "detalhe": "Localizações detalhadas no vídeo original."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo apresenta um conteúdo sobre GTA 6 que, até o momento, não possui confirmação oficial ou registros comprovados em guias de jogabilidade, tratando-se de uma alegação sem provas externas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=XESkYzPlc6E",
+    "autor": "Max Vianna",
+    "titulo": "NÃO PERCA ESSE SUPERCARRO SECRETO GRÁTIS! - Cheeta Grotti 1010 - GTA 6",
+    "video_id": "XESkYzPlc6E",
+    "imagem": "https://i.ytimg.com/vi/XESkYzPlc6E/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T08:44:30+00:00",
+  "atualizado": "2026-12-06T08:44:30+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-cofre-secreto-em-residencia",
+  "titulo": "Cofre Secreto em Residência",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Localização secreta contendo dinheiro para farmar valores elevados.",
+  "resumo_original": "Secret Location Makes Millions",
+  "passos": [
+   "Encontre o cofre dentro da residência exibida no vídeo",
+   "Interaja com o cofre utilizando o botão indicado (A) para coletar o dinheiro"
+  ],
+  "locais": [
+   {
+    "nome": "Residência com Cofre",
+    "onde": "Interior de uma casa",
+    "detalhe": "O cofre está localizado em uma estante ou gabinete próximo a um micro-ondas"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto e genérico, não identificando geograficamente o local exato no mapa de Leonida, além de usar títulos sensacionalistas comuns em vídeos de clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yXRCv5KnqUo",
+    "autor": "Monolithic",
+    "titulo": "GTA 6 Secret Location Makes Millions..",
+    "video_id": "yXRCv5KnqUo",
+    "imagem": "https://i.ytimg.com/vi/yXRCv5KnqUo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T08:44:26+00:00",
+  "atualizado": "2026-12-06T08:44:26+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pfister-growler-versao-rosa-da-vanessa",
+  "titulo": "Pfister Growler (Versão Rosa da Vanessa)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo exclusivo na cor rosa associado à personagem Vanessa, disponível no Capítulo 3.",
+  "resumo_original": "Vanessa's Pink Pfister Growler",
+  "passos": [
+   "Obtenha o veículo durante o Capítulo 3 antes de progredir para o Capítulo 4."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "",
+    "detalhe": "Localização não detalhada no texto fonte."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo fonte menciona itens sem fornecer localizações específicas, passos ou guias práticos, tratando-se apenas de uma lista de citados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zd2dON2zcQs",
+    "autor": "Hazard",
+    "titulo": "GTA 6 Chapter 3: 15 Unique Items, Secrets, Gear & Weapons You NEED to Get (Complete Guide)",
+    "video_id": "zd2dON2zcQs",
+    "imagem": "https://i.ytimg.com/vi/zd2dON2zcQs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T08:44:22+00:00",
+  "atualizado": "2026-12-06T08:44:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-1922-monty-s-legendary-pistol",
+  "titulo": "Pistola 1922 (Monty's Legendary Pistol)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma lendária que pertence a Monty, disponível para obtenção no Capítulo 3.",
+  "resumo_original": "Monty's legendary 1922 Pistol",
+  "passos": [
+   "Adquira a arma lendária antes de avançar para o Capítulo 4."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "",
+    "detalhe": "Localização não detalhada no texto fonte."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo fonte menciona itens sem fornecer localizações específicas, passos ou guias práticos, tratando-se apenas de uma lista de citados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zd2dON2zcQs",
+    "autor": "Hazard",
+    "titulo": "GTA 6 Chapter 3: 15 Unique Items, Secrets, Gear & Weapons You NEED to Get (Complete Guide)",
+    "video_id": "zd2dON2zcQs",
+    "imagem": "https://i.ytimg.com/vi/zd2dON2zcQs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T08:44:22+00:00",
+  "atualizado": "2026-12-06T08:44:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-rifle-de-precisao-ff-sr-internal-affairs",
+  "titulo": "Rifle de Precisão FF-SR (Internal Affairs)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Rifle de precisão de alta potência, descrito como devastador.",
+  "resumo_original": "Internal Affairs FF-SR sniper rifle",
+  "passos": [
+   "Obtenha o rifle durante as missões do Capítulo 3."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "",
+    "detalhe": "Localização não detalhada no texto fonte."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo fonte menciona itens sem fornecer localizações específicas, passos ou guias práticos, tratando-se apenas de uma lista de citados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zd2dON2zcQs",
+    "autor": "Hazard",
+    "titulo": "GTA 6 Chapter 3: 15 Unique Items, Secrets, Gear & Weapons You NEED to Get (Complete Guide)",
+    "video_id": "zd2dON2zcQs",
+    "imagem": "https://i.ytimg.com/vi/zd2dON2zcQs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T08:44:22+00:00",
+  "atualizado": "2026-12-06T08:44:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-lendarias-no-armazem-secreto",
+  "titulo": "Armas Lendárias no Armazém Secreto",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização de um armazém secreto com duas armas raras: a pistola Kalinga .50 e o rifle M306 TMR.",
+  "resumo_original": "GTA 6 secret warehouse next to Black Eagle in Balsero. Two weapons inside: the Black Eagle Import Kalinga .50 in the office safe and the M306 TMR marksman rifle.",
+  "passos": [
+   "Vá até o armazém localizado próximo à empresa Black Eagle em Balsero.",
+   "Elimine os guardas que estão protegendo a área externa.",
+   "Entre no armazém e procure pelo rifle M306 TMR dentro de uma maleta no chão.",
+   "Para obter a Kalinga .50, acesse o cofre no escritório utilizando o código 031462."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém Secreto em Balsero",
+    "onde": "Balsero",
+    "detalhe": "Próximo à empresa Black Eagle."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O conteúdo é apresentado como gameplay de GTA 6, mas a autenticidade das armas e localizações deve ser verificada, pois existem muitos mods e vídeos enganosos sobre GTA 6 circulando.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Wn5j1fQNBG0",
+    "autor": "Antibase",
+    "titulo": "GTA 6 Secret Warehouse Legendary Weapons Location | GTA 6 Gameplay",
+    "video_id": "Wn5j1fQNBG0",
+    "imagem": "https://i.ytimg.com/vi/Wn5j1fQNBG0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T08:44:17+00:00",
+  "atualizado": "2026-12-06T08:44:17+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-farm-de-dinheiro-via-drifting",
+  "titulo": "Farm de Dinheiro via Drifting",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Realize manobras de drift com veículos para acumular recompensas em dinheiro exibidas na tela.",
+  "resumo_original": "Drift to earn money rewards during gameplay.",
+  "passos": [
+   "Utilize um veículo para realizar drifts pelas ruas.",
+   "Aguarde o contador de recompensa aparecer na tela com o valor ganho."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 67200,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo mostra apenas um valor de ganho (+ $67,200) sem explicar o método, local específico ou contexto de missão, tornando a eficácia duvidosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-MfeZv6qVWM",
+    "autor": "8eetris",
+    "titulo": "The BEST Way To Make Money In GTA 6 Chapter 3 (Fast & Easy) 😱🔥",
+    "video_id": "-MfeZv6qVWM",
+    "imagem": "https://i.ytimg.com/vi/-MfeZv6qVWM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T08:43:26+00:00",
+  "atualizado": "2026-12-06T08:43:26+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-lista-de-carros-de-luxo-do-randy",
+  "titulo": "Lista de Carros de Luxo do Randy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Coleção de carros raros e superesportivos espalhados pelo estado de Leonida e Vice City para completar uma missão de busca.",
+  "resumo_original": "Stealing ALL of Randy's Wish List cars in GTA 6 and unlocking the final reward!",
+  "passos": [
+   "Rastreie os veículos da lista do Randy por Vice City e Leonida",
+   "Obtenha os veículos luxuosos e superesportivos"
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma peça de entretenimento (clickbait) e não apresenta jogabilidade real de GTA 6, visto que o jogo ainda não foi lançado. O carro na imagem é uma edição personalizada (mod) de um Lamborghini Huracan Sterrato, possivelmente de outro jogo da franquia.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gO7R1VQnmE0",
+    "autor": "Hollow",
+    "titulo": "I Stole Every Rare Car in GTA 6 for THIS..",
+    "video_id": "gO7R1VQnmE0",
+    "imagem": "https://i.ytimg.com/vi/gO7R1VQnmE0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T08:43:21+00:00",
+  "atualizado": "2026-12-06T08:43:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-missao-supply-demand",
+  "titulo": "Missão Supply & Demand",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Missão final liberada após completar a coleta da lista de carros do Randy.",
+  "resumo_original": "complete the final \"Supply & Demand\" missions",
+  "passos": [
+   "Finalize a lista de carros do Randy",
+   "Inicie a missão Supply & Demand"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Conteúdo fictício. Não há confirmação oficial ou evidência de que esta missão exista em GTA 6 conforme descrito no vídeo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gO7R1VQnmE0",
+    "autor": "Hollow",
+    "titulo": "I Stole Every Rare Car in GTA 6 for THIS..",
+    "video_id": "gO7R1VQnmE0",
+    "imagem": "https://i.ytimg.com/vi/gO7R1VQnmE0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T08:43:21+00:00",
+  "atualizado": "2026-12-06T08:43:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartas-colecionaveis-vice-city-manatees",
+  "titulo": "Cartas Colecionáveis: Vice City Manatees",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Conjunto de 24 cartas colecionáveis espalhadas pelo mapa do jogo.",
+  "resumo_original": "All Collectible Card Locations for the \"Vice City Manatees\" Collectible Cards Set.",
+  "passos": [
+   "Localize e colete as 24 cartas individuais que compõem o set 'Vice City Manatees' espalhadas pelo jogo."
+  ],
+  "locais": [
+   {
+    "nome": "Georgie Macklerath (Silver)",
+    "onde": "Mundo aberto",
+    "detalhe": "Referência temporal: 0:00"
+   },
+   {
+    "nome": "Georgie Macklerath (Bronze)",
+    "onde": "Mundo aberto",
+    "detalhe": "Referência temporal: 0:33"
+   },
+   {
+    "nome": "Anthony Ross (Green)",
+    "onde": "Mundo aberto",
+    "detalhe": "Referência temporal: 1:04"
+   },
+   {
+    "nome": "Dominic Brizzolato (Gold)",
+    "onde": "Mundo aberto",
+    "detalhe": "Referência temporal: 1:26"
+   },
+   {
+    "nome": "Tusi Taufau (Pink)",
+    "onde": "Mundo aberto",
+    "detalhe": "Referência temporal: 1:55"
+   },
+   {
+    "nome": "Manniken Stills",
+    "onde": "Mundo aberto",
+    "detalhe": "Referência temporal: 3:08"
+   },
+   {
+    "nome": "Dominic Brizzolato (Silver)",
+    "onde": "Mundo aberto",
+    "detalhe": "Referência temporal: 3:33"
+   },
+   {
+    "nome": "Gouwan Marcus",
+    "onde": "Mundo aberto",
+    "detalhe": "Referência temporal: 3:58"
+   },
+   {
+    "nome": "Georgie Macklerath (Gold)",
+    "onde": "Mundo aberto",
+    "detalhe": "Referência temporal: 4:40"
+   },
+   {
+    "nome": "Maleek Rivers (Silver)",
+    "onde": "Mundo aberto",
+    "detalhe": "Referência temporal: 5:12"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=CGU1kPRB08g",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Vice City Manatees - All Collectible Cards Locations Guide",
+    "video_id": "CGU1kPRB08g",
+    "imagem": "https://i.ytimg.com/vi/CGU1kPRB08g/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T08:43:16+00:00",
+  "atualizado": "2026-12-06T08:43:16+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "heist-hospedagem-no-y-hotel",
   "titulo": "Hospedagem no Y Hotel",
   "categoria": "heist",
