@@ -1,5 +1,654 @@
 [
  {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
+  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
+  "passos": [
+   "Ser recrutado pelo criminoso Raul Bautista",
+   "Planejar a operação com a equipe",
+   "Executar o assalto ao banco Sinfrontera"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-06T12:47:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltrar-se na organização de Kordell Grant",
+   "Coletar informações sobre a segurança",
+   "Executar o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-06T12:47:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-a-loja-de-emprestimos-payday-loan",
+  "titulo": "Roubo a Loja de Empréstimos (Payday Loan)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Assalto a lojas de empréstimo focando no valor de ganho mencionado.",
+  "resumo_original": "Payday loan store robbery ($17,460)",
+  "passos": [
+   "Entre no estabelecimento.",
+   "Neutralize a segurança ou ameace os funcionários.",
+   "Colete o montante de $17.460."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 17460,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bcBLntak24g",
+    "autor": "BennyCentral",
+    "titulo": "GTA 6 - 50 HUGE Robbery Tips You NEED to Know (Banks, Vaults & Stores)",
+    "video_id": "bcBLntak24g",
+    "imagem": "https://i.ytimg.com/vi/bcBLntak24g/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T20:49:15+00:00",
+  "atualizado": "2026-12-06T12:47:12+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-coleta-no-visitor-center",
+  "titulo": "Coleta no Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Missão de coleta de uma bolsa no centro de visitantes que culmina em confronto policial.",
+  "resumo_original": "Retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Vá até o Grassrivers Visitor Center",
+   "Recupere a bolsa",
+   "Fuja da emboscada policial"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T20:46:13+00:00",
+  "atualizado": "2026-12-06T12:47:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-missao-do-mural-1010",
+  "titulo": "Missão do Mural 1010",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Missão secundária necessária para obter um veículo exclusivo e garagem. Deve ser iniciada no começo do Capítulo 3 antes que desapareça devido ao progresso da história.",
+  "resumo_original": "Gatilho de como você consegue ativar a missão do mural 1010. É preciso pegar logo no começo do capítulo 3 do GTA 6 pois de acordo com o progresso a missão vai sumir.",
+  "passos": [
+   "Ative a missão no início do Capítulo 3.",
+   "Visite os cinco locais indicados para completar as etapas do mural.",
+   "Finalize a sequência para liberar o veículo e a garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Localizações do Mural",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Cinco pontos de interesse espalhados pelo mapa, conforme mostrado nos carimbos de tempo do vídeo (01:37, 02:22, 03:14, 04:02, 05:05)."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Aprox. 7 minutos de execução",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O GTA 6 ainda não foi lançado. O conteúdo do vídeo descreve mecânicas de um jogo que não existe publicamente, tratando-se de especulação ou conteúdo fictício/modificado apresentado como real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vd_DirWDDYs",
+    "autor": "Enoah Games",
+    "titulo": "GTA 6 - PEGUE antes que SUMA! CARRO E GARAGEM GRÁTIS PERDÍVEIS |Todas as localizações do Mural 1010!",
+    "video_id": "vd_DirWDDYs",
+    "imagem": "https://i.ytimg.com/vi/vd_DirWDDYs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T12:46:52+00:00",
+  "atualizado": "2026-12-06T12:46:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-95-grotti-cheetah-1010-grotti",
+  "titulo": "Carro: '95 Grotti Cheetah (1010 Grotti)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Super carro obtido através da conclusão da missão do Mural 1010.",
+  "resumo_original": "Super carro '95 Grotti Cheetah também conhecido com 1010 Grotti.",
+  "passos": [
+   "Complete a missão do Mural 1010 no início do Capítulo 3."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem",
+    "onde": "Leonida",
+    "detalhe": "Local de recompensa final da missão (05:45)."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O GTA 6 ainda não foi lançado. Trata-se de um conteúdo fictício ou modificado, já que o jogo mencionado não está disponível para verificação das informações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vd_DirWDDYs",
+    "autor": "Enoah Games",
+    "titulo": "GTA 6 - PEGUE antes que SUMA! CARRO E GARAGEM GRÁTIS PERDÍVEIS |Todas as localizações do Mural 1010!",
+    "video_id": "vd_DirWDDYs",
+    "imagem": "https://i.ytimg.com/vi/vd_DirWDDYs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T12:46:52+00:00",
+  "atualizado": "2026-12-06T12:46:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assaltos-a-bancos-lojas-e-joalherias",
+  "titulo": "Assaltos a Bancos, Lojas e Joalherias",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia geral sobre como realizar assaltos a estabelecimentos, incluindo bancos e joalherias para maximizar os lucros.",
+  "resumo_original": "Banken, Juwelier und Läden ausrauben für maximale Beute.",
+  "passos": [
+   "Planeje o local do assalto",
+   "Execute o roubo",
+   "Gerencie a fuga da polícia",
+   "Venda a mercadoria nos receptadores (Hehler)"
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma especulação/análise baseada em trailers e boatos, não há prova de mecânicas de jogo reais no conteúdo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TY7V9UB-T-Q",
+    "autor": "JULEX",
+    "titulo": "GTA 6: Der Heist Guide | Banken ausrauben, beste Waffe & Polizei",
+    "video_id": "TY7V9UB-T-Q",
+    "imagem": "https://i.ytimg.com/vi/TY7V9UB-T-Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T12:46:46+00:00",
+  "atualizado": "2026-12-06T12:46:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-jammer-de-pacote-de-tinta",
+  "titulo": "Jammer de Pacote de Tinta",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Ferramenta essencial (Credit Check) para evitar que o dinheiro roubado seja inutilizado por pacotes de tinta nos cofres.",
+  "resumo_original": "Dye pack jammer (Credit Check) to prevent loot from being ruined.",
+  "passos": [
+   "Obtenha o item Credit Check antes de realizar assaltos a bancos para garantir a integridade do dinheiro."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=X6d_APlazFg",
+    "autor": "SMAX",
+    "titulo": "GTA 6 Bank Robbery Guide: Stealth Banks to $150K Vaults (In Order)",
+    "video_id": "X6d_APlazFg",
+    "imagem": "https://i.ytimg.com/vi/X6d_APlazFg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T12:46:39+00:00",
+  "atualizado": "2026-12-06T12:46:39+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-a-bancos-modo-furtivo",
+  "titulo": "Assalto a Bancos (Modo Furtivo)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para realizar uma rota de cinco bancos sem acionar a polícia ou alarmes.",
+  "resumo_original": "Five-bank loop using stealth to avoid cops and alarms.",
+  "passos": [
+   "Utilize a abordagem furtiva entrando pelos fundos.",
+   "Evite ser detectado para não acionar a polícia.",
+   "Complete a rota otimizada de cinco bancos conforme indicado no guia."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=X6d_APlazFg",
+    "autor": "SMAX",
+    "titulo": "GTA 6 Bank Robbery Guide: Stealth Banks to $150K Vaults (In Order)",
+    "video_id": "X6d_APlazFg",
+    "imagem": "https://i.ytimg.com/vi/X6d_APlazFg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T12:46:39+00:00",
+  "atualizado": "2026-12-06T12:46:39+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-cofres-de-alto-valor",
+  "titulo": "Cofres de Alto Valor",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Assaltos a grandes cofres com potencial de rendimento de até $150.000.",
+  "resumo_original": "Big vaults paying up to $150,000.",
+  "passos": [
+   "Identifique o cofre alvo.",
+   "Evite explodir o cofre de forma inadequada para não reduzir a recompensa pela metade.",
+   "Realize a troca de veículos na garagem durante a fuga."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 150000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=X6d_APlazFg",
+    "autor": "SMAX",
+    "titulo": "GTA 6 Bank Robbery Guide: Stealth Banks to $150K Vaults (In Order)",
+    "video_id": "X6d_APlazFg",
+    "imagem": "https://i.ytimg.com/vi/X6d_APlazFg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T12:46:39+00:00",
+  "atualizado": "2026-12-06T12:46:39+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-van-de-transporte-de-valores",
+  "titulo": "Van de Transporte de Valores",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Localização e roubo de vans de transporte de dinheiro sem precisar pagar pela dica de $10.000 de Yasmani.",
+  "resumo_original": "Finding the vault van without paying Yasmani's $10,000 tip.",
+  "passos": [
+   "Localize a van de transporte de valores no mapa.",
+   "Realize a abordagem e o roubo do veículo."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=X6d_APlazFg",
+    "autor": "SMAX",
+    "titulo": "GTA 6 Bank Robbery Guide: Stealth Banks to $150K Vaults (In Order)",
+    "video_id": "X6d_APlazFg",
+    "imagem": "https://i.ytimg.com/vi/X6d_APlazFg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T12:46:39+00:00",
+  "atualizado": "2026-12-06T12:46:39+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-venda-de-itens-roubados",
+  "titulo": "Venda de Itens Roubados",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Dica sobre como lucrar com a venda do espólio sem perder grande parte do valor com intermediários.",
+  "resumo_original": "Selling loot and avoiding losses by using Lucia as a fence.",
+  "passos": [
+   "Evite usar Lucia para vender seus itens, pois pode custar mais da metade do valor total do lucro."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=X6d_APlazFg",
+    "autor": "SMAX",
+    "titulo": "GTA 6 Bank Robbery Guide: Stealth Banks to $150K Vaults (In Order)",
+    "video_id": "X6d_APlazFg",
+    "imagem": "https://i.ytimg.com/vi/X6d_APlazFg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T12:46:39+00:00",
+  "atualizado": "2026-12-06T12:46:39+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-armas-lendarias-ocultas",
+  "titulo": "Armas Lendárias Ocultas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O vídeo alega listar diversas armas secretas e lendárias espalhadas pelo mapa de GTA 6, incluindo pistolas, espingardas e rifles de precisão com supressores.",
+  "resumo_original": "There are a ton of secret legendary unique weapons hidden around the map in GTA 6, so here are the best weapons out of those, and their locations.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza clickbait comum sobre um jogo que ainda não foi lançado. As imagens parecem ser manipulações ou conteúdos de outros jogos, não havendo evidências reais de gameplay de GTA 6 ou da existência dessas armas no título ainda não publicado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QgbFm0SIeAE",
+    "autor": "Astrosive",
+    "titulo": "Secret Legendary Weapons Everyone Should Be Using in GTA 6",
+    "video_id": "QgbFm0SIeAE",
+    "imagem": "https://i.ytimg.com/vi/QgbFm0SIeAE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TA2Y7d3tbaU",
+    "autor": "TheRealGhost",
+    "titulo": "3 Hidden Legendary Weapons In GTA 6 Find These Now 😮 #GTAVI",
+    "video_id": "TA2Y7d3tbaU",
+    "imagem": "https://i.ytimg.com/vi/TA2Y7d3tbaU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T01:55:42+00:00",
+  "atualizado": "2026-12-06T12:46:31+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-dicas-para-campos-de-tiro",
+  "titulo": "Dicas para Campos de Tiro",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Guia detalhado com dicas, truques e detonados para obter medalha de ouro em todos os desafios dos campos de tiro do jogo.",
+  "resumo_original": "Gold-medal walkthroughs and tips to help you beat each shooting range challenge.",
+  "passos": [
+   "Acesse os desafios nos campos de tiro espalhados pelo mapa",
+   "Siga as orientações específicas para cada cenário (Saloon, Hunting, Zombie, Cops and Robbers, Market, Alien, Griffen, 3-point, Hook, Loop, Compound, Villa Compound)",
+   "Aplique as dicas de mira e otimização para atingir a pontuação de ouro"
+  ],
+  "locais": [
+   {
+    "nome": "Vários Campos de Tiro",
+    "onde": "Mapa do jogo",
+    "detalhe": "Saloon, Hunting, Zombie, Cops and Robbers, Market, Alien, Griffen, 3-point, Hook, Loop, Compound e Villa Compound"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Varia conforme o desafio",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um jogo que ainda não foi lançado oficialmente (GTA 6). O conteúdo deve ser considerado especulativo ou baseado em vazamentos/mods, não refletindo o jogo real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QEEARdaYyxQ",
+    "autor": "Caveman Gaming ",
+    "titulo": "GTA 6 Best Weapons & Gold at Every Shooting Range",
+    "video_id": "QEEARdaYyxQ",
+    "imagem": "https://i.ytimg.com/vi/QEEARdaYyxQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T12:46:26+00:00",
+  "atualizado": "2026-12-06T12:46:26+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-caminhonete-classica-restaurada-declasse-applesauce-bobcat",
+  "titulo": "Caminhonete Clássica Restaurada (Declasse Applesauce Bobcat)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Uma caminhonete 1955 customizada nas cores vermelho e branco, escondida dentro de uma garagem.",
+  "resumo_original": "Custom red and white 1955 pickup truck hidden inside a garage.",
+  "passos": [
+   "Vá até o Farmer Scrumpy's Red Apple Orchard.",
+   "Procure pela garagem no local para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Farmer Scrumpy's Red Apple Orchard",
+    "onde": "Garage",
+    "detalhe": "Dentro de uma garagem no pomar."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se trata de uma especulação ou criação de fãs (clickbait), dado que o GTA VI ainda não foi lançado e não há provas reais da existência desse veículo ou local no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9cGoqWmYyGE",
+    "autor": "Sota GTA ",
+    "titulo": "HOW to FIND the SECRET RESTORED 1955 CLASSIC TRUCK in GTA 6! #gta6 #gta6cars #shorts",
+    "video_id": "9cGoqWmYyGE",
+    "imagem": "https://i.ytimg.com/vi/9cGoqWmYyGE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T12:46:16+00:00",
+  "atualizado": "2026-12-06T12:46:16+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-mammoth-patriot-92",
+  "titulo": "Mammoth Patriot '92",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo off-road militar raro inspirado no Hummer H1/Humvee.",
+  "resumo_original": "RARE Mammoth Patriot '92 military off-road vehicle inspired by the Hummer H1.",
+  "passos": [
+   "Explore o mapa de Leonida para encontrar este veículo escondido."
+  ],
+  "locais": [
+   {
+    "nome": "Leonida",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Localização exata não especificada no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo/clickbait. O título e a descrição prometem uma localização, mas o vídeo não apresenta o processo de encontro ou as coordenadas geográficas no mapa do jogo, apenas exibe imagens estáticas do modelo do veículo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rBetedFduYg",
+    "autor": "CONE 11",
+    "titulo": "GTA 6 - RARE Mammoth Patriot '92 Location! (Hummer H1/Humvee)",
+    "video_id": "rBetedFduYg",
+    "imagem": "https://i.ytimg.com/vi/rBetedFduYg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T12:46:09+00:00",
+  "atualizado": "2026-12-06T12:46:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-rainbow-gold-rolex",
+  "titulo": "Rainbow Gold Rolex",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Item colecionável raro de relógio de ouro estilo arco-íris.",
+  "resumo_original": "How to find the RAREST RAINBOW GOLD ROLEX in GTA 6",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; o conteúdo não apresenta localização, método de obtenção ou prova real da existência do item no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bgo3gJJgXsU",
+    "autor": "Cinco GTA",
+    "titulo": "How to find the RAREST RAINBOW GOLD ROLEX in GTA 6 + $10,000 Collectible Card⌚️💳",
+    "video_id": "bgo3gJJgXsU",
+    "imagem": "https://i.ytimg.com/vi/bgo3gJJgXsU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T12:45:59+00:00",
+  "atualizado": "2026-12-06T12:45:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-collectible-card",
+  "titulo": "Collectible Card",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Carta colecionável no valor de $10.000.",
+  "resumo_original": "$10,000 Collectible Card",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 10000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; o conteúdo não apresenta localização, método de obtenção ou prova real da existência do item no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bgo3gJJgXsU",
+    "autor": "Cinco GTA",
+    "titulo": "How to find the RAREST RAINBOW GOLD ROLEX in GTA 6 + $10,000 Collectible Card⌚️💳",
+    "video_id": "bgo3gJJgXsU",
+    "imagem": "https://i.ytimg.com/vi/bgo3gJJgXsU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T12:45:59+00:00",
+  "atualizado": "2026-12-06T12:45:59+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-supercarro-grotti-cheeta-desafio-secreto",
   "titulo": "Supercarro Grotti Cheeta (Desafio Secreto)",
   "categoria": "car",
@@ -3142,84 +3791,6 @@
   "dificuldade": 2,
   "tempo": "Capítulo 1",
   "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-05T16:41:34+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
-  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
-  "passos": [
-   "Ser recrutado pelo criminoso Raul Bautista",
-   "Planejar a operação com a equipe",
-   "Executar o assalto ao banco Sinfrontera"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 3",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-05T16:41:34+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltrar-se na organização de Kordell Grant",
-   "Coletar informações sobre a segurança",
-   "Executar o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
   "spoiler": true,
   "confianca": "alta",
   "alerta": "",
@@ -7906,47 +8477,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-roubo-a-loja-de-emprestimos-payday-loan",
-  "titulo": "Roubo a Loja de Empréstimos (Payday Loan)",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Assalto a lojas de empréstimo focando no valor de ganho mencionado.",
-  "resumo_original": "Payday loan store robbery ($17,460)",
-  "passos": [
-   "Entre no estabelecimento.",
-   "Neutralize a segurança ou ameace os funcionários.",
-   "Colete o montante de $17.460."
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 17460,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=bcBLntak24g",
-    "autor": "BennyCentral",
-    "titulo": "GTA 6 - 50 HUGE Robbery Tips You NEED to Know (Banks, Vaults & Stores)",
-    "video_id": "bcBLntak24g",
-    "imagem": "https://i.ytimg.com/vi/bcBLntak24g/hqdefault.jpg"
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-29T20:49:15+00:00",
-  "atualizado": "2026-12-04T08:59:13+00:00",
-  "status": "confirmado"
- },
- {
   "id": "heist-roubo-ao-delights",
   "titulo": "Roubo ao Delights",
   "categoria": "heist",
@@ -9327,35 +9857,6 @@
   ],
   "criado": "2026-12-04T01:55:47+00:00",
   "atualizado": "2026-12-04T01:55:47+00:00",
-  "status": "retido"
- },
- {
-  "id": "gun-armas-lendarias-ocultas",
-  "titulo": "Armas Lendárias Ocultas",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "O vídeo alega listar diversas armas secretas e lendárias espalhadas pelo mapa de GTA 6, incluindo pistolas, espingardas e rifles de precisão com supressores.",
-  "resumo_original": "There are a ton of secret legendary unique weapons hidden around the map in GTA 6, so here are the best weapons out of those, and their locations.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo utiliza clickbait comum sobre um jogo que ainda não foi lançado. As imagens parecem ser manipulações ou conteúdos de outros jogos, não havendo evidências reais de gameplay de GTA 6 ou da existência dessas armas no título ainda não publicado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QgbFm0SIeAE",
-    "autor": "Astrosive",
-    "titulo": "Secret Legendary Weapons Everyone Should Be Using in GTA 6",
-    "video_id": "QgbFm0SIeAE",
-    "imagem": "https://i.ytimg.com/vi/QgbFm0SIeAE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-04T01:55:42+00:00",
-  "atualizado": "2026-12-04T01:55:42+00:00",
   "status": "retido"
  },
  {
@@ -26109,45 +26610,6 @@
   ],
   "criado": "2026-11-28T00:50:03+00:00",
   "atualizado": "2026-11-28T00:50:03+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-coleta-no-visitor-center",
-  "titulo": "Coleta no Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Missão de coleta de uma bolsa no centro de visitantes que culmina em confronto policial.",
-  "resumo_original": "Retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Vá até o Grassrivers Visitor Center",
-   "Recupere a bolsa",
-   "Fuja da emboscada policial"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T20:46:13+00:00",
-  "atualizado": "2026-11-27T20:46:13+00:00",
   "status": "retido"
  },
  {
