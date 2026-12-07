@@ -1,5 +1,1029 @@
 [
  {
+  "id": "farm-cheat-dinheiro-250-000",
+  "titulo": "Cheat: Dinheiro ($250.000)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Receba instantaneamente $250.000.",
+  "resumo_original": "Instantly gives you $250,000.",
+  "passos": [
+   "Complete a história principal",
+   "Abra o celular no jogo",
+   "Segure L1 + R1",
+   "Insira: Cima, Direita, Baixo, Esquerda, Cima, Esquerda, Baixo, Direita"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Pós-jogo",
+  "ganho": 250000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Cheats_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Cheats in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-07T20:50:01+00:00",
+  "atualizado": "2026-12-07T20:50:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-cheat-municao-maxima",
+  "titulo": "Cheat: Munição Máxima",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Enche toda a sua munição ao máximo.",
+  "resumo_original": "Fills all ammo to maximum",
+  "passos": [
+   "Conquiste 25 medalhas de bronze ou superior nos estandes de tiro",
+   "Abra o celular no jogo",
+   "Segure L1 + R1",
+   "Insira: Baixo, Cima, Direita, Baixo, Esquerda, Esquerda, Cima, Cima, Baixo, Esquerda"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Cheats_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Cheats in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-07T20:50:01+00:00",
+  "atualizado": "2026-12-07T20:50:01+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-veiculo-maibatsu-boomazoom",
+  "titulo": "Veículo: Maibatsu Boomazoom",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Invoca um Maibatsu Boomazoom na sua localização atual.",
+  "resumo_original": "Spawns a Maibatsu Boomazoom at your current location",
+  "passos": [
+   "Complete 5 desafios de compras",
+   "Abra o celular no jogo",
+   "Segure L1 + R1",
+   "Insira: Esquerda, Cima, Direita, Baixo, Esquerda, Esquerda, Cima, Esquerda"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Cheats_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Cheats in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-07T20:50:01+00:00",
+  "atualizado": "2026-12-07T20:50:01+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-veiculo-mtl-pumper",
+  "titulo": "Veículo: MTL Pumper",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Invoca um caminhão MTL Pumper na sua localização atual.",
+  "resumo_original": "Spawns an MTL Pumper at your current location",
+  "passos": [
+   "Descubra o MTL Pumper no menu de Progresso",
+   "Abra o celular no jogo",
+   "Segure L1 + R1",
+   "Insira: Esquerda, Cima, Direita, Baixo, Esquerda, Direita, Direita, Cima"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Cheats_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Cheats in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-07T20:50:01+00:00",
+  "atualizado": "2026-12-07T20:50:01+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-veiculo-hvy-bulldozer",
+  "titulo": "Veículo: HVY Bulldozer",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Invoca um HVY Bulldozer na sua localização atual.",
+  "resumo_original": "Spawns an HVY Bulldozer at your current location",
+  "passos": [
+   "Descubra o HVY Bulldozer no menu de Progresso",
+   "Abra o celular no jogo",
+   "Segure L1 + R1",
+   "Insira: Esquerda, Cima, Direita, Baixo, Esquerda, Direita, Direita, Baixo"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Cheats_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Cheats in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-07T20:50:01+00:00",
+  "atualizado": "2026-12-07T20:50:01+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-esconderijo-contra-nivel-6-de-procurado",
+  "titulo": "Esconderijo contra Nível 6 de Procurado",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Existe uma porta escondida em um bunker subterrâneo na região de Grassrivers que permite escapar de um nível 6 de procurado, onde a fuga é normalmente impossível.",
+  "resumo_original": "It is possible to escape a 6-star wanted level, by going to and entering an underground bunker in Grassrivers Big Pine Coastal Forest Preservation.",
+  "passos": [
+   "Vá até a Big Pine Coastal Forest Preservation em Grassrivers.",
+   "Localize a porta escondida e entre no bunker subterrâneo."
+  ],
+  "locais": [
+   {
+    "nome": "Bunker Subterrâneo",
+    "onde": "Big Pine Coastal Forest Preservation, Grassrivers",
+    "detalhe": "Acesso via porta escondida"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Imediato após entrada",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "A fonte cita que o nível 6 é tecnicamente impossível de escapar conforme o jogo, mas aponta um vídeo de gameplay como prova dessa exceção específica.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Wanted_Level_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Wanted Level in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-07T20:49:55+00:00",
+  "atualizado": "2026-12-07T20:49:55+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-sistema-de-rastreamento-de-veiculos",
+  "titulo": "Sistema de Rastreamento de Veículos",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Identifique rastreadores em veículos roubados usando o aplicativo WAiNK no celular do jogo.",
+  "resumo_original": "Vehicles can be scanned using the WAiNK application on the in-game phone",
+  "passos": [
+   "Use o aplicativo WAiNK para escanear o veículo.",
+   "Verifique se o rastreador é 'Nenhum', 'Padrão' ou 'Avançado'.",
+   "Aja de acordo com o tipo de rastreador identificado."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Vehicles_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Vehicles in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-07T20:49:41+00:00",
+  "atualizado": "2026-12-07T20:49:41+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-veiculos-sem-rastreamento",
+  "titulo": "Veículos sem Rastreamento",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículos sem rastreador não disparam alertas policiais e podem ser vendidos ou registrados imediatamente.",
+  "resumo_original": "Vehicles without a tracking device can be driven without triggering the tracker-related police alerts",
+  "passos": [
+   "Escaneie o veículo via WAiNK.",
+   "Confirme a ausência de rastreador.",
+   "Leve o veículo a um comprador, como o Moses, ou registre-o."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Vehicles_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Vehicles in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-07T20:49:41+00:00",
+  "atualizado": "2026-12-07T20:49:41+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-veiculos-com-rastreamento-padrao",
+  "titulo": "Veículos com Rastreamento Padrão",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículos com rastreador padrão bloqueiam modificações até serem registrados em uma oficina Pay 'n' Spray.",
+  "resumo_original": "A standard tracker restricts modification of a stolen vehicle until it has been registered to the player.",
+  "passos": [
+   "Identifique o rastreador padrão via WAiNK.",
+   "Dirija-se a um estabelecimento Pay 'n' Spray.",
+   "Registre o veículo para liberar modificações."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Vehicles_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Vehicles in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-07T20:49:41+00:00",
+  "atualizado": "2026-12-07T20:49:41+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-suposto-glitch-de-dinheiro-infinito",
+  "titulo": "Suposto Glitch de Dinheiro Infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar itens de valor (bolsas) e ganhar dinheiro vendendo-os repetidamente.",
+  "resumo_original": "Basta soltar a bolsa no chão, pegar novamente e aproveitar o dinheiro. Depois, é só duplicar elas e vender tudo!",
+  "passos": [
+   "Solte a bolsa no chão.",
+   "Pegue a bolsa novamente.",
+   "Duplique as bolsas.",
+   "Venda os itens para obter dinheiro."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 50000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
+    "autor": "Bubs",
+    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
+    "video_id": "NbplulUtnVk",
+    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
+    "autor": "Bubs",
+    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
+    "video_id": "cokySke2MBg",
+    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
+    "autor": "Xee Gaming",
+    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
+    "video_id": "4dWeuiLuqTA",
+    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
+    "autor": "YTLukeyy",
+    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
+    "video_id": "si_oAlgehIU",
+    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
+    "autor": "Universo Paralelo",
+    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
+    "video_id": "phZPrGW2230",
+    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
+    "autor": "Bosco Play",
+    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
+    "video_id": "UPJhDcC4LD8",
+    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
+    "autor": "MrDalekJD",
+    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
+    "video_id": "Xq7sZpES60w",
+    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
+    "autor": "MrRoflWaffles",
+    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
+    "video_id": "MLYmcKdmpcM",
+    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
+    "video_id": "vMDeoayejkY",
+    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SExkjeDWKls",
+    "autor": "Gugaralho",
+    "titulo": "COMO GANHAR MILHÕES COM ESSE NOVO GLITCH DE DINHEIRO NO GTA 6 (EM MENOS DE 5 MINUTOS)",
+    "video_id": "SExkjeDWKls",
+    "imagem": "https://i.ytimg.com/vi/SExkjeDWKls/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2ZYFiCWQdd4",
+    "autor": "Mercena",
+    "titulo": "GTA 6 - O MELHOR GLITCH DE DINHEIRO INFINITO!!! NOVO após atualização",
+    "video_id": "2ZYFiCWQdd4",
+    "imagem": "https://i.ytimg.com/vi/2ZYFiCWQdd4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IEZ3VkYK7g8",
+    "autor": "AnderLyneGames",
+    "titulo": "O GLITCH DE DINHEIRO INFINITO MAIS TOP DE TODOS! - 1 MILHÃO EM POUCOS MINUTOS APÓS A ATUALIZAÇÃO!",
+    "video_id": "IEZ3VkYK7g8",
+    "imagem": "https://i.ytimg.com/vi/IEZ3VkYK7g8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kZ9OWQ2ao_A",
+    "autor": "OiAvogadro",
+    "titulo": "NEW GTA 6 Unlimited Money Glitch - AFTER PATCH🤑 #GTA6",
+    "video_id": "kZ9OWQ2ao_A",
+    "imagem": "https://i.ytimg.com/vi/kZ9OWQ2ao_A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0vJ3FQUwEbw",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH DE DINERO INFINITO GTA 6 DESPUES DEL PARCHE / TRUCO para VENDER MASIVO en GTA VI",
+    "video_id": "0vJ3FQUwEbw",
+    "imagem": "https://i.ytimg.com/vi/0vJ3FQUwEbw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hWBS6mEwFBk",
+    "autor": "DPJ",
+    "titulo": "*NEW* BEST GTA 6 UNLIMITED MONEY GLITCH After Latest Patch! (NEW FASTER METHOD)",
+    "video_id": "hWBS6mEwFBk",
+    "imagem": "https://i.ytimg.com/vi/hWBS6mEwFBk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vQ9h82dFKKM",
+    "autor": "Astronordico | CanalSaveRoom",
+    "titulo": "🔥 BUG DE DINHEIRO INFINITO NO GTA 6! 💰",
+    "video_id": "vQ9h82dFKKM",
+    "imagem": "https://i.ytimg.com/vi/vQ9h82dFKKM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KYUAOPNVzkY",
+    "autor": "Gugaralho",
+    "titulo": "NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6! FUNCIONANDO APÓS A ÚLTIMA ATUALIZAÇÃO!",
+    "video_id": "KYUAOPNVzkY",
+    "imagem": "https://i.ytimg.com/vi/KYUAOPNVzkY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6YIVomSEDZs",
+    "autor": "Kromer",
+    "titulo": "GTA 6 - O INFAME GLITCH DE DINHEIRO INFINITO 💸🤑 #shorts",
+    "video_id": "6YIVomSEDZs",
+    "imagem": "https://i.ytimg.com/vi/6YIVomSEDZs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:47:13+00:00",
+  "atualizado": "2026-12-07T20:49:37+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-container-secreto-com-veiculo",
+  "titulo": "Container secreto com veículo",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo sugere a existência de containers escondidos contendo veículos, exibindo uma imagem de um carro estilo muscle car (aparentemente um modelo inspirado em Dodge Challenger) no mapa do jogo.",
+  "resumo_original": "5 containers secretos com carros e armas lendárias em GTA 6!!",
+  "passos": [
+   "Não especificado."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Não especificado",
+    "detalhe": "Imagem mostra o veículo em uma área externa pavimentada."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo/clickbait. A fonte não fornece localizações, métodos ou provas concretas da existência desses containers no jogo, utilizando apenas uma montagem visual genérica.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kS54rjptbJY",
+    "autor": "Hochmann",
+    "titulo": "5 containers secretos com carros e armas lendárias em GTA 6!!",
+    "video_id": "kS54rjptbJY",
+    "imagem": "https://i.ytimg.com/vi/kS54rjptbJY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T20:49:32+00:00",
+  "atualizado": "2026-12-07T20:49:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-esportivo-vermelho-rubi",
+  "titulo": "Carro Esportivo Vermelho Rubi",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um supercarro esportivo com pintura personalizada vermelha.",
+  "resumo_original": "Carro vermelho rubi",
+  "passos": [
+   "Vá até o local indicado no mapa.",
+   "Alguns veículos exigem o desbloqueio do Capítulo 3 para captura."
+  ],
+  "locais": [
+   {
+    "nome": "Local secreto do carro",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Localização específica não revelada no vídeo/descrição."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo/clickbait. Não há imagens reais de gameplay do GTA 6 confirmando a existência desses locais específicos, tratando-se de conteúdo genérico.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=y0AtZJe_pGk",
+    "autor": "Garcia Gamer ",
+    "titulo": "4 locais SECRETOS de carros de luxo em GTA 6!",
+    "video_id": "y0AtZJe_pGk",
+    "imagem": "https://i.ytimg.com/vi/y0AtZJe_pGk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=R2fYc2MkY98",
+    "autor": "RyckReys",
+    "titulo": "carros SECRETOS e de GRAÇA no GTA 6",
+    "video_id": "R2fYc2MkY98",
+    "imagem": "https://i.ytimg.com/vi/R2fYc2MkY98/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T16:58:30+00:00",
+  "atualizado": "2026-12-07T20:49:27+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-gauntlet-hellfire-blindado",
+  "titulo": "Gauntlet Hellfire Blindado",
+  "categoria": "car",
+  "regiao": "Ambrosia",
+  "resumo": "Um veículo blindado raro que pode ser encontrado e registrado no jogo.",
+  "resumo_original": "Localização do Gauntlet Hellfire blindado em Ambrosia",
+  "passos": [
+   "Vá até a região de Ambrosia.",
+   "Localize o veículo estacionado.",
+   "Pegue o veículo e realize o registro do mesmo."
+  ],
+  "locais": [
+   {
+    "nome": "Ambrosia",
+    "onde": "Ambrosia",
+    "detalhe": "Local onde o veículo está estacionado."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se trata de especulação ou conteúdo baseado em mods/clickbait, já que o GTA 6 ainda não foi lançado. As informações sobre localização e mecânicas de registro não são oficiais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ss0yHOHvkKo",
+    "autor": "Hunters CLan",
+    "titulo": "🚨 GTA 6: CARRO BLINDADO RARO, LAMBORGHINI DO TRON E DIVERSOS CARROS PRA FAZER MILHÕES NO GTA 6! 😱🔥",
+    "video_id": "Ss0yHOHvkKo",
+    "imagem": "https://i.ytimg.com/vi/Ss0yHOHvkKo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T20:49:21+00:00",
+  "atualizado": "2026-12-07T20:49:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-veiculo-com-visual-do-tron-pegassi",
+  "titulo": "Veículo com visual do TRON (Pegassi)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo com estética inspirada no filme Tron.",
+  "resumo_original": "Pegassi com visual do TRON",
+  "passos": [
+   "Explore a área do autódromo conforme sugerido no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Autódromo",
+    "onde": "Leonida",
+    "detalhe": "Próximo à pista de corrida."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo/clickbait. Não há confirmação oficial da existência deste veículo no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ss0yHOHvkKo",
+    "autor": "Hunters CLan",
+    "titulo": "🚨 GTA 6: CARRO BLINDADO RARO, LAMBORGHINI DO TRON E DIVERSOS CARROS PRA FAZER MILHÕES NO GTA 6! 😱🔥",
+    "video_id": "Ss0yHOHvkKo",
+    "imagem": "https://i.ytimg.com/vi/Ss0yHOHvkKo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T20:49:21+00:00",
+  "atualizado": "2026-12-07T20:49:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-veiculo-anfibio",
+  "titulo": "Veículo Anfíbio",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo com engate encontrado próximo ao autódromo.",
+  "resumo_original": "Veículo anfíbio com engate estacionado na região do autódromo",
+  "passos": [
+   "Procure pelo veículo estacionado nas proximidades do autódromo."
+  ],
+  "locais": [
+   {
+    "nome": "Autódromo",
+    "onde": "Leonida",
+    "detalhe": "Região do autódromo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo/clickbait. Não há confirmação oficial de veículos anfíbios nestas condições no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ss0yHOHvkKo",
+    "autor": "Hunters CLan",
+    "titulo": "🚨 GTA 6: CARRO BLINDADO RARO, LAMBORGHINI DO TRON E DIVERSOS CARROS PRA FAZER MILHÕES NO GTA 6! 😱🔥",
+    "video_id": "Ss0yHOHvkKo",
+    "imagem": "https://i.ytimg.com/vi/Ss0yHOHvkKo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T20:49:21+00:00",
+  "atualizado": "2026-12-07T20:49:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-palhaco-assassino",
+  "titulo": "Palhaço Assassino",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um palhaço assassino escondido em um elevador fora de serviço.",
+  "resumo_original": "The killer clown in the out-of-order lift",
+  "passos": [
+   "Vá até o Haymarket Building.",
+   "Chegue entre 22h e 03h da manhã."
+  ],
+  "locais": [
+   {
+    "nome": "Haymarket Building",
+    "onde": "Edifício",
+    "detalhe": "Elevador fora de serviço"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "22h - 03h",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqeATur5aBE",
+    "autor": "MrDalekJD",
+    "titulo": "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!",
+    "video_id": "zqeATur5aBE",
+    "imagem": "https://i.ytimg.com/vi/zqeATur5aBE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T20:49:12+00:00",
+  "atualizado": "2026-12-07T20:49:12+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-pe-grande-skunk-ape",
+  "titulo": "Pé Grande / Skunk Ape",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Evento que recompensa o jogador com um rifle de precisão lendário.",
+  "resumo_original": "Bigfoot / the Skunk Ape (+ a legendary sniper)",
+  "passos": [
+   "Localize o Pé Grande ou o Skunk Ape."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqeATur5aBE",
+    "autor": "MrDalekJD",
+    "titulo": "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!",
+    "video_id": "zqeATur5aBE",
+    "imagem": "https://i.ytimg.com/vi/zqeATur5aBE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T20:49:12+00:00",
+  "atualizado": "2026-12-07T20:49:12+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-sala-do-ritual-demoniaco",
+  "titulo": "Sala do Ritual Demoníaco",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Uma sala de ritual com recompensa em dinheiro e uma faca lendária.",
+  "resumo_original": "The Capri demon ritual + the $67,200 ritual room",
+  "passos": [
+   "Encontre a sala do ritual.",
+   "Complete o ritual para obter os itens."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 67200,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqeATur5aBE",
+    "autor": "MrDalekJD",
+    "titulo": "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!",
+    "video_id": "zqeATur5aBE",
+    "imagem": "https://i.ytimg.com/vi/zqeATur5aBE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T20:49:12+00:00",
+  "atualizado": "2026-12-07T20:49:12+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-missao-dos-alienigenas",
+  "titulo": "Missão dos Alienígenas",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Linha de missão que garante bônus permanentes de status.",
+  "resumo_original": "The alien questline (permanent health, stamina + focus)",
+  "passos": [
+   "Inicie e complete a série de missões alienígenas."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O bônus de status é permanente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqeATur5aBE",
+    "autor": "MrDalekJD",
+    "titulo": "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!",
+    "video_id": "zqeATur5aBE",
+    "imagem": "https://i.ytimg.com/vi/zqeATur5aBE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T20:49:12+00:00",
+  "atualizado": "2026-12-07T20:49:12+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-luta-contra-satanas",
+  "titulo": "Luta contra Satanás",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Batalha contra chefe e resolução de bug na garagem.",
+  "resumo_original": "Satan's boss fight, and the fix if the garage won't open",
+  "passos": [
+   "Encontre o local da luta.",
+   "Derrote o chefe."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqeATur5aBE",
+    "autor": "MrDalekJD",
+    "titulo": "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!",
+    "video_id": "zqeATur5aBE",
+    "imagem": "https://i.ytimg.com/vi/zqeATur5aBE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T20:49:12+00:00",
+  "atualizado": "2026-12-07T20:49:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-tanque-gratuito",
+  "titulo": "Tanque Gratuito",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Obtenha um tanque gratuitamente em um bunker secreto.",
+  "resumo_original": "Secret bunker + free tank",
+  "passos": [
+   "Localize o bunker secreto.",
+   "Obtenha o tanque."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqeATur5aBE",
+    "autor": "MrDalekJD",
+    "titulo": "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed!",
+    "video_id": "zqeATur5aBE",
+    "imagem": "https://i.ytimg.com/vi/zqeATur5aBE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T20:49:12+00:00",
+  "atualizado": "2026-12-07T20:49:12+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-localizacao-de-armas-lendarias",
+  "titulo": "Localização de Armas Lendárias",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O vídeo alega mostrar localizações de armas raras em um container, mas não fornece detalhes geográficos específicos no mapa de Leonida.",
+  "resumo_original": "SECRET Legendary Gun Locations in GTA 6",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Container de Armas",
+    "onde": "Não especificado",
+    "detalhe": "Um container aberto contendo prateleiras com armas exibidas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de estilo 'clickbait' que utiliza o título e a miniatura para atrair cliques. Não há informações geográficas, nomes de cidades ou métodos reais para encontrar essas armas no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HFZI0Ft4a2s",
+    "autor": "warren",
+    "titulo": "SECRET Legendary Gun Locations in GTA 6 ✅",
+    "video_id": "HFZI0Ft4a2s",
+    "imagem": "https://i.ytimg.com/vi/HFZI0Ft4a2s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T20:49:05+00:00",
+  "atualizado": "2026-12-07T20:49:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-de-joias-no-cofre",
+  "titulo": "Roubo de joias no cofre",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Um roubo indetectável de joias avaliadas em $100.000 dentro de um cofre.",
+  "resumo_original": "ROBBING $100K UNDETECTED",
+  "passos": [
+   "Localize o cofre dentro do ambiente indicado.",
+   "Interaja com o cofre para coletar os itens valiosos."
+  ],
+  "locais": [
+   {
+    "nome": "Cofre de joias",
+    "onde": "Leonida",
+    "detalhe": "Cofre posicionado em ambiente fechado, contendo joias."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 100000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto que exibe apenas um frame de um cofre, sem mostrar a localização exata no mapa ou o método completo de execução, sendo possivelmente uma edição focada em engajamento ou especulação visual.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OBWHKqREdvM",
+    "autor": "Nahv GTA",
+    "titulo": "THE BEST WAY TO MAKE MONEY FAST IN GTA 6! (ROBBING $100K UNDETECTED) #gta6 #gta #gaming #fyp",
+    "video_id": "OBWHKqREdvM",
+    "imagem": "https://i.ytimg.com/vi/OBWHKqREdvM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T20:49:01+00:00",
+  "atualizado": "2026-12-07T20:49:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-colecao-de-carros-dourados-secretos",
+  "titulo": "Coleção de Carros Dourados Secretos",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localizações de 10 veículos com pinturas especiais de ouro ou luxo espalhados por Leonida.",
+  "resumo_original": "10 secret gold cars locations guide.",
+  "passos": [
+   "Assista aos timestamps do vídeo para identificar a localização exata de cada modelo citado."
+  ],
+  "locais": [
+   {
+    "nome": "Pegassi Charred Toros (Gold)",
+    "onde": "Ver vídeo",
+    "detalhe": "00:31"
+   },
+   {
+    "nome": "Buckingham Bourbon Windsor (Gold)",
+    "onde": "Ver vídeo",
+    "detalhe": "01:52"
+   },
+   {
+    "nome": "Benefactor Gilded Dubsta (Gold)",
+    "onde": "Ver vídeo",
+    "detalhe": "02:55"
+   },
+   {
+    "nome": "Benefactor Red Queen Dubsta (Gold/Red)",
+    "onde": "Ver vídeo",
+    "detalhe": "03:49"
+   },
+   {
+    "nome": "Pfister Buttermilk Retro Comet (Cream/Gold)",
+    "onde": "Ver vídeo",
+    "detalhe": "04:56"
+   },
+   {
+    "nome": "Pegassi Gold Rope Infernus (Black/Gold)",
+    "onde": "Ver vídeo",
+    "detalhe": "06:08"
+   },
+   {
+    "nome": "Pegassi Gold Rush Tempesta (Gold)",
+    "onde": "Ver vídeo",
+    "detalhe": "07:03"
+   },
+   {
+    "nome": "Pegassi Lustrous Toros (Gold)",
+    "onde": "Ver vídeo",
+    "detalhe": "07:48"
+   },
+   {
+    "nome": "Pegassi Toros (Standard Gold)",
+    "onde": "Ver vídeo",
+    "detalhe": "08:46"
+   },
+   {
+    "nome": "Emperor Victre (Gold Lexus RC F)",
+    "onde": "Ver vídeo",
+    "detalhe": "09:18"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O GTA 6 ainda não foi lançado. O vídeo utiliza modding ou recriações em outros jogos (como GTA V) para simular o conteúdo, apresentando-o como se fosse do jogo novo. As informações não são oficiais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Db3-YooZiaw",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - How To Get 10 SECRET GOLD CARS! (All Car Locations)",
+    "video_id": "Db3-YooZiaw",
+    "imagem": "https://i.ytimg.com/vi/Db3-YooZiaw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T20:48:54+00:00",
+  "atualizado": "2026-12-07T20:48:54+00:00",
+  "status": "retido"
+ },
+ {
   "id": "gun-lista-de-armas-de-gta-vi",
   "titulo": "Lista de Armas de GTA VI",
   "categoria": "gun",
@@ -1505,168 +2529,6 @@
   "criado": "2026-11-29T04:57:59+00:00",
   "atualizado": "2026-12-07T00:44:13+00:00",
   "status": "aguardando"
- },
- {
-  "id": "farm-suposto-glitch-de-dinheiro-infinito",
-  "titulo": "Suposto Glitch de Dinheiro Infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar itens de valor (bolsas) e ganhar dinheiro vendendo-os repetidamente.",
-  "resumo_original": "Basta soltar a bolsa no chão, pegar novamente e aproveitar o dinheiro. Depois, é só duplicar elas e vender tudo!",
-  "passos": [
-   "Solte a bolsa no chão.",
-   "Pegue a bolsa novamente.",
-   "Duplique as bolsas.",
-   "Venda os itens para obter dinheiro."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "rápido",
-  "ganho": 50000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
-    "autor": "Bubs",
-    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
-    "video_id": "NbplulUtnVk",
-    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
-    "autor": "Bubs",
-    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
-    "video_id": "cokySke2MBg",
-    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
-    "autor": "Xee Gaming",
-    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
-    "video_id": "4dWeuiLuqTA",
-    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
-    "autor": "YTLukeyy",
-    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
-    "video_id": "si_oAlgehIU",
-    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
-    "autor": "Universo Paralelo",
-    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
-    "video_id": "phZPrGW2230",
-    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
-    "autor": "Bosco Play",
-    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
-    "video_id": "UPJhDcC4LD8",
-    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
-    "autor": "MrDalekJD",
-    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
-    "video_id": "Xq7sZpES60w",
-    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
-    "autor": "MrRoflWaffles",
-    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
-    "video_id": "MLYmcKdmpcM",
-    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
-    "video_id": "vMDeoayejkY",
-    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=SExkjeDWKls",
-    "autor": "Gugaralho",
-    "titulo": "COMO GANHAR MILHÕES COM ESSE NOVO GLITCH DE DINHEIRO NO GTA 6 (EM MENOS DE 5 MINUTOS)",
-    "video_id": "SExkjeDWKls",
-    "imagem": "https://i.ytimg.com/vi/SExkjeDWKls/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2ZYFiCWQdd4",
-    "autor": "Mercena",
-    "titulo": "GTA 6 - O MELHOR GLITCH DE DINHEIRO INFINITO!!! NOVO após atualização",
-    "video_id": "2ZYFiCWQdd4",
-    "imagem": "https://i.ytimg.com/vi/2ZYFiCWQdd4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=IEZ3VkYK7g8",
-    "autor": "AnderLyneGames",
-    "titulo": "O GLITCH DE DINHEIRO INFINITO MAIS TOP DE TODOS! - 1 MILHÃO EM POUCOS MINUTOS APÓS A ATUALIZAÇÃO!",
-    "video_id": "IEZ3VkYK7g8",
-    "imagem": "https://i.ytimg.com/vi/IEZ3VkYK7g8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kZ9OWQ2ao_A",
-    "autor": "OiAvogadro",
-    "titulo": "NEW GTA 6 Unlimited Money Glitch - AFTER PATCH🤑 #GTA6",
-    "video_id": "kZ9OWQ2ao_A",
-    "imagem": "https://i.ytimg.com/vi/kZ9OWQ2ao_A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0vJ3FQUwEbw",
-    "autor": "VEENDETTA",
-    "titulo": "NUEVO GLITCH DE DINERO INFINITO GTA 6 DESPUES DEL PARCHE / TRUCO para VENDER MASIVO en GTA VI",
-    "video_id": "0vJ3FQUwEbw",
-    "imagem": "https://i.ytimg.com/vi/0vJ3FQUwEbw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=hWBS6mEwFBk",
-    "autor": "DPJ",
-    "titulo": "*NEW* BEST GTA 6 UNLIMITED MONEY GLITCH After Latest Patch! (NEW FASTER METHOD)",
-    "video_id": "hWBS6mEwFBk",
-    "imagem": "https://i.ytimg.com/vi/hWBS6mEwFBk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vQ9h82dFKKM",
-    "autor": "Astronordico | CanalSaveRoom",
-    "titulo": "🔥 BUG DE DINHEIRO INFINITO NO GTA 6! 💰",
-    "video_id": "vQ9h82dFKKM",
-    "imagem": "https://i.ytimg.com/vi/vQ9h82dFKKM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=KYUAOPNVzkY",
-    "autor": "Gugaralho",
-    "titulo": "NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6! FUNCIONANDO APÓS A ÚLTIMA ATUALIZAÇÃO!",
-    "video_id": "KYUAOPNVzkY",
-    "imagem": "https://i.ytimg.com/vi/KYUAOPNVzkY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:47:13+00:00",
-  "atualizado": "2026-12-07T00:44:09+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-bugatti-truffade-thrax",
@@ -33390,44 +34252,6 @@
   "criado": "2026-11-26T16:58:42+00:00",
   "atualizado": "2026-11-26T16:58:42+00:00",
   "status": "confirmado"
- },
- {
-  "id": "car-carro-esportivo-vermelho-rubi",
-  "titulo": "Carro Esportivo Vermelho Rubi",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Localização de um supercarro esportivo com pintura personalizada vermelha.",
-  "resumo_original": "Carro vermelho rubi",
-  "passos": [
-   "Vá até o local indicado no mapa.",
-   "Alguns veículos exigem o desbloqueio do Capítulo 3 para captura."
-  ],
-  "locais": [
-   {
-    "nome": "Local secreto do carro",
-    "onde": "Mapa de Leonida",
-    "detalhe": "Localização específica não revelada no vídeo/descrição."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo especulativo/clickbait. Não há imagens reais de gameplay do GTA 6 confirmando a existência desses locais específicos, tratando-se de conteúdo genérico.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=y0AtZJe_pGk",
-    "autor": "Garcia Gamer ",
-    "titulo": "4 locais SECRETOS de carros de luxo em GTA 6!",
-    "video_id": "y0AtZJe_pGk",
-    "imagem": "https://i.ytimg.com/vi/y0AtZJe_pGk/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T16:58:30+00:00",
-  "atualizado": "2026-11-26T16:58:30+00:00",
-  "status": "retido"
  },
  {
   "id": "car-suv-dourado",
