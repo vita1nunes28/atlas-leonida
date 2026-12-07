@@ -1,5 +1,326 @@
 [
  {
+  "id": "gun-lista-de-armas-de-gta-vi",
+  "titulo": "Lista de Armas de GTA VI",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Relação de armas de fogo, brancas e explosivos confirmados no jogo através de dados extraídos.",
+  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
+  "passos": [
+   "Consulte a lista de categorias como Pistolas, Revolveres, SMGs, Shotguns, Rifles e Armas Brancas."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-03T01:54:55+00:00",
+  "atualizado": "2026-12-07T09:20:36+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-ao-banco-capitulo-3",
+  "titulo": "Assalto ao Banco (Capítulo 3)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Missão do final do capítulo 3 envolvendo um roubo a cofre e o salvamento da personagem Nicole.",
+  "resumo_original": "Assalto ao banco no final do capitulo 3",
+  "passos": [
+   "Siga a preparação indicada no vídeo",
+   "Execute o assalto ao banco",
+   "Escolha a alternativa correta na porta do cofre para salvar Nicole e pegar todo o dinheiro"
+  ],
+  "locais": [
+   {
+    "nome": "Cofre do Banco",
+    "onde": "",
+    "detalhe": "Local onde ocorre a parte final da missão"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo de conteúdo clickbait. Não há evidências de que GTA 6 já possua mecânicas de 'assalto perfeito' com valores fixos de 10 milhões ou personagens nomeadas como 'Nicole', tratando-se provavelmente de mod ou cenário hipotético.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1kemrQ2ELKg",
+    "autor": "ClickBait GamePlay",
+    "titulo": "GTA 6 Golpe do Cartel Perfeito: Nicole Viva + 10 Milhões",
+    "video_id": "1kemrQ2ELKg",
+    "imagem": "https://i.ytimg.com/vi/1kemrQ2ELKg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T09:20:32+00:00",
+  "atualizado": "2026-12-07T09:20:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-da-lista-do-randy",
+  "titulo": "Carro Raro da Lista do Randy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro integrante da lista do Randy que pode ser obtido sem a presença de um rastreador.",
+  "resumo_original": "Carro raro da lista do Randy sem rastreador em Belville.",
+  "passos": [
+   "Vá até a região de Belville.",
+   "Localize a garagem indicada no mapa do vídeo.",
+   "Entre na garagem para encontrar o carro.",
+   "Pegue o veículo e leve-o até o ponto de entrega do Randy."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem em Belville",
+    "onde": "Belville",
+    "detalhe": "Dentro de uma garagem na região."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se refere a um conteúdo de GTA 6 que ainda não foi lançado oficialmente; a informação pode ser baseada em mods, vazamentos ou especulação, tratando-se de conteúdo não verificado no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8GvEswWFjkg",
+    "autor": "LUCOSTAPLAY",
+    "titulo": "ONDE ACHAR O CARRO RARO DA LISTA DO RANDY NO GTA 6! SEM RASTREADOR + LOCALIZAÇÃO 📍🚗 #gta6  #shorts",
+    "video_id": "8GvEswWFjkg",
+    "imagem": "https://i.ytimg.com/vi/8GvEswWFjkg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T09:20:27+00:00",
+  "atualizado": "2026-12-07T09:20:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-a-bancos-modo-furtivo",
+  "titulo": "Assalto a Bancos (Modo Furtivo)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para realizar uma rota de cinco bancos sem acionar a polícia ou alarmes.",
+  "resumo_original": "Five-bank loop using stealth to avoid cops and alarms.",
+  "passos": [
+   "Utilize a abordagem furtiva entrando pelos fundos.",
+   "Evite ser detectado para não acionar a polícia.",
+   "Complete a rota otimizada de cinco bancos conforme indicado no guia."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=X6d_APlazFg",
+    "autor": "SMAX",
+    "titulo": "GTA 6 Bank Robbery Guide: Stealth Banks to $150K Vaults (In Order)",
+    "video_id": "X6d_APlazFg",
+    "imagem": "https://i.ytimg.com/vi/X6d_APlazFg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HVxn_RlsQHA",
+    "autor": "IGN",
+    "titulo": "Go through the back door! Here's how to pull off the perfect heist in GTA 6! #gta6 #bank #ign",
+    "video_id": "HVxn_RlsQHA",
+    "imagem": "https://i.ytimg.com/vi/HVxn_RlsQHA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T12:46:39+00:00",
+  "atualizado": "2026-12-07T09:20:23+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-the-cartel-heist",
+  "titulo": "The Cartel Heist",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Roubo principal que encerra o Capítulo 3, com possibilidade de final bom e bônus de $50.000.",
+  "resumo_original": "Heist to end Chapter 3 with a good ending and $50,000 bonus.",
+  "passos": [
+   "Gerencie os reféns durante a entrada no banco",
+   "Desative o alarme do cofre",
+   "Desative o terminal de alarme no telhado",
+   "Perfure o cofre com sucesso",
+   "Saqueie o cofre"
+  ],
+  "locais": [
+   {
+    "nome": "Banco",
+    "onde": "Vice City",
+    "detalhe": "Local do roubo do cartel"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Aprox. 10 minutos de gameplay",
+  "ganho": 10583000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "O vídeo se trata de conteúdo especulativo/clique-bait sobre GTA 6, jogo que não possui esse assalto ou mecânicas confirmadas na fonte. A miniatura e o título utilizam o nome do jogo para atrair visualizações, mas não apresentam prova real de gameplay do jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tJb1hz4EGNU",
+    "autor": "ConCon",
+    "titulo": "How to do The Cartel Heist for the MOST Money ► GTA 6",
+    "video_id": "tJb1hz4EGNU",
+    "imagem": "https://i.ytimg.com/vi/tJb1hz4EGNU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EMBLFwMDWWU",
+    "autor": "TmarTn2",
+    "titulo": "GTA 6 - Part 27 - The Cartel Heist (Max Money Perfect Run)",
+    "video_id": "EMBLFwMDWWU",
+    "imagem": "https://i.ytimg.com/vi/EMBLFwMDWWU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Pg_koW8jmdw",
+    "autor": "Maka91Productions",
+    "titulo": "GTA 6 - How to Get a Perfect Cartel Heist in Chapter 3 (Good Ending / +$50,000)",
+    "video_id": "Pg_koW8jmdw",
+    "imagem": "https://i.ytimg.com/vi/Pg_koW8jmdw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_bVBqdsUekM",
+    "autor": "Nae",
+    "titulo": "How to Get the Perfect GTA 6 Cartel Heist",
+    "video_id": "_bVBqdsUekM",
+    "imagem": "https://i.ytimg.com/vi/_bVBqdsUekM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T00:50:26+00:00",
+  "atualizado": "2026-12-07T09:20:19+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-com-vidros-e-pneus-a-prova-de-bala",
+  "titulo": "Carros com Vidros e Pneus à Prova de Bala",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículos especiais resistentes a tiros, capazes de ignorar bloqueios policiais.",
+  "resumo_original": "Car Cops Can't Stop (Bulletproof Glass + Tires)",
+  "passos": [
+   "Localize os veículos listados no guia que possuem blindagem contra balas."
+  ],
+  "locais": [
+   {
+    "nome": "N/A",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Localização específica não informada no vídeo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se baseia em especulação sobre GTA 6, não sendo um guia oficial de jogabilidade confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BFi48UNo5Q8",
+    "autor": "Caspahz",
+    "titulo": "22 SECRET GTA 6 Cars With HIDDEN Features (Bypass Key Cloner)",
+    "video_id": "BFi48UNo5Q8",
+    "imagem": "https://i.ytimg.com/vi/BFi48UNo5Q8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T09:20:08+00:00",
+  "atualizado": "2026-12-07T09:20:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-bypass-do-key-cloner",
+  "titulo": "Bypass do Key Cloner",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Truque para roubar carros sem chave antes de obter o item Key Cloner.",
+  "resumo_original": "How to Bypass the Key Cloner",
+  "passos": [
+   "Utilize o método demonstrado no minuto 1:43 para acessar veículos restritos."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de especulação sobre mecânicas de GTA 6 não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BFi48UNo5Q8",
+    "autor": "Caspahz",
+    "titulo": "22 SECRET GTA 6 Cars With HIDDEN Features (Bypass Key Cloner)",
+    "video_id": "BFi48UNo5Q8",
+    "imagem": "https://i.ytimg.com/vi/BFi48UNo5Q8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T09:20:08+00:00",
+  "atualizado": "2026-12-07T09:20:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-garagem-com-tempesta-customizada",
+  "titulo": "Garagem com Tempesta Customizada",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de uma garagem gratuita contendo um carro Tempesta único.",
+  "resumo_original": "FREE Garage + 1 of 1 Custom Tempesta",
+  "passos": [
+   "Vá até a garagem gratuita indicada no minuto 5:10."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem Secreta",
+    "onde": "Leonida",
+    "detalhe": "Contém o veículo 1 of 1 Custom Tempesta."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Vídeo sensacionalista de especulação; locais não são verificáveis.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BFi48UNo5Q8",
+    "autor": "Caspahz",
+    "titulo": "22 SECRET GTA 6 Cars With HIDDEN Features (Bypass Key Cloner)",
+    "video_id": "BFi48UNo5Q8",
+    "imagem": "https://i.ytimg.com/vi/BFi48UNo5Q8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T09:20:08+00:00",
+  "atualizado": "2026-12-07T09:20:08+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-carros-raros-no-gta-6",
   "titulo": "Carros Raros no GTA 6",
   "categoria": "car",
@@ -3906,39 +4227,6 @@
   ],
   "locais": [],
   "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=X6d_APlazFg",
-    "autor": "SMAX",
-    "titulo": "GTA 6 Bank Robbery Guide: Stealth Banks to $150K Vaults (In Order)",
-    "video_id": "X6d_APlazFg",
-    "imagem": "https://i.ytimg.com/vi/X6d_APlazFg/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-06T12:46:39+00:00",
-  "atualizado": "2026-12-06T12:46:39+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "heist-assalto-a-bancos-modo-furtivo",
-  "titulo": "Assalto a Bancos (Modo Furtivo)",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Método para realizar uma rota de cinco bancos sem acionar a polícia ou alarmes.",
-  "resumo_original": "Five-bank loop using stealth to avoid cops and alarms.",
-  "passos": [
-   "Utilize a abordagem furtiva entrando pelos fundos.",
-   "Evite ser detectado para não acionar a polícia.",
-   "Complete a rota otimizada de cinco bancos conforme indicado no guia."
-  ],
-  "locais": [],
-  "dificuldade": 3,
   "tempo": "",
   "ganho": 0,
   "spoiler": false,
@@ -14198,37 +14486,6 @@
   "status": "confirmado"
  },
  {
-  "id": "gun-lista-de-armas-de-gta-vi",
-  "titulo": "Lista de Armas de GTA VI",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Relação de armas de fogo, brancas e explosivos confirmados no jogo através de dados extraídos.",
-  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
-  "passos": [
-   "Consulte a lista de categorias como Pistolas, Revolveres, SMGs, Shotguns, Rifles e Armas Brancas."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-03T01:54:55+00:00",
-  "atualizado": "2026-12-03T01:54:55+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-gil-s-galinga-arma-perdivel",
   "titulo": "Gil's Galinga (Arma perdível)",
   "categoria": "gun",
@@ -23496,63 +23753,6 @@
   ],
   "criado": "2026-11-30T05:03:57+00:00",
   "atualizado": "2026-11-30T05:03:57+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-the-cartel-heist",
-  "titulo": "The Cartel Heist",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Roubo principal que encerra o Capítulo 3, com possibilidade de final bom e bônus de $50.000.",
-  "resumo_original": "Heist to end Chapter 3 with a good ending and $50,000 bonus.",
-  "passos": [
-   "Gerencie os reféns durante a entrada no banco",
-   "Desative o alarme do cofre",
-   "Desative o terminal de alarme no telhado",
-   "Perfure o cofre com sucesso",
-   "Saqueie o cofre"
-  ],
-  "locais": [
-   {
-    "nome": "Banco",
-    "onde": "Vice City",
-    "detalhe": "Local do roubo do cartel"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Aprox. 10 minutos de gameplay",
-  "ganho": 10583000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "O vídeo se trata de conteúdo especulativo/clique-bait sobre GTA 6, jogo que não possui esse assalto ou mecânicas confirmadas na fonte. A miniatura e o título utilizam o nome do jogo para atrair visualizações, mas não apresentam prova real de gameplay do jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tJb1hz4EGNU",
-    "autor": "ConCon",
-    "titulo": "How to do The Cartel Heist for the MOST Money ► GTA 6",
-    "video_id": "tJb1hz4EGNU",
-    "imagem": "https://i.ytimg.com/vi/tJb1hz4EGNU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=EMBLFwMDWWU",
-    "autor": "TmarTn2",
-    "titulo": "GTA 6 - Part 27 - The Cartel Heist (Max Money Perfect Run)",
-    "video_id": "EMBLFwMDWWU",
-    "imagem": "https://i.ytimg.com/vi/EMBLFwMDWWU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Pg_koW8jmdw",
-    "autor": "Maka91Productions",
-    "titulo": "GTA 6 - How to Get a Perfect Cartel Heist in Chapter 3 (Good Ending / +$50,000)",
-    "video_id": "Pg_koW8jmdw",
-    "imagem": "https://i.ytimg.com/vi/Pg_koW8jmdw/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T00:50:26+00:00",
-  "atualizado": "2026-11-30T00:46:15+00:00",
   "status": "retido"
  },
  {
