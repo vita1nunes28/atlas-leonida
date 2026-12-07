@@ -35,7 +35,7 @@
    }
   ],
   "criado": "2026-12-04T13:05:11+00:00",
-  "atualizado": "2026-12-06T20:40:27+00:00",
+  "atualizado": "2026-12-07T00:44:25+00:00",
   "status": "retido"
  },
  {
@@ -78,7 +78,1820 @@
    }
   ],
   "criado": "2026-12-06T04:55:57+00:00",
-  "atualizado": "2026-12-06T20:40:27+00:00",
+  "atualizado": "2026-12-07T00:44:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-catalogo-de-armas-de-leonida",
+  "titulo": "Catálogo de Armas de Leonida",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Guia completo de armas, explosivos e itens de combate encontrados em Leonida.",
+  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
+  "passos": [
+   "Explore lojas de armas e procure por itens de fabricantes como Vom Feuer, Shrewsbury e Duke.",
+   "Personalize suas armas com acessórios como miras, silenciadores e carregadores nas bancadas de customização."
+  ],
+  "locais": [
+   {
+    "nome": "Ammu-Nation",
+    "onde": "Leonida",
+    "detalhe": "Local principal para compra e customização de armamento."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-07T00:44:22+00:00",
+  "atualizado": "2026-12-07T00:44:22+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-rastreamento-e-gestao-de-veiculos-waink",
+  "titulo": "Rastreamento e Gestão de Veículos (WAiNK)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Utilize o aplicativo WAiNK no celular do jogo para identificar o modelo do veículo, sua condição e o tipo de rastreador instalado.",
+  "resumo_original": "Vehicles can be scanned using the WAiNK application on the in-game phone , which identifies the vehicle model and provides information on its condition and security features.",
+  "passos": [
+   "Abra o celular no jogo",
+   "Selecione o aplicativo WAiNK",
+   "Escaneie o veículo para verificar o status de rastreio"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Vehicles_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Vehicles in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-07T00:44:19+00:00",
+  "atualizado": "2026-12-07T00:44:19+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-venda-e-registro-de-veiculos",
+  "titulo": "Venda e Registro de Veículos",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículos sem rastreador podem ser vendidos ou registrados imediatamente; veículos com rastreadores exigem etapas específicas como Pay 'n' Spray ou progressão em missões.",
+  "resumo_original": "Some stolen vehicles can be sold or registered, depending on their security equipment and the services available to the player.",
+  "passos": [
+   "Escaneie o veículo via WAiNK",
+   "Se não houver rastreador: leve para compradores como Moses ou registre",
+   "Se houver rastreador padrão: realize o registro em um Pay 'n' Spray após liberar o serviço",
+   "Se houver rastreador avançado: avance nas missões obrigatórias antes de tentar vender ou registrar"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Vehicles_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Vehicles in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-07T00:44:19+00:00",
+  "atualizado": "2026-12-07T00:44:19+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-a-carro-forte",
+  "titulo": "Assalto a Carro-Forte",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para roubar veículos de segurança blindados em trânsito.",
+  "resumo_original": "How to rob armored security trucks",
+  "passos": [
+   "Aborde o veículo",
+   "Neutralize a segurança",
+   "Roube o conteúdo interno"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O GTA 6 ainda não foi lançado. O conteúdo é especulativo/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
+    "video_id": "5IAL9lWCN-A",
+    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=InZU-ZhG1Wg",
+    "autor": "Fora Do Lobby",
+    "titulo": "O JEITO MAIS RÁPIDO DE FICAR RICO NO GTA 6 💰",
+    "video_id": "InZU-ZhG1Wg",
+    "imagem": "https://i.ytimg.com/vi/InZU-ZhG1Wg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:57:59+00:00",
+  "atualizado": "2026-12-07T00:44:13+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-suposto-glitch-de-dinheiro-infinito",
+  "titulo": "Suposto Glitch de Dinheiro Infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar itens de valor (bolsas) e ganhar dinheiro vendendo-os repetidamente.",
+  "resumo_original": "Basta soltar a bolsa no chão, pegar novamente e aproveitar o dinheiro. Depois, é só duplicar elas e vender tudo!",
+  "passos": [
+   "Solte a bolsa no chão.",
+   "Pegue a bolsa novamente.",
+   "Duplique as bolsas.",
+   "Venda os itens para obter dinheiro."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 50000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
+    "autor": "Bubs",
+    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
+    "video_id": "NbplulUtnVk",
+    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
+    "autor": "Bubs",
+    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
+    "video_id": "cokySke2MBg",
+    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
+    "autor": "Xee Gaming",
+    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
+    "video_id": "4dWeuiLuqTA",
+    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
+    "autor": "YTLukeyy",
+    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
+    "video_id": "si_oAlgehIU",
+    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
+    "autor": "Universo Paralelo",
+    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
+    "video_id": "phZPrGW2230",
+    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
+    "autor": "Bosco Play",
+    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
+    "video_id": "UPJhDcC4LD8",
+    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
+    "autor": "MrDalekJD",
+    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
+    "video_id": "Xq7sZpES60w",
+    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
+    "autor": "MrRoflWaffles",
+    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
+    "video_id": "MLYmcKdmpcM",
+    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
+    "video_id": "vMDeoayejkY",
+    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SExkjeDWKls",
+    "autor": "Gugaralho",
+    "titulo": "COMO GANHAR MILHÕES COM ESSE NOVO GLITCH DE DINHEIRO NO GTA 6 (EM MENOS DE 5 MINUTOS)",
+    "video_id": "SExkjeDWKls",
+    "imagem": "https://i.ytimg.com/vi/SExkjeDWKls/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2ZYFiCWQdd4",
+    "autor": "Mercena",
+    "titulo": "GTA 6 - O MELHOR GLITCH DE DINHEIRO INFINITO!!! NOVO após atualização",
+    "video_id": "2ZYFiCWQdd4",
+    "imagem": "https://i.ytimg.com/vi/2ZYFiCWQdd4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IEZ3VkYK7g8",
+    "autor": "AnderLyneGames",
+    "titulo": "O GLITCH DE DINHEIRO INFINITO MAIS TOP DE TODOS! - 1 MILHÃO EM POUCOS MINUTOS APÓS A ATUALIZAÇÃO!",
+    "video_id": "IEZ3VkYK7g8",
+    "imagem": "https://i.ytimg.com/vi/IEZ3VkYK7g8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kZ9OWQ2ao_A",
+    "autor": "OiAvogadro",
+    "titulo": "NEW GTA 6 Unlimited Money Glitch - AFTER PATCH🤑 #GTA6",
+    "video_id": "kZ9OWQ2ao_A",
+    "imagem": "https://i.ytimg.com/vi/kZ9OWQ2ao_A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0vJ3FQUwEbw",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH DE DINERO INFINITO GTA 6 DESPUES DEL PARCHE / TRUCO para VENDER MASIVO en GTA VI",
+    "video_id": "0vJ3FQUwEbw",
+    "imagem": "https://i.ytimg.com/vi/0vJ3FQUwEbw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hWBS6mEwFBk",
+    "autor": "DPJ",
+    "titulo": "*NEW* BEST GTA 6 UNLIMITED MONEY GLITCH After Latest Patch! (NEW FASTER METHOD)",
+    "video_id": "hWBS6mEwFBk",
+    "imagem": "https://i.ytimg.com/vi/hWBS6mEwFBk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vQ9h82dFKKM",
+    "autor": "Astronordico | CanalSaveRoom",
+    "titulo": "🔥 BUG DE DINHEIRO INFINITO NO GTA 6! 💰",
+    "video_id": "vQ9h82dFKKM",
+    "imagem": "https://i.ytimg.com/vi/vQ9h82dFKKM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KYUAOPNVzkY",
+    "autor": "Gugaralho",
+    "titulo": "NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6! FUNCIONANDO APÓS A ÚLTIMA ATUALIZAÇÃO!",
+    "video_id": "KYUAOPNVzkY",
+    "imagem": "https://i.ytimg.com/vi/KYUAOPNVzkY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:47:13+00:00",
+  "atualizado": "2026-12-07T00:44:09+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-bugatti-truffade-thrax",
+  "titulo": "Bugatti (Truffade Thrax)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo raro que pode ser desbloqueado através da coleta de desenhos escondidos em Vice Beach.",
+  "resumo_original": "desbloquear e conseguir a Bugatti (Truffade Thrax) através dos desenhos escondidos em Vice Beach",
+  "passos": [
+   "Vá até Vice Beach",
+   "Encontre e colete os desenhos escondidos espalhados pela região"
+  ],
+  "locais": [
+   {
+    "nome": "Vice Beach",
+    "onde": "Vice City",
+    "detalhe": "Local onde os desenhos necessários para o desbloqueio estão escondidos."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "não informado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se trata de conteúdo sensacionalista ou especulativo, comum em canais de YouTube, sobre um jogo que ainda não foi lançado. Não há evidências reais ou oficiais de que o GTA 6 possua esse sistema de desbloqueio de veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6tS-d9Eyyw0",
+    "autor": "MALANDAMENTE",
+    "titulo": "COMO PEGAR A BUGATTI NO GTA 6 SEM BUGS OU GLITCHS! 🔥",
+    "video_id": "6tS-d9Eyyw0",
+    "imagem": "https://i.ytimg.com/vi/6tS-d9Eyyw0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:44:06+00:00",
+  "atualizado": "2026-12-07T00:44:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-restauracao-de-veiculos-declasse-transgressor-canis-riata-e-declasse-mamba-g",
+  "titulo": "Restauração de Veículos (Declasse Transgressor, Canis Riata e Declasse Mamba GT)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Atividade de restauração de três carros clássicos raros através de pedidos do personagem Wyman.",
+  "resumo_original": "Restore three rare classic cars and add them to your personal collection.",
+  "passos": [
+   "Desbloqueie a atividade de restauração do Wyman.",
+   "Visite os locais dos destroços para escanear os veículos danificados.",
+   "Efetue os pagamentos de restauração solicitados.",
+   "Colete os carros totalmente restaurados na garagem do Wyman."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem do Wyman",
+    "onde": "Leonida",
+    "detalhe": "Local onde os pedidos são iniciados e os veículos restaurados são coletados."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é um vídeo de clickbait genérico que menciona nomes de carros possivelmente fictícios ou não confirmados oficialmente para GTA 6, utilizando imagens estáticas que não provam a existência da mecânica no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-3VATAVUd-M",
+    "autor": "Anubis_RD",
+    "titulo": "GTA 6 - HOW TO RESTORE 3 RARE CARS   #gta6 #viralshrotvideo #shortsvideo",
+    "video_id": "-3VATAVUd-M",
+    "imagem": "https://i.ytimg.com/vi/-3VATAVUd-M/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UPQiB46wV30",
+    "autor": "Anubis_RD",
+    "titulo": "GTA 6 - HOW TO RESTORE 3 RARE CARS   #gta6 #viralshrotvideo #shortsvideo",
+    "video_id": "UPQiB46wV30",
+    "imagem": "https://i.ytimg.com/vi/UPQiB46wV30/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T16:41:09+00:00",
+  "atualizado": "2026-12-07T00:44:02+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-mercedes-amg",
+  "titulo": "Mercedes-AMG",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de uma Mercedes-AMG gratuita no GTA 6.",
+  "resumo_original": "Localização da Mercedes AMG no GTA 6.",
+  "passos": [
+   "Assista ao vídeo para conferir a localização exata no mapa."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Mapa de Leonida",
+    "detalhe": "O autor promete a localização no vídeo, mas não a descreve no texto."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que utiliza clickbait comum em thumbnails para atrair visualizações. Não há evidência real ou descrição textual no conteúdo que comprove a existência do veículo ou a validade da localização.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nUBZ2-2OYHA",
+    "autor": "Matt Zimm",
+    "titulo": "Mercedes AMG no GTA 6! Localização dela no final do vídeo! #gtavi #gta #ps5 #gtaonline #games #gta6",
+    "video_id": "nUBZ2-2OYHA",
+    "imagem": "https://i.ytimg.com/vi/nUBZ2-2OYHA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:58+00:00",
+  "atualizado": "2026-12-07T00:43:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-containers-de-carga-secretos",
+  "titulo": "Containers de Carga Secretos",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Containers espalhados pelo mapa contendo itens valiosos como dinheiro, armas lendárias e um carro muscle raro.",
+  "resumo_original": "Secret shipping containers hiding legendary guns, thousands in cash and a RARE muscle car.",
+  "passos": [
+   "Localize os containers de carga mencionados no guia.",
+   "Acesse o interior dos containers para coletar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Navios/Containers",
+    "onde": "",
+    "detalhe": "Containers de carga secretos espalhados pelo mapa."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo clássico de clickbait sobre GTA 6. Como o jogo ainda não foi lançado, não há como confirmar a existência desses locais ou itens específicos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PNEG4i6sxh0",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 Secret Shipping Containers Are LOADED (Legendary Guns, Cash & a Rare Car!)",
+    "video_id": "PNEG4i6sxh0",
+    "imagem": "https://i.ytimg.com/vi/PNEG4i6sxh0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:50+00:00",
+  "atualizado": "2026-12-07T00:43:50+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-colecao-de-130-armas-lendarias-e-unicas",
+  "titulo": "Coleção de 130 Armas Lendárias e Únicas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Guia completo com a localização de todas as 130 armas únicas e variantes douradas espalhadas por Leonida.",
+  "resumo_original": "All 130 Unique Legendary Weapons in GTA 6, every location in the same order as the game's own list.",
+  "passos": [
+   "Acesse o vídeo na fonte para visualizar a localização exata de cada uma das 130 armas listadas.",
+   "Consulte a seção 'Progress - Weapons - Variants' no menu do jogo para conferir quais itens faltam na sua coleção.",
+   "Utilize as marcações de tempo (timestamps) fornecidas no vídeo para localizar armas específicas, como a 'Mahi Nipper .38' (0:00:10) ou a 'Eris Fresh DSG' (2:35:58)."
+  ],
+  "locais": [
+   {
+    "nome": "Mapa de Leonida",
+    "onde": "Mundo aberto",
+    "detalhe": "As 130 armas estão distribuídas por diversas localizações em Leonida, conforme o guia de vídeo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-tGxzUESkiE",
+    "autor": "100% Guides",
+    "titulo": "GTA 6 All 130 Legendary Weapons (Every Unique & Gold Weapon Location)",
+    "video_id": "-tGxzUESkiE",
+    "imagem": "https://i.ytimg.com/vi/-tGxzUESkiE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:46+00:00",
+  "atualizado": "2026-12-07T00:43:46+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-duplicacao-de-bolsa-de-esconderijo-stash-bag-dupe",
+  "titulo": "Duplicação de Bolsa de Esconderijo (Stash Bag Dupe)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Um método de duplicação de itens que permite acumular dinheiro rapidamente ao vender bolsas de espólio para um receptador de joias.",
+  "resumo_original": "The stash bag dupe, sold to the jewellery fence instead of Tyrone — you sell the value and keep the bags.",
+  "passos": [
+   "Obtenha uma bolsa de esconderijo (stash bag).",
+   "Vá até o receptador de joias (jewellery fence).",
+   "Solte a bolsa no chão.",
+   "Não toque no analógico esquerdo (left stick).",
+   "Pegue a bolsa novamente para duplicá-la.",
+   "Venda o valor da bolsa para o receptador mantendo o item."
+  ],
+  "locais": [
+   {
+    "nome": "Receptador de joias",
+    "onde": "",
+    "detalhe": "Venda as bolsas aqui em vez de entregar ao Tyrone."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Minutos",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo sensacionalista típico de 'glitches' de jogos que não foram lançados ou cujas mecânicas são especulativas. Não há prova visual de gameplay real do GTA 6 no vídeo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lsrOiLL6TjE",
+    "autor": "XMBWesley",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES! #gta6",
+    "video_id": "lsrOiLL6TjE",
+    "imagem": "https://i.ytimg.com/vi/lsrOiLL6TjE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:42+00:00",
+  "atualizado": "2026-12-07T00:43:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pixel-elegy",
+  "titulo": "Pixel Elegy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Pixel Elegy",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 8:31."
+  ],
+  "locais": [
+   {
+    "nome": "Pixel Elegy",
+    "onde": "",
+    "detalhe": "Localização aos 8:31 do vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de GTA 6, mas o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=L000A4DWCUI",
+    "autor": "BRO YOU WACK",
+    "titulo": "10 RARE Hidden Car Locations in GTA 6",
+    "video_id": "L000A4DWCUI",
+    "imagem": "https://i.ytimg.com/vi/L000A4DWCUI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T00:42:39+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-hornet-growler",
+  "titulo": "Hornet Growler",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Hornet Growler",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 6:33."
+  ],
+  "locais": [
+   {
+    "nome": "Hornet Growler",
+    "onde": "",
+    "detalhe": "Localização aos 6:33 do vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de GTA 6, mas o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=L000A4DWCUI",
+    "autor": "BRO YOU WACK",
+    "titulo": "10 RARE Hidden Car Locations in GTA 6",
+    "video_id": "L000A4DWCUI",
+    "imagem": "https://i.ytimg.com/vi/L000A4DWCUI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T00:42:39+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-drifter-elegy",
+  "titulo": "Drifter Elegy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro de drift escondido.",
+  "resumo_original": "Secret Drifter Elegy Location",
+  "passos": [
+   "Vá até o local secreto indicado."
+  ],
+  "locais": [
+   {
+    "nome": "Drifter Elegy",
+    "onde": "",
+    "detalhe": "Localização no vídeo aos 2:43."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
+    "video_id": "0NIez05L0YE",
+    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA",
+    "autor": "AlibiGator",
+    "titulo": "DON’T Waste Cash on Cars in GTA 6 Until You Find These 8 Secret Rides…",
+    "video_id": "1yL-x37Z1kA",
+    "imagem": "https://i.ytimg.com/vi/1yL-x37Z1kA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:56:56+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-black-widow-emerus",
+  "titulo": "Black Widow Emerus",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo exclusivo encontrado dentro de um contêiner bloqueado.",
+  "resumo_original": "Black Widow Emerus inside a locked container.",
+  "passos": [
+   "Leve a ferramenta de corte (Cut-Off Tool).",
+   "Abra o contêiner.",
+   "Pague a taxa de registro do veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner bloqueado",
+    "onde": "Leonida",
+    "detalhe": "Localização específica conforme mapa no vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de vídeo caça-cliques com título sensacionalista; a veracidade dos nomes dos itens e locais não foi confirmada oficialmente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v3GgAFh37H4",
+    "autor": "Misleading",
+    "titulo": "5 GTA 6 Crates You NEED to Open! Hidden Cars & Weapons",
+    "video_id": "v3GgAFh37H4",
+    "imagem": "https://i.ytimg.com/vi/v3GgAFh37H4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:51:48+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-lagoon-schafter",
+  "titulo": "Lagoon Schafter",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Lagoon Schafter",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 1:16."
+  ],
+  "locais": [
+   {
+    "nome": "Lagoon Schafter",
+    "onde": "",
+    "detalhe": "Localização aos 1:16 do vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-nightlight-schafter",
+  "titulo": "Nightlight Schafter",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Nightlight Schafter",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 1:54."
+  ],
+  "locais": [
+   {
+    "nome": "Nightlight Schafter",
+    "onde": "",
+    "detalhe": "Localização aos 1:54 do vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bareback-cypher",
+  "titulo": "Bareback Cypher",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Bareback Cypher",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 3:21."
+  ],
+  "locais": [
+   {
+    "nome": "Bareback Cypher",
+    "onde": "",
+    "detalhe": "Localização aos 3:21 do vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-kinetic-dominator",
+  "titulo": "Kinetic Dominator",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Kinetic Dominator",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 3:50."
+  ],
+  "locais": [
+   {
+    "nome": "Kinetic Dominator",
+    "onde": "",
+    "detalhe": "Localização aos 3:50 do vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-mojito-tempesta",
+  "titulo": "Mojito Tempesta",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Mojito Tempesta",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 4:29."
+  ],
+  "locais": [
+   {
+    "nome": "Mojito Tempesta",
+    "onde": "",
+    "detalhe": "Localização aos 4:29 do vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-tsunami-zorrusso",
+  "titulo": "Tsunami Zorrusso",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Tsunami Zorrusso",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 5:04."
+  ],
+  "locais": [
+   {
+    "nome": "Tsunami Zorrusso",
+    "onde": "",
+    "detalhe": "Localização aos 5:04 do vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-vice-vinyl-coquette",
+  "titulo": "Vice Vinyl Coquette",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Vice Vinyl Coquette",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 5:39."
+  ],
+  "locais": [
+   {
+    "nome": "Vice Vinyl Coquette",
+    "onde": "",
+    "detalhe": "Localização aos 5:39 do vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-chameleon-elegy",
+  "titulo": "Chameleon Elegy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Chameleon Elegy",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 6:00."
+  ],
+  "locais": [
+   {
+    "nome": "Chameleon Elegy",
+    "onde": "",
+    "detalhe": "Localização aos 6:00 do vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-moses-sultan",
+  "titulo": "Moses' Sultan",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Moses' Sultan",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 7:55."
+  ],
+  "locais": [
+   {
+    "nome": "Moses' Sultan",
+    "onde": "",
+    "detalhe": "Localização aos 7:55 do vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bloodless-jugular",
+  "titulo": "Bloodless Jugular",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Bloodless Jugular",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 9:20."
+  ],
+  "locais": [
+   {
+    "nome": "Bloodless Jugular",
+    "onde": "",
+    "detalhe": "Localização aos 9:20 do vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-twinstripe-vigero",
+  "titulo": "Twinstripe Vigero",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Twinstripe Vigero",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 9:50."
+  ],
+  "locais": [
+   {
+    "nome": "Twinstripe Vigero",
+    "onde": "",
+    "detalhe": "Localização aos 9:50 do vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-yago-s-elegy",
+  "titulo": "Yago's Elegy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Yago's Elegy",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 10:37."
+  ],
+  "locais": [
+   {
+    "nome": "Yago's Elegy",
+    "onde": "",
+    "detalhe": "Localização aos 10:37 do vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-venturas-blvd-elegy",
+  "titulo": "Venturas BLVD Elegy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Venturas BLVD Elegy",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 10:58."
+  ],
+  "locais": [
+   {
+    "nome": "Venturas BLVD Elegy",
+    "onde": "",
+    "detalhe": "Localização aos 10:58 do vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-07T00:43:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-carta-colecionavel-e-meteorito-na-caverna",
+  "titulo": "Carta Colecionável e Meteorito na Caverna",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização secreta contendo um item colecionável (carta) e um meteorito dentro de uma caverna aberta com um rádio.",
+  "resumo_original": "Collectible Card And Meteorite In The Same Cave Location!",
+  "passos": [
+   "Localize a caverna aberta.",
+   "Procure pelo rádio dentro da caverna.",
+   "Colete a carta e o meteorito próximos ao rádio."
+  ],
+  "locais": [
+   {
+    "nome": "Caverna do Rádio",
+    "onde": "",
+    "detalhe": "Caverna aberta contendo um rádio e itens colecionáveis."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é muito curto e não mostra o mapa ou o caminho, apenas o interior da caverna. Não há confirmação de que este conteúdo pertence ao jogo final GTA 6 ou se é uma criação de fã/mod.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=K3-4zIKcAMU",
+    "autor": "Claps",
+    "titulo": "Collectible Card And Meteorite In The Same Cave Location! 👀 #gta6",
+    "video_id": "K3-4zIKcAMU",
+    "imagem": "https://i.ytimg.com/vi/K3-4zIKcAMU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:29+00:00",
+  "atualizado": "2026-12-07T00:43:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-lista-de-desejos-do-randy-16-veiculos",
+  "titulo": "Lista de Desejos do Randy - 16 Veículos",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Complete a lista de 16 carros solicitados por Randy para o troféu 'Supply & Demand'.",
+  "resumo_original": "There are 16 Randy's Wish List Car Locations. Completing Randy's Wish List is a requirement for the Supply & Demand trophy.",
+  "passos": [
+   "Inicie a missão principal 'Clonin’ Keys, Makin’ GS' no Capítulo 3.",
+   "Consulte a lista de carros em: Mapa > Roubos > Lista de Desejos do Randy.",
+   "Localize os veículos nas ruas ou nos pontos de spawn fixos.",
+   "Entregue os veículos na Garagem do Randy.",
+   "Repare os veículos no posto de gasolina a noroeste da oficina para receber um pagamento maior."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem do Randy",
+    "onde": "",
+    "detalhe": "Local de entrega dos veículos."
+   },
+   {
+    "nome": "Posto de Gasolina",
+    "onde": "",
+    "detalhe": "Localizado a noroeste da oficina do Randy, serve para reparar os carros."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-granforma-zorrusso-lista-do-randy",
+  "titulo": "Granforma Zorrusso (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Primeiro veículo da lista de desejos de Randy.",
+  "resumo_original": "1 - Granforma Zorrusso",
+  "passos": [
+   "Roube o veículo conforme indicado na missão 'Clonin’ Keys, Makin’ GS'.",
+   "Leve o veículo para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-vitello-lista-do-randy",
+  "titulo": "Pegassi Vitello (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Segundo veículo da lista de desejos de Randy.",
+  "resumo_original": "2 - Pegassi Vitello",
+  "passos": [
+   "Localize o veículo e leve-o para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-pegassi-infernus-lista-do-randy",
+  "titulo": "Pegassi Infernus (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Terceiro veículo da lista de desejos de Randy.",
+  "resumo_original": "3 - Pegassi Infernus",
+  "passos": [
+   "Localize o veículo e leve-o para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-buckingham-windsor-drop-lista-do-randy",
+  "titulo": "Buckingham Windsor Drop (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Quarto veículo da lista de desejos de Randy.",
+  "resumo_original": "4 - Buckingham Windsor Drop",
+  "passos": [
+   "Localize o veículo e leve-o para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-pegassi-tempesta-lista-do-randy",
+  "titulo": "Pegassi Tempesta (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Sexto veículo da lista de desejos de Randy.",
+  "resumo_original": "6 - Pegassi Tempesta",
+  "passos": [
+   "Localize o veículo e leve-o para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-ascot-paragon-lista-do-randy",
+  "titulo": "Ascot Paragon (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Sétimo veículo da lista de desejos de Randy.",
+  "resumo_original": "7 - Ascot Paragon",
+  "passos": [
+   "Localize o veículo e leve-o para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-ocelot-jagular-lista-do-randy",
+  "titulo": "Ocelot Jagular (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Oitavo veículo da lista de desejos de Randy.",
+  "resumo_original": "8 - Ocelot Jagular",
+  "passos": [
+   "Localize o veículo e leve-o para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-buckingham-jubilee-lista-do-randy",
+  "titulo": "Buckingham Jubilee (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Nono veículo da lista de desejos de Randy.",
+  "resumo_original": "9 - Buckingham Jubilee",
+  "passos": [
+   "Localize o veículo e leve-o para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-grotti-itali-rsx-lista-do-randy",
+  "titulo": "Grotti Itali RSX (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Décimo veículo da lista de desejos de Randy.",
+  "resumo_original": "10 - Grotti Itali RSX",
+  "passos": [
+   "Localize o veículo e leve-o para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-pfister-growler-lista-do-randy",
+  "titulo": "Pfister Growler (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Décimo primeiro veículo da lista de desejos de Randy.",
+  "resumo_original": "11 - Pfister Growler",
+  "passos": [
+   "Localize o veículo e leve-o para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-bravado-gauntlet-hellfire-lista-do-randy",
+  "titulo": "Bravado Gauntlet Hellfire (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Décimo segundo veículo da lista de desejos de Randy.",
+  "resumo_original": "12 - Bravado Gauntlet Hellfire",
+  "passos": [
+   "Localize o veículo e leve-o para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-piccia-furia-lista-do-randy",
+  "titulo": "Piccia Furia (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Décimo terceiro veículo da lista de desejos de Randy.",
+  "resumo_original": "13 - Piccia Furia",
+  "passos": [
+   "Localize o veículo e leve-o para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-benefactor-dubsta-lista-do-randy",
+  "titulo": "Benefactor Dubsta (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Décimo quarto veículo da lista de desejos de Randy.",
+  "resumo_original": "14 - Benefactor Dubsta",
+  "passos": [
+   "Localize o veículo e leve-o para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-bravado-banshee-lista-do-randy",
+  "titulo": "Bravado Banshee (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Décimo quinto veículo da lista de desejos de Randy.",
+  "resumo_original": "15 - Bravado Banshee",
+  "passos": [
+   "Localize o veículo e leve-o para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-gallivanter-baller-st-d-lista-do-randy",
+  "titulo": "Gallivanter Baller ST-D (Lista do Randy)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Décimo sexto veículo da lista de desejos de Randy.",
+  "resumo_original": "16 - Gallivanter Baller ST-D",
+  "passos": [
+   "Localize o veículo e leve-o para a Garagem do Randy."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-07T00:43:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-guia-de-100-de-gta-6",
+  "titulo": "Guia de 100% de GTA 6",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "O vídeo detalha uma lista exaustiva de tarefas necessárias para atingir 100% de conclusão no GTA 6, cobrindo desde colecionáveis até desafios de habilidade.",
+  "resumo_original": "Le guide complet du 100% : liste des objectifs du 100% pour finir GTA 6 à 100%.",
+  "passos": [
+   "Concluir a história principal e tarefas facultativas",
+   "Completar braquages (gangs e outros)",
+   "Realizar atividades de exploração, como caçar animais, fotografar vida selvagem e encontrar itens escondidos",
+   "Vencer corridas, contra-relógios e desafios de tiro",
+   "Completar colecionáveis como flamants roses, revistas, cartões e locais de meditação"
+  ],
+  "locais": [
+   {
+    "nome": "Mapa de Leonida",
+    "onde": "Mundo aberto",
+    "detalhe": "Diversos pontos espalhados pelo mapa como locais de mergulho, cestas de basquete e locais de meditação"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo do vídeo apresenta uma lista de tarefas baseada em especulação ou suposta mineração de dados, dado que o jogo GTA 6 ainda não foi lançado oficialmente com tais mecânicas confirmadas pela Rockstar Games.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JsP-nAq2XLM",
+    "autor": "SNIR",
+    "titulo": "GTA 6 : le 100% est un ENFER (Tous les Objectifs, Collectibles, Animaux…)",
+    "video_id": "JsP-nAq2XLM",
+    "imagem": "https://i.ytimg.com/vi/JsP-nAq2XLM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:16+00:00",
+  "atualizado": "2026-12-07T00:43:16+00:00",
   "status": "retido"
  },
  {
@@ -584,160 +2397,6 @@
   "criado": "2026-11-24T20:47:47+00:00",
   "atualizado": "2026-12-06T16:38:30+00:00",
   "status": "retido"
- },
- {
-  "id": "farm-suposto-glitch-de-dinheiro-infinito",
-  "titulo": "Suposto Glitch de Dinheiro Infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar itens de valor (bolsas) e ganhar dinheiro vendendo-os repetidamente.",
-  "resumo_original": "Basta soltar a bolsa no chão, pegar novamente e aproveitar o dinheiro. Depois, é só duplicar elas e vender tudo!",
-  "passos": [
-   "Solte a bolsa no chão.",
-   "Pegue a bolsa novamente.",
-   "Duplique as bolsas.",
-   "Venda os itens para obter dinheiro."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "rápido",
-  "ganho": 50000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
-    "autor": "Bubs",
-    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
-    "video_id": "NbplulUtnVk",
-    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
-    "autor": "Bubs",
-    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
-    "video_id": "cokySke2MBg",
-    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
-    "autor": "Xee Gaming",
-    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
-    "video_id": "4dWeuiLuqTA",
-    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
-    "autor": "YTLukeyy",
-    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
-    "video_id": "si_oAlgehIU",
-    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
-    "autor": "Universo Paralelo",
-    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
-    "video_id": "phZPrGW2230",
-    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
-    "autor": "Bosco Play",
-    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
-    "video_id": "UPJhDcC4LD8",
-    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
-    "autor": "MrDalekJD",
-    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
-    "video_id": "Xq7sZpES60w",
-    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
-    "autor": "MrRoflWaffles",
-    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
-    "video_id": "MLYmcKdmpcM",
-    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
-    "video_id": "vMDeoayejkY",
-    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=SExkjeDWKls",
-    "autor": "Gugaralho",
-    "titulo": "COMO GANHAR MILHÕES COM ESSE NOVO GLITCH DE DINHEIRO NO GTA 6 (EM MENOS DE 5 MINUTOS)",
-    "video_id": "SExkjeDWKls",
-    "imagem": "https://i.ytimg.com/vi/SExkjeDWKls/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2ZYFiCWQdd4",
-    "autor": "Mercena",
-    "titulo": "GTA 6 - O MELHOR GLITCH DE DINHEIRO INFINITO!!! NOVO após atualização",
-    "video_id": "2ZYFiCWQdd4",
-    "imagem": "https://i.ytimg.com/vi/2ZYFiCWQdd4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=IEZ3VkYK7g8",
-    "autor": "AnderLyneGames",
-    "titulo": "O GLITCH DE DINHEIRO INFINITO MAIS TOP DE TODOS! - 1 MILHÃO EM POUCOS MINUTOS APÓS A ATUALIZAÇÃO!",
-    "video_id": "IEZ3VkYK7g8",
-    "imagem": "https://i.ytimg.com/vi/IEZ3VkYK7g8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kZ9OWQ2ao_A",
-    "autor": "OiAvogadro",
-    "titulo": "NEW GTA 6 Unlimited Money Glitch - AFTER PATCH🤑 #GTA6",
-    "video_id": "kZ9OWQ2ao_A",
-    "imagem": "https://i.ytimg.com/vi/kZ9OWQ2ao_A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0vJ3FQUwEbw",
-    "autor": "VEENDETTA",
-    "titulo": "NUEVO GLITCH DE DINERO INFINITO GTA 6 DESPUES DEL PARCHE / TRUCO para VENDER MASIVO en GTA VI",
-    "video_id": "0vJ3FQUwEbw",
-    "imagem": "https://i.ytimg.com/vi/0vJ3FQUwEbw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=hWBS6mEwFBk",
-    "autor": "DPJ",
-    "titulo": "*NEW* BEST GTA 6 UNLIMITED MONEY GLITCH After Latest Patch! (NEW FASTER METHOD)",
-    "video_id": "hWBS6mEwFBk",
-    "imagem": "https://i.ytimg.com/vi/hWBS6mEwFBk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vQ9h82dFKKM",
-    "autor": "Astronordico | CanalSaveRoom",
-    "titulo": "🔥 BUG DE DINHEIRO INFINITO NO GTA 6! 💰",
-    "video_id": "vQ9h82dFKKM",
-    "imagem": "https://i.ytimg.com/vi/vQ9h82dFKKM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:47:13+00:00",
-  "atualizado": "2026-12-06T16:38:25+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-vapid-hustler-hot-wheels",
@@ -3730,35 +5389,6 @@
   "status": "retido"
  },
  {
-  "id": "car-pixel-elegy",
-  "titulo": "Pixel Elegy",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo inspirado no Skyline com pintura temática de pixels.",
-  "resumo_original": "Skyline-inspired vehicle with a pixel paint job.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata de GTA 6, mas o jogo ainda não foi lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=L000A4DWCUI",
-    "autor": "BRO YOU WACK",
-    "titulo": "10 RARE Hidden Car Locations in GTA 6",
-    "video_id": "L000A4DWCUI",
-    "imagem": "https://i.ytimg.com/vi/L000A4DWCUI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-06T00:42:39+00:00",
-  "atualizado": "2026-12-06T00:42:39+00:00",
-  "status": "retido"
- },
- {
   "id": "car-seafoam-picador",
   "titulo": "Seafoam Picador",
   "categoria": "car",
@@ -3794,35 +5424,6 @@
   "regiao": "",
   "resumo": "Motocicleta rara do jogo.",
   "resumo_original": "Rare motorcycle in the game.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata de GTA 6, mas o jogo ainda não foi lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=L000A4DWCUI",
-    "autor": "BRO YOU WACK",
-    "titulo": "10 RARE Hidden Car Locations in GTA 6",
-    "video_id": "L000A4DWCUI",
-    "imagem": "https://i.ytimg.com/vi/L000A4DWCUI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-06T00:42:39+00:00",
-  "atualizado": "2026-12-06T00:42:39+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-hornet-growler",
-  "titulo": "Hornet Growler",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo esportivo baseado em um Porsche.",
-  "resumo_original": "Sports vehicle based on a Porsche.",
   "passos": [],
   "locais": [],
   "dificuldade": 1,
@@ -5110,46 +6711,6 @@
   "criado": "2026-11-30T16:53:13+00:00",
   "atualizado": "2026-12-05T16:41:21+00:00",
   "status": "aguardando"
- },
- {
-  "id": "car-restauracao-de-veiculos-declasse-transgressor-canis-riata-e-declasse-mamba-g",
-  "titulo": "Restauração de Veículos (Declasse Transgressor, Canis Riata e Declasse Mamba GT)",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Atividade de restauração de três carros clássicos raros através de pedidos do personagem Wyman.",
-  "resumo_original": "Restore three rare classic cars and add them to your personal collection.",
-  "passos": [
-   "Desbloqueie a atividade de restauração do Wyman.",
-   "Visite os locais dos destroços para escanear os veículos danificados.",
-   "Efetue os pagamentos de restauração solicitados.",
-   "Colete os carros totalmente restaurados na garagem do Wyman."
-  ],
-  "locais": [
-   {
-    "nome": "Garagem do Wyman",
-    "onde": "Leonida",
-    "detalhe": "Local onde os pedidos são iniciados e os veículos restaurados são coletados."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O conteúdo é um vídeo de clickbait genérico que menciona nomes de carros possivelmente fictícios ou não confirmados oficialmente para GTA 6, utilizando imagens estáticas que não provam a existência da mecânica no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-3VATAVUd-M",
-    "autor": "Anubis_RD",
-    "titulo": "GTA 6 - HOW TO RESTORE 3 RARE CARS   #gta6 #viralshrotvideo #shortsvideo",
-    "video_id": "-3VATAVUd-M",
-    "imagem": "https://i.ytimg.com/vi/-3VATAVUd-M/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-05T16:41:09+00:00",
-  "atualizado": "2026-12-05T16:41:09+00:00",
-  "status": "retido"
  },
  {
   "id": "heist-roubo-do-cartel-cartel-heist-minijogo-do-cofre",
@@ -6912,51 +8473,6 @@
   "status": "confirmado"
  },
  {
-  "id": "car-drifter-elegy",
-  "titulo": "Drifter Elegy",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Carro de drift escondido.",
-  "resumo_original": "Secret Drifter Elegy Location",
-  "passos": [
-   "Vá até o local secreto indicado."
-  ],
-  "locais": [
-   {
-    "nome": "Drifter Elegy",
-    "onde": "",
-    "detalhe": "Localização no vídeo aos 2:43."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
-    "video_id": "0NIez05L0YE",
-    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA",
-    "autor": "AlibiGator",
-    "titulo": "DON’T Waste Cash on Cars in GTA 6 Until You Find These 8 Secret Rides…",
-    "video_id": "1yL-x37Z1kA",
-    "imagem": "https://i.ytimg.com/vi/1yL-x37Z1kA/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:56:56+00:00",
-  "atualizado": "2026-12-05T04:52:22+00:00",
-  "status": "aguardando"
- },
- {
   "id": "car-truffade-thrax-de-andrew-node",
   "titulo": "Truffade Thrax de Andrew Node",
   "categoria": "car",
@@ -8580,45 +10096,6 @@
   "criado": "2026-11-29T04:57:15+00:00",
   "atualizado": "2026-12-04T16:51:48+00:00",
   "status": "confirmado"
- },
- {
-  "id": "car-black-widow-emerus",
-  "titulo": "Black Widow Emerus",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo exclusivo encontrado dentro de um contêiner bloqueado.",
-  "resumo_original": "Black Widow Emerus inside a locked container.",
-  "passos": [
-   "Leve a ferramenta de corte (Cut-Off Tool).",
-   "Abra o contêiner.",
-   "Pague a taxa de registro do veículo."
-  ],
-  "locais": [
-   {
-    "nome": "Contêiner bloqueado",
-    "onde": "Leonida",
-    "detalhe": "Localização específica conforme mapa no vídeo"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Rápido",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo de vídeo caça-cliques com título sensacionalista; a veracidade dos nomes dos itens e locais não foi confirmada oficialmente.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=v3GgAFh37H4",
-    "autor": "Misleading",
-    "titulo": "5 GTA 6 Crates You NEED to Open! Hidden Cars & Weapons",
-    "video_id": "v3GgAFh37H4",
-    "imagem": "https://i.ytimg.com/vi/v3GgAFh37H4/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-04T16:51:48+00:00",
-  "atualizado": "2026-12-04T16:51:48+00:00",
-  "status": "retido"
  },
  {
   "id": "car-smokescreen-carbon-rs",
@@ -25433,39 +26910,6 @@
   ],
   "criado": "2026-11-29T04:58:02+00:00",
   "atualizado": "2026-11-29T04:58:02+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-a-carro-forte",
-  "titulo": "Assalto a Carro-Forte",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Método para roubar veículos de segurança blindados em trânsito.",
-  "resumo_original": "How to rob armored security trucks",
-  "passos": [
-   "Aborde o veículo",
-   "Neutralize a segurança",
-   "Roube o conteúdo interno"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Curto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O GTA 6 ainda não foi lançado. O conteúdo é especulativo/clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
-    "video_id": "5IAL9lWCN-A",
-    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T04:57:59+00:00",
-  "atualizado": "2026-11-29T04:57:59+00:00",
   "status": "retido"
  },
  {
