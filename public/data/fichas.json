@@ -1,5 +1,175 @@
 [
  {
+  "id": "farm-glitch-de-duplicacao-de-dinheiro-bolsas",
+  "titulo": "Glitch de Duplicação de Dinheiro (Bolsas)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método de duplicação de bolsas para acumular e vender itens de alto valor para Tyrone.",
+  "resumo_original": "método de duplicação de bolsas no GTA 6 que permite conseguir aproximadamente $1.425.000 em uma única venda",
+  "passos": [
+   "Localize o galpão indicado no vídeo",
+   "Duplique o valor das bolsas",
+   "Faça os itens reaparecerem",
+   "Armazene 10 bolsas na van e transporte duas com seu personagem",
+   "Venda tudo para o contato Tyrone"
+  ],
+  "locais": [
+   {
+    "nome": "Galpão",
+    "onde": "Não especificado",
+    "detalhe": "Local onde ocorre a duplicação dos itens"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 1425000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em glitch (exploit), que pode ser corrigido pela Rockstar a qualquer momento. A fonte não fornece localização precisa nem prova visual do mapa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LOYASEvAJ-s",
+    "autor": "Max Vianna",
+    "titulo": "GTA 6: DINHEIRO INFINITO! $1.425.000 COM ESSE GLITCH FÁCIL!",
+    "video_id": "LOYASEvAJ-s",
+    "imagem": "https://i.ytimg.com/vi/LOYASEvAJ-s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tqY9dTIa2OM",
+    "autor": "YTLukeyy",
+    "titulo": "$300,000 in 30 Seconds In GTA 6 ( Insane Money Duplication Glitch )",
+    "video_id": "tqY9dTIa2OM",
+    "imagem": "https://i.ytimg.com/vi/tqY9dTIa2OM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_57ZzUjH-9c",
+    "autor": "Cbass",
+    "titulo": "*IT GOT BETTER* GTA 6 UNLIMITED MONEY GLITCH! (GTA 6 Fastest Way Make Money PS5 & XBOX)",
+    "video_id": "_57ZzUjH-9c",
+    "imagem": "https://i.ytimg.com/vi/_57ZzUjH-9c/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ot2GVo6pZqE",
+    "autor": "ApelaoGamer BR 329",
+    "titulo": "*GLITCH ATUALIZADO* COMO DUPLICAR BOLSAS PARA FAZER DINHEIRO INFINITO NO GTA 6 - MILHÕES EM MINUTOS!",
+    "video_id": "ot2GVo6pZqE",
+    "imagem": "https://i.ytimg.com/vi/ot2GVo6pZqE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:10:22+00:00",
+  "atualizado": "2026-12-08T13:02:08+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-raro-no-gta-vi",
+  "titulo": "Carro Raro no GTA VI",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Vídeo especulativo que promete mostrar a localização de um veículo raro em Vice City, mas não fornece detalhes concretos no texto fornecido.",
+  "resumo_original": "Neste vídeo, mostro a localização de um carro raro no GTA VI! Vamos até o ponto onde o veículo pode ser encontrado, explorando o mapa e mostrando como chegar até ele.",
+  "passos": [
+   "Acompanhe o vídeo para visualizar o percurso até o local."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "",
+    "detalhe": "Local não especificado no texto ou vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é genérico e sensacionalista, servindo como uma chamada (clickbait) sem especificar qual é o carro ou a localização exata do mesmo no mapa do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Du3wJxq2_E0",
+    "autor": "NIVOX_1",
+    "titulo": "COMO ENCONTRAR ESSE CARRO ESCONDIDO NO GTA 6? 🚗 #gta6 #gtavi",
+    "video_id": "Du3wJxq2_E0",
+    "imagem": "https://i.ytimg.com/vi/Du3wJxq2_E0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T13:01:57+00:00",
+  "atualizado": "2026-12-08T13:01:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-localizacao-de-arma-secreta-e-carro-raro",
+  "titulo": "Localização de Arma Secreta e Carro Raro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo de título sensacionalista sobre itens secretos no GTA 6, mas que não fornece qualquer informação real, mapa ou método no texto ou vídeo exibido.",
+  "resumo_original": "GTA 6: LOCALIZAÇÃO DA ARMA SECRETA E DO CARRO RARO!",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza clickbait comum sobre jogos que ainda não foram lançados ou cujos conteúdos não foram confirmados. O conteúdo não apresenta nenhum local ou método real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=fLYShRrQ1aY",
+    "autor": "Canal Marco Entretenimento",
+    "titulo": "GTA 6: LOCALIZAÇÃO DA ARMA SECRETA E DO CARRO RARO!",
+    "video_id": "fLYShRrQ1aY",
+    "imagem": "https://i.ytimg.com/vi/fLYShRrQ1aY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T13:01:41+00:00",
+  "atualizado": "2026-12-08T13:01:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-caminhonete-de-fuga-off-road",
+  "titulo": "Caminhonete de Fuga Off-Road",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo modificado para fugas de alta velocidade e resistência em assaltos, ideal para suportar colisões em Leonida.",
+  "resumo_original": "Build the best GTA 6 getaway vehicle to dominate bank heists.",
+  "passos": [
+   "Vá até a oficina One-Eyed Willie's Auto Shop.",
+   "Instale o kit de suspensão all-terrain (lift kit).",
+   "Utilize o gancho de reboque para arrancar caixas eletrônicos."
+  ],
+  "locais": [
+   {
+    "nome": "One-Eyed Willie's Auto Shop",
+    "onde": "Desconhecido",
+    "detalhe": "Oficina necessária para instalação do kit de suspensão."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "10-15 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de jogos diferentes/mods e especula mecânicas de GTA 6 antes do lançamento oficial. O conteúdo é tratado como guia, mas a existência do local mencionado em Leonida não é confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wzpOdzKHTAk",
+    "autor": "Schlayer",
+    "titulo": "Why You NEED This Truck For Heists In GTA 6 🚛 #gta6 #grandtheftauto #shorts",
+    "video_id": "wzpOdzKHTAk",
+    "imagem": "https://i.ytimg.com/vi/wzpOdzKHTAk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T13:01:28+00:00",
+  "atualizado": "2026-12-08T13:01:28+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-emancipator-stallion-a-prova-de-balas",
   "titulo": "Emancipator Stallion à prova de balas",
   "categoria": "car",
@@ -7032,63 +7202,6 @@
   "criado": "2026-12-06T04:55:41+00:00",
   "atualizado": "2026-12-06T04:55:41+00:00",
   "status": "retido"
- },
- {
-  "id": "farm-glitch-de-duplicacao-de-dinheiro-bolsas",
-  "titulo": "Glitch de Duplicação de Dinheiro (Bolsas)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método de duplicação de bolsas para acumular e vender itens de alto valor para Tyrone.",
-  "resumo_original": "método de duplicação de bolsas no GTA 6 que permite conseguir aproximadamente $1.425.000 em uma única venda",
-  "passos": [
-   "Localize o galpão indicado no vídeo",
-   "Duplique o valor das bolsas",
-   "Faça os itens reaparecerem",
-   "Armazene 10 bolsas na van e transporte duas com seu personagem",
-   "Venda tudo para o contato Tyrone"
-  ],
-  "locais": [
-   {
-    "nome": "Galpão",
-    "onde": "Não especificado",
-    "detalhe": "Local onde ocorre a duplicação dos itens"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 1425000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo baseado em glitch (exploit), que pode ser corrigido pela Rockstar a qualquer momento. A fonte não fornece localização precisa nem prova visual do mapa.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=LOYASEvAJ-s",
-    "autor": "Max Vianna",
-    "titulo": "GTA 6: DINHEIRO INFINITO! $1.425.000 COM ESSE GLITCH FÁCIL!",
-    "video_id": "LOYASEvAJ-s",
-    "imagem": "https://i.ytimg.com/vi/LOYASEvAJ-s/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tqY9dTIa2OM",
-    "autor": "YTLukeyy",
-    "titulo": "$300,000 in 30 Seconds In GTA 6 ( Insane Money Duplication Glitch )",
-    "video_id": "tqY9dTIa2OM",
-    "imagem": "https://i.ytimg.com/vi/tqY9dTIa2OM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=_57ZzUjH-9c",
-    "autor": "Cbass",
-    "titulo": "*IT GOT BETTER* GTA 6 UNLIMITED MONEY GLITCH! (GTA 6 Fastest Way Make Money PS5 & XBOX)",
-    "video_id": "_57ZzUjH-9c",
-    "imagem": "https://i.ytimg.com/vi/_57ZzUjH-9c/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T01:10:22+00:00",
-  "atualizado": "2026-12-06T04:55:30+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-17-relogios-de-jason",
