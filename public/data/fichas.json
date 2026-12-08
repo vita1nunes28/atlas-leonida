@@ -1,5 +1,803 @@
 [
  {
+  "id": "farm-glitch-de-dinheiro-com-bolsas-de-espolios",
+  "titulo": "Glitch de dinheiro com bolsas de espólios",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Exploração de falha no jogo usando uma bolsa de espólios para multiplicar o valor coletado.",
+  "resumo_original": "Aprenda o glitch de dinheiro do GTA 6! Pegue a bolsa de espólios no galpão, coloque no porta-malas da van, tire, agache ao lado, solte a bolsa no chão e pegue de volta.",
+  "passos": [
+   "Vá até o galpão indicado no mapa.",
+   "Pegue a bolsa de espólios disponível.",
+   "Coloque a bolsa no porta-malas da van e retire-a em seguida.",
+   "Agache ao lado da van.",
+   "Solte a bolsa no chão e pegue-a de volta repetidamente para aumentar o valor."
+  ],
+  "locais": [
+   {
+    "nome": "Galpão em Vice-Dale",
+    "onde": "Distrito Vice-Dale",
+    "detalhe": "Região sul de Vice-Dale."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, não apresenta o passo a passo claro no texto e utiliza uma capa (thumbnail) genérica. Não há provas concretas de que o método funcione ou em qual local específico ocorre.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OgdseCzzvWk",
+    "autor": "Guedes Games",
+    "titulo": "NÃO ACABOU! NOVO GLITCH DE DINHEIRO APÓS A ATUALIZAÇÃO DO GTA 6!",
+    "video_id": "OgdseCzzvWk",
+    "imagem": "https://i.ytimg.com/vi/OgdseCzzvWk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=resixlez2RA",
+    "autor": "Bruno Baranowiski",
+    "titulo": "Como GANHAR dinheiro RÁPIDO no GTA 6! GLITCH de dinheiro #shorts #gameplay #gta6",
+    "video_id": "resixlez2RA",
+    "imagem": "https://i.ytimg.com/vi/resixlez2RA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T05:59:41+00:00",
+  "atualizado": "2026-12-08T00:52:42+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-veiculo-blindado-e-raro",
+  "titulo": "Veículo blindado e raro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo de especulação sobre a suposta localização de um veículo blindado raro no GTA 6.",
+  "resumo_original": "Vídeo sem prova visual concreta da localização ou do modelo do veículo mencionado como \"raro e blindado\".",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista (clickbait) que não mostra o mapa, o caminho ou o veículo de forma clara, não sendo possível extrair informações úteis de localização.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8Tyehej26lc",
+    "autor": "ReiPlayer",
+    "titulo": "COMO PEGAR ESSE CARRO RARO e BLINDADO no GTA 6! 😱🔥 #gta6 #carros #shorts #gaming #games",
+    "video_id": "8Tyehej26lc",
+    "imagem": "https://i.ytimg.com/vi/8Tyehej26lc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:52:34+00:00",
+  "atualizado": "2026-12-08T00:52:34+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-secreto-em-garagem",
+  "titulo": "Carro Secreto em Garagem",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de uma garagem secreta e código para desbloquear um veículo escondido através de uma rota de fuga de prisão subterrânea.",
+  "resumo_original": "Secret underground prison break location and garage code for a secret car.",
+  "passos": [
+   "Encontre a entrada do túnel da prisão",
+   "Localize o código da garagem",
+   "Use o código na garagem para desbloquear o veículo"
+  ],
+  "locais": [
+   {
+    "nome": "Túnel de Fuga da Prisão",
+    "onde": "Não especificado",
+    "detalhe": "Local subterrâneo mencionado como início da rota"
+   },
+   {
+    "nome": "Garagem Secreta",
+    "onde": "Não especificado",
+    "detalhe": "Onde o código é utilizado"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de clickbait, utilizando imagens de jogos anteriores ou mods, já que o GTA 6 ainda não foi lançado e não possui locais secretos desse tipo confirmados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AwDUVxx0k48",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 – Secret Underground PRISON BREAK Location + Garage Code for a SECRET Car!",
+    "video_id": "AwDUVxx0k48",
+    "imagem": "https://i.ytimg.com/vi/AwDUVxx0k48/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:52:27+00:00",
+  "atualizado": "2026-12-08T00:52:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-a-bancos-e-carros-fortes",
+  "titulo": "Assalto a Bancos e Carros-Fortes",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia completo para realizar assaltos a bancos e interceptar caminhões de valores para obter lucros acima de $100.000.",
+  "resumo_original": "Complete bank heist guide and how to rob armoured security trucks for $100k+ profit.",
+  "passos": [
+   "Desbloqueie a inteligência sobre os caminhões de segurança de Yasmani.",
+   "Prepare seu equipamento (loadout) para assaltos.",
+   "Utilize a mecânica de Jason e Lucia em conjunto.",
+   "Realize o assalto e gerencie a fuga da polícia."
+  ],
+  "locais": [
+   {
+    "nome": "Bancos e Caminhões de Valores",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Consulte as rotas de caminhões e os melhores bancos recomendados no guia."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Alguns minutos",
+  "ganho": 100000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O GTA 6 ainda não foi lançado. O vídeo trata-se de um conteúdo especulativo ou clickbait utilizando o título do jogo, não sendo uma fonte oficial ou real de mecânicas de gameplay.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=U5ee1Zr04DE",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - The ULTIMATE Bank Heist & Money Making Guide! $100k+ EVERY Time",
+    "video_id": "U5ee1Zr04DE",
+    "imagem": "https://i.ytimg.com/vi/U5ee1Zr04DE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:52:16+00:00",
+  "atualizado": "2026-12-08T00:52:16+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-a-cofres-de-bancos",
+  "titulo": "Assalto a Cofres de Bancos",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Roube grandes quantias em dinheiro e caixas de depósito em bancos após seguir caminhões blindados.",
+  "resumo_original": "How to Open & Rob Bank Vaults Guide.",
+  "passos": [
+   "Complete a missão \"Credit Check\" (Capítulo 3) para obter o Dye Pack Jammer.",
+   "Avance até o Capítulo 4 e complete a missão \"VCIA Takedown\" e a missão opcional de Yasmani \"That's Where The Money Is...\" para liberar os cofres.",
+   "Pague $10.000 para Yasmani por uma dica de caminhão de segurança ou siga um caminhão blindado em roaming livre até um banco (como Fleeca ou Lombank).",
+   "Aguarde o guarda abrir o cofre, entre, elimine os seguranças e use explosivos para abrir as caixas de depósito."
+  ],
+  "locais": [
+   {
+    "nome": "Bancos (ex: Fleeca, Lombank)",
+    "onde": "Leonida",
+    "detalhe": "Siga caminhões blindados até a entrada principal desses bancos."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 200000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "O GTA 6 ainda não foi lançado. As informações deste vídeo são especulativas ou baseadas em boatos e não podem ser confirmadas como mecânicas reais do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oTeH7tA6yBo",
+    "autor": "Perfect Score",
+    "titulo": "How to Rob Bank Vaults in GTA 6 (Easy $100K+ Heist Guide)",
+    "video_id": "oTeH7tA6yBo",
+    "imagem": "https://i.ytimg.com/vi/oTeH7tA6yBo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RYeZyophzsY",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - Make Big Bank Robberies MUCH Easier! (Chapter 3/4 Tips & Tricks)",
+    "video_id": "RYeZyophzsY",
+    "imagem": "https://i.ytimg.com/vi/RYeZyophzsY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dQX4DCNHDlM",
+    "autor": "Hazard",
+    "titulo": "How to Make $350,000 PER HOUR in GTA 6",
+    "video_id": "dQX4DCNHDlM",
+    "imagem": "https://i.ytimg.com/vi/dQX4DCNHDlM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T00:50:07+00:00",
+  "atualizado": "2026-12-08T00:52:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-roubo-de-caixas-eletronicos-atm",
+  "titulo": "Roubo de Caixas Eletrônicos (ATM)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método alternativo para conseguir dinheiro sem a necessidade de entrar em um banco.",
+  "resumo_original": "Alternative ATM robbery method that lets you earn money without entering a bank.",
+  "passos": [
+   "Localize um caixa eletrônico (ATM).",
+   "Realize o roubo sem entrar no banco."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e não apresenta provas visuais do método descrito, tratando-se de conteúdo especulativo de baixa credibilidade.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dQX4DCNHDlM",
+    "autor": "Hazard",
+    "titulo": "How to Make $350,000 PER HOUR in GTA 6",
+    "video_id": "dQX4DCNHDlM",
+    "imagem": "https://i.ytimg.com/vi/dQX4DCNHDlM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:52:10+00:00",
+  "atualizado": "2026-12-08T00:52:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-porsche-comet-s2-hardtop",
+  "titulo": "Porsche Comet S2 (Hardtop)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O Porsche Comet S2 com capota rígida (hardtop) é apontado como o veículo mais raro do jogo.",
+  "resumo_original": "The hardtop Porsche Comet S2 is the rarest car in GTA 6.",
+  "passos": [
+   "Acesse o guia completo no canal do YouTube do autor para aprender como obter o veículo gratuitamente."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo ou caça-cliques, visto que o jogo GTA 6 ainda não foi lançado e não há confirmação oficial sobre a existência ou raridade específica deste veículo no estado de Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eN6a_iY0ujc",
+    "autor": "Caspahz",
+    "titulo": "The RAREST Car in GTA 6 – Hardtop Comet S2 (How to Get It)",
+    "video_id": "eN6a_iY0ujc",
+    "imagem": "https://i.ytimg.com/vi/eN6a_iY0ujc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:52:06+00:00",
+  "atualizado": "2026-12-08T00:52:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-rolls-royce-a-prova-de-balas",
+  "titulo": "Rolls Royce à Prova de Balas",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de luxo blindado. O vídeo demonstra como adquiri-lo.",
+  "resumo_original": "Bulletproof ROLLS ROYCE",
+  "passos": [
+   "Assista ao guia no timestamp 0:41 para localizar e adquirir o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Rolls Royce",
+    "onde": "",
+    "detalhe": "Localização detalhada no timestamp 0:41."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Aprox. 4 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo é um conteúdo de Clickbait padrão de GTA e não há provas confirmadas de que tais veículos sejam 'à prova de balas' na versão final do jogo, podendo ser especulação ou modificações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vD8jDUbgSbQ",
+    "autor": "Vexies",
+    "titulo": "I Found EVERY Bulletproof Car in GTA 6... (Exact Locations)",
+    "video_id": "vD8jDUbgSbQ",
+    "imagem": "https://i.ytimg.com/vi/vD8jDUbgSbQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:52:02+00:00",
+  "atualizado": "2026-12-08T00:52:02+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-carro-com-nitro-a-prova-de-balas",
+  "titulo": "Carro com Nitro à Prova de Balas",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo equipado com sistema de nitro e blindagem.",
+  "resumo_original": "Bulletproof NITROUS Car",
+  "passos": [
+   "Siga o tutorial no timestamp 5:00 para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Carro com Nitro",
+    "onde": "",
+    "detalhe": "Localização detalhada no timestamp 5:00."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Aprox. 2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo é um conteúdo de Clickbait padrão de GTA e não há provas confirmadas de que tais veículos sejam 'à prova de balas' na versão final do jogo, podendo ser especulação ou modificações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vD8jDUbgSbQ",
+    "autor": "Vexies",
+    "titulo": "I Found EVERY Bulletproof Car in GTA 6... (Exact Locations)",
+    "video_id": "vD8jDUbgSbQ",
+    "imagem": "https://i.ytimg.com/vi/vD8jDUbgSbQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:52:02+00:00",
+  "atualizado": "2026-12-08T00:52:02+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-supercarro-a-prova-de-balas",
+  "titulo": "Supercarro à Prova de Balas",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de alta performance com blindagem.",
+  "resumo_original": "Bulletproof SUPERCAR",
+  "passos": [
+   "Vá até o local indicado no timestamp 7:18 para obter o supercarro."
+  ],
+  "locais": [
+   {
+    "nome": "Supercarro",
+    "onde": "",
+    "detalhe": "Localização detalhada no timestamp 7:18."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Aprox. 2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo é um conteúdo de Clickbait padrão de GTA e não há provas confirmadas de que tais veículos sejam 'à prova de balas' na versão final do jogo, podendo ser especulação ou modificações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vD8jDUbgSbQ",
+    "autor": "Vexies",
+    "titulo": "I Found EVERY Bulletproof Car in GTA 6... (Exact Locations)",
+    "video_id": "vD8jDUbgSbQ",
+    "imagem": "https://i.ytimg.com/vi/vD8jDUbgSbQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:52:02+00:00",
+  "atualizado": "2026-12-08T00:52:02+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-caminhao-blindado",
+  "titulo": "Caminhão Blindado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Caminhão com proteção reforçada contra disparos.",
+  "resumo_original": "Armored Truck",
+  "passos": [
+   "Siga as instruções de localização no timestamp 9:46."
+  ],
+  "locais": [
+   {
+    "nome": "Caminhão Blindado",
+    "onde": "",
+    "detalhe": "Localização detalhada no timestamp 9:46."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Aprox. 4 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo é um conteúdo de Clickbait padrão de GTA e não há provas confirmadas de que tais veículos sejam 'à prova de balas' na versão final do jogo, podendo ser especulação ou modificações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vD8jDUbgSbQ",
+    "autor": "Vexies",
+    "titulo": "I Found EVERY Bulletproof Car in GTA 6... (Exact Locations)",
+    "video_id": "vD8jDUbgSbQ",
+    "imagem": "https://i.ytimg.com/vi/vD8jDUbgSbQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:52:02+00:00",
+  "atualizado": "2026-12-08T00:52:02+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-caminhao-de-alta-performance",
+  "titulo": "Caminhão de Alta Performance",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O veículo classificado como o melhor caminhão do jogo.",
+  "resumo_original": "BEST Truck in GTA 6",
+  "passos": [
+   "Verifique a localização fornecida no timestamp 14:14."
+  ],
+  "locais": [
+   {
+    "nome": "Caminhão (Contender)",
+    "onde": "",
+    "detalhe": "Localização detalhada no timestamp 14:14."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Aprox. 2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo é um conteúdo de Clickbait padrão de GTA e não há provas confirmadas de que tais veículos sejam 'à prova de balas' na versão final do jogo, podendo ser especulação ou modificações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vD8jDUbgSbQ",
+    "autor": "Vexies",
+    "titulo": "I Found EVERY Bulletproof Car in GTA 6... (Exact Locations)",
+    "video_id": "vD8jDUbgSbQ",
+    "imagem": "https://i.ytimg.com/vi/vD8jDUbgSbQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:52:02+00:00",
+  "atualizado": "2026-12-08T00:52:02+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-bravado-revenant-gauntlet",
+  "titulo": "Bravado Revenant Gauntlet",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
+  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
+  "passos": [
+   "Vá ao local indicado",
+   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
+  ],
+  "locais": [
+   {
+    "nome": "Bravado Revenant Gauntlet",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
+    "autor": "Survitt Studios",
+    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
+    "video_id": "2bOGKT18nxw",
+    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IunBm6IVAwM",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - 5+ SECRET BARN FINDS You NEED To Restore! (All Car Locations)",
+    "video_id": "IunBm6IVAwM",
+    "imagem": "https://i.ytimg.com/vi/IunBm6IVAwM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:43:58+00:00",
+  "atualizado": "2026-12-08T00:51:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-vapid-grady-s-slamvan",
+  "titulo": "Vapid Grady's Slamvan",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo abandonado do tipo Slamvan que pode ser encontrado e restaurado.",
+  "resumo_original": "Vapid Grady's Slamvan barn find.",
+  "passos": [
+   "Localize o veículo abandonado conforme o guia de restauração.",
+   "Realize o processo de restauração para transformar o veículo."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait sobre GTA 6; não há confirmação oficial da mecânica de 'Barn Finds' no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IunBm6IVAwM",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - 5+ SECRET BARN FINDS You NEED To Restore! (All Car Locations)",
+    "video_id": "IunBm6IVAwM",
+    "imagem": "https://i.ytimg.com/vi/IunBm6IVAwM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:51:56+00:00",
+  "atualizado": "2026-12-08T00:51:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-declasse-matha-s-vamos",
+  "titulo": "Declasse Matha's Vamos",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo abandonado do modelo Vamos para ser encontrado e restaurado.",
+  "resumo_original": "Declasse Matha's Vamos barn find.",
+  "passos": [
+   "Encontre a localização do veículo enferrujado.",
+   "Siga o procedimento de restauração do guia."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait sobre GTA 6; não há confirmação oficial da mecânica de 'Barn Finds' no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IunBm6IVAwM",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - 5+ SECRET BARN FINDS You NEED To Restore! (All Car Locations)",
+    "video_id": "IunBm6IVAwM",
+    "imagem": "https://i.ytimg.com/vi/IunBm6IVAwM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:51:56+00:00",
+  "atualizado": "2026-12-08T00:51:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bravado-driveshaft-banshee-dodge-viper",
+  "titulo": "Bravado Driveshaft Banshee (Dodge Viper)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro esportivo inspirado no Dodge Viper, disponível como item de restauração.",
+  "resumo_original": "Bravado Driveshaft Banshee - Dodge Viper inspired barn find.",
+  "passos": [
+   "Localize o Banshee em estado de abandono.",
+   "Restaure o veículo para obter a versão completa."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait sobre GTA 6; não há confirmação oficial da mecânica de 'Barn Finds' no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IunBm6IVAwM",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - 5+ SECRET BARN FINDS You NEED To Restore! (All Car Locations)",
+    "video_id": "IunBm6IVAwM",
+    "imagem": "https://i.ytimg.com/vi/IunBm6IVAwM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:51:56+00:00",
+  "atualizado": "2026-12-08T00:51:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bravado-driveshaft-gauntlet-fast-furious-charger",
+  "titulo": "Bravado Driveshaft Gauntlet (Fast & Furious Charger)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo inspirado no Dodge Charger de Velozes e Furiosos para restauração.",
+  "resumo_original": "Bravado Driveshaft Gauntlet - Dom's Fast & Furious Car inspired barn find.",
+  "passos": [
+   "Encontre o veículo clássico abandonado.",
+   "Complete a restauração do carro."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait sobre GTA 6; não há confirmação oficial da mecânica de 'Barn Finds' no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IunBm6IVAwM",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - 5+ SECRET BARN FINDS You NEED To Restore! (All Car Locations)",
+    "video_id": "IunBm6IVAwM",
+    "imagem": "https://i.ytimg.com/vi/IunBm6IVAwM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:51:56+00:00",
+  "atualizado": "2026-12-08T00:51:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-invetero-oubliette-coquette-corvette-stingray",
+  "titulo": "Invetero Oubliette Coquette (Corvette Stingray)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo inspirado no Corvette Stingray disponível para busca e restauração.",
+  "resumo_original": "Invetero Oubliette Coquette - Corvette Stingray inspired barn find.",
+  "passos": [
+   "Localize o veículo em um celeiro ou área abandonada.",
+   "Inicie o processo de restauração."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait sobre GTA 6; não há confirmação oficial da mecânica de 'Barn Finds' no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IunBm6IVAwM",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - 5+ SECRET BARN FINDS You NEED To Restore! (All Car Locations)",
+    "video_id": "IunBm6IVAwM",
+    "imagem": "https://i.ytimg.com/vi/IunBm6IVAwM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:51:56+00:00",
+  "atualizado": "2026-12-08T00:51:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-meteorito-e-carta-colecionavel-no-pier",
+  "titulo": "Meteorito e Carta Colecionável no Píer",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização de dois itens colecionáveis (meteorito e carta) situados em um píer à beira-mar.",
+  "resumo_original": "Meteorite and collectible card island dock location.",
+  "passos": [
+   "Vá até o píer à beira-mar mostrado no vídeo",
+   "Procure pelos itens no local indicado"
+  ],
+  "locais": [
+   {
+    "nome": "Píer à beira-mar",
+    "onde": "",
+    "detalhe": "Píer de madeira que avança sobre a água"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Segundos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é de baixíssima resolução e não mostra o mapa ou referências claras de localização, apenas uma cena genérica de píer. Impossível determinar a região específica em Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tzUiPV5CFA0",
+    "autor": "Bdubskrilla",
+    "titulo": "GTA 6 quick money in seconds METEORITE and COLLECTIBLE CARD island dock location. #gta",
+    "video_id": "tzUiPV5CFA0",
+    "imagem": "https://i.ytimg.com/vi/tzUiPV5CFA0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:51:45+00:00",
+  "atualizado": "2026-12-08T00:51:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-5-relogios-em-capri",
+  "titulo": "Colecionáveis: 5 Relógios em Capri",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Guia para encontrar cinco relógios de luxo (Crowex, Novak, Laurent, Argonaut, B&G Ark Royal) localizados em Capri.",
+  "resumo_original": "Here’s how to find ALL 5 watches in Capri in GTA 6.",
+  "passos": [
+   "Explore a região de Capri seguindo o guia para localizar os itens de luxo."
+  ],
+  "locais": [
+   {
+    "nome": "Capri",
+    "onde": "Capri",
+    "detalhe": "Localização dos cinco relógios citados."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indefinido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um conteúdo que tecnicamente não existe no jogo atual, pois o GTA 6 ainda não foi lançado. O material é especulativo ou baseado em mods/cliques.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8LjPk2m982s",
+    "autor": "Deepz",
+    "titulo": "Where you can get ALL 5 WATCHES in Capri in GTA 6! Crowex Novak Laurent Argonaut B&G Ark Royal #gta6",
+    "video_id": "8LjPk2m982s",
+    "imagem": "https://i.ytimg.com/vi/8LjPk2m982s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:50:57+00:00",
+  "atualizado": "2026-12-08T00:50:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartao-colecionavel-leon-correo-gold-card",
+  "titulo": "Cartão Colecionável: Leon Correo (Gold Card)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Item colecionável bônus na forma de um cartão dourado do personagem Leon Correo.",
+  "resumo_original": "BONUS Gold Leon Correo collectible card!",
+  "passos": [
+   "Procure pelo cartão na área de Capri como bônus ao buscar os relógios."
+  ],
+  "locais": [
+   {
+    "nome": "Capri",
+    "onde": "Capri",
+    "detalhe": "Local onde se encontra o cartão colecionável bônus."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indefinido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um conteúdo que tecnicamente não existe no jogo atual, pois o GTA 6 ainda não foi lançado. O material é especulativo ou baseado em mods/cliques.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8LjPk2m982s",
+    "autor": "Deepz",
+    "titulo": "Where you can get ALL 5 WATCHES in Capri in GTA 6! Crowex Novak Laurent Argonaut B&G Ark Royal #gta6",
+    "video_id": "8LjPk2m982s",
+    "imagem": "https://i.ytimg.com/vi/8LjPk2m982s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:50:57+00:00",
+  "atualizado": "2026-12-08T00:50:57+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-cheat-dinheiro-250-000",
   "titulo": "Cheat: Dinheiro ($250.000)",
   "categoria": "farm",
@@ -15410,54 +16208,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-assalto-a-cofres-de-bancos",
-  "titulo": "Assalto a Cofres de Bancos",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Roube grandes quantias em dinheiro e caixas de depósito em bancos após seguir caminhões blindados.",
-  "resumo_original": "How to Open & Rob Bank Vaults Guide.",
-  "passos": [
-   "Complete a missão \"Credit Check\" (Capítulo 3) para obter o Dye Pack Jammer.",
-   "Avance até o Capítulo 4 e complete a missão \"VCIA Takedown\" e a missão opcional de Yasmani \"That's Where The Money Is...\" para liberar os cofres.",
-   "Pague $10.000 para Yasmani por uma dica de caminhão de segurança ou siga um caminhão blindado em roaming livre até um banco (como Fleeca ou Lombank).",
-   "Aguarde o guarda abrir o cofre, entre, elimine os seguranças e use explosivos para abrir as caixas de depósito."
-  ],
-  "locais": [
-   {
-    "nome": "Bancos (ex: Fleeca, Lombank)",
-    "onde": "Leonida",
-    "detalhe": "Siga caminhões blindados até a entrada principal desses bancos."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Variável",
-  "ganho": 200000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "O GTA 6 ainda não foi lançado. As informações deste vídeo são especulativas ou baseadas em boatos e não podem ser confirmadas como mecânicas reais do jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oTeH7tA6yBo",
-    "autor": "Perfect Score",
-    "titulo": "How to Rob Bank Vaults in GTA 6 (Easy $100K+ Heist Guide)",
-    "video_id": "oTeH7tA6yBo",
-    "imagem": "https://i.ytimg.com/vi/oTeH7tA6yBo/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RYeZyophzsY",
-    "autor": "CovertMF",
-    "titulo": "GTA 6 - Make Big Bank Robberies MUCH Easier! (Chapter 3/4 Tips & Tricks)",
-    "video_id": "RYeZyophzsY",
-    "imagem": "https://i.ytimg.com/vi/RYeZyophzsY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T00:50:07+00:00",
-  "atualizado": "2026-12-03T01:54:42+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-roubo-de-bancos",
   "titulo": "Roubo de Bancos",
   "categoria": "heist",
@@ -17387,37 +18137,6 @@
   "criado": "2026-11-27T04:58:28+00:00",
   "atualizado": "2026-12-02T05:59:49+00:00",
   "status": "confirmado"
- },
- {
-  "id": "farm-glitch-de-dinheiro-com-bolsas-de-espolios",
-  "titulo": "Glitch de dinheiro com bolsas de espólios",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para obter dinheiro utilizando bolsas de espólios, alegadamente funcional após atualização de novembro de 2026.",
-  "resumo_original": "Novo glitch envolvendo bolsas de espólios para ganhar dinheiro após atualização.",
-  "passos": [
-   "Assista ao vídeo para seguir o procedimento de manipulação de bolsas de espólios."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é sensacionalista, não apresenta o passo a passo claro no texto e utiliza uma capa (thumbnail) genérica. Não há provas concretas de que o método funcione ou em qual local específico ocorre.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=OgdseCzzvWk",
-    "autor": "Guedes Games",
-    "titulo": "NÃO ACABOU! NOVO GLITCH DE DINHEIRO APÓS A ATUALIZAÇÃO DO GTA 6!",
-    "video_id": "OgdseCzzvWk",
-    "imagem": "https://i.ytimg.com/vi/OgdseCzzvWk/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-02T05:59:41+00:00",
-  "atualizado": "2026-12-02T05:59:41+00:00",
-  "status": "retido"
  },
  {
   "id": "car-carro-raro-cupe-amarelo-estilo-vintage",
@@ -22131,52 +22850,6 @@
    }
   ],
   "criado": "2026-11-25T08:58:56+00:00",
-  "atualizado": "2026-12-01T01:07:38+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-bravado-revenant-gauntlet",
-  "titulo": "Bravado Revenant Gauntlet",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Bravado Revenant Gauntlet",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
-    "autor": "Survitt Studios",
-    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
-    "video_id": "2bOGKT18nxw",
-    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:43:58+00:00",
   "atualizado": "2026-12-01T01:07:38+00:00",
   "status": "confirmado"
  },
