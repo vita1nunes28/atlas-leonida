@@ -1,5 +1,82 @@
 [
  {
+  "id": "car-bugatti-chiron",
+  "titulo": "Bugatti Chiron",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização do carro de luxo Bugatti Chiron em uma área residencial de Starfish Island.",
+  "resumo_original": "Bugatti Chiron location at Starfish Island.",
+  "passos": [
+   "Vá até a região de Starfish Island.",
+   "Procure o veículo estacionado em uma das propriedades da ilha."
+  ],
+  "locais": [
+   {
+    "nome": "Starfish Island",
+    "onde": "Vice City",
+    "detalhe": "Estacionado em uma das casas da ilha."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo mostra o veículo em uma renderização do jogo, mas a confirmação da disponibilidade real deste modelo no mapa final do GTA 6 ainda depende de lançamento oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AqS1rWo3rps",
+    "autor": "Anônimo de Terno",
+    "titulo": "Localização de carros raros no GTA 6. #gta6 #cars #secrets",
+    "video_id": "AqS1rWo3rps",
+    "imagem": "https://i.ytimg.com/vi/AqS1rWo3rps/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T17:00:15+00:00",
+  "atualizado": "2026-12-08T17:00:15+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-caminhonete-anfibia-oculta",
+  "titulo": "Caminhonete Anfíbia Oculta",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Caminhonete rara com capacidade anfíbia, reboque de caixas eletrônicos e 6 espaços de armazenamento para itens de roubo.",
+  "resumo_original": "Hidden free rare truck that can drive underwater, tow ATMs, and carry heist loot.",
+  "passos": [
+   "Vá até a parte de trás do armazém em North Marina County.",
+   "Esgueire-se pelos guardas sem ser visto.",
+   "Pegue o veículo e pague a taxa de registro de $6.300."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém de North Marina County",
+    "onde": "North Marina County",
+    "detalhe": "Parte de trás do armazém."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui caráter de clickbait típico de redes sociais e não apresenta prova visual real da jogabilidade ou da existência do veículo, tratando-se de conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=97TT8TdK2zY",
+    "autor": "Incitable",
+    "titulo": "HIDDEN FREE TRUCK Location in GTA 6! 🔥📍",
+    "video_id": "97TT8TdK2zY",
+    "imagem": "https://i.ytimg.com/vi/97TT8TdK2zY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T16:59:37+00:00",
+  "atualizado": "2026-12-08T16:59:37+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-glitch-de-duplicacao-de-dinheiro-bolsas",
   "titulo": "Glitch de Duplicação de Dinheiro (Bolsas)",
   "categoria": "farm",
