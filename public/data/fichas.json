@@ -1,5 +1,329 @@
 [
  {
+  "id": "heist-escapar-do-nivel-de-procurado-6-estrelas",
+  "titulo": "Escapar do Nível de Procurado 6 Estrelas",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Apesar do jogo indicar que a fuga é impossível no nível 6, existe uma maneira de escapar utilizando um bunker secreto.",
+  "resumo_original": "Despite the information shown on the pop-up, it is possible to escape a 6-star wanted level, by going to and entering an underground bunker in Grassrivers Big Pine Coastal Forest Preservation.",
+  "passos": [
+   "Alcance o nível de procurado 6 estrelas",
+   "Dirija até a Big Pine Coastal Forest Preservation em Grassrivers",
+   "Localize e entre pela porta escondida do bunker subterrâneo",
+   "Permaneça no local até que as estrelas pisquem, fiquem vermelhas e o alerta da polícia desapareça"
+  ],
+  "locais": [
+   {
+    "nome": "Bunker Subterrâneo",
+    "onde": "Grassrivers",
+    "detalhe": "Big Pine Coastal Forest Preservation"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Wanted_Level_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Wanted Level in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-09T09:49:01+00:00",
+  "atualizado": "2026-12-09T09:49:01+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-suposto",
+  "titulo": "Glitch de Dinheiro Infinito (Suposto)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo sensacionalista alegando conter um método para obter dinheiro infinito no GTA VI após uma atualização.",
+  "resumo_original": "NUEVO GLITCH de DINERO INFINITO DESPUES DEL PARCHE en GTA 6",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é puramente clickbait. Não apresenta nenhum método, passo a passo ou evidência visual de jogabilidade (gameplay) que comprove a existência de um glitch. Trata-se de um conteúdo genérico com tags de busca para atrair visualizações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ifiNty9C-EA",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH de DINERO INFINITO DESPUES DEL PARCHE en GTA 6 / GLITCH AFTER PATCH GTA VI",
+    "video_id": "ifiNty9C-EA",
+    "imagem": "https://i.ytimg.com/vi/ifiNty9C-EA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yFIpHxnIMNY",
+    "autor": "OiAvogadro",
+    "titulo": "New WORKING GTA 6 Money Glitch - AFTER PATCH🤑 #GTA6",
+    "video_id": "yFIpHxnIMNY",
+    "imagem": "https://i.ytimg.com/vi/yFIpHxnIMNY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NDvs9VlwUj8",
+    "autor": "Bariano Gamer",
+    "titulo": "DINHEIRO INFINITO NO GTA 6! NOVO GLITCH FUNCIONANDO (MÉTODO ATUALIZADO)",
+    "video_id": "NDvs9VlwUj8",
+    "imagem": "https://i.ytimg.com/vi/NDvs9VlwUj8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:24+00:00",
+  "atualizado": "2026-12-09T09:48:58+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carros-secretos-em-conteineres-scoop",
+  "titulo": "Carros Secretos em Contêineres SCOOP",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Coleção de 9 veículos escondidos dentro de contêineres espalhados pelo mapa de Leonida.",
+  "resumo_original": "9 SECRET CARS Hidden Inside SCOOP Containers",
+  "passos": [
+   "Localize os contêineres SCOOP pelo mapa.",
+   "Utilize a ferramenta de corte para abrir os contêineres."
+  ],
+  "locais": [
+   {
+    "nome": "Maibatsu Blue Drake Penumbra",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Annis Pixel Elegy GTR",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Declasse Caliente Picador",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "BF Muckspreader Bandito",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Bravado Bullion Gauntlet",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Albany Cuban Hermes",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Invetero Oubliette Coquette",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Ubermacht Burning Cypher",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   },
+   {
+    "nome": "Progen Black Widow Emerus",
+    "onde": "Leonida",
+    "detalhe": "Dentro de contêiner SCOOP"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em especulação de pré-lançamento; a existência destes veículos no jogo final não é confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-yc3MdLMPRU",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - 9 SECRET CARS Hidden Inside SCOOP Containers You DON'T Wanna Miss!",
+    "video_id": "-yc3MdLMPRU",
+    "imagem": "https://i.ytimg.com/vi/-yc3MdLMPRU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0XJyw-1TFLw",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 – 17 SECRET Cars Hidden in SCOOP Containers (Don't Waste Your Cash!)",
+    "video_id": "0XJyw-1TFLw",
+    "imagem": "https://i.ytimg.com/vi/0XJyw-1TFLw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=CGiQCYDpzxo",
+    "autor": "Minatão GTA",
+    "titulo": "3 CARROS RAROS ESCONDIDOS NO GTA 6! VEJA ONDE ENCONTRAR! #gta6 #shorts #rockstargames",
+    "video_id": "CGiQCYDpzxo",
+    "imagem": "https://i.ytimg.com/vi/CGiQCYDpzxo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T17:45:06+00:00",
+  "atualizado": "2026-12-09T09:48:54+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-cartas-delight-s-dancers-e-ed-comics",
+  "titulo": "Colecionáveis: Cartas (Delight's Dancers e ED Comics)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização de duas cartas colecionáveis espalhadas pelo parque de trailers durante a missão Kitty Litter.",
+  "resumo_original": "Locating two collectible cards: Delight's Dancers and ED Comics Universe: Diagnosis Blue.",
+  "passos": [
+   "Explore o primeiro trailer para encontrar a carta Delight's Dancers.",
+   "Busque pela segunda carta (ED Comics Universe: Diagnosis Blue) próxima aos esconderijos de drogas."
+  ],
+  "locais": [
+   {
+    "nome": "Parque de Trailers de La Perle",
+    "onde": "La Perle",
+    "detalhe": "Área marcada em azul no mapa."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "5 minutos",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=A_g7xSqPDso",
+    "autor": "Maxemilio Gaming",
+    "titulo": "GTA 6 – DESTROY SYNTHETICS LAB! | All Collectibles, Safe Code & Drug Stashes | Kitty Litter",
+    "video_id": "A_g7xSqPDso",
+    "imagem": "https://i.ytimg.com/vi/A_g7xSqPDso/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T09:46:34+00:00",
+  "atualizado": "2026-12-09T09:46:34+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-cofre-e-esconderijos-de-drogas",
+  "titulo": "Cofre e Esconderijos de Drogas",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Localização de um cofre com código e vários esconderijos de drogas no parque de trailers.",
+  "resumo_original": "Locating the safe, its code, and various drug stashes including pills and cocaine.",
+  "passos": [
+   "Procure pelo bilhete adesivo (Post-it) que contém o código do cofre.",
+   "Abra o cofre para obter valores ocultos.",
+   "Vasculhe o parque para encontrar alijos de pílulas, metanfetamina e tijolos de cocaína."
+  ],
+  "locais": [
+   {
+    "nome": "Parque de Trailers de La Perle",
+    "onde": "La Perle",
+    "detalhe": "Dentro dos trailers e barracos da área marcada em azul."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "10 minutos",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=A_g7xSqPDso",
+    "autor": "Maxemilio Gaming",
+    "titulo": "GTA 6 – DESTROY SYNTHETICS LAB! | All Collectibles, Safe Code & Drug Stashes | Kitty Litter",
+    "video_id": "A_g7xSqPDso",
+    "imagem": "https://i.ytimg.com/vi/A_g7xSqPDso/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T09:46:34+00:00",
+  "atualizado": "2026-12-09T09:46:34+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-dinheiro-sob-o-assoalho",
+  "titulo": "Dinheiro sob o assoalho",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Dinheiro escondido sob o assoalho de um dos trailers no parque.",
+  "resumo_original": "Hidden cash located beneath a floorboard in one of the trailers.",
+  "passos": [
+   "Ao explorar o trailer final, verifique o chão para encontrar o esconderijo sob o assoalho."
+  ],
+  "locais": [
+   {
+    "nome": "Parque de Trailers de La Perle",
+    "onde": "La Perle",
+    "detalhe": "Trailer final da área de exploração."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=A_g7xSqPDso",
+    "autor": "Maxemilio Gaming",
+    "titulo": "GTA 6 – DESTROY SYNTHETICS LAB! | All Collectibles, Safe Code & Drug Stashes | Kitty Litter",
+    "video_id": "A_g7xSqPDso",
+    "imagem": "https://i.ytimg.com/vi/A_g7xSqPDso/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T09:46:34+00:00",
+  "atualizado": "2026-12-09T09:46:34+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionavel-cartas-de-peixe-boi-manatees",
+  "titulo": "Colecionável: Cartas de Peixe-boi (Manatees)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Encontre todas as 24 cartas colecionáveis espalhadas pelo mapa para ganhar um total de $41.000.",
+  "resumo_original": "Find all 24 Manatees cards worth $41K in GTA 6.",
+  "passos": [
+   "Localize as 24 cartas escondidas no mundo do jogo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 41000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e não apresenta provas reais ou imagens de gameplay dentro do mapa do GTA 6, utilizando apenas edições promocionais. Não há confirmação oficial da existência desses colecionáveis.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1Mq0UhOm8Yk",
+    "autor": "Misleading",
+    "titulo": "Find $41K in HIDDEN Cards in GTA 6! All 24 Locations",
+    "video_id": "1Mq0UhOm8Yk",
+    "imagem": "https://i.ytimg.com/vi/1Mq0UhOm8Yk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T09:46:24+00:00",
+  "atualizado": "2026-12-09T09:46:24+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-gauntlet-hellfire-de-kordell",
   "titulo": "Gauntlet Hellfire de Kordell",
   "categoria": "car",
@@ -169,35 +493,6 @@
   "criado": "2026-12-02T10:25:10+00:00",
   "atualizado": "2026-12-09T05:20:28+00:00",
   "status": "aguardando"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-suposto",
-  "titulo": "Glitch de Dinheiro Infinito (Suposto)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Vídeo sensacionalista alegando conter um método para obter dinheiro infinito no GTA VI após uma atualização.",
-  "resumo_original": "NUEVO GLITCH de DINERO INFINITO DESPUES DEL PARCHE en GTA 6",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é puramente clickbait. Não apresenta nenhum método, passo a passo ou evidência visual de jogabilidade (gameplay) que comprove a existência de um glitch. Trata-se de um conteúdo genérico com tags de busca para atrair visualizações.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ifiNty9C-EA",
-    "autor": "VEENDETTA",
-    "titulo": "NUEVO GLITCH de DINERO INFINITO DESPUES DEL PARCHE en GTA 6 / GLITCH AFTER PATCH GTA VI",
-    "video_id": "ifiNty9C-EA",
-    "imagem": "https://i.ytimg.com/vi/ifiNty9C-EA/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-09T05:20:24+00:00",
-  "atualizado": "2026-12-09T05:20:24+00:00",
-  "status": "retido"
  },
  {
   "id": "farm-glitch-de-duplicacao-de-carros-e-dinheiro-infinito",
@@ -21036,92 +21331,6 @@
   "criado": "2026-12-02T21:50:37+00:00",
   "atualizado": "2026-12-02T21:50:37+00:00",
   "status": "retido"
- },
- {
-  "id": "car-carros-secretos-em-conteineres-scoop",
-  "titulo": "Carros Secretos em Contêineres SCOOP",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Coleção de 9 veículos escondidos dentro de contêineres espalhados pelo mapa de Leonida.",
-  "resumo_original": "9 SECRET CARS Hidden Inside SCOOP Containers",
-  "passos": [
-   "Localize os contêineres SCOOP pelo mapa.",
-   "Utilize a ferramenta de corte para abrir os contêineres."
-  ],
-  "locais": [
-   {
-    "nome": "Maibatsu Blue Drake Penumbra",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "Annis Pixel Elegy GTR",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "Declasse Caliente Picador",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "BF Muckspreader Bandito",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "Bravado Bullion Gauntlet",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "Albany Cuban Hermes",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "Invetero Oubliette Coquette",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "Ubermacht Burning Cypher",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   },
-   {
-    "nome": "Progen Black Widow Emerus",
-    "onde": "Leonida",
-    "detalhe": "Dentro de contêiner SCOOP"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo baseado em especulação de pré-lançamento; a existência destes veículos no jogo final não é confirmada.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-yc3MdLMPRU",
-    "autor": "DPJ",
-    "titulo": "GTA 6 - 9 SECRET CARS Hidden Inside SCOOP Containers You DON'T Wanna Miss!",
-    "video_id": "-yc3MdLMPRU",
-    "imagem": "https://i.ytimg.com/vi/-yc3MdLMPRU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0XJyw-1TFLw",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 – 17 SECRET Cars Hidden in SCOOP Containers (Don't Waste Your Cash!)",
-    "video_id": "0XJyw-1TFLw",
-    "imagem": "https://i.ytimg.com/vi/0XJyw-1TFLw/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T17:45:06+00:00",
-  "atualizado": "2026-12-02T21:50:19+00:00",
-  "status": "aguardando"
  },
  {
   "id": "car-gauntlet-interceptor-viatura",
