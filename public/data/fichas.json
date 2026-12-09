@@ -1,5 +1,1332 @@
 [
  {
+  "id": "heist-assalto-ao-aeroporto-de-vice-city-vcia-takedown",
+  "titulo": "Assalto ao Aeroporto de Vice City (VCIA Takedown)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Grande golpe orquestrado por Kordell Grant no aeroporto, visado por Raul Bautista.",
+  "resumo_original": "VCIA Takedown",
+  "passos": [
+   "Infiltre-se no grupo de Kordell",
+   "Prepare a operação",
+   "Execute o roubo no aeroporto",
+   "Lide com a interceptação de Raul Bautista"
+  ],
+  "locais": [
+   {
+    "nome": "Aeroporto Internacional de Vice City (VCIA)",
+    "onde": "Vice City",
+    "detalhe": "Local do roubo principal."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-08T20:49:19+00:00",
+  "atualizado": "2026-12-09T00:58:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-black-gauntlet-hellfire",
+  "titulo": "Black Gauntlet Hellfire",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo utilizado por Kordell Grant.",
+  "resumo_original": "Property Vehicles Black Gauntlet Hellfire",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-09T00:58:48+00:00",
+  "atualizado": "2026-12-09T00:58:48+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-luta-de-jaula-de-arlo",
+  "titulo": "Luta de Jaula de Arlo",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Evento de combate subterrâneo associado a Arlo, usado para testar novos membros.",
+  "resumo_original": "Kordell meets Lucia at Ajax Gym and takes her to an underground fighting venue associated with Arlo",
+  "passos": [
+   "Acompanhar Kordell até o local",
+   "Participar da luta de jaula para provar sua capacidade"
+  ],
+  "locais": [
+   {
+    "nome": "Local de luta subterrâneo",
+    "onde": "Vice City",
+    "detalhe": "Associado ao personagem Arlo"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-09T00:58:48+00:00",
+  "atualizado": "2026-12-09T00:58:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-suposto-glitch-de-dinheiro-infinito",
+  "titulo": "Suposto Glitch de Dinheiro Infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar itens de valor (bolsas) e ganhar dinheiro vendendo-os repetidamente.",
+  "resumo_original": "Basta soltar a bolsa no chão, pegar novamente e aproveitar o dinheiro. Depois, é só duplicar elas e vender tudo!",
+  "passos": [
+   "Solte a bolsa no chão.",
+   "Pegue a bolsa novamente.",
+   "Duplique as bolsas.",
+   "Venda os itens para obter dinheiro."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 50000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
+    "autor": "Bubs",
+    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
+    "video_id": "NbplulUtnVk",
+    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
+    "autor": "Bubs",
+    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
+    "video_id": "cokySke2MBg",
+    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
+    "autor": "Xee Gaming",
+    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
+    "video_id": "4dWeuiLuqTA",
+    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
+    "autor": "YTLukeyy",
+    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
+    "video_id": "si_oAlgehIU",
+    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
+    "autor": "Universo Paralelo",
+    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
+    "video_id": "phZPrGW2230",
+    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
+    "autor": "Bosco Play",
+    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
+    "video_id": "UPJhDcC4LD8",
+    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
+    "autor": "MrDalekJD",
+    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
+    "video_id": "Xq7sZpES60w",
+    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
+    "autor": "MrRoflWaffles",
+    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
+    "video_id": "MLYmcKdmpcM",
+    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
+    "video_id": "vMDeoayejkY",
+    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SExkjeDWKls",
+    "autor": "Gugaralho",
+    "titulo": "COMO GANHAR MILHÕES COM ESSE NOVO GLITCH DE DINHEIRO NO GTA 6 (EM MENOS DE 5 MINUTOS)",
+    "video_id": "SExkjeDWKls",
+    "imagem": "https://i.ytimg.com/vi/SExkjeDWKls/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2ZYFiCWQdd4",
+    "autor": "Mercena",
+    "titulo": "GTA 6 - O MELHOR GLITCH DE DINHEIRO INFINITO!!! NOVO após atualização",
+    "video_id": "2ZYFiCWQdd4",
+    "imagem": "https://i.ytimg.com/vi/2ZYFiCWQdd4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IEZ3VkYK7g8",
+    "autor": "AnderLyneGames",
+    "titulo": "O GLITCH DE DINHEIRO INFINITO MAIS TOP DE TODOS! - 1 MILHÃO EM POUCOS MINUTOS APÓS A ATUALIZAÇÃO!",
+    "video_id": "IEZ3VkYK7g8",
+    "imagem": "https://i.ytimg.com/vi/IEZ3VkYK7g8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kZ9OWQ2ao_A",
+    "autor": "OiAvogadro",
+    "titulo": "NEW GTA 6 Unlimited Money Glitch - AFTER PATCH🤑 #GTA6",
+    "video_id": "kZ9OWQ2ao_A",
+    "imagem": "https://i.ytimg.com/vi/kZ9OWQ2ao_A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0vJ3FQUwEbw",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH DE DINERO INFINITO GTA 6 DESPUES DEL PARCHE / TRUCO para VENDER MASIVO en GTA VI",
+    "video_id": "0vJ3FQUwEbw",
+    "imagem": "https://i.ytimg.com/vi/0vJ3FQUwEbw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hWBS6mEwFBk",
+    "autor": "DPJ",
+    "titulo": "*NEW* BEST GTA 6 UNLIMITED MONEY GLITCH After Latest Patch! (NEW FASTER METHOD)",
+    "video_id": "hWBS6mEwFBk",
+    "imagem": "https://i.ytimg.com/vi/hWBS6mEwFBk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vQ9h82dFKKM",
+    "autor": "Astronordico | CanalSaveRoom",
+    "titulo": "🔥 BUG DE DINHEIRO INFINITO NO GTA 6! 💰",
+    "video_id": "vQ9h82dFKKM",
+    "imagem": "https://i.ytimg.com/vi/vQ9h82dFKKM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KYUAOPNVzkY",
+    "autor": "Gugaralho",
+    "titulo": "NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6! FUNCIONANDO APÓS A ÚLTIMA ATUALIZAÇÃO!",
+    "video_id": "KYUAOPNVzkY",
+    "imagem": "https://i.ytimg.com/vi/KYUAOPNVzkY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6YIVomSEDZs",
+    "autor": "Kromer",
+    "titulo": "GTA 6 - O INFAME GLITCH DE DINHEIRO INFINITO 💸🤑 #shorts",
+    "video_id": "6YIVomSEDZs",
+    "imagem": "https://i.ytimg.com/vi/6YIVomSEDZs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nvfsBDob1fU",
+    "autor": "Bubs",
+    "titulo": "*DO ASAP* 5 SECOND INFINITE GTA 6 MONEY GLITCH YOU NEED! (GTA 6 GLITCHES) #gta6 #gtavi",
+    "video_id": "nvfsBDob1fU",
+    "imagem": "https://i.ytimg.com/vi/nvfsBDob1fU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4UpPXuvFQ_4",
+    "autor": "Neon",
+    "titulo": "GTA 6 MONEY GLITCH! *AFTER PATCH* INFINITE MILLIONS EASY FAST GTA 6 MONEY GLITCH GTA 6 GLITCHES!",
+    "video_id": "4UpPXuvFQ_4",
+    "imagem": "https://i.ytimg.com/vi/4UpPXuvFQ_4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:47:13+00:00",
+  "atualizado": "2026-12-09T00:58:43+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-dinheiro-bolsas",
+  "titulo": "Glitch de Duplicação de Dinheiro (Bolsas)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método de duplicação de bolsas para acumular e vender itens de alto valor para Tyrone.",
+  "resumo_original": "método de duplicação de bolsas no GTA 6 que permite conseguir aproximadamente $1.425.000 em uma única venda",
+  "passos": [
+   "Localize o galpão indicado no vídeo",
+   "Duplique o valor das bolsas",
+   "Faça os itens reaparecerem",
+   "Armazene 10 bolsas na van e transporte duas com seu personagem",
+   "Venda tudo para o contato Tyrone"
+  ],
+  "locais": [
+   {
+    "nome": "Galpão",
+    "onde": "Não especificado",
+    "detalhe": "Local onde ocorre a duplicação dos itens"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 1425000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em glitch (exploit), que pode ser corrigido pela Rockstar a qualquer momento. A fonte não fornece localização precisa nem prova visual do mapa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LOYASEvAJ-s",
+    "autor": "Max Vianna",
+    "titulo": "GTA 6: DINHEIRO INFINITO! $1.425.000 COM ESSE GLITCH FÁCIL!",
+    "video_id": "LOYASEvAJ-s",
+    "imagem": "https://i.ytimg.com/vi/LOYASEvAJ-s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tqY9dTIa2OM",
+    "autor": "YTLukeyy",
+    "titulo": "$300,000 in 30 Seconds In GTA 6 ( Insane Money Duplication Glitch )",
+    "video_id": "tqY9dTIa2OM",
+    "imagem": "https://i.ytimg.com/vi/tqY9dTIa2OM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_57ZzUjH-9c",
+    "autor": "Cbass",
+    "titulo": "*IT GOT BETTER* GTA 6 UNLIMITED MONEY GLITCH! (GTA 6 Fastest Way Make Money PS5 & XBOX)",
+    "video_id": "_57ZzUjH-9c",
+    "imagem": "https://i.ytimg.com/vi/_57ZzUjH-9c/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ot2GVo6pZqE",
+    "autor": "ApelaoGamer BR 329",
+    "titulo": "*GLITCH ATUALIZADO* COMO DUPLICAR BOLSAS PARA FAZER DINHEIRO INFINITO NO GTA 6 - MILHÕES EM MINUTOS!",
+    "video_id": "ot2GVo6pZqE",
+    "imagem": "https://i.ytimg.com/vi/ot2GVo6pZqE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=To7rGLnsnxE",
+    "autor": "Bubs",
+    "titulo": "NEW DUPE *AFTER PATCH* MILLION MONEY GLITCH! INFINITE DUPLICATION GTA 6 MONEY GLITCH! GTA 6 GLITCHES",
+    "video_id": "To7rGLnsnxE",
+    "imagem": "https://i.ytimg.com/vi/To7rGLnsnxE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:10:22+00:00",
+  "atualizado": "2026-12-09T00:58:39+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-conversivel-camaleao",
+  "titulo": "Conversível Camaleão",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um veículo raro localizado no norte do centro de Vice City, identificável pelas rodas douradas.",
+  "resumo_original": "CONVERSÍVEL CAMALEÃO - Norte do centro de Vice City - Roda dourada, sem rastreador",
+  "passos": [
+   "Vá até a região norte do centro de Vice City.",
+   "Procure pelo veículo com rodas douradas.",
+   "Fique atento, pois há inimigos no local."
+  ],
+  "locais": [
+   {
+    "nome": "Norte do centro de Vice City",
+    "onde": "Vice City",
+    "detalhe": "Local onde o veículo aparece."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 22000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IzKr-l0JRK8",
+    "autor": "GTA 6 Insider Brasil",
+    "titulo": "8 carros RAROS do GTA 6 e onde achar #shorts",
+    "video_id": "IzKr-l0JRK8",
+    "imagem": "https://i.ytimg.com/vi/IzKr-l0JRK8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:58:32+00:00",
+  "atualizado": "2026-12-09T00:58:32+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-blindado",
+  "titulo": "Carro Blindado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo especial descrito pelo autor do vídeo como um carro blindado secreto no GTA 6.",
+  "resumo_original": "Carro blindado secreto no GTA 6",
+  "passos": [
+   "O vídeo promete mostrar a localização e como obter o veículo, porém o conteúdo é vago e não fornece instruções reais ou prova concreta de jogabilidade dentro de um jogo oficial do GTA 6."
+  ],
+  "locais": [
+   {
+    "nome": "Hog Stars",
+    "onde": "Localização mencionada na placa visível na imagem",
+    "detalhe": "Próximo a uma escada em uma área com caçambas de lixo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui características de 'clickbait'. O GTA 6 ainda não foi lançado e o conteúdo exibido na imagem parece ser um mod ou material promocional de GTA V, não representando informações reais sobre o jogo oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B4rHRWxQtH8",
+    "autor": "Bariano Gamer",
+    "titulo": "LOCALIZAÇÃO DO CARRO BLINDADO SECRETO NO GTA 6! COMO ENCONTRAR E PEGAR (GTA VI)",
+    "video_id": "B4rHRWxQtH8",
+    "imagem": "https://i.ytimg.com/vi/B4rHRWxQtH8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:58:25+00:00",
+  "atualizado": "2026-12-09T00:58:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-caixa-de-saque-scoop-box",
+  "titulo": "Caixa de Saque (Scoop Box)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um recipiente de madeira com a marca 'SCOOP' que pode conter itens, encontrado em uma área de praia.",
+  "resumo_original": "A wooden box with 'SCOOP' branding that can contain items, found in a beach area.",
+  "passos": [
+   "Procure por uma caixa de madeira com o logotipo 'SCOOP' em áreas de praia ou litoral.",
+   "Aproxime-se e interaja com a tampa da caixa para abri-la e coletar os itens em seu interior."
+  ],
+  "locais": [
+   {
+    "nome": "Local de praia (não especificado)",
+    "onde": "Praia/Litoral",
+    "detalhe": "Caixa de madeira com escrita 'SCOOP' na lateral."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo apenas mostra a interação com a caixa, sem revelar recompensas específicas ou localização exata no mapa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PUZUXEJ77cI",
+    "autor": "Gta VI_Tv",
+    "titulo": "3 secret locations in Gta 6 #gta6 #gta",
+    "video_id": "PUZUXEJ77cI",
+    "imagem": "https://i.ytimg.com/vi/PUZUXEJ77cI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:58:15+00:00",
+  "atualizado": "2026-12-09T00:58:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-mascara-luchador",
+  "titulo": "Máscara Luchador",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma máscara de luta livre gratuita obtida após derrotar um oponente.",
+  "resumo_original": "Luchador mask (FREE) → B.A.M. backyard wrestling ring, Hamlet",
+  "passos": [
+   "Vá até o ringue de luta de quintal B.A.M. em Hamlet.",
+   "Bata na porta do trailer.",
+   "Derrote o 'Gentrifier' (Gentrificador).",
+   "Pegue a máscara dentro do trailer."
+  ],
+  "locais": [
+   {
+    "nome": "B.A.M. backyard wrestling ring",
+    "onde": "Hamlet",
+    "detalhe": "Trailer próximo ao ringue de luta"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gpJAm98ENzg",
+    "autor": "Your daily stuff",
+    "titulo": "5 SECRET Masks In GTA 6 Most Players Walk Past 🎭",
+    "video_id": "gpJAm98ENzg",
+    "imagem": "https://i.ytimg.com/vi/gpJAm98ENzg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6n_NmMcxu-8",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)",
+    "video_id": "6n_NmMcxu-8",
+    "imagem": "https://i.ytimg.com/vi/6n_NmMcxu-8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T05:06:06+00:00",
+  "atualizado": "2026-12-09T00:58:10+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-respirador-half-respirator-mask",
+  "titulo": "Respirador (Half Respirator Mask)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Máscara cosmética disponível para Jason e Lucia.",
+  "resumo_original": "Half Respirator Mask (For Jason & Lucia)",
+  "passos": [
+   "Siga a localização indicada no vídeo para obter o item."
+  ],
+  "locais": [
+   {
+    "nome": "Localização de Máscara",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Consulte o marco de 00:28 no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza o título e a temática de GTA 6, mas o jogo ainda não foi lançado. O conteúdo provavelmente refere-se a mods de GTA 5 ou é clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6n_NmMcxu-8",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)",
+    "video_id": "6n_NmMcxu-8",
+    "imagem": "https://i.ytimg.com/vi/6n_NmMcxu-8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:58:10+00:00",
+  "atualizado": "2026-12-09T00:58:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-mascara-cirurgica-surgical-mask",
+  "titulo": "Máscara Cirúrgica (Surgical Mask)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Máscara cosmética disponível para Jason e Lucia.",
+  "resumo_original": "Surgical Mask (For Jason & Lucia)",
+  "passos": [
+   "Siga a localização indicada no vídeo para obter o item."
+  ],
+  "locais": [
+   {
+    "nome": "Localização de Máscara",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Consulte o marco de 01:28 no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza o título e a temática de GTA 6, mas o jogo ainda não foi lançado. O conteúdo provavelmente refere-se a mods de GTA 5 ou é clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6n_NmMcxu-8",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)",
+    "video_id": "6n_NmMcxu-8",
+    "imagem": "https://i.ytimg.com/vi/6n_NmMcxu-8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:58:10+00:00",
+  "atualizado": "2026-12-09T00:58:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-lojas-de-mascaras",
+  "titulo": "Lojas de Máscaras",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Locais de venda para adquirir máscaras para Jason e Lucia.",
+  "resumo_original": "Best Mask Shop Locations",
+  "passos": [
+   "Visite os três pontos de venda indicados no guia para comprar máscaras."
+  ],
+  "locais": [
+   {
+    "nome": "Loja de Máscaras #1",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Consulte o marco de 03:06."
+   },
+   {
+    "nome": "Loja de Máscaras #2",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Consulte o marco de 04:36."
+   },
+   {
+    "nome": "Loja de Máscaras #3",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Consulte o marco de 05:38."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza o título e a temática de GTA 6, mas o jogo ainda não foi lançado. O conteúdo provavelmente refere-se a mods de GTA 5 ou é clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6n_NmMcxu-8",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - How To Get 30+ SECRET & HIDDEN MASKS! (All Locations)",
+    "video_id": "6n_NmMcxu-8",
+    "imagem": "https://i.ytimg.com/vi/6n_NmMcxu-8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:58:10+00:00",
+  "atualizado": "2026-12-09T00:58:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-lanchonete-de-liberty-state",
+  "titulo": "Lanchonete de Liberty State",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Local de trabalho de Lucia localizado na zona rural de Liberty State.",
+  "resumo_original": "A hidden diner where Lucia ends up working, featuring similarities to the classic diner from GTA 4.",
+  "passos": [
+   "Visite a área rural de Liberty State."
+  ],
+  "locais": [
+   {
+    "nome": "Lanchonete",
+    "onde": "Liberty State",
+    "detalhe": "Típica lanchonete da série Liberty City"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de supostos segredos de um jogo que ainda não foi lançado, indicando possível uso de mods ou desinformação.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oICZztST7aI",
+    "autor": "ZacCoxTV",
+    "titulo": "5 SECRET LIBERTY CITY Maps Hidden in GTA 6! (OUT OF BOUNDS)",
+    "video_id": "oICZztST7aI",
+    "imagem": "https://i.ytimg.com/vi/oICZztST7aI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:58:03+00:00",
+  "atualizado": "2026-12-09T00:58:03+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cabana-tenebrae-lux",
+  "titulo": "Cabana Tenebrae Lux",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Cabana remota relacionada à missão 'Fung Shway'.",
+  "resumo_original": "That mysterious cabin can actually be found and explored in GTA 6!",
+  "passos": [
+   "Inicie a missão 'Fung Shway' no Capítulo 1 e procure a cabana."
+  ],
+  "locais": [
+   {
+    "nome": "Cabana",
+    "onde": "Liberty State",
+    "detalhe": "Local de residência do desenvolvedor do jogo Tenebrae Lux"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Informação não verificável; fonte sensacionalista sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oICZztST7aI",
+    "autor": "ZacCoxTV",
+    "titulo": "5 SECRET LIBERTY CITY Maps Hidden in GTA 6! (OUT OF BOUNDS)",
+    "video_id": "oICZztST7aI",
+    "imagem": "https://i.ytimg.com/vi/oICZztST7aI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:58:03+00:00",
+  "atualizado": "2026-12-09T00:58:03+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-bairro-de-liberty-city-final",
+  "titulo": "Bairro de Liberty City (Final)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Área oculta fora dos limites do mapa contendo a casa de Lucia e da tia.",
+  "resumo_original": "This detailed neighborhood features Lucia's house and her aunt's house, both with explorable interiors.",
+  "passos": [
+   "Explore a área durante o final do jogo."
+  ],
+  "locais": [
+   {
+    "nome": "Bairro de Liberty City",
+    "onde": "Fora dos limites do mapa",
+    "detalhe": "Contém a casa de Lucia e da tia"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O autor alega que estes locais estão no GTA 6, mas o conteúdo parece ser especulativo ou baseado em mods/clickbait, visto que GTA 6 ainda não foi lançado para o público geral confirmar tais locais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oICZztST7aI",
+    "autor": "ZacCoxTV",
+    "titulo": "5 SECRET LIBERTY CITY Maps Hidden in GTA 6! (OUT OF BOUNDS)",
+    "video_id": "oICZztST7aI",
+    "imagem": "https://i.ytimg.com/vi/oICZztST7aI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:58:02+00:00",
+  "atualizado": "2026-12-09T00:58:02+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-mansao-em-liberty-state",
+  "titulo": "Mansão em Liberty State",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Local residencial em área arborizada disponível em um dos finais do jogo.",
+  "resumo_original": "A beautiful wooded area in Liberty State, where Lucia and Thomas move into a modern home.",
+  "passos": [
+   "Alcance o final correspondente no jogo."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Liberty State",
+    "onde": "Área arborizada",
+    "detalhe": "Ambiente com folhagem de outono"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de fonte não oficial e altamente especulativo sobre o conteúdo final do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oICZztST7aI",
+    "autor": "ZacCoxTV",
+    "titulo": "5 SECRET LIBERTY CITY Maps Hidden in GTA 6! (OUT OF BOUNDS)",
+    "video_id": "oICZztST7aI",
+    "imagem": "https://i.ytimg.com/vi/oICZztST7aI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:58:02+00:00",
+  "atualizado": "2026-12-09T00:58:02+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-caverna-misteriosa-em-manifest-canyon",
+  "titulo": "Caverna Misteriosa em Manifest Canyon",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma caverna oculta localizada na região de Manifest Canyon.",
+  "resumo_original": "A mysterious cave hidden in Manifest Canyon.",
+  "passos": [
+   "Vá até Manifest Canyon",
+   "Procure pela entrada da caverna"
+  ],
+  "locais": [
+   {
+    "nome": "Manifest Canyon",
+    "onde": "Manifest Canyon",
+    "detalhe": "Localização de uma caverna misteriosa"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo que ainda não foi lançado, não apresentando provas concretas ou gameplay real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cGz3bJ9tlK0",
+    "autor": "Robbin Rams",
+    "titulo": "GTA 6 Hidden Places & Secret Locations (GTA 6 Hidden Locations)",
+    "video_id": "cGz3bJ9tlK0",
+    "imagem": "https://i.ytimg.com/vi/cGz3bJ9tlK0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:57:58+00:00",
+  "atualizado": "2026-12-09T00:57:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-areas-subterraneas-e-tuneis",
+  "titulo": "Áreas Subterrâneas e Túneis",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Exploração de áreas subterrâneas e túneis escondidos pelo mapa do jogo.",
+  "resumo_original": "Exploration of secret underground areas and tunnels hidden in the map.",
+  "passos": [
+   "Explore áreas subterrâneas espalhadas pelo mapa"
+  ],
+  "locais": [
+   {
+    "nome": "Mapa do jogo",
+    "onde": "Diversos",
+    "detalhe": "Áreas subterrâneas e túneis"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo genérico sem localizações específicas ou demonstração real no vídeo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cGz3bJ9tlK0",
+    "autor": "Robbin Rams",
+    "titulo": "GTA 6 Hidden Places & Secret Locations (GTA 6 Hidden Locations)",
+    "video_id": "cGz3bJ9tlK0",
+    "imagem": "https://i.ytimg.com/vi/cGz3bJ9tlK0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:57:58+00:00",
+  "atualizado": "2026-12-09T00:57:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-locais-sob-o-mapa",
+  "titulo": "Locais Sob o Mapa",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Áreas localizadas embaixo da geometria do mapa, possivelmente áreas de falha ou 'glitch'.",
+  "resumo_original": "Locations found under the map geometry.",
+  "passos": [
+   "Utilize métodos de exploração fora dos limites do mapa"
+  ],
+  "locais": [
+   {
+    "nome": "Mapa do jogo",
+    "onde": "Debaixo do mapa",
+    "detalhe": "Áreas escondidas sob o terreno"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo afirma encontrar locais 'sob o mapa', o que é comum em conteúdo especulativo de GTA antes do lançamento oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cGz3bJ9tlK0",
+    "autor": "Robbin Rams",
+    "titulo": "GTA 6 Hidden Places & Secret Locations (GTA 6 Hidden Locations)",
+    "video_id": "cGz3bJ9tlK0",
+    "imagem": "https://i.ytimg.com/vi/cGz3bJ9tlK0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:57:58+00:00",
+  "atualizado": "2026-12-09T00:57:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-descobertas-subaquaticas",
+  "titulo": "Descobertas Subaquáticas",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Locais secretos e descobertas localizadas no fundo do oceano ou áreas alagadas.",
+  "resumo_original": "Secret locations and discoveries found underwater.",
+  "passos": [
+   "Nade ou utilize veículos aquáticos para explorar áreas submersas"
+  ],
+  "locais": [
+   {
+    "nome": "Áreas subaquáticas",
+    "onde": "Oceano/Corpos d'água",
+    "detalhe": "Locais de exploração subaquática"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem evidências visuais de gameplay verificável.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cGz3bJ9tlK0",
+    "autor": "Robbin Rams",
+    "titulo": "GTA 6 Hidden Places & Secret Locations (GTA 6 Hidden Locations)",
+    "video_id": "cGz3bJ9tlK0",
+    "imagem": "https://i.ytimg.com/vi/cGz3bJ9tlK0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:57:58+00:00",
+  "atualizado": "2026-12-09T00:57:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-douradas-secretas",
+  "titulo": "Armas Douradas Secretas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O vídeo menciona a existência de 4 localizações de armas douradas escondidas em GTA 6, porém não revela os locais ou métodos específicos.",
+  "resumo_original": "4 Secret Gold Gun Locations in GTA 6",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "",
+    "detalhe": "O vídeo não exibe as localizações no mapa ou no mundo do jogo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de Clickbait; não há provas visuais, locais ou qualquer informação útil sobre as armas no conteúdo fornecido.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uTRXwj49rlc",
+    "autor": "JayWayyGaming",
+    "titulo": "4 Secret Gold Gun Locations in GTA 6",
+    "video_id": "uTRXwj49rlc",
+    "imagem": "https://i.ytimg.com/vi/uTRXwj49rlc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8iU5nU9Zjw8",
+    "autor": "gabinos",
+    "titulo": "5 Secret Golden Weapon Locations in GTA 6 #gaming #gta6",
+    "video_id": "8iU5nU9Zjw8",
+    "imagem": "https://i.ytimg.com/vi/8iU5nU9Zjw8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T08:43:24+00:00",
+  "atualizado": "2026-12-09T00:57:53+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-la-polilla-negra-vf-g1",
+  "titulo": "La Polilla Negra VF-G1",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Variante exclusiva da pistola VF-G1.",
+  "resumo_original": "La Polilla Negra VF-G1",
+  "passos": [
+   "Vá até o ponto de coleta detalhado pelo criador no minuto 11:40."
+  ],
+  "locais": [
+   {
+    "nome": "Localização VF-G1",
+    "onde": "Consultar vídeo no minuto 11:40",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
+    "autor": "TheGigaDad",
+    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
+    "video_id": "MeqaTaCGIHs",
+    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lb9mRL3PuEA",
+    "autor": "Sleepy Drago",
+    "titulo": "3 SECRET Legendary Gun Locations In GTA 6  #gaming #gta6",
+    "video_id": "lb9mRL3PuEA",
+    "imagem": "https://i.ytimg.com/vi/lb9mRL3PuEA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
+    "video_id": "jUkemUjH-08",
+    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wvcAl9ripaU",
+    "autor": "THE Patman Studios",
+    "titulo": "5 BEST Secret Suppressed Weapon Locations in GTA 6!",
+    "video_id": "wvcAl9ripaU",
+    "imagem": "https://i.ytimg.com/vi/wvcAl9ripaU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T00:47:19+00:00",
+  "atualizado": "2026-12-09T00:57:49+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-arma-gratuita-no-porto-podreira-brazil",
+  "titulo": "Arma gratuita no Porto (Podreira Brazil)",
+  "categoria": "gun",
+  "regiao": "Port Gellhorn",
+  "resumo": "Localização de uma arma gratuita no porto, próximo ao navio Podreira Brazil.",
+  "resumo_original": "Free weapon location at the port near the Podreira Brazil ship.",
+  "passos": [
+   "Vá até a área do porto.",
+   "Procure pelo navio com a inscrição 'PODREIRA BRAZIL'.",
+   "Localize a arma posicionada na área portuária próxima ao navio."
+  ],
+  "locais": [
+   {
+    "nome": "Porto de Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": "Próximo ao navio identificado como 'PODREIRA BRAZIL'"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo genérico de clickbait sobre GTA 6. Como o jogo ainda não foi lançado, o conteúdo visual provavelmente provém de mods ou montagens, não sendo uma informação oficial confirmada do jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=by7FYk0KiFw",
+    "autor": "CtrlAltPlay",
+    "titulo": "Don't Miss These Free Weapons in GTA 6!",
+    "video_id": "by7FYk0KiFw",
+    "imagem": "https://i.ytimg.com/vi/by7FYk0KiFw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:57:44+00:00",
+  "atualizado": "2026-12-09T00:57:44+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-acumulo-de-bolsas-de-dinheiro",
+  "titulo": "Glitch de Acúmulo de Bolsas de Dinheiro",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Exploits que permitem maximizar o valor de uma bolsa ou duplicá-las para obter dinheiro rápido sem esforço.",
+  "resumo_original": "Money glitches including unlimited money bag stacking and duplication methods.",
+  "passos": [
+   "Maximizar o valor de uma única bolsa de espólio.",
+   "Duplicar bolsas existentes através do processo de salvar e recarregar o jogo.",
+   "Empilhar até 30 bolsas de espólio para acumular valores elevados."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não fornece evidências reais dentro do jogo (GTA 6 ainda não foi lançado para o público, tornando impossível a existência de 'glitches pós-patch').",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9to0_HQdWjM",
+    "autor": "RatedLive",
+    "titulo": "These 3 GTA 6 Money Glitches Are Completely BROKEN! *AFTER PATCH*",
+    "video_id": "9to0_HQdWjM",
+    "imagem": "https://i.ytimg.com/vi/9to0_HQdWjM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:57:36+00:00",
+  "atualizado": "2026-12-09T00:57:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-raros-em-leonida",
+  "titulo": "Carros Raros em Leonida",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Lista de 16 veículos exóticos e raros espalhados pelo mapa de Leonida.",
+  "resumo_original": "16 rare, hidden and exotic vehicles scattered throughout GTA 6.",
+  "passos": [
+   "Localize os pontos marcados no mapa fornecido.",
+   "Viaje até as áreas indicadas para encontrar os veículos específicos."
+  ],
+  "locais": [
+   {
+    "nome": "Firebug Dominator",
+    "onde": "Lunmox County",
+    "detalhe": "Localizado na parte norte do mapa."
+   },
+   {
+    "nome": "Emancipator Stallion",
+    "onde": "Lunmox County",
+    "detalhe": "Próximo à fronteira norte."
+   },
+   {
+    "nome": "Christine Devanity",
+    "onde": "Lunmox County",
+    "detalhe": "Região nordeste."
+   },
+   {
+    "nome": "Devil's Rope Gauntlet",
+    "onde": "Leonard County",
+    "detalhe": "Lado leste do mapa."
+   },
+   {
+    "nome": "Bloodless Jugular",
+    "onde": "Leonard County",
+    "detalhe": "Área de Leonard County."
+   },
+   {
+    "nome": "Bourbon Windsor",
+    "onde": "Leonard County",
+    "detalhe": "Região central de Leonard County."
+   },
+   {
+    "nome": "Royal Ruby Emerus",
+    "onde": "Vice City",
+    "detalhe": "Dentro da metrópole de Vice City."
+   },
+   {
+    "nome": "Nightlight Schafter",
+    "onde": "Vice City",
+    "detalhe": "Área urbana."
+   },
+   {
+    "nome": "Bloodbath Phoenix",
+    "onde": "Mariana County",
+    "detalhe": "Extremo sul do mapa."
+   },
+   {
+    "nome": "Cherry Bomb Chino",
+    "onde": "Mariana County",
+    "detalhe": "Região de Mariana County."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui título sensacionalista e não apresenta nenhum conteúdo real, mapa, localização ou gameplay que comprove a existência dos veículos citados ou a veracidade das alegações sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ieB8NrXYiDY",
+    "autor": "RipItRandy GTA",
+    "titulo": "Every RARE Car Location in GTA 6!",
+    "video_id": "ieB8NrXYiDY",
+    "imagem": "https://i.ytimg.com/vi/ieB8NrXYiDY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8d30mrcPp3E",
+    "autor": "DrywallDadd2.0",
+    "titulo": "GTA 6: 16 MORE RARE CARS YOU NEED TO FIND! 🚗🔥 (Hidden Locations & Secret Vehicles)  #gta6 #shorts",
+    "video_id": "8d30mrcPp3E",
+    "imagem": "https://i.ytimg.com/vi/8d30mrcPp3E/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ym5VLX5uHhU",
+    "autor": "Hakiii",
+    "titulo": "How To Get ALL Rare Cars in GTA 6! (Updated Car Locations Guide)",
+    "video_id": "Ym5VLX5uHhU",
+    "imagem": "https://i.ytimg.com/vi/Ym5VLX5uHhU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=H-rMXnfGjco",
+    "autor": "Schlayer",
+    "titulo": "How to find the SECRET Mater truck in GTA 6 🤯 #gta6 #gaming",
+    "video_id": "H-rMXnfGjco",
+    "imagem": "https://i.ytimg.com/vi/H-rMXnfGjco/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:59:18+00:00",
+  "atualizado": "2026-12-09T00:57:32+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-cartoes-colecionaveis-america-s-next-top-hooker",
+  "titulo": "Cartões Colecionáveis 'America's Next Top Hooker'",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Conjunto de 24 cartões colecionáveis que fazem parte da progressão para os 100% do jogo.",
+  "resumo_original": "America Next Top hooker Collectible Card Set Locations",
+  "passos": [
+   "Localize os 24 cartões espalhados pelo mapa para completar o conjunto.",
+   "Colete todos para contribuir com a conclusão de 15 conjuntos de cartas necessários para os 100%."
+  ],
+  "locais": [
+   {
+    "nome": "Mapa de Leonida",
+    "onde": "Geral",
+    "detalhe": "As 24 localizações estão espalhadas pelo mapa do jogo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Longo prazo",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo foca no contador de coleta (24/24), mas não mostra os pontos específicos de cada carta individualmente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pxqCD4Z9LyQ",
+    "autor": "GuidingLight",
+    "titulo": "Gta 6 - America Next Top hooker Collectible Card Set Locations Guide (24/24)",
+    "video_id": "pxqCD4Z9LyQ",
+    "imagem": "https://i.ytimg.com/vi/pxqCD4Z9LyQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:57:28+00:00",
+  "atualizado": "2026-12-09T00:57:28+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-cartas-de-vice-city-narcos",
+  "titulo": "Colecionáveis: Cartas de Vice City Narcos",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Conjunto de 24 cartas colecionáveis temáticas \"Vice City Narcos\" espalhadas pelo mapa de Vice City.",
+  "resumo_original": "24 Vice City Narcos Collectible Cards located throughout Vice City.",
+  "passos": [
+   "Explore o mundo para encontrar as 24 cartas individuais do conjunto Vice City Narcos.",
+   "Armazene as cartas encontradas em seu esconderijo ou venda-as/complete conjuntos em Lojas de Penhores (Pawn Shops)."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Espalhadas por diversas localizações em Vice City",
+    "detalhe": "Consulte o vídeo ou o mapa interativo gta-maps.com para as posições exatas de cada carta."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=foFgSKFttuM",
+    "autor": "WarbyGaming",
+    "titulo": "GTA 6 - All 480 Collectible Card Locations Guide (Collectible Cards)",
+    "video_id": "foFgSKFttuM",
+    "imagem": "https://i.ytimg.com/vi/foFgSKFttuM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QBM5dcVH2o8",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 24 Vice City Narcos Card Locations (Collectibles Guide)",
+    "video_id": "QBM5dcVH2o8",
+    "imagem": "https://i.ytimg.com/vi/QBM5dcVH2o8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T10:34:30+00:00",
+  "atualizado": "2026-12-09T00:57:06+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "col-hamlet-correctional-facility",
   "titulo": "Hamlet Correctional Facility",
   "categoria": "col",
@@ -72,46 +1399,6 @@
   "criado": "2026-12-08T20:49:19+00:00",
   "atualizado": "2026-12-08T20:49:19+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-de-vice-city-vcia-takedown",
-  "titulo": "Assalto ao Aeroporto de Vice City (VCIA Takedown)",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Grande golpe orquestrado por Kordell Grant no aeroporto, visado por Raul Bautista.",
-  "resumo_original": "VCIA Takedown",
-  "passos": [
-   "Infiltre-se no grupo de Kordell",
-   "Prepare a operação",
-   "Execute o roubo no aeroporto",
-   "Lide com a interceptação de Raul Bautista"
-  ],
-  "locais": [
-   {
-    "nome": "Aeroporto Internacional de Vice City (VCIA)",
-    "onde": "Vice City",
-    "detalhe": "Local do roubo principal."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-08T20:49:19+00:00",
-  "atualizado": "2026-12-08T20:49:19+00:00",
-  "status": "retido"
  },
  {
   "id": "heist-luta-de-gaiola-de-arlo",
@@ -1623,184 +2910,6 @@
   "status": "retido"
  },
  {
-  "id": "farm-suposto-glitch-de-dinheiro-infinito",
-  "titulo": "Suposto Glitch de Dinheiro Infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar itens de valor (bolsas) e ganhar dinheiro vendendo-os repetidamente.",
-  "resumo_original": "Basta soltar a bolsa no chão, pegar novamente e aproveitar o dinheiro. Depois, é só duplicar elas e vender tudo!",
-  "passos": [
-   "Solte a bolsa no chão.",
-   "Pegue a bolsa novamente.",
-   "Duplique as bolsas.",
-   "Venda os itens para obter dinheiro."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "rápido",
-  "ganho": 50000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
-    "autor": "Bubs",
-    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
-    "video_id": "NbplulUtnVk",
-    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
-    "autor": "Bubs",
-    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
-    "video_id": "cokySke2MBg",
-    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
-    "autor": "Xee Gaming",
-    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
-    "video_id": "4dWeuiLuqTA",
-    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
-    "autor": "YTLukeyy",
-    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
-    "video_id": "si_oAlgehIU",
-    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
-    "autor": "Universo Paralelo",
-    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
-    "video_id": "phZPrGW2230",
-    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
-    "autor": "Bosco Play",
-    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
-    "video_id": "UPJhDcC4LD8",
-    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
-    "autor": "MrDalekJD",
-    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
-    "video_id": "Xq7sZpES60w",
-    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
-    "autor": "MrRoflWaffles",
-    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
-    "video_id": "MLYmcKdmpcM",
-    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
-    "video_id": "vMDeoayejkY",
-    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=SExkjeDWKls",
-    "autor": "Gugaralho",
-    "titulo": "COMO GANHAR MILHÕES COM ESSE NOVO GLITCH DE DINHEIRO NO GTA 6 (EM MENOS DE 5 MINUTOS)",
-    "video_id": "SExkjeDWKls",
-    "imagem": "https://i.ytimg.com/vi/SExkjeDWKls/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2ZYFiCWQdd4",
-    "autor": "Mercena",
-    "titulo": "GTA 6 - O MELHOR GLITCH DE DINHEIRO INFINITO!!! NOVO após atualização",
-    "video_id": "2ZYFiCWQdd4",
-    "imagem": "https://i.ytimg.com/vi/2ZYFiCWQdd4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=IEZ3VkYK7g8",
-    "autor": "AnderLyneGames",
-    "titulo": "O GLITCH DE DINHEIRO INFINITO MAIS TOP DE TODOS! - 1 MILHÃO EM POUCOS MINUTOS APÓS A ATUALIZAÇÃO!",
-    "video_id": "IEZ3VkYK7g8",
-    "imagem": "https://i.ytimg.com/vi/IEZ3VkYK7g8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kZ9OWQ2ao_A",
-    "autor": "OiAvogadro",
-    "titulo": "NEW GTA 6 Unlimited Money Glitch - AFTER PATCH🤑 #GTA6",
-    "video_id": "kZ9OWQ2ao_A",
-    "imagem": "https://i.ytimg.com/vi/kZ9OWQ2ao_A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0vJ3FQUwEbw",
-    "autor": "VEENDETTA",
-    "titulo": "NUEVO GLITCH DE DINERO INFINITO GTA 6 DESPUES DEL PARCHE / TRUCO para VENDER MASIVO en GTA VI",
-    "video_id": "0vJ3FQUwEbw",
-    "imagem": "https://i.ytimg.com/vi/0vJ3FQUwEbw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=hWBS6mEwFBk",
-    "autor": "DPJ",
-    "titulo": "*NEW* BEST GTA 6 UNLIMITED MONEY GLITCH After Latest Patch! (NEW FASTER METHOD)",
-    "video_id": "hWBS6mEwFBk",
-    "imagem": "https://i.ytimg.com/vi/hWBS6mEwFBk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vQ9h82dFKKM",
-    "autor": "Astronordico | CanalSaveRoom",
-    "titulo": "🔥 BUG DE DINHEIRO INFINITO NO GTA 6! 💰",
-    "video_id": "vQ9h82dFKKM",
-    "imagem": "https://i.ytimg.com/vi/vQ9h82dFKKM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=KYUAOPNVzkY",
-    "autor": "Gugaralho",
-    "titulo": "NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6! FUNCIONANDO APÓS A ÚLTIMA ATUALIZAÇÃO!",
-    "video_id": "KYUAOPNVzkY",
-    "imagem": "https://i.ytimg.com/vi/KYUAOPNVzkY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=6YIVomSEDZs",
-    "autor": "Kromer",
-    "titulo": "GTA 6 - O INFAME GLITCH DE DINHEIRO INFINITO 💸🤑 #shorts",
-    "video_id": "6YIVomSEDZs",
-    "imagem": "https://i.ytimg.com/vi/6YIVomSEDZs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=nvfsBDob1fU",
-    "autor": "Bubs",
-    "titulo": "*DO ASAP* 5 SECOND INFINITE GTA 6 MONEY GLITCH YOU NEED! (GTA 6 GLITCHES) #gta6 #gtavi",
-    "video_id": "nvfsBDob1fU",
-    "imagem": "https://i.ytimg.com/vi/nvfsBDob1fU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:47:13+00:00",
-  "atualizado": "2026-12-08T20:44:34+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-veiculo-reynolds-revival-kit-car",
   "titulo": "Veículo: Reynolds Revival Kit Car",
   "categoria": "car",
@@ -1903,105 +3012,6 @@
   "status": "retido"
  },
  {
-  "id": "car-carros-raros-em-leonida",
-  "titulo": "Carros Raros em Leonida",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Lista de 16 veículos exóticos e raros espalhados pelo mapa de Leonida.",
-  "resumo_original": "16 rare, hidden and exotic vehicles scattered throughout GTA 6.",
-  "passos": [
-   "Localize os pontos marcados no mapa fornecido.",
-   "Viaje até as áreas indicadas para encontrar os veículos específicos."
-  ],
-  "locais": [
-   {
-    "nome": "Firebug Dominator",
-    "onde": "Lunmox County",
-    "detalhe": "Localizado na parte norte do mapa."
-   },
-   {
-    "nome": "Emancipator Stallion",
-    "onde": "Lunmox County",
-    "detalhe": "Próximo à fronteira norte."
-   },
-   {
-    "nome": "Christine Devanity",
-    "onde": "Lunmox County",
-    "detalhe": "Região nordeste."
-   },
-   {
-    "nome": "Devil's Rope Gauntlet",
-    "onde": "Leonard County",
-    "detalhe": "Lado leste do mapa."
-   },
-   {
-    "nome": "Bloodless Jugular",
-    "onde": "Leonard County",
-    "detalhe": "Área de Leonard County."
-   },
-   {
-    "nome": "Bourbon Windsor",
-    "onde": "Leonard County",
-    "detalhe": "Região central de Leonard County."
-   },
-   {
-    "nome": "Royal Ruby Emerus",
-    "onde": "Vice City",
-    "detalhe": "Dentro da metrópole de Vice City."
-   },
-   {
-    "nome": "Nightlight Schafter",
-    "onde": "Vice City",
-    "detalhe": "Área urbana."
-   },
-   {
-    "nome": "Bloodbath Phoenix",
-    "onde": "Mariana County",
-    "detalhe": "Extremo sul do mapa."
-   },
-   {
-    "nome": "Cherry Bomb Chino",
-    "onde": "Mariana County",
-    "detalhe": "Região de Mariana County."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo possui título sensacionalista e não apresenta nenhum conteúdo real, mapa, localização ou gameplay que comprove a existência dos veículos citados ou a veracidade das alegações sobre GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ieB8NrXYiDY",
-    "autor": "RipItRandy GTA",
-    "titulo": "Every RARE Car Location in GTA 6!",
-    "video_id": "ieB8NrXYiDY",
-    "imagem": "https://i.ytimg.com/vi/ieB8NrXYiDY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8d30mrcPp3E",
-    "autor": "DrywallDadd2.0",
-    "titulo": "GTA 6: 16 MORE RARE CARS YOU NEED TO FIND! 🚗🔥 (Hidden Locations & Secret Vehicles)  #gta6 #shorts",
-    "video_id": "8d30mrcPp3E",
-    "imagem": "https://i.ytimg.com/vi/8d30mrcPp3E/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Ym5VLX5uHhU",
-    "autor": "Hakiii",
-    "titulo": "How To Get ALL Rare Cars in GTA 6! (Updated Car Locations Guide)",
-    "video_id": "Ym5VLX5uHhU",
-    "imagem": "https://i.ytimg.com/vi/Ym5VLX5uHhU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:59:18+00:00",
-  "atualizado": "2026-12-08T20:44:25+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-bugatti-chiron",
   "titulo": "Bugatti Chiron",
   "categoria": "car",
@@ -2077,71 +3087,6 @@
   "criado": "2026-12-08T16:59:37+00:00",
   "atualizado": "2026-12-08T16:59:37+00:00",
   "status": "retido"
- },
- {
-  "id": "farm-glitch-de-duplicacao-de-dinheiro-bolsas",
-  "titulo": "Glitch de Duplicação de Dinheiro (Bolsas)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método de duplicação de bolsas para acumular e vender itens de alto valor para Tyrone.",
-  "resumo_original": "método de duplicação de bolsas no GTA 6 que permite conseguir aproximadamente $1.425.000 em uma única venda",
-  "passos": [
-   "Localize o galpão indicado no vídeo",
-   "Duplique o valor das bolsas",
-   "Faça os itens reaparecerem",
-   "Armazene 10 bolsas na van e transporte duas com seu personagem",
-   "Venda tudo para o contato Tyrone"
-  ],
-  "locais": [
-   {
-    "nome": "Galpão",
-    "onde": "Não especificado",
-    "detalhe": "Local onde ocorre a duplicação dos itens"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 1425000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo baseado em glitch (exploit), que pode ser corrigido pela Rockstar a qualquer momento. A fonte não fornece localização precisa nem prova visual do mapa.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=LOYASEvAJ-s",
-    "autor": "Max Vianna",
-    "titulo": "GTA 6: DINHEIRO INFINITO! $1.425.000 COM ESSE GLITCH FÁCIL!",
-    "video_id": "LOYASEvAJ-s",
-    "imagem": "https://i.ytimg.com/vi/LOYASEvAJ-s/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tqY9dTIa2OM",
-    "autor": "YTLukeyy",
-    "titulo": "$300,000 in 30 Seconds In GTA 6 ( Insane Money Duplication Glitch )",
-    "video_id": "tqY9dTIa2OM",
-    "imagem": "https://i.ytimg.com/vi/tqY9dTIa2OM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=_57ZzUjH-9c",
-    "autor": "Cbass",
-    "titulo": "*IT GOT BETTER* GTA 6 UNLIMITED MONEY GLITCH! (GTA 6 Fastest Way Make Money PS5 & XBOX)",
-    "video_id": "_57ZzUjH-9c",
-    "imagem": "https://i.ytimg.com/vi/_57ZzUjH-9c/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ot2GVo6pZqE",
-    "autor": "ApelaoGamer BR 329",
-    "titulo": "*GLITCH ATUALIZADO* COMO DUPLICAR BOLSAS PARA FAZER DINHEIRO INFINITO NO GTA 6 - MILHÕES EM MINUTOS!",
-    "video_id": "ot2GVo6pZqE",
-    "imagem": "https://i.ytimg.com/vi/ot2GVo6pZqE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T01:10:22+00:00",
-  "atualizado": "2026-12-08T13:02:08+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-carro-raro-no-gta-vi",
@@ -4740,46 +5685,6 @@
   "criado": "2026-12-07T05:06:14+00:00",
   "atualizado": "2026-12-07T05:06:14+00:00",
   "status": "retido"
- },
- {
-  "id": "col-mascara-luchador",
-  "titulo": "Máscara Luchador",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Uma máscara de luta livre gratuita obtida após derrotar um oponente.",
-  "resumo_original": "Luchador mask (FREE) → B.A.M. backyard wrestling ring, Hamlet",
-  "passos": [
-   "Vá até o ringue de luta de quintal B.A.M. em Hamlet.",
-   "Bata na porta do trailer.",
-   "Derrote o 'Gentrifier' (Gentrificador).",
-   "Pegue a máscara dentro do trailer."
-  ],
-  "locais": [
-   {
-    "nome": "B.A.M. backyard wrestling ring",
-    "onde": "Hamlet",
-    "detalhe": "Trailer próximo ao ringue de luta"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Rápido",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=gpJAm98ENzg",
-    "autor": "Your daily stuff",
-    "titulo": "5 SECRET Masks In GTA 6 Most Players Walk Past 🎭",
-    "video_id": "gpJAm98ENzg",
-    "imagem": "https://i.ytimg.com/vi/gpJAm98ENzg/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-07T05:06:06+00:00",
-  "atualizado": "2026-12-07T05:06:06+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-mascara-de-gas-half-respirator",
@@ -9411,67 +10316,6 @@
   "criado": "2026-12-06T00:42:54+00:00",
   "atualizado": "2026-12-06T00:42:54+00:00",
   "status": "retido"
- },
- {
-  "id": "gun-la-polilla-negra-vf-g1",
-  "titulo": "La Polilla Negra VF-G1",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Variante exclusiva da pistola VF-G1.",
-  "resumo_original": "La Polilla Negra VF-G1",
-  "passos": [
-   "Vá até o ponto de coleta detalhado pelo criador no minuto 11:40."
-  ],
-  "locais": [
-   {
-    "nome": "Localização VF-G1",
-    "onde": "Consultar vídeo no minuto 11:40",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
-    "autor": "TheGigaDad",
-    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
-    "video_id": "MeqaTaCGIHs",
-    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=lb9mRL3PuEA",
-    "autor": "Sleepy Drago",
-    "titulo": "3 SECRET Legendary Gun Locations In GTA 6  #gaming #gta6",
-    "video_id": "lb9mRL3PuEA",
-    "imagem": "https://i.ytimg.com/vi/lb9mRL3PuEA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
-    "video_id": "jUkemUjH-08",
-    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T00:47:19+00:00",
-  "atualizado": "2026-12-06T00:42:50+00:00",
-  "status": "confirmado"
  },
  {
   "id": "gun-black-eagle-import-m306-tmr-rifle",
@@ -17682,43 +18526,6 @@
   ],
   "criado": "2026-11-29T16:38:51+00:00",
   "atualizado": "2026-12-03T10:55:08+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "col-colecionaveis-cartas-de-vice-city-narcos",
-  "titulo": "Colecionáveis: Cartas de Vice City Narcos",
-  "categoria": "col",
-  "regiao": "Vice City",
-  "resumo": "Uma das 18 coleções de cartas disponíveis no jogo, focada no tema Vice City Narcos.",
-  "resumo_original": "One of 18 Collectible Card sets, themed around Vice City Narcos.",
-  "passos": [
-   "Localize e colete as cartas pertencentes ao conjunto Vice City Narcos espalhadas pela cidade."
-  ],
-  "locais": [
-   {
-    "nome": "Vice City",
-    "onde": "Espalhadas pela região",
-    "detalhe": "Consulte o mapa do jogo ou guia de vídeo para as posições exatas."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=foFgSKFttuM",
-    "autor": "WarbyGaming",
-    "titulo": "GTA 6 - All 480 Collectible Card Locations Guide (Collectible Cards)",
-    "video_id": "foFgSKFttuM",
-    "imagem": "https://i.ytimg.com/vi/foFgSKFttuM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-03T10:34:30+00:00",
-  "atualizado": "2026-12-03T10:34:30+00:00",
   "status": "confirmado"
  },
  {
@@ -32517,41 +33324,6 @@
   "criado": "2026-11-28T08:43:30+00:00",
   "atualizado": "2026-11-28T08:43:30+00:00",
   "status": "aguardando"
- },
- {
-  "id": "gun-armas-douradas-secretas",
-  "titulo": "Armas Douradas Secretas",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "O vídeo menciona a existência de 4 localizações de armas douradas escondidas em GTA 6, porém não revela os locais ou métodos específicos.",
-  "resumo_original": "4 Secret Gold Gun Locations in GTA 6",
-  "passos": [],
-  "locais": [
-   {
-    "nome": "Não especificado",
-    "onde": "",
-    "detalhe": "O vídeo não exibe as localizações no mapa ou no mundo do jogo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo de Clickbait; não há provas visuais, locais ou qualquer informação útil sobre as armas no conteúdo fornecido.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=uTRXwj49rlc",
-    "autor": "JayWayyGaming",
-    "titulo": "4 Secret Gold Gun Locations in GTA 6",
-    "video_id": "uTRXwj49rlc",
-    "imagem": "https://i.ytimg.com/vi/uTRXwj49rlc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T08:43:24+00:00",
-  "atualizado": "2026-11-28T08:43:24+00:00",
-  "status": "retido"
  },
  {
   "id": "col-cartas-colecionaveis-nine1nine-dancers",
