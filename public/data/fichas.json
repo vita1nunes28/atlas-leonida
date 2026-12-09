@@ -1,5 +1,711 @@
 [
  {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltrar-se na organização de Kordell Grant",
+   "Coletar informações sobre a segurança",
+   "Executar o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-09T17:23:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-09T17:23:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-sinfrontera-national-bank",
+  "titulo": "Assalto ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
+  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
+  "passos": [
+   "Conectar-se com Raul Bautista em Vice City",
+   "Executar o planejamento da equipe",
+   "Realizar o assalto ao Sinfrontera National Bank"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Nicole_Park",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Nicole Park",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:38+00:00",
+  "atualizado": "2026-12-09T17:23:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-bug-de-duplicacao-de-dinheiro",
+  "titulo": "Bug de duplicação de dinheiro",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "O vídeo menciona a existência de um bug que permite duplicar dinheiro, porém não exibe o método, a localização ou os passos necessários para a sua execução.",
+  "resumo_original": "descobrir um bug que DUPLICA dinheiro",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma gameplay de entretenimento e não apresenta provas visuais, tutorial ou explicação técnica sobre como realizar o suposto bug, tratando-se apenas de uma menção clickbait no título e na descrição.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7s_g_YsGhdw",
+    "autor": "Ei Nerd",
+    "titulo": "O BUG DO DINHEIRO INFINITO NO GTA 6",
+    "video_id": "7s_g_YsGhdw",
+    "imagem": "https://i.ytimg.com/vi/7s_g_YsGhdw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:23:00+00:00",
+  "atualizado": "2026-12-09T17:23:00+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-suposto-glitch-de-dinheiro",
+  "titulo": "Suposto Glitch de Dinheiro",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo alega apresentar um glitch para ganhar dinheiro rápido, mas não fornece instruções, localização ou método real.",
+  "resumo_original": "O vídeo alega apresentar um glitch para ganhar dinheiro rápido, mas não fornece instruções, localização ou método real.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza clickbait com informações falsas ou enganosas; o GTA VI ainda não foi lançado para o público e a miniatura mostra uma interface de banco que não pertence ao jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hhSx6W63ObY",
+    "autor": "Guedes Games",
+    "titulo": "GTA 6 - O GLITCH MAIS O.P, QUEBRADO, ROUBADO QUE VOCÊ JA VIU !!!",
+    "video_id": "hhSx6W63ObY",
+    "imagem": "https://i.ytimg.com/vi/hhSx6W63ObY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:56+00:00",
+  "atualizado": "2026-12-09T17:22:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-schafter-lagoa",
+  "titulo": "Schafter Lagoa",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo gratuito escondido dentro de um container no campo de beisebol.",
+  "resumo_original": "Schafter Lagoa: container laranja da Scoop, no campo de beisebol de Ocean Beach",
+  "passos": [
+   "Vá até o campo de beisebol em Ocean Beach.",
+   "Localize o container laranja da Scoop e abra-o para encontrar o carro."
+  ],
+  "locais": [
+   {
+    "nome": "Campo de beisebol de Ocean Beach",
+    "onde": "Ocean Beach",
+    "detalhe": "Dentro de um container laranja da Scoop."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um Short genérico e não apresenta gameplay real de GTA 6; as informações sobre locais podem ser inventadas ou baseadas em mods de GTA V.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hhhqvKRML80",
+    "autor": "GTx no Play",
+    "titulo": "4 CARROS ESCONDIDOS de GRAÇA no GTA 6 🚗🔥 #gta6 #gameplay #shorts",
+    "video_id": "hhhqvKRML80",
+    "imagem": "https://i.ytimg.com/vi/hhhqvKRML80/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:45+00:00",
+  "atualizado": "2026-12-09T17:22:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-elegy-pixel",
+  "titulo": "Elegy Pixel",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro gratuito localizado em um canteiro de obras.",
+  "resumo_original": "Elegy Pixel: container no canteiro de obras de Capri (tira tudo da frente com o trator)",
+  "passos": [
+   "Vá até o canteiro de obras em Capri.",
+   "Utilize um trator para remover os obstáculos que bloqueiam o container.",
+   "Abra o container para acessar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Canteiro de obras de Capri",
+    "onde": "Capri",
+    "detalhe": "Dentro de um container."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um Short genérico e não apresenta gameplay real de GTA 6; as informações sobre locais podem ser inventadas ou baseadas em mods de GTA V.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hhhqvKRML80",
+    "autor": "GTx no Play",
+    "titulo": "4 CARROS ESCONDIDOS de GRAÇA no GTA 6 🚗🔥 #gta6 #gameplay #shorts",
+    "video_id": "hhhqvKRML80",
+    "imagem": "https://i.ytimg.com/vi/hhhqvKRML80/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:45+00:00",
+  "atualizado": "2026-12-09T17:22:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-emerus",
+  "titulo": "Emerus",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo trancado em uma garagem de Ocean Beach.",
+  "resumo_original": "Emerus: garagem trancada em Ocean Beach (arromba a porta)",
+  "passos": [
+   "Vá até Ocean Beach.",
+   "Encontre a garagem trancada e arrombe a porta para pegar o carro."
+  ],
+  "locais": [
+   {
+    "nome": "Ocean Beach",
+    "onde": "Ocean Beach",
+    "detalhe": "Garagem trancada."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um Short genérico e não apresenta gameplay real de GTA 6; as informações sobre locais podem ser inventadas ou baseadas em mods de GTA V.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hhhqvKRML80",
+    "autor": "GTx no Play",
+    "titulo": "4 CARROS ESCONDIDOS de GRAÇA no GTA 6 🚗🔥 #gta6 #gameplay #shorts",
+    "video_id": "hhhqvKRML80",
+    "imagem": "https://i.ytimg.com/vi/hhhqvKRML80/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:45+00:00",
+  "atualizado": "2026-12-09T17:22:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-patriot-militar",
+  "titulo": "Patriot Militar",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo militar encontrado em um hangar abandonado.",
+  "resumo_original": "Patriot militar: hangar abandonado perto da pista de pouso",
+  "passos": [
+   "Vá até a região da pista de pouso.",
+   "Procure pelo hangar abandonado próximo ao local para encontrar o carro."
+  ],
+  "locais": [
+   {
+    "nome": "Hangar abandonado",
+    "onde": "Perto da pista de pouso",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um Short genérico e não apresenta gameplay real de GTA 6; as informações sobre locais podem ser inventadas ou baseadas em mods de GTA V.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hhhqvKRML80",
+    "autor": "GTx no Play",
+    "titulo": "4 CARROS ESCONDIDOS de GRAÇA no GTA 6 🚗🔥 #gta6 #gameplay #shorts",
+    "video_id": "hhhqvKRML80",
+    "imagem": "https://i.ytimg.com/vi/hhhqvKRML80/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:45+00:00",
+  "atualizado": "2026-12-09T17:22:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-a-prova-de-balas",
+  "titulo": "Carro Raro à Prova de Balas",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo raro na cor laranja com rodas douradas, notável por ser à prova de balas.",
+  "resumo_original": "Carro raro laranja com rodas douradas, completamente à prova de balas.",
+  "passos": [
+   "Vá até o norte de Vice City para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Norte de Vice City",
+    "onde": "Vice City",
+    "detalhe": "Localização geral fornecida pelo vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que não mostra gameplay real ou prova concreta da funcionalidade descrita, tratando-se provavelmente de sensacionalismo para engajamento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4l8MUzOPso8",
+    "autor": "Yami Bruno",
+    "titulo": "NUNCA VENDA ESSE CARRO NO GTA 6!",
+    "video_id": "4l8MUzOPso8",
+    "imagem": "https://i.ytimg.com/vi/4l8MUzOPso8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:39+00:00",
+  "atualizado": "2026-12-09T17:22:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-local-de-loot-facil-e-armas-lendarias",
+  "titulo": "Local de Loot Fácil e Armas Lendárias",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização secreta contendo duas armas lendárias, um cofre e itens valiosos.",
+  "resumo_original": "Hidden loot location containing two legendary weapons, a hidden safe and valuable loot.",
+  "passos": [
+   "Assista ao vídeo completo para descobrir a localização exata e a combinação do cofre."
+  ],
+  "locais": [
+   {
+    "nome": "Local de Loot",
+    "onde": "",
+    "detalhe": "Local escondido contendo armas e um cofre."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma peça promocional (clickbait) que não mostra o local ou as armas, apenas promete revelar o segredo mediante visualização do conteúdo completo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eYWGAfOCMi0",
+    "autor": "HuskyAG",
+    "titulo": "The EASIEST Loot Spot in GTA 6! (2 FREE Legendary Weapons)",
+    "video_id": "eYWGAfOCMi0",
+    "imagem": "https://i.ytimg.com/vi/eYWGAfOCMi0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:31+00:00",
+  "atualizado": "2026-12-09T17:22:31+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-esconderijo-de-armas-de-key-lento-capitulo-1",
+  "titulo": "Esconderijo de Armas de Key Lento (Capítulo 1)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um esconderijo inicial localizado em uma casa de praia que contém um rifle sniper, escopeta, revólver, munição e colete balístico.",
+  "resumo_original": "Find the Key Lento weapon stash in GTA 6 Chapter 1.",
+  "passos": [
+   "Vá até a casa de praia localizada em Key Lento.",
+   "Entre na casa e procure pela maleta de armas.",
+   "Pegue o rifle sniper Gun Nut SMS-01, a escopeta Moreland 850 e o revólver Duke Mustang .357.",
+   "Verifique o cofre, a munição e os itens de armadura no local."
+  ],
+  "locais": [
+   {
+    "nome": "Casa de praia em Key Lento",
+    "onde": "Key Lento",
+    "detalhe": "Local do esconderijo com maleta de armas e cofre."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo afirma ser sobre GTA 6, mas o conteúdo visual é um mod ou jogo que simula o GTA 6 antes do lançamento oficial, o que indica que não é um guia oficial do jogo da Rockstar.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SAw9pDE4LD0",
+    "autor": "Jackknife Finnegan",
+    "titulo": "GTA 6 Best Early Weapons: Chapter 1 Stash & Map Location",
+    "video_id": "SAw9pDE4LD0",
+    "imagem": "https://i.ytimg.com/vi/SAw9pDE4LD0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:13+00:00",
+  "atualizado": "2026-12-09T17:22:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-sacos-de-dinheiro",
+  "titulo": "Glitch de Duplicação de Sacos de Dinheiro",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Exploit para duplicar sacos de dinheiro no GTA 6, permitindo acumular quantias ilimitadas após a última atualização.",
+  "resumo_original": "Money bag duplication glitch to get infinite money after the latest patch.",
+  "passos": [
+   "Assista ao tutorial no vídeo para entender os requisitos iniciais.",
+   "Siga o método demonstrado a partir de 01:50 para realizar a duplicação dos sacos de dinheiro."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Rápido",
+  "ganho": 999999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo típico de 'clickbait' de jogos que não foram lançados ou que utilizam imagens de outros jogos para simular exploits que não existem na realidade do título, visto que o GTA 6 ainda não possui sistema de 'patches' de conteúdo desse tipo conforme descrito.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=A59vHr4QO3E",
+    "autor": "DPJ",
+    "titulo": "GTA 6 *NEW* MONEY BAG DUPE GLITCH Guide! (Infinite Money After Latest Patch Update)",
+    "video_id": "A59vHr4QO3E",
+    "imagem": "https://i.ytimg.com/vi/A59vHr4QO3E/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:08+00:00",
+  "atualizado": "2026-12-09T17:22:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-duplicacao-de-carros",
+  "titulo": "Glitch de Dinheiro Infinito (Duplicação de Carros)",
+  "categoria": "farm",
+  "regiao": "Ambrosia",
+  "resumo": "Método para duplicar veículos de alto valor para venda repetida, burlando a correção anterior de duplicação de sacolas.",
+  "resumo_original": "Infinite money glitch duplicating valuable cars to repeatedly sell them.",
+  "passos": [
+   "Vá até o local ideal em Ambrosia.",
+   "Prepare sua garagem conforme indicado no vídeo.",
+   "Execute o processo de duplicação do veículo.",
+   "Utilize o aplicativo 'Scooter Bros' para facilitar o processo de venda.",
+   "Venda o carro duplicado no 'Pay 'n' Spray'.",
+   "Repita o processo para acumular dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Ambrosia",
+    "onde": "Ambrosia",
+    "detalhe": "Local ideal para realizar o glitch conforme o vídeo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é do gênero 'glitch/exploit'. Conteúdos dessa natureza são especulativos, frequentemente corrigidos por desenvolvedores e podem levar a sanções em jogos online. Não há demonstração visual clara dos passos no texto fornecido.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=izX4rKHxQFE",
+    "autor": "Jay Dunna ",
+    "titulo": "UPDATED INFINITE MONEY GLITCH in GTA 6",
+    "video_id": "izX4rKHxQFE",
+    "imagem": "https://i.ytimg.com/vi/izX4rKHxQFE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:05+00:00",
+  "atualizado": "2026-12-09T17:22:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-declasse-applesauce-bobcat",
+  "titulo": "Declasse Applesauce Bobcat",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro e retrô escondido em uma garagem secreta.",
+  "resumo_original": "A rare retro car hidden in a secret garage.",
+  "passos": [
+   "Encontre a revista escondida no local",
+   "Utilize o código 360782 para destravar a garagem e o veículo"
+  ],
+  "locais": [
+   {
+    "nome": "Casa misteriosa com garagem secreta",
+    "onde": "",
+    "detalhe": "Localizada em uma casa no campo conforme mostrado na imagem"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Este conteúdo parece ser uma peça de desinformação ou 'clickbait' comum em vídeos curtos, pois não há evidências oficiais da existência deste veículo ou mecânica em GTA 6 até o momento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=P-Hr6goReF0",
+    "autor": "GlitchRush",
+    "titulo": "DON'T MISS THIS SECRET GARAGE IN GTA 6! 😱 RARE HIDDEN CAR LOCATION! #gta6 #gtavi #gta6secrets #games",
+    "video_id": "P-Hr6goReF0",
+    "imagem": "https://i.ytimg.com/vi/P-Hr6goReF0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:00+00:00",
+  "atualizado": "2026-12-09T17:22:00+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-esportivo-raro-modelo-indeterminado",
+  "titulo": "Carro Esportivo Raro (Modelo Indeterminado)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um carro esportivo de luxo localizado em uma garagem residencial.",
+  "resumo_original": "Rare sports car located in a residential garage.",
+  "passos": [
+   "Vá até a garagem residencial mostrada no vídeo para encontrar o veículo estacionado."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem residencial",
+    "onde": "Vice City",
+    "detalhe": "Estacionado em frente à porta da garagem da residência."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto que não mostra o mapa, a localização exata ou evidências concretas de que se trata de GTA 6, utilizando apenas imagens genéricas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=44xeDglOMcw",
+    "autor": "GameLore",
+    "titulo": "4 RARE CAR LOCATIONS IN GTA 6 #gta6cars #gta6tutorial",
+    "video_id": "44xeDglOMcw",
+    "imagem": "https://i.ytimg.com/vi/44xeDglOMcw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:21:56+00:00",
+  "atualizado": "2026-12-09T17:21:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-invetero-spiderweb-coquette",
+  "titulo": "Invetero Spiderweb Coquette",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro possivelmente presente no GTA 6.",
+  "resumo_original": "Invetero Spiderweb Coquette rare car.",
+  "passos": [
+   "Procure pelo veículo em garagens ou locais de spawn específicos conforme indicado pelo conteúdo."
+  ],
+  "locais": [
+   {
+    "nome": "Localização não especificada",
+    "onde": "Não informado",
+    "detalhe": "A fonte apenas exibe uma imagem do carro em uma garagem, sem detalhes geográficos."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que não fornece instruções de localização, mapa ou método de obtenção para os veículos citados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s6qUEs_U93U",
+    "autor": "shaunytegs",
+    "titulo": "3 SUPER RARE Car Locations in GTA 6",
+    "video_id": "s6qUEs_U93U",
+    "imagem": "https://i.ytimg.com/vi/s6qUEs_U93U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:21:20+00:00",
+  "atualizado": "2026-12-09T17:21:20+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-blista-she-s-all-that",
+  "titulo": "Blista 'She's All That'",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro mencionado no vídeo.",
+  "resumo_original": "She's All That Blista rare car.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo apenas cita o nome do veículo sem apresentar imagens ou localizações específicas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s6qUEs_U93U",
+    "autor": "shaunytegs",
+    "titulo": "3 SUPER RARE Car Locations in GTA 6",
+    "video_id": "s6qUEs_U93U",
+    "imagem": "https://i.ytimg.com/vi/s6qUEs_U93U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:21:20+00:00",
+  "atualizado": "2026-12-09T17:21:20+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-tornado-rat-rod",
+  "titulo": "Tornado Rat Rod",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro mencionado no vídeo.",
+  "resumo_original": "Tornado Rat Rod rare car.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo apenas cita o nome do veículo sem apresentar imagens ou localizações específicas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s6qUEs_U93U",
+    "autor": "shaunytegs",
+    "titulo": "3 SUPER RARE Car Locations in GTA 6",
+    "video_id": "s6qUEs_U93U",
+    "imagem": "https://i.ytimg.com/vi/s6qUEs_U93U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:21:20+00:00",
+  "atualizado": "2026-12-09T17:21:20+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-glitch-de-dinheiro-infinito-suposto",
   "titulo": "Glitch de Dinheiro Infinito (Suposto)",
   "categoria": "farm",
@@ -10228,45 +10934,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltrar-se na organização de Kordell Grant",
-   "Coletar informações sobre a segurança",
-   "Executar o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-06T12:47:12+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-roubo-a-loja-de-emprestimos-payday-loan",
   "titulo": "Roubo a Loja de Empréstimos (Payday Loan)",
   "categoria": "heist",
@@ -13422,45 +14089,6 @@
   ],
   "criado": "2026-12-05T20:40:42+00:00",
   "atualizado": "2026-12-05T20:40:42+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-05T16:41:34+00:00",
   "status": "retido"
  },
  {
@@ -17807,53 +18435,6 @@
   ],
   "criado": "2026-12-04T13:03:29+00:00",
   "atualizado": "2026-12-04T13:03:29+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-sinfrontera-national-bank",
-  "titulo": "Assalto ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
-  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
-  "passos": [
-   "Conectar-se com Raul Bautista em Vice City",
-   "Executar o planejamento da equipe",
-   "Realizar o assalto ao Sinfrontera National Bank"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Nicole_Park",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Nicole Park",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:38+00:00",
-  "atualizado": "2026-12-04T08:59:16+00:00",
   "status": "retido"
  },
  {
