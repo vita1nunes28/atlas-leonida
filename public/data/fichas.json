@@ -1,5 +1,1249 @@
 [
  {
+  "id": "car-gauntlet-hellfire-de-kordell",
+  "titulo": "Gauntlet Hellfire de Kordell",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo utilizado pelo antagonista Kordell Grant.",
+  "resumo_original": "Black Gauntlet Hellfire",
+  "passos": [
+   "Não especificado na fonte."
+  ],
+  "locais": [
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-08T20:49:19+00:00",
+  "atualizado": "2026-12-09T05:20:37+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-luta-de-gaiola-de-arlo",
+  "titulo": "Luta de Gaiola de Arlo",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Prova de habilidade exigida por Kordell Grant para integrar Lucia oficialmente ao seu círculo de confiança.",
+  "resumo_original": "Kordell meets Lucia at Ajax Gym and takes her to an underground fighting venue associated with Arlo. Lucia is forced to participate in a cage fight to prove herself.",
+  "passos": [
+   "Vá até o Ajax Gym para se encontrar com Kordell",
+   "Siga até o local de luta clandestina",
+   "Derrote o oponente na gaiola"
+  ],
+  "locais": [
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Ponto de encontro inicial"
+   },
+   {
+    "nome": "Local de luta de Arlo",
+    "onde": "Vice City",
+    "detalhe": "Arena subterrânea"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-08T20:49:19+00:00",
+  "atualizado": "2026-12-09T05:20:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-a-carro-forte",
+  "titulo": "Assalto a Carro-Forte",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Método para roubar veículos de segurança blindados em trânsito.",
+  "resumo_original": "How to rob armored security trucks",
+  "passos": [
+   "Aborde o veículo",
+   "Neutralize a segurança",
+   "Roube o conteúdo interno"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O GTA 6 ainda não foi lançado. O conteúdo é especulativo/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
+    "video_id": "5IAL9lWCN-A",
+    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=InZU-ZhG1Wg",
+    "autor": "Fora Do Lobby",
+    "titulo": "O JEITO MAIS RÁPIDO DE FICAR RICO NO GTA 6 💰",
+    "video_id": "InZU-ZhG1Wg",
+    "imagem": "https://i.ytimg.com/vi/InZU-ZhG1Wg/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-29T04:57:59+00:00",
+  "atualizado": "2026-12-09T05:20:37+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-duplicacao-de-bolsas",
+  "titulo": "Glitch de Dinheiro Infinito (Duplicação de Bolsas)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar bolsas e vendê-las repetidamente para obter dinheiro rápido no modo história.",
+  "resumo_original": "GTA 6 Money Glitch that you can use to get money fast in GTA VI and this can be done by anyone!",
+  "passos": [
+   "Prepare a duplicação das bolsas",
+   "Realize a duplicação para obter bolsas ilimitadas",
+   "Venda as bolsas utilizando o novo método apresentado"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "10-15 minutos",
+  "ganho": 2000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo clássico de clickbait. Como o GTA 6 ainda não foi lançado, o conteúdo é inteiramente falso e especulativo, utilizando imagens de outros jogos ou edições para enganar o espectador.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JJQQj0DS9Zs",
+    "autor": "Obese Giraffe",
+    "titulo": "New GTA 6 MONEY GLITCH (AFTER PATCH) - Unlimited Money!",
+    "video_id": "JJQQj0DS9Zs",
+    "imagem": "https://i.ytimg.com/vi/JJQQj0DS9Zs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qKh5NRT2f5A",
+    "autor": "Silent Nine",
+    "titulo": "NEW GTA 6 UNLIMITED MONEY GLITCH AFTER PATCH! EASY MILLION DOLLAR GLITCH CAR DUPLICATION!",
+    "video_id": "qKh5NRT2f5A",
+    "imagem": "https://i.ytimg.com/vi/qKh5NRT2f5A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T10:25:10+00:00",
+  "atualizado": "2026-12-09T05:20:28+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-suposto",
+  "titulo": "Glitch de Dinheiro Infinito (Suposto)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo sensacionalista alegando conter um método para obter dinheiro infinito no GTA VI após uma atualização.",
+  "resumo_original": "NUEVO GLITCH de DINERO INFINITO DESPUES DEL PARCHE en GTA 6",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é puramente clickbait. Não apresenta nenhum método, passo a passo ou evidência visual de jogabilidade (gameplay) que comprove a existência de um glitch. Trata-se de um conteúdo genérico com tags de busca para atrair visualizações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ifiNty9C-EA",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH de DINERO INFINITO DESPUES DEL PARCHE en GTA 6 / GLITCH AFTER PATCH GTA VI",
+    "video_id": "ifiNty9C-EA",
+    "imagem": "https://i.ytimg.com/vi/ifiNty9C-EA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:24+00:00",
+  "atualizado": "2026-12-09T05:20:24+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-carros-e-dinheiro-infinito",
+  "titulo": "Glitch de Duplicação de Carros e Dinheiro Infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Suposto método para duplicar veículos e obter dinheiro infinito após uma atualização do jogo.",
+  "resumo_original": "NUEVO GLITCH DINERO INFINITO GTA 6 DESPUÉS DEL PARCHE DUPLICAR AUTOS",
+  "passos": [
+   "Acesse os links fornecidos no vídeo para tentar replicar o método de duplicação."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Segundos",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, utiliza clickbait comum de YouTube e não apresenta gameplay ou instruções reais dentro do vídeo; redireciona para sites de venda de serviços de terceiros, o que é um forte indício de spam ou fraude.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cAf21A97HhQ",
+    "autor": "locardo",
+    "titulo": "🚨 NUEVO GLITCH 💰 DINERO INFINITO GTA 6 DESPUÉS DEL PARCHE 🚗 DUPLICAR AUTOS EN SEGUNDOS",
+    "video_id": "cAf21A97HhQ",
+    "imagem": "https://i.ytimg.com/vi/cAf21A97HhQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:13+00:00",
+  "atualizado": "2026-12-09T05:20:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-declasse-vamos-1974",
+  "titulo": "Declasse Vamos 1974",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão inspirada no Chevrolet Nova, listada como um muscle car clássico potente.",
+  "resumo_original": "Declasse Vamos 1974 (Chevrolet Nova)",
+  "passos": [
+   "Assista ao guia de localização no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de especulações e compilações sobre GTA 6; a existência específica desses modelos customizados no jogo não é confirmada oficialmente pela Rockstar Games.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lltCSBJh5wM",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "TODOS OS MUSCLE CARS MAIS POTENTES & RAROS em GTA 6 (Classic Muscle Cars) ",
+    "video_id": "lltCSBJh5wM",
+    "imagem": "https://i.ytimg.com/vi/lltCSBJh5wM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:07+00:00",
+  "atualizado": "2026-12-09T05:20:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-dominator-anarquista",
+  "titulo": "Dominator Anarquista",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão customizada do Ford Mustang focada em potência.",
+  "resumo_original": "Dominator Anarquista (Ford Mustang)",
+  "passos": [
+   "Assista ao guia de localização no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de natureza especulativa sobre veículos de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lltCSBJh5wM",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "TODOS OS MUSCLE CARS MAIS POTENTES & RAROS em GTA 6 (Classic Muscle Cars) ",
+    "video_id": "lltCSBJh5wM",
+    "imagem": "https://i.ytimg.com/vi/lltCSBJh5wM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:07+00:00",
+  "atualizado": "2026-12-09T05:20:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-dominator-conversivel",
+  "titulo": "Dominator Conversível",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Variante conversível do modelo Dominator.",
+  "resumo_original": "Dominator Conversível (Ford Mustang)",
+  "passos": [
+   "Assista ao guia de localização no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de natureza especulativa sobre veículos de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lltCSBJh5wM",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "TODOS OS MUSCLE CARS MAIS POTENTES & RAROS em GTA 6 (Classic Muscle Cars) ",
+    "video_id": "lltCSBJh5wM",
+    "imagem": "https://i.ytimg.com/vi/lltCSBJh5wM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:07+00:00",
+  "atualizado": "2026-12-09T05:20:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-stallion-desenfreado",
+  "titulo": "Stallion Desenfreado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Inspirado no Plymouth Hemi Barracuda 1970.",
+  "resumo_original": "Stallion Desenfreado (Plymouth Hemi Barracuda 1970)",
+  "passos": [
+   "Assista ao guia de localização no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de natureza especulativa sobre veículos de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lltCSBJh5wM",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "TODOS OS MUSCLE CARS MAIS POTENTES & RAROS em GTA 6 (Classic Muscle Cars) ",
+    "video_id": "lltCSBJh5wM",
+    "imagem": "https://i.ytimg.com/vi/lltCSBJh5wM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:07+00:00",
+  "atualizado": "2026-12-09T05:20:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-gauntlet-desenfreado",
+  "titulo": "Gauntlet Desenfreado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Modelo baseado no Dodge Challenger 1969.",
+  "resumo_original": "Gautlet Desenfreado (Dodge Challenger 1969)",
+  "passos": [
+   "Assista ao guia de localização no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de natureza especulativa sobre veículos de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lltCSBJh5wM",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "TODOS OS MUSCLE CARS MAIS POTENTES & RAROS em GTA 6 (Classic Muscle Cars) ",
+    "video_id": "lltCSBJh5wM",
+    "imagem": "https://i.ytimg.com/vi/lltCSBJh5wM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:07+00:00",
+  "atualizado": "2026-12-09T05:20:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-gauntlet-driveshaft",
+  "titulo": "Gauntlet Driveshaft",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Variante do muscle car Gauntlet inspirada no Dodge Challenger 1969.",
+  "resumo_original": "Gautlet driveshaft (Dodge Challenger 1969)",
+  "passos": [
+   "Assista ao guia de localização no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de natureza especulativa sobre veículos de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lltCSBJh5wM",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "TODOS OS MUSCLE CARS MAIS POTENTES & RAROS em GTA 6 (Classic Muscle Cars) ",
+    "video_id": "lltCSBJh5wM",
+    "imagem": "https://i.ytimg.com/vi/lltCSBJh5wM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:07+00:00",
+  "atualizado": "2026-12-09T05:20:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-phoenix-ascendente",
+  "titulo": "Phoenix Ascendente",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Baseado no Pontiac Firebird Trans Am 1977.",
+  "resumo_original": "Phoenix Ascendente (Pontiac Firebird Trans Am 1977)",
+  "passos": [
+   "Assista ao guia de localização no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de natureza especulativa sobre veículos de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lltCSBJh5wM",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "TODOS OS MUSCLE CARS MAIS POTENTES & RAROS em GTA 6 (Classic Muscle Cars) ",
+    "video_id": "lltCSBJh5wM",
+    "imagem": "https://i.ytimg.com/vi/lltCSBJh5wM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:07+00:00",
+  "atualizado": "2026-12-09T05:20:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-phoenix-carnificina",
+  "titulo": "Phoenix Carnificina",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Outra variante do Pontiac Firebird Trans Am 1977.",
+  "resumo_original": "Phoenix Carnificina (Pontiac Firebird Trans Am 1977)",
+  "passos": [
+   "Assista ao guia de localização no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de natureza especulativa sobre veículos de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lltCSBJh5wM",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "TODOS OS MUSCLE CARS MAIS POTENTES & RAROS em GTA 6 (Classic Muscle Cars) ",
+    "video_id": "lltCSBJh5wM",
+    "imagem": "https://i.ytimg.com/vi/lltCSBJh5wM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:07+00:00",
+  "atualizado": "2026-12-09T05:20:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-stallion-emancipator",
+  "titulo": "Stallion Emancipator",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Mais uma variante do Plymouth Hemi Barracuda 1970.",
+  "resumo_original": "Stallion Emancipator (Plymouth Hemi Barracuda 1970)",
+  "passos": [
+   "Assista ao guia de localização no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de natureza especulativa sobre veículos de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lltCSBJh5wM",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "TODOS OS MUSCLE CARS MAIS POTENTES & RAROS em GTA 6 (Classic Muscle Cars) ",
+    "video_id": "lltCSBJh5wM",
+    "imagem": "https://i.ytimg.com/vi/lltCSBJh5wM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:07+00:00",
+  "atualizado": "2026-12-09T05:20:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-picador-caliente",
+  "titulo": "Picador Caliente",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo equipado com nitro.",
+  "resumo_original": "PICADOR CALIENTE COM NITRO",
+  "passos": [
+   "Assista ao guia de localização no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de natureza especulativa sobre veículos de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lltCSBJh5wM",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "TODOS OS MUSCLE CARS MAIS POTENTES & RAROS em GTA 6 (Classic Muscle Cars) ",
+    "video_id": "lltCSBJh5wM",
+    "imagem": "https://i.ytimg.com/vi/lltCSBJh5wM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:07+00:00",
+  "atualizado": "2026-12-09T05:20:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-ermes-cubano",
+  "titulo": "Ermes Cubano",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo que faz referência ao jogo GTA Vice City.",
+  "resumo_original": "ERMES CUBANO (REFERÊNCIA AO GTA VICE CITY)",
+  "passos": [
+   "Assista ao guia de localização no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de natureza especulativa sobre veículos de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lltCSBJh5wM",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "TODOS OS MUSCLE CARS MAIS POTENTES & RAROS em GTA 6 (Classic Muscle Cars) ",
+    "video_id": "lltCSBJh5wM",
+    "imagem": "https://i.ytimg.com/vi/lltCSBJh5wM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:07+00:00",
+  "atualizado": "2026-12-09T05:20:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-coquete-dubliette",
+  "titulo": "Coquete Dubliette",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Inspirado no modelo Corvette Stingray C3.",
+  "resumo_original": "COQUETE DUBLIETTE (Corvette Stingray C3)",
+  "passos": [
+   "Assista ao guia de localização no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de natureza especulativa sobre veículos de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lltCSBJh5wM",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "TODOS OS MUSCLE CARS MAIS POTENTES & RAROS em GTA 6 (Classic Muscle Cars) ",
+    "video_id": "lltCSBJh5wM",
+    "imagem": "https://i.ytimg.com/vi/lltCSBJh5wM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:07+00:00",
+  "atualizado": "2026-12-09T05:20:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-gauntlet-lingote",
+  "titulo": "Gauntlet Lingote",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão do Gauntlet com nitro, baseada no Dodge Challenger 1969.",
+  "resumo_original": "GAUTLET LINGOTE COM NITRO (Dodge Challenger 1969)",
+  "passos": [
+   "Assista ao guia de localização no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de natureza especulativa sobre veículos de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lltCSBJh5wM",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "TODOS OS MUSCLE CARS MAIS POTENTES & RAROS em GTA 6 (Classic Muscle Cars) ",
+    "video_id": "lltCSBJh5wM",
+    "imagem": "https://i.ytimg.com/vi/lltCSBJh5wM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:07+00:00",
+  "atualizado": "2026-12-09T05:20:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-cartel-cartel-heist",
+  "titulo": "Assalto ao Cartel (Cartel Heist)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto ao Sinfrontera National Bank onde é possível obter o pagamento máximo de $10.583.000.",
+  "resumo_original": "The full Chapter 3 bank heist in Grand Theft Auto 6 at Sinfrontera National Bank in Vice City, with a max payout of $10,583,000.",
+  "passos": [
+   "Faça um salvamento manual antes de chamar Raul, pois não há repetição de missão.",
+   "Exploda as torres de celular usando as cargas escondidas (Hidden Charges).",
+   "Domine o saguão do banco com Jason e Lucia.",
+   "Supere Lex e a sala de segurança.",
+   "Combata a equipe de segurança do cartel até o terminal no telhado.",
+   "Perfure o cofre e colete o valor máximo possível."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto do Capítulo 3"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo se apresenta como um guia de GTA 6, mas o autor é conhecido por guias de Red Dead Redemption e não há provas visuais de que este assalto específico exista no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AdriZjl3Pgw",
+    "autor": "Dirty Tyler",
+    "titulo": "GTA 6 Cartel Heist Perfect Score: How to Get ALL $10 MILLION!",
+    "video_id": "AdriZjl3Pgw",
+    "imagem": "https://i.ytimg.com/vi/AdriZjl3Pgw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tkLWcZSKzwA",
+    "autor": "Bobsta",
+    "titulo": "GTA 6 Cartel Heist MAX TAKE ($10,583,000) - Full Heist Gameplay",
+    "video_id": "tkLWcZSKzwA",
+    "imagem": "https://i.ytimg.com/vi/tkLWcZSKzwA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SVEBQMfMlDE",
+    "autor": "Lobby Hopper",
+    "titulo": "Never Start The Cartel Heist In GTA 6 Before",
+    "video_id": "SVEBQMfMlDE",
+    "imagem": "https://i.ytimg.com/vi/SVEBQMfMlDE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vLbFjvY-DMk",
+    "autor": "Legacy Gaming",
+    "titulo": "Don't Mess Up The Cartel Heist! How To Get The Perfect Run in GTA 6",
+    "video_id": "vLbFjvY-DMk",
+    "imagem": "https://i.ytimg.com/vi/vLbFjvY-DMk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T16:58:05+00:00",
+  "atualizado": "2026-12-09T05:19:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-tesouro-escondido-de-130k",
+  "titulo": "Tesouro escondido de $130k+",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um baú contendo mais de $130.000 está localizado sob uma casa na região litorânea.",
+  "resumo_original": "Hidden $130K+ Treasure in GTA 6.",
+  "passos": [
+   "Vá até a casa indicada na imagem.",
+   "Procure pelo baú de tesouro na área coberta do andar térreo."
+  ],
+  "locais": [
+   {
+    "nome": "Casa com tesouro",
+    "onde": "",
+    "detalhe": "Parte coberta (garagem/térreo) de uma casa amarela com decorações de peixe na fachada."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 130000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de YouTube que utiliza montagens (thumbnails com edições digitais) comuns em vídeos caça-cliques sobre GTA 6, jogo que ainda não foi lançado. Não há evidências reais de jogabilidade ou localização verídica.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AAvVo7MikhQ",
+    "autor": "Termite Gamer",
+    "titulo": "Hidden $130K+ Treasure in GTA 6! 🪎🤑",
+    "video_id": "AAvVo7MikhQ",
+    "imagem": "https://i.ytimg.com/vi/AAvVo7MikhQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:19:55+00:00",
+  "atualizado": "2026-12-09T05:19:55+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-gratuitas",
+  "titulo": "Armas Gratuitas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Local com diversas armas disponíveis para coleta gratuita, conforme exibido na imagem de capa.",
+  "resumo_original": "Location with various free weapons available for pickup.",
+  "passos": [
+   "Vá até o local indicado no vídeo para acessar a parede de armas."
+  ],
+  "locais": [
+   {
+    "nome": "Armeria",
+    "onde": "Local não especificado na fonte",
+    "detalhe": "Parede de exposição de armas"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui título clickbait e não fornece detalhes específicos ou localização real no jogo, tratando-se provavelmente de conteúdo especulativo ou falso, dado que GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jDKK9HLEKd0",
+    "autor": "Hazard",
+    "titulo": "The Absolute Best Loot Spot in GTA 6 ($40,000 and Free Weapons)",
+    "video_id": "jDKK9HLEKd0",
+    "imagem": "https://i.ytimg.com/vi/jDKK9HLEKd0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:19:51+00:00",
+  "atualizado": "2026-12-09T05:19:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-low-point-nipper-38",
+  "titulo": "Low Point Nipper .38",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Revólver oculto em um duto de ventilação metálico no telhado de uma loja de empréstimos.",
+  "resumo_original": "Low Point Nipper .38 in a round metal vent on the roof of a payday loan store.",
+  "passos": [
+   "Vá até o telhado da loja de empréstimos (payday loan store) em Little Cuba.",
+   "Procure pelo lado do canal.",
+   "Verifique o duto de ventilação redondo de metal próximo aos aparelhos de ar-condicionado."
+  ],
+  "locais": [
+   {
+    "nome": "Loja de empréstimos (Payday loan store)",
+    "onde": "Little Cuba, Vice City",
+    "detalhe": "Telhado, lado do canal, em um duto de ventilação redondo perto do ar-condicionado."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação não verificada. O vídeo trata-se de um conteúdo especulativo ou modificado, visto que GTA 6 ainda não foi lançado publicamente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2abCbDtmVCk",
+    "autor": "GTA6 Gaming Clips",
+    "titulo": "GTA 6 Hidden Guns: 3 Secret Locations, 4 Weapons",
+    "video_id": "2abCbDtmVCk",
+    "imagem": "https://i.ytimg.com/vi/2abCbDtmVCk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:19:39+00:00",
+  "atualizado": "2026-12-09T05:19:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-lyle-s-38-e-martha-s-1922",
+  "titulo": "Lyle's .38 e Martha's 1922",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Duas armas lendárias localizadas no esconderijo da cabana de Martha e Lyle.",
+  "resumo_original": "Lyle's .38 legendary revolver in a car trunk and Martha's 1922 pistol in a fireplace.",
+  "passos": [
+   "Vá até o esconderijo da cabana de Martha e Lyle.",
+   "Abra o porta-malas do carro enferrujado para pegar o revólver Lyle's .38.",
+   "Entre pelo porão da cabana.",
+   "Procure na lareira pela pistola 1922 da Martha."
+  ],
+  "locais": [
+   {
+    "nome": "Esconderijo da cabana de Martha e Lyle",
+    "onde": "vazio",
+    "detalhe": "Revólver no porta-malas do carro enferrujado; pistola na lareira dentro da cabana."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Informação não verificada. O vídeo trata-se de um conteúdo especulativo ou modificado, visto que GTA 6 ainda não foi lançado publicamente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2abCbDtmVCk",
+    "autor": "GTA6 Gaming Clips",
+    "titulo": "GTA 6 Hidden Guns: 3 Secret Locations, 4 Weapons",
+    "video_id": "2abCbDtmVCk",
+    "imagem": "https://i.ytimg.com/vi/2abCbDtmVCk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:19:39+00:00",
+  "atualizado": "2026-12-09T05:19:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-crab-shack-vf5-e-dinheiro-marcado",
+  "titulo": "Crab Shack VF5 e dinheiro marcado",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "SMG lendária e dinheiro obtidos ao completar a missão secundária do caranguejo gigante.",
+  "resumo_original": "Crab Shack VF5 legendary SMG and $10,000 in marked money from the giant crab side quest.",
+  "passos": [
+   "Vá até o posto de pesquisa de caranguejos no pântano perto de Pelican Valley.",
+   "Use o computador no local.",
+   "Conclua a missão secundária do caranguejo gigante para receber a arma e o dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Posto de pesquisa de caranguejos",
+    "onde": "Pântano próximo a Pelican Valley",
+    "detalhe": "Dentro do posto de pesquisa."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "médio",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Informação não verificada. O vídeo trata-se de um conteúdo especulativo ou modificado, visto que GTA 6 ainda não foi lançado publicamente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2abCbDtmVCk",
+    "autor": "GTA6 Gaming Clips",
+    "titulo": "GTA 6 Hidden Guns: 3 Secret Locations, 4 Weapons",
+    "video_id": "2abCbDtmVCk",
+    "imagem": "https://i.ytimg.com/vi/2abCbDtmVCk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:19:39+00:00",
+  "atualizado": "2026-12-09T05:19:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-carros",
+  "titulo": "Glitch de Duplicação de Carros",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar veículos e realizar vendas ilimitadas para ganhar dinheiro no jogo.",
+  "resumo_original": "Money duplication glitch to duplicate any car and sell unlimited times.",
+  "passos": [
+   "Roubar o carro (Emerus).",
+   "Registrar o veículo na garagem.",
+   "Realizar o processo de duplicação.",
+   "Vender o veículo duplicado."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem",
+    "onde": "",
+    "detalhe": "Local de registro e armazenamento do veículo para o glitch."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Aproximadamente 7 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que não demonstra o método, não exibe gameplay real de GTA 6 e utiliza títulos sensacionalistas comuns em golpes de visualizações sobre jogos que ainda não foram lançados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ng5xWtFOgg0",
+    "autor": "XMBWesley",
+    "titulo": "*NEW* GTA 6 CAR DUPLICATION GLITCH = INFINITE MONEY 🤯 #gta6",
+    "video_id": "Ng5xWtFOgg0",
+    "imagem": "https://i.ytimg.com/vi/Ng5xWtFOgg0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sFq8SgqPHQc",
+    "autor": "Bubs",
+    "titulo": "DON'T MISS *NEW* CAR DUPLICATION! INFINITE MONEY GLITCH MILLIONS! GTA 6 MONEY GLITCH! GTA 6 GLITCHES",
+    "video_id": "sFq8SgqPHQc",
+    "imagem": "https://i.ytimg.com/vi/sFq8SgqPHQc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8RbnD1N-k8c",
+    "autor": "Cbass",
+    "titulo": "*NEW METHOD* GTA 6 MONEY GLITCH After UPDATE! (DUPLICATE ANY CAR / SELL UNLIMITED TIMES) XBOX & PS5",
+    "video_id": "8RbnD1N-k8c",
+    "imagem": "https://i.ytimg.com/vi/8RbnD1N-k8c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:58+00:00",
+  "atualizado": "2026-12-09T05:19:32+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-rapido-em-gta-6",
+  "titulo": "Glitch de dinheiro rápido em GTA 6",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo promete métodos de dinheiro infinito através de um suposto glitch, exibindo montagens de valores em tela, mas não demonstra nenhum processo real ou funcional.",
+  "resumo_original": "Claims of a fast money glitch with no demonstration or actual proof.",
+  "passos": [
+   "Nenhum passo concreto é apresentado no conteúdo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo caça-cliques (clickbait) que utiliza imagens de edição para prometer dinheiro infinito sem apresentar qualquer método legítimo ou real dentro do jogo. Não há provas de que o método funcione.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qzfi48YEIeY",
+    "autor": "Musty Sky",
+    "titulo": "*NEW* GTA 6 FAST MONEY GLITCH! *Simple Method!* (It's Back Now)",
+    "video_id": "qzfi48YEIeY",
+    "imagem": "https://i.ytimg.com/vi/qzfi48YEIeY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-dwlb6iMWdM",
+    "autor": "GriMzvX",
+    "titulo": "AFTER PATCH! INSANE GTA 6 MONEY GLITCH! 💰 (STILL WORKING!)",
+    "video_id": "-dwlb6iMWdM",
+    "imagem": "https://i.ytimg.com/vi/-dwlb6iMWdM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T04:52:47+00:00",
+  "atualizado": "2026-12-09T05:19:28+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-status-indeterminado",
+  "titulo": "Glitch de Dinheiro (Status Indeterminado)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo alega um método para acumular dinheiro no jogo após uma atualização, porém não demonstra nenhum passo a passo ou evidência clara.",
+  "resumo_original": "NO CLICKBAIT! This GTA 6 money glitch is working after the latest patch!",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Não informado",
+    "onde": "Não informado",
+    "detalhe": "O vídeo não exibe localizações nem métodos específicos."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Não informado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é puramente sensacionalista (clickbait), não contendo nenhuma informação real ou demonstração de glitch. O conteúdo é enganoso.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6mIFZk1NRzY",
+    "autor": "GriMzvX",
+    "titulo": "NO CLICKBAIT! AFTER PATCH MONEY GLITCH IN GTA 6! 💰🔥",
+    "video_id": "6mIFZk1NRzY",
+    "imagem": "https://i.ytimg.com/vi/6mIFZk1NRzY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:19:24+00:00",
+  "atualizado": "2026-12-09T05:19:24+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-wishlist-de-carros-do-randy",
+  "titulo": "Wishlist de Carros do Randy",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Guia para localizar e entregar os 22 veículos solicitados na lista de desejos do Randy em GTA 6.",
+  "resumo_original": "Find all 22 Randy’s Wishlist car locations in GTA 6.",
+  "passos": [
+   "Explore as localizações listadas no vídeo para encontrar os veículos da lista.",
+   "Utilize o registro de rastreador avançado (Advanced Tracker) em Pay 'n' Sprays.",
+   "Entregue os veículos para completar as missões e obter recompensas como o Tempesta do Raul."
+  ],
+  "locais": [
+   {
+    "nome": "Vários locais em Leonida",
+    "onde": "Ocean Beach, Waning Sands, Nine1Nine Club, Waxman Island, Belville, NW Capri, Starfish Island, Southside, Tequesta, M7 Junkyard, Leaf Links, Dalton Island.",
+    "detalhe": "Consulte o índice do vídeo para as localizações específicas de cada um dos 22 carros."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O conteúdo é um guia de colecionáveis baseado em um vídeo de terceiros, siga as instruções de tempo (timestamps) do vídeo original.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5_6rHeD-1yM",
+    "autor": "KultZ",
+    "titulo": "GTA 6: All 22 Randy’s Wishlist Car Locations & Spawns",
+    "video_id": "5_6rHeD-1yM",
+    "imagem": "https://i.ytimg.com/vi/5_6rHeD-1yM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:19:18+00:00",
+  "atualizado": "2026-12-09T05:19:18+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-veiculo-blindado-e-raro",
+  "titulo": "Veículo blindado e raro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo alega que é possível obter veículos blindados e carros raros no início do Capítulo 2 usando um truque para ignorar o 'key cloner'.",
+  "resumo_original": "Get GTA 6's RAREST Cars & 2 FULLY BULLETPROOF Vehicles EARLY With This SECRET Trick",
+  "passos": [
+   "Utilize o truque mencionado no vídeo para contornar a mecânica de 'key cloner'.",
+   "Localize os caminhões para iniciar o processo."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "",
+    "detalhe": "O vídeo menciona locais genéricos e lista diversos modelos, mas não fornece coordenadas ou mapas específicos."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista (clickbait) que não mostra o mapa, o caminho ou o veículo de forma clara, não sendo possível extrair informações úteis de localização.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8Tyehej26lc",
+    "autor": "ReiPlayer",
+    "titulo": "COMO PEGAR ESSE CARRO RARO e BLINDADO no GTA 6! 😱🔥 #gta6 #carros #shorts #gaming #games",
+    "video_id": "8Tyehej26lc",
+    "imagem": "https://i.ytimg.com/vi/8Tyehej26lc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Nl4MZxB6i1U",
+    "autor": "Millzaa",
+    "titulo": "Get GTA 6's RAREST Cars & 2 FULLY BULLETPROOF Vehicles EARLY With This SECRET Trick",
+    "video_id": "Nl4MZxB6i1U",
+    "imagem": "https://i.ytimg.com/vi/Nl4MZxB6i1U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T00:52:34+00:00",
+  "atualizado": "2026-12-09T05:19:15+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-colecionaveis-revistas-livros-e-hqs",
+  "titulo": "Colecionáveis: Revistas, Livros e HQs",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 27 itens colecionáveis do tipo revista, livro e HQ espalhados por Leonida.",
+  "resumo_original": "Find all 27 Magazines, Books & Comics collectibles in GTA 6.",
+  "passos": [
+   "Vá até a casa do Jason em Key Lento para encontrar os primeiros itens.",
+   "Explore Port Gellhorn para localizar o item 'Trigger Happy'.",
+   "Procure pelo item 'Law & Litigation in Leonida' na região de Hamlet.",
+   "Colete os 27 itens espalhados pelo mapa conforme os timestamps indicados no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Casa do Jason",
+    "onde": "Key Lento",
+    "detalhe": "Local inicial para alguns itens."
+   },
+   {
+    "nome": "Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local onde se encontra a revista Trigger Happy."
+   },
+   {
+    "nome": "Hamlet",
+    "onde": "Leonida",
+    "detalhe": "Local onde se encontra o livro Law & Litigation in Leonida."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oiExDpXsap8",
+    "autor": "Golden Wombat ",
+    "titulo": "All 27 Magazines, Books & Comics Locations | GTA 6",
+    "video_id": "oiExDpXsap8",
+    "imagem": "https://i.ytimg.com/vi/oiExDpXsap8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_zsyzZOF8sw",
+    "autor": "OCGames",
+    "titulo": "GTA 6 - All Magazines, Books & Comics Locations | Collectibles Guide | PS5 4K",
+    "video_id": "_zsyzZOF8sw",
+    "imagem": "https://i.ytimg.com/vi/_zsyzZOF8sw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T12:45:33+00:00",
+  "atualizado": "2026-12-09T05:19:10+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "heist-assalto-ao-aeroporto-de-vice-city-vcia-takedown",
   "titulo": "Assalto ao Aeroporto de Vice City (VCIA Takedown)",
   "categoria": "heist",
@@ -1361,81 +2605,6 @@
   ],
   "criado": "2026-12-08T20:49:25+00:00",
   "atualizado": "2026-12-08T20:49:25+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-gauntlet-hellfire-de-kordell",
-  "titulo": "Gauntlet Hellfire de Kordell",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo utilizado pelo antagonista Kordell Grant.",
-  "resumo_original": "Black Gauntlet Hellfire",
-  "passos": [
-   "Não especificado na fonte."
-  ],
-  "locais": [
-   {
-    "nome": "Ajax Gym",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-08T20:49:19+00:00",
-  "atualizado": "2026-12-08T20:49:19+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "heist-luta-de-gaiola-de-arlo",
-  "titulo": "Luta de Gaiola de Arlo",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Evento de luta clandestina utilizado por Kordell para testar novos membros.",
-  "resumo_original": "underground fighting venue associated with Arlo",
-  "passos": [
-   "Acompanhe Kordell até o local",
-   "Participe da luta de gaiola"
-  ],
-  "locais": [
-   {
-    "nome": "Local de luta underground",
-    "onde": "Vice City",
-    "detalhe": "Associado ao personagem Arlo."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Missão Team Building",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-08T20:49:19+00:00",
-  "atualizado": "2026-12-08T20:49:19+00:00",
   "status": "retido"
  },
  {
@@ -3469,41 +4638,6 @@
   "criado": "2026-12-02T05:59:41+00:00",
   "atualizado": "2026-12-08T00:52:42+00:00",
   "status": "aguardando"
- },
- {
-  "id": "car-veiculo-blindado-e-raro",
-  "titulo": "Veículo blindado e raro",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Vídeo de especulação sobre a suposta localização de um veículo blindado raro no GTA 6.",
-  "resumo_original": "Vídeo sem prova visual concreta da localização ou do modelo do veículo mencionado como \"raro e blindado\".",
-  "passos": [],
-  "locais": [
-   {
-    "nome": "",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata-se de um conteúdo sensacionalista (clickbait) que não mostra o mapa, o caminho ou o veículo de forma clara, não sendo possível extrair informações úteis de localização.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8Tyehej26lc",
-    "autor": "ReiPlayer",
-    "titulo": "COMO PEGAR ESSE CARRO RARO e BLINDADO no GTA 6! 😱🔥 #gta6 #carros #shorts #gaming #games",
-    "video_id": "8Tyehej26lc",
-    "imagem": "https://i.ytimg.com/vi/8Tyehej26lc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-08T00:52:34+00:00",
-  "atualizado": "2026-12-08T00:52:34+00:00",
-  "status": "retido"
  },
  {
   "id": "car-carro-secreto-em-garagem",
@@ -6498,47 +7632,6 @@
   "criado": "2026-12-07T00:44:19+00:00",
   "atualizado": "2026-12-07T00:44:19+00:00",
   "status": "retido"
- },
- {
-  "id": "heist-assalto-a-carro-forte",
-  "titulo": "Assalto a Carro-Forte",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Método para roubar veículos de segurança blindados em trânsito.",
-  "resumo_original": "How to rob armored security trucks",
-  "passos": [
-   "Aborde o veículo",
-   "Neutralize a segurança",
-   "Roube o conteúdo interno"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Curto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O GTA 6 ainda não foi lançado. O conteúdo é especulativo/clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
-    "video_id": "5IAL9lWCN-A",
-    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=InZU-ZhG1Wg",
-    "autor": "Fora Do Lobby",
-    "titulo": "O JEITO MAIS RÁPIDO DE FICAR RICO NO GTA 6 💰",
-    "video_id": "InZU-ZhG1Wg",
-    "imagem": "https://i.ytimg.com/vi/InZU-ZhG1Wg/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T04:57:59+00:00",
-  "atualizado": "2026-12-07T00:44:13+00:00",
-  "status": "aguardando"
  },
  {
   "id": "car-bugatti-truffade-thrax",
@@ -13663,37 +14756,6 @@
   "status": "retido"
  },
  {
-  "id": "farm-glitch-de-dinheiro-rapido-em-gta-6",
-  "titulo": "Glitch de dinheiro rápido em GTA 6",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "O vídeo promete métodos de dinheiro infinito através de um suposto glitch, exibindo montagens de valores em tela, mas não demonstra nenhum processo real ou funcional.",
-  "resumo_original": "Claims of a fast money glitch with no demonstration or actual proof.",
-  "passos": [
-   "Nenhum passo concreto é apresentado no conteúdo."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "indeterminado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo caça-cliques (clickbait) que utiliza imagens de edição para prometer dinheiro infinito sem apresentar qualquer método legítimo ou real dentro do jogo. Não há provas de que o método funcione.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=qzfi48YEIeY",
-    "autor": "Musty Sky",
-    "titulo": "*NEW* GTA 6 FAST MONEY GLITCH! *Simple Method!* (It's Back Now)",
-    "video_id": "qzfi48YEIeY",
-    "imagem": "https://i.ytimg.com/vi/qzfi48YEIeY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-05T04:52:47+00:00",
-  "atualizado": "2026-12-05T04:52:47+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-roubo-a-casas-de-penhores",
   "titulo": "Roubo a Casas de Penhores",
   "categoria": "heist",
@@ -15375,64 +16437,6 @@
   ],
   "criado": "2026-12-04T16:52:27+00:00",
   "atualizado": "2026-12-04T16:52:27+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-cartel-cartel-heist",
-  "titulo": "Assalto ao Cartel (Cartel Heist)",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Assalto ao Sinfrontera National Bank onde é possível obter o pagamento máximo de $10.583.000.",
-  "resumo_original": "The full Chapter 3 bank heist in Grand Theft Auto 6 at Sinfrontera National Bank in Vice City, with a max payout of $10,583,000.",
-  "passos": [
-   "Faça um salvamento manual antes de chamar Raul, pois não há repetição de missão.",
-   "Exploda as torres de celular usando as cargas escondidas (Hidden Charges).",
-   "Domine o saguão do banco com Jason e Lucia.",
-   "Supere Lex e a sala de segurança.",
-   "Combata a equipe de segurança do cartel até o terminal no telhado.",
-   "Perfure o cofre e colete o valor máximo possível."
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Local do assalto do Capítulo 3"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Variável",
-  "ganho": 10000000,
-  "spoiler": true,
-  "confianca": "baixa",
-  "alerta": "O vídeo se apresenta como um guia de GTA 6, mas o autor é conhecido por guias de Red Dead Redemption e não há provas visuais de que este assalto específico exista no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=AdriZjl3Pgw",
-    "autor": "Dirty Tyler",
-    "titulo": "GTA 6 Cartel Heist Perfect Score: How to Get ALL $10 MILLION!",
-    "video_id": "AdriZjl3Pgw",
-    "imagem": "https://i.ytimg.com/vi/AdriZjl3Pgw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tkLWcZSKzwA",
-    "autor": "Bobsta",
-    "titulo": "GTA 6 Cartel Heist MAX TAKE ($10,583,000) - Full Heist Gameplay",
-    "video_id": "tkLWcZSKzwA",
-    "imagem": "https://i.ytimg.com/vi/tkLWcZSKzwA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=SVEBQMfMlDE",
-    "autor": "Lobby Hopper",
-    "titulo": "Never Start The Cartel Heist In GTA 6 Before",
-    "video_id": "SVEBQMfMlDE",
-    "imagem": "https://i.ytimg.com/vi/SVEBQMfMlDE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T16:58:05+00:00",
-  "atualizado": "2026-12-04T16:52:19+00:00",
   "status": "retido"
  },
  {
@@ -20655,39 +21659,6 @@
   ],
   "criado": "2026-12-02T10:26:06+00:00",
   "atualizado": "2026-12-02T10:26:06+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-duplicacao-de-bolsas",
-  "titulo": "Glitch de Dinheiro Infinito (Duplicação de Bolsas)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar bolsas e vendê-las repetidamente para obter dinheiro rápido no modo história.",
-  "resumo_original": "GTA 6 Money Glitch that you can use to get money fast in GTA VI and this can be done by anyone!",
-  "passos": [
-   "Prepare a duplicação das bolsas",
-   "Realize a duplicação para obter bolsas ilimitadas",
-   "Venda as bolsas utilizando o novo método apresentado"
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "10-15 minutos",
-  "ganho": 2000000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um exemplo clássico de clickbait. Como o GTA 6 ainda não foi lançado, o conteúdo é inteiramente falso e especulativo, utilizando imagens de outros jogos ou edições para enganar o espectador.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=JJQQj0DS9Zs",
-    "autor": "Obese Giraffe",
-    "titulo": "New GTA 6 MONEY GLITCH (AFTER PATCH) - Unlimited Money!",
-    "video_id": "JJQQj0DS9Zs",
-    "imagem": "https://i.ytimg.com/vi/JJQQj0DS9Zs/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-02T10:25:10+00:00",
-  "atualizado": "2026-12-02T10:25:10+00:00",
   "status": "retido"
  },
  {
@@ -27005,46 +27976,6 @@
   "status": "confirmado"
  },
  {
-  "id": "farm-glitch-de-duplicacao-de-carros",
-  "titulo": "Glitch de Duplicação de Carros",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar veículos e vendê-los repetidamente para obter dinheiro infinito.",
-  "resumo_original": "Duplicate any car in GTA 6 using this GTA 6 GLITCH to get infinite money.",
-  "passos": [
-   "Execute o glitch de duplicação de veículo",
-   "Venda o carro duplicado no jogo para obter o valor estipulado"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Indeterminado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo curto (Shorts) que não demonstra o método, não exibe gameplay real de GTA 6 e utiliza títulos sensacionalistas comuns em golpes de visualizações sobre jogos que ainda não foram lançados.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Ng5xWtFOgg0",
-    "autor": "XMBWesley",
-    "titulo": "*NEW* GTA 6 CAR DUPLICATION GLITCH = INFINITE MONEY 🤯 #gta6",
-    "video_id": "Ng5xWtFOgg0",
-    "imagem": "https://i.ytimg.com/vi/Ng5xWtFOgg0/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=sFq8SgqPHQc",
-    "autor": "Bubs",
-    "titulo": "DON'T MISS *NEW* CAR DUPLICATION! INFINITE MONEY GLITCH MILLIONS! GTA 6 MONEY GLITCH! GTA 6 GLITCHES",
-    "video_id": "sFq8SgqPHQc",
-    "imagem": "https://i.ytimg.com/vi/sFq8SgqPHQc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T04:56:58+00:00",
-  "atualizado": "2026-11-30T05:04:45+00:00",
-  "status": "aguardando"
- },
- {
   "id": "car-pegassi-toros",
   "titulo": "Pegassi Toros",
   "categoria": "car",
@@ -33130,56 +34061,6 @@
   "criado": "2026-11-28T12:45:53+00:00",
   "atualizado": "2026-11-28T12:45:53+00:00",
   "status": "retido"
- },
- {
-  "id": "col-colecionaveis-revistas-livros-e-hqs",
-  "titulo": "Colecionáveis: Revistas, Livros e HQs",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Existem 27 itens colecionáveis do tipo revista, livro e HQ espalhados por Leonida.",
-  "resumo_original": "Find all 27 Magazines, Books & Comics collectibles in GTA 6.",
-  "passos": [
-   "Vá até a casa do Jason em Key Lento para encontrar os primeiros itens.",
-   "Explore Port Gellhorn para localizar o item 'Trigger Happy'.",
-   "Procure pelo item 'Law & Litigation in Leonida' na região de Hamlet.",
-   "Colete os 27 itens espalhados pelo mapa conforme os timestamps indicados no vídeo."
-  ],
-  "locais": [
-   {
-    "nome": "Casa do Jason",
-    "onde": "Key Lento",
-    "detalhe": "Local inicial para alguns itens."
-   },
-   {
-    "nome": "Port Gellhorn",
-    "onde": "Port Gellhorn",
-    "detalhe": "Local onde se encontra a revista Trigger Happy."
-   },
-   {
-    "nome": "Hamlet",
-    "onde": "Leonida",
-    "detalhe": "Local onde se encontra o livro Law & Litigation in Leonida."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oiExDpXsap8",
-    "autor": "Golden Wombat ",
-    "titulo": "All 27 Magazines, Books & Comics Locations | GTA 6",
-    "video_id": "oiExDpXsap8",
-    "imagem": "https://i.ytimg.com/vi/oiExDpXsap8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T12:45:33+00:00",
-  "atualizado": "2026-11-28T12:45:33+00:00",
-  "status": "confirmado"
  },
  {
   "id": "farm-suposto-glitch-de-duplicacao-de-dinheiro",
