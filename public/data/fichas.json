@@ -1,5 +1,1083 @@
 [
  {
+  "id": "car-gauntlet-interceptor-viatura",
+  "titulo": "Gauntlet Interceptor (Viatura)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo oficial utilizado pela Leonida Highway Patrol, baseado no modelo Gauntlet Hellfire.",
+  "resumo_original": "Police variant of the Gauntlet Hellfire with a black and tan livery.",
+  "passos": [
+   "Localize patrulhas da Leonida Highway Patrol nas rodovias do estado de Leonida.",
+   "Identifique o veículo, que possui a pintura preta e bege característica da agência."
+  ],
+  "locais": [
+   {
+    "nome": "Rodovias de Leonida",
+    "onde": "Estado de Leonida",
+    "detalhe": "Encontrado em patrulha ou paradas de trânsito ao longo das rodovias."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Leonida_Highway_Patrol",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Leonida Highway Patrol",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T16:54:14+00:00",
+  "atualizado": "2026-12-10T01:12:48+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-suposto-glitch-de-dinheiro-infinito",
+  "titulo": "Suposto Glitch de Dinheiro Infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar itens de valor (bolsas) e ganhar dinheiro vendendo-os repetidamente.",
+  "resumo_original": "Basta soltar a bolsa no chão, pegar novamente e aproveitar o dinheiro. Depois, é só duplicar elas e vender tudo!",
+  "passos": [
+   "Solte a bolsa no chão.",
+   "Pegue a bolsa novamente.",
+   "Duplique as bolsas.",
+   "Venda os itens para obter dinheiro."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 50000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
+    "autor": "Bubs",
+    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
+    "video_id": "NbplulUtnVk",
+    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
+    "autor": "Bubs",
+    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
+    "video_id": "cokySke2MBg",
+    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
+    "autor": "Xee Gaming",
+    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
+    "video_id": "4dWeuiLuqTA",
+    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
+    "autor": "YTLukeyy",
+    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
+    "video_id": "si_oAlgehIU",
+    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
+    "autor": "Universo Paralelo",
+    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
+    "video_id": "phZPrGW2230",
+    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
+    "autor": "Bosco Play",
+    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
+    "video_id": "UPJhDcC4LD8",
+    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
+    "autor": "MrDalekJD",
+    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
+    "video_id": "Xq7sZpES60w",
+    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
+    "autor": "MrRoflWaffles",
+    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
+    "video_id": "MLYmcKdmpcM",
+    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
+    "video_id": "vMDeoayejkY",
+    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SExkjeDWKls",
+    "autor": "Gugaralho",
+    "titulo": "COMO GANHAR MILHÕES COM ESSE NOVO GLITCH DE DINHEIRO NO GTA 6 (EM MENOS DE 5 MINUTOS)",
+    "video_id": "SExkjeDWKls",
+    "imagem": "https://i.ytimg.com/vi/SExkjeDWKls/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2ZYFiCWQdd4",
+    "autor": "Mercena",
+    "titulo": "GTA 6 - O MELHOR GLITCH DE DINHEIRO INFINITO!!! NOVO após atualização",
+    "video_id": "2ZYFiCWQdd4",
+    "imagem": "https://i.ytimg.com/vi/2ZYFiCWQdd4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IEZ3VkYK7g8",
+    "autor": "AnderLyneGames",
+    "titulo": "O GLITCH DE DINHEIRO INFINITO MAIS TOP DE TODOS! - 1 MILHÃO EM POUCOS MINUTOS APÓS A ATUALIZAÇÃO!",
+    "video_id": "IEZ3VkYK7g8",
+    "imagem": "https://i.ytimg.com/vi/IEZ3VkYK7g8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kZ9OWQ2ao_A",
+    "autor": "OiAvogadro",
+    "titulo": "NEW GTA 6 Unlimited Money Glitch - AFTER PATCH🤑 #GTA6",
+    "video_id": "kZ9OWQ2ao_A",
+    "imagem": "https://i.ytimg.com/vi/kZ9OWQ2ao_A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0vJ3FQUwEbw",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH DE DINERO INFINITO GTA 6 DESPUES DEL PARCHE / TRUCO para VENDER MASIVO en GTA VI",
+    "video_id": "0vJ3FQUwEbw",
+    "imagem": "https://i.ytimg.com/vi/0vJ3FQUwEbw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hWBS6mEwFBk",
+    "autor": "DPJ",
+    "titulo": "*NEW* BEST GTA 6 UNLIMITED MONEY GLITCH After Latest Patch! (NEW FASTER METHOD)",
+    "video_id": "hWBS6mEwFBk",
+    "imagem": "https://i.ytimg.com/vi/hWBS6mEwFBk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vQ9h82dFKKM",
+    "autor": "Astronordico | CanalSaveRoom",
+    "titulo": "🔥 BUG DE DINHEIRO INFINITO NO GTA 6! 💰",
+    "video_id": "vQ9h82dFKKM",
+    "imagem": "https://i.ytimg.com/vi/vQ9h82dFKKM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KYUAOPNVzkY",
+    "autor": "Gugaralho",
+    "titulo": "NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6! FUNCIONANDO APÓS A ÚLTIMA ATUALIZAÇÃO!",
+    "video_id": "KYUAOPNVzkY",
+    "imagem": "https://i.ytimg.com/vi/KYUAOPNVzkY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6YIVomSEDZs",
+    "autor": "Kromer",
+    "titulo": "GTA 6 - O INFAME GLITCH DE DINHEIRO INFINITO 💸🤑 #shorts",
+    "video_id": "6YIVomSEDZs",
+    "imagem": "https://i.ytimg.com/vi/6YIVomSEDZs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nvfsBDob1fU",
+    "autor": "Bubs",
+    "titulo": "*DO ASAP* 5 SECOND INFINITE GTA 6 MONEY GLITCH YOU NEED! (GTA 6 GLITCHES) #gta6 #gtavi",
+    "video_id": "nvfsBDob1fU",
+    "imagem": "https://i.ytimg.com/vi/nvfsBDob1fU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4UpPXuvFQ_4",
+    "autor": "Neon",
+    "titulo": "GTA 6 MONEY GLITCH! *AFTER PATCH* INFINITE MILLIONS EASY FAST GTA 6 MONEY GLITCH GTA 6 GLITCHES!",
+    "video_id": "4UpPXuvFQ_4",
+    "imagem": "https://i.ytimg.com/vi/4UpPXuvFQ_4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=w09QG903cFs",
+    "autor": "Mile High 28",
+    "titulo": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "w09QG903cFs",
+    "imagem": "https://i.ytimg.com/vi/w09QG903cFs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:47:13+00:00",
+  "atualizado": "2026-12-10T01:12:42+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-com-bolsas-de-stash",
+  "titulo": "Glitch de Dinheiro Infinito com Bolsas de Stash",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar o valor de bolsas de itens saqueados no modo história.",
+  "resumo_original": "Money glitch using stash bags to multiply loot value in story mode.",
+  "passos": [
+   "Obtenha uma bolsa de saque.",
+   "Agache-se e solte a bolsa através do menu de armas (aba de itens).",
+   "Recolha a bolsa sem se mover do lugar.",
+   "Repita o processo até 8–12 vezes por bolsa, depois troque para outra."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 500000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é sensacionalista, utiliza clickbait e não apresenta evidências concretas ou localização clara, tratando-se provavelmente de um vídeo de exploração de engajamento sobre um jogo ainda não lançado ou em estado de desenvolvimento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UG8HohNJt2s",
+    "autor": "Bubs",
+    "titulo": "DON'T MISS *NEW* 500K EVERY 10 MINS! UNLIMITED MONEY BAG GLITCH! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "UG8HohNJt2s",
+    "imagem": "https://i.ytimg.com/vi/UG8HohNJt2s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VuGbIZJ2wd8",
+    "autor": "6Stars",
+    "titulo": "GTA 6 Patched Today… But This Money Glitch Still Works 😳 #gta6",
+    "video_id": "VuGbIZJ2wd8",
+    "imagem": "https://i.ytimg.com/vi/VuGbIZJ2wd8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZCme7_8hOyA",
+    "autor": "Neon",
+    "titulo": "NEW GTA 6 MONEY GLITCH! *ITS BACK* STASH BAG UNSEEN UNLIMITED MILLIONS MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "ZCme7_8hOyA",
+    "imagem": "https://i.ytimg.com/vi/ZCme7_8hOyA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:50+00:00",
+  "atualizado": "2026-12-10T01:12:38+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-invetero-spiderweb-coquette",
+  "titulo": "Invetero Spiderweb Coquette",
+  "categoria": "car",
+  "regiao": "Leonida Keys",
+  "resumo": "Veículo raro obtido via código no Capítulo 1.",
+  "resumo_original": "Invetero Spiderweb Coquette (NE Key Lento • Código 092319 • Cap. 1)",
+  "passos": [
+   "Vá para NE Key Lento",
+   "Insira o código 092319"
+  ],
+  "locais": [
+   {
+    "nome": "NE Key Lento",
+    "onde": "Leonida Keys",
+    "detalhe": "Localização do veículo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Capítulo 1",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que não fornece instruções de localização, mapa ou método de obtenção para os veículos citados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s6qUEs_U93U",
+    "autor": "shaunytegs",
+    "titulo": "3 SUPER RARE Car Locations in GTA 6",
+    "video_id": "s6qUEs_U93U",
+    "imagem": "https://i.ytimg.com/vi/s6qUEs_U93U/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6LEaIQu4C2s",
+    "autor": "KillãoBR",
+    "titulo": "5 CARROS RAROS DE GRAÇA que o GTA 6 ESCONDE de você! (+ BÔNUS)",
+    "video_id": "6LEaIQu4C2s",
+    "imagem": "https://i.ytimg.com/vi/6LEaIQu4C2s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:21:20+00:00",
+  "atualizado": "2026-12-10T01:12:28+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-truffade-andrew-node-s-thrax",
+  "titulo": "Truffade Andrew Node's Thrax",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro obtido através da atividade 'No Flusher' em Starfish Island.",
+  "resumo_original": "Truffade Andrew Node's Thrax (Atividade No Flusher • Esconderijo 8554013 • Starfish Island)",
+  "passos": [
+   "Complete a atividade 'No Flusher'",
+   "Acesse o esconderijo 8554013"
+  ],
+  "locais": [
+   {
+    "nome": "Starfish Island",
+    "onde": "Starfish Island",
+    "detalhe": "Local do esconderijo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6LEaIQu4C2s",
+    "autor": "KillãoBR",
+    "titulo": "5 CARROS RAROS DE GRAÇA que o GTA 6 ESCONDE de você! (+ BÔNUS)",
+    "video_id": "6LEaIQu4C2s",
+    "imagem": "https://i.ytimg.com/vi/6LEaIQu4C2s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2026-12-10T01:12:28+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-grotti-1010-cheetah",
+  "titulo": "Grotti 1010 Cheetah",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo perdível encontrado em Salton; exige interação com murais.",
+  "resumo_original": "Grotti 1010 Cheetah (Snapmatic @1010 + 5 murais • Salton • Código 1010 • Perdível no Cap. 3!)",
+  "passos": [
+   "Localize os 5 murais",
+   "Use o Snapmatic @1010",
+   "Insira o código 1010"
+  ],
+  "locais": [
+   {
+    "nome": "Salton",
+    "onde": "Salton",
+    "detalhe": "Região dos murais"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Conteúdo altamente sensacionalista e especulativo, comum em canais de clickbait sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6LEaIQu4C2s",
+    "autor": "KillãoBR",
+    "titulo": "5 CARROS RAROS DE GRAÇA que o GTA 6 ESCONDE de você! (+ BÔNUS)",
+    "video_id": "6LEaIQu4C2s",
+    "imagem": "https://i.ytimg.com/vi/6LEaIQu4C2s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:12:28+00:00",
+  "atualizado": "2026-12-10T01:12:28+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-ocelot-bloodless-jugular",
+  "titulo": "Ocelot Bloodless Jugular",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo localizado no campus universitário ao norte de Belville.",
+  "resumo_original": "Ocelot Bloodless Jugular (Norte de Belville • Campus Cellerica)",
+  "passos": [
+   "Vá até o Campus Cellerica ao norte de Belville"
+  ],
+  "locais": [
+   {
+    "nome": "Campus Cellerica",
+    "onde": "Norte de Belville",
+    "detalhe": "Local onde o carro está escondido"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo altamente sensacionalista e especulativo, comum em canais de clickbait sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6LEaIQu4C2s",
+    "autor": "KillãoBR",
+    "titulo": "5 CARROS RAROS DE GRAÇA que o GTA 6 ESCONDE de você! (+ BÔNUS)",
+    "video_id": "6LEaIQu4C2s",
+    "imagem": "https://i.ytimg.com/vi/6LEaIQu4C2s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:12:28+00:00",
+  "atualizado": "2026-12-10T01:12:28+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-gold-rope-infernus",
+  "titulo": "Pegassi Gold Rope Infernus",
+  "categoria": "car",
+  "regiao": "Ambrosia",
+  "resumo": "Veículo raro localizado na região de Reservoir St.",
+  "resumo_original": "Pegassi Gold Rope Infernus (Reservoir St • Norte de Ambrosia)",
+  "passos": [
+   "Procure na Reservoir St ao norte de Ambrosia"
+  ],
+  "locais": [
+   {
+    "nome": "Reservoir St",
+    "onde": "Norte de Ambrosia",
+    "detalhe": "Ponto de localização do veículo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo altamente sensacionalista e especulativo, comum em canais de clickbait sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6LEaIQu4C2s",
+    "autor": "KillãoBR",
+    "titulo": "5 CARROS RAROS DE GRAÇA que o GTA 6 ESCONDE de você! (+ BÔNUS)",
+    "video_id": "6LEaIQu4C2s",
+    "imagem": "https://i.ytimg.com/vi/6LEaIQu4C2s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:12:28+00:00",
+  "atualizado": "2026-12-10T01:12:28+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-brute-cherry-popper-boxville",
+  "titulo": "Brute Cherry Popper Boxville",
+  "categoria": "car",
+  "regiao": "Grassrivers",
+  "resumo": "Veículo bônus secreto localizado em Grassrivers.",
+  "resumo_original": "Bônus: Brute Cherry Popper Boxville (Grassrivers)",
+  "passos": [
+   "Explore a região de Grassrivers"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers",
+    "onde": "Grassrivers",
+    "detalhe": "Região geral do bônus"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo altamente sensacionalista e especulativo, comum em canais de clickbait sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6LEaIQu4C2s",
+    "autor": "KillãoBR",
+    "titulo": "5 CARROS RAROS DE GRAÇA que o GTA 6 ESCONDE de você! (+ BÔNUS)",
+    "video_id": "6LEaIQu4C2s",
+    "imagem": "https://i.ytimg.com/vi/6LEaIQu4C2s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:12:28+00:00",
+  "atualizado": "2026-12-10T01:12:28+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-blindado-de-fuga",
+  "titulo": "Carro blindado de fuga",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo com alta resistência para fugas, capaz de suportar colisões e disparos durante perseguições policiais.",
+  "resumo_original": "Esse carro blindado",
+  "passos": [
+   "Utilize o veículo para romper bloqueios policiais durante perseguições."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City (cenário)",
+    "onde": "Ruas de Leonida",
+    "detalhe": "Visualizado em área urbana durante perseguição policial"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um curto clipe promocional genérico e não especifica o modelo exato do carro, sua localização específica no mapa ou como obtê-lo. Trata-se de uma demonstração de gameplay sem informações concretas para o guia.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NtgtpdfWqNU",
+    "autor": "Cloide",
+    "titulo": "Melhor Carro GTA 6 #games #gaming #gta #gta6",
+    "video_id": "NtgtpdfWqNU",
+    "imagem": "https://i.ytimg.com/vi/NtgtpdfWqNU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:12:21+00:00",
+  "atualizado": "2026-12-10T01:12:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-banco-lombank-downtown",
+  "titulo": "Roubo ao Banco Lombank (Downtown)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Guia de como realizar o assalto ao banco Lombank no centro da cidade, incluindo acesso ao cofre e fuga sem acionar a polícia.",
+  "resumo_original": "Complete Lombank Downtown heist guide in GTA 6.",
+  "passos": [
+   "Acesse o interior do banco.",
+   "Localize o cofre principal e o cofre menor.",
+   "Realize a extração do dinheiro seguindo as mecânicas de roubo do jogo.",
+   "Execute a fuga de forma furtiva para evitar o nível de procurado."
+  ],
+  "locais": [
+   {
+    "nome": "Banco Lombank",
+    "onde": "Downtown (Centro)",
+    "detalhe": "Local onde ocorre o roubo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O título do vídeo e a descrição afirmam ser um guia de GTA 6, porém, atualmente não existe um jogo GTA 6 lançado com essa mecânica de roubo de banco de mundo aberto confirmada. O conteúdo é provavelmente um 'clickbait' ou uso de mods/vídeo fake sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5osW6CxZ29g",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 – How to Rob Lombank Downtown (Cash, Safe, Vault & No Cops)",
+    "video_id": "5osW6CxZ29g",
+    "imagem": "https://i.ytimg.com/vi/5osW6CxZ29g/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:12:17+00:00",
+  "atualizado": "2026-12-10T01:12:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-a-bancos",
+  "titulo": "Assalto a Bancos",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia para roubar bancos e maximizar lucros, incluindo cofres, caixas e depósitos.",
+  "resumo_original": "Learn how to rob banks in GTA 6 and steal up to $200,000 per bank robbery.",
+  "passos": [
+   "Esgueire-se para dentro do banco",
+   "Roube os caixas",
+   "Obtenha o código do cofre para roubá-lo",
+   "Roube o cofre principal e as caixas de depósito de segurança",
+   "Fuja da polícia"
+  ],
+  "locais": [
+   {
+    "nome": "Lombank",
+    "onde": "Downtown",
+    "detalhe": "Local do assalto de exemplo no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 140000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=in0rg1FNcGA",
+    "autor": "Vice City Dispatch",
+    "titulo": "15 Ways to Make Money in GTA 6, Ranked Worst to Best",
+    "video_id": "in0rg1FNcGA",
+    "imagem": "https://i.ytimg.com/vi/in0rg1FNcGA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
+    "video_id": "5IAL9lWCN-A",
+    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LSBjOyZpSTg",
+    "autor": "Hazard",
+    "titulo": "The ONLY Bank Robbery Guide You'll EVER Need in GTA 6 (No BS Guide)",
+    "video_id": "LSBjOyZpSTg",
+    "imagem": "https://i.ytimg.com/vi/LSBjOyZpSTg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3mbhwpJD3Xc",
+    "autor": "Hazard",
+    "titulo": "The BEST Ways to Make Money in EVERY CHAPTER of GTA 6 (Ultimate Money Guide)",
+    "video_id": "3mbhwpJD3Xc",
+    "imagem": "https://i.ytimg.com/vi/3mbhwpJD3Xc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RGVTcvbi_0M",
+    "autor": "Misleading",
+    "titulo": "How to Rob Banks in GTA 6! $126,900 Heist Guide",
+    "video_id": "RGVTcvbi_0M",
+    "imagem": "https://i.ytimg.com/vi/RGVTcvbi_0M/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZRtV2PTZG2s",
+    "autor": "IKONation",
+    "titulo": "Here's the EASIEST way to rob LARGE BANKS in GTA 6!  #gta6 #gta #gaming #grandtheftauto",
+    "video_id": "ZRtV2PTZG2s",
+    "imagem": "https://i.ytimg.com/vi/ZRtV2PTZG2s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uGZ_gptlZEU",
+    "autor": "Sleepy Drago",
+    "titulo": "15 Advanced Bank Robbery Tips GTA 6 Doesn't Tell You",
+    "video_id": "uGZ_gptlZEU",
+    "imagem": "https://i.ytimg.com/vi/uGZ_gptlZEU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:04:35+00:00",
+  "atualizado": "2026-12-10T01:12:13+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-estrategias-de-fuga",
+  "titulo": "Estratégias de Fuga",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Dicas para perder a perseguição policial de forma mais rápida após os roubos.",
+  "resumo_original": "Tips on how to escape police heat faster during robberies.",
+  "passos": [
+   "Estacione veículos de fuga em locais estratégicos.",
+   "Use garagens de estacionamento para se esconder.",
+   "Aplique táticas de distração contra as autoridades."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é especulativo e não apresenta filmagens reais comprovando as mecânicas citadas no título ou descrição.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uGZ_gptlZEU",
+    "autor": "Sleepy Drago",
+    "titulo": "15 Advanced Bank Robbery Tips GTA 6 Doesn't Tell You",
+    "video_id": "uGZ_gptlZEU",
+    "imagem": "https://i.ytimg.com/vi/uGZ_gptlZEU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:12:13+00:00",
+  "atualizado": "2026-12-10T01:12:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-a-joalheria",
+  "titulo": "Roubo a Joalheria",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia de 10 passos para otimizar o roubo a joalherias, abordando desde a preparação e vigilância até a fuga da polícia.",
+  "resumo_original": "10 Advanced Jewelry Store Heist Tips",
+  "passos": [
+   "Realize a preparação do roubo (Jewel Heist Prep).",
+   "Faça o reconhecimento da loja (Scout the Store).",
+   "Estacione o veículo de fuga no local recomendado.",
+   "Gerencie testemunhas e guardas.",
+   "Execute procedimentos de segurança antes de iniciar o assalto.",
+   "Identifique e acesse os cofres.",
+   "Utilize técnicas eficientes de saque.",
+   "Gerencie o nível de procurado (Police Heat).",
+   "Utilize métodos para limpar o nível de procurado.",
+   "Escolha os melhores pontos para realizar o roubo."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 17000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9OsRCr6Zgdc",
+    "autor": "WantedGator",
+    "titulo": "GTA 6 Money Methods RANKED: ATMs, Jewelry Stores & Banks",
+    "video_id": "9OsRCr6Zgdc",
+    "imagem": "https://i.ytimg.com/vi/9OsRCr6Zgdc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wXjNQeurE20",
+    "autor": "TheUntouchableWolf",
+    "titulo": "GTA 6 How To Rob A Jewelry Store Ultimate Guide!",
+    "video_id": "wXjNQeurE20",
+    "imagem": "https://i.ytimg.com/vi/wXjNQeurE20/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=10gME4kQYjY",
+    "autor": "No Fast Travel",
+    "titulo": "GTA 6 Robbery Guide: How to Make Money and Get Away Clean",
+    "video_id": "10gME4kQYjY",
+    "imagem": "https://i.ytimg.com/vi/10gME4kQYjY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pqt5g9DgLO4",
+    "autor": "Riot Clipping | GTA 6 News, Clips & Viral Moments",
+    "titulo": "How to Rob a Jewelry Store in GTA 6 (Up to $25K) 💎",
+    "video_id": "pqt5g9DgLO4",
+    "imagem": "https://i.ytimg.com/vi/pqt5g9DgLO4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iiZ2HHcmXfU",
+    "autor": "Sleepy Drago",
+    "titulo": "10 Advanced Jewelry Store Heist Tips GTA 6 Doesn't Tell You",
+    "video_id": "iiZ2HHcmXfU",
+    "imagem": "https://i.ytimg.com/vi/iiZ2HHcmXfU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9hy3t8SBWBo",
+    "autor": "SubscribeForTacos",
+    "titulo": "The PERFECT Heist in GTA 6 (No Cops, No Alarms)",
+    "video_id": "9hy3t8SBWBo",
+    "imagem": "https://i.ytimg.com/vi/9hy3t8SBWBo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T02:58:57+00:00",
+  "atualizado": "2026-12-10T01:12:09+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-a-bancos-notas-marcadas",
+  "titulo": "Roubo a Bancos (Notas Marcadas)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Técnica para subtrair notas marcadas de bancos e realizar a fuga com segurança.",
+  "resumo_original": "How to rob banks and grab the marked bills.",
+  "passos": [
+   "Infiltre-se no banco",
+   "Localize e colete as notas marcadas (Marked Bills)",
+   "Fuja sem ser detectado"
+  ],
+  "locais": [
+   {
+    "nome": "Banco",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Local onde se encontram as 'Marked Bills'"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é vago e não demonstra o processo real de roubo ou localizações precisas no mapa de Leonida, tratando-se provavelmente de especulação ou clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9hy3t8SBWBo",
+    "autor": "SubscribeForTacos",
+    "titulo": "The PERFECT Heist in GTA 6 (No Cops, No Alarms)",
+    "video_id": "9hy3t8SBWBo",
+    "imagem": "https://i.ytimg.com/vi/9hy3t8SBWBo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:12:09+00:00",
+  "atualizado": "2026-12-10T01:12:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-bolsas-de-dinheiro",
+  "titulo": "Glitch de Dinheiro Infinito (Bolsas de Dinheiro)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar bolsas de dinheiro saqueando um armazém e recarregando o jogo para vender no Brian's Lockup.",
+  "resumo_original": "Loot the Apollo Aggregates warehouse, stash the bags in your vehicle, save and reload, and the loot comes straight back. Then sell it all at Brian's Lockup.",
+  "passos": [
+   "Vá até o armazém Apollo Aggregates.",
+   "Saqueie as bolsas de dinheiro e coloque-as em seu veículo.",
+   "Salve e recarregue o jogo para fazer o saque reaparecer.",
+   "Venda o conteúdo acumulado no Brian's Lockup e colete o valor na caixa de correio do Jason."
+  ],
+  "locais": [
+   {
+    "nome": "Apollo Aggregates",
+    "onde": "Armazém",
+    "detalhe": "Local de coleta das bolsas"
+   },
+   {
+    "nome": "Brian's Lockup",
+    "onde": "Ponto de venda",
+    "detalhe": "Local onde o saque é vendido"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "10 minutos",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista (clickbait) de 'glitch' para um jogo que ainda não foi lançado, tratando-se de uma alegação falsa ou especulativa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VmMFjXy9fbk",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY BAG GLITCH AFTER PATCH: $1,000,000 IN MINUTES!! (NEW METHOD)",
+    "video_id": "VmMFjXy9fbk",
+    "imagem": "https://i.ytimg.com/vi/VmMFjXy9fbk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:12:01+00:00",
+  "atualizado": "2026-12-10T01:12:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-maximizacao-de-pagamento-do-yasmani",
+  "titulo": "Maximização de Pagamento do Yasmani",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Desbloqueie o pagamento máximo para itens de roubo (Joias e Notas Marcadas) negociando com o personagem Yasmani em seu Smoke Shop.",
+  "resumo_original": "How to unlock Yasmani's max pay for jewelry and marked bills.",
+  "passos": [
+   "Localize o Smoke Shop do Yasmani no mapa.",
+   "Interaja com Yasmani para realizar a venda de itens roubados."
+  ],
+  "locais": [
+   {
+    "nome": "Smoke Shop do Yasmani",
+    "onde": "Não especificado na fonte",
+    "detalhe": "Local onde Yasmani realiza a compra de bens de valor"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui título clickbait e a fonte não mostra a localização exata ou os passos específicos dentro do jogo, apenas afirma que o desbloqueio existe.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=utGOKTQocwI",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 – How to Unlock MAX PAY From Yasmani (Highest Price for Jewelry & Marked Bills!)",
+    "video_id": "utGOKTQocwI",
+    "imagem": "https://i.ytimg.com/vi/utGOKTQocwI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:11:50+00:00",
+  "atualizado": "2026-12-10T01:11:50+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-loot-em-deposito-card-relogio-e-dinheiro",
+  "titulo": "Loot em Depósito (Card, Relógio e Dinheiro)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um local escondido contendo um card colecionável, um relógio rosa e uma quantia em dinheiro.",
+  "resumo_original": "Secret loot spot containing a collectible card, pink watch, and cash.",
+  "passos": [
+   "Localize o depósito ou área de estoque mostrada no vídeo.",
+   "Procure dentro da caixa de madeira onde estão os itens (card, relógio e dinheiro)."
+  ],
+  "locais": [
+   {
+    "nome": "Depósito de itens",
+    "onde": "Interior de uma edificação/depósito",
+    "detalhe": "Prateleira com caixas de madeira contendo rolos de papel e o loot"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GquMv_lxBh0",
+    "autor": "GTAnt ",
+    "titulo": "GTA 6 Secret Loot Spot: Collectible Card, Pink Watch & Cash #gta6 #gta #gtavi",
+    "video_id": "GquMv_lxBh0",
+    "imagem": "https://i.ytimg.com/vi/GquMv_lxBh0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:11:46+00:00",
+  "atualizado": "2026-12-10T01:11:46+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-de-key-lento",
+  "titulo": "Colecionáveis de Key Lento",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Guia completo com os 56 colecionáveis da região de Key Lento, incluindo itens perdíveis do Capítulo 1.",
+  "resumo_original": "Every collectible in GTA 6 Key Lento in one route: all 56 locations, including the missable books from the end of Chapter 1",
+  "passos": [
+   "Siga a rota: comece pelo noroeste de Key Lento.",
+   "Desça pela costa oeste.",
+   "Suba pela costa leste.",
+   "Termine nas ilhas do oceano a leste."
+  ],
+  "locais": [
+   {
+    "nome": "Key Lento",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Abrange toda a região de Key Lento"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "17 minutos",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "O vídeo menciona itens perdíveis (missable) no Capítulo 1.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rlrp2BK1a7o",
+    "autor": "PopelordGamer",
+    "titulo": "GTA 6 Key Lento All 56 Collectibles – Location Guide incl. Missable Chapter 1 Collectibles",
+    "video_id": "rlrp2BK1a7o",
+    "imagem": "https://i.ytimg.com/vi/rlrp2BK1a7o/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:11:42+00:00",
+  "atualizado": "2026-12-10T01:11:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-descobertas-subaquaticas-underwater-discoveries",
+  "titulo": "Descobertas Subaquáticas (Underwater Discoveries)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Coleção de 33 pontos de interesse submersos espalhados pelo mapa de Leonida, essenciais para os 100% de conclusão.",
+  "resumo_original": "There are a total of 33 Underwater Discoveries to find in Grand Theft Auto VI.",
+  "passos": [
+   "Nade até o local indicado pelo vídeo.",
+   "Aproxime-se do objeto submerso até que a notificação de 'Underwater Discovery' apareça na tela."
+  ],
+  "locais": [
+   {
+    "nome": "Lista completa de locais",
+    "onde": "Subaquático",
+    "detalhe": "Inclui: Sunken Yacht, Sunken Fighter Plane, Nuestra Senora del Ocio, Sailboat Wreck, Wrecking Sailing Ship, Sunken Helicopter, Freighter Wreck, Submerged Fishing Boat, Old Shipwreck, Sunken Passenger Jet, BURG Facility 5, Wrecked Submarine, Urca de Santa Sierra, Sunken Fishing Vessel, Urca de Cinco Torres, Nuestra Senora Lujuriosa, Nuestra Senora de la Noche, Nuestra Senora de la Etica Laxa, Downed Private Jet, Coral Farm, Underwater Hotel, Trolley Car Reefs, BURG Facility 1, BURG Facility 4, Leonida Bay Carcass, Bobcat Key Carcass, Aquatic Bones (Leviathan), Capri Sound Carcass, Selfie Circle, BURG Facility 3, Kraken Sculpture, BURG Facility 2."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8qb4_-rnmnE",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - All Underwater Discoveries Locations Guide",
+    "video_id": "8qb4_-rnmnE",
+    "imagem": "https://i.ytimg.com/vi/8qb4_-rnmnE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:11:38+00:00",
+  "atualizado": "2026-12-10T01:11:38+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-equipamento-de-mergulho-scuba-gear",
+  "titulo": "Equipamento de Mergulho (Scuba Gear)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização do equipamento necessário para realizar as explorações subaquáticas.",
+  "resumo_original": "Scuba Gear Location",
+  "passos": [
+   "Siga até a localização marcada no início do guia (0:00) para obter o equipamento de mergulho."
+  ],
+  "locais": [
+   {
+    "nome": "Local inicial de mergulho",
+    "onde": "Subaquático",
+    "detalhe": "Refira-se ao timestamp 0:00 do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8qb4_-rnmnE",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - All Underwater Discoveries Locations Guide",
+    "video_id": "8qb4_-rnmnE",
+    "imagem": "https://i.ytimg.com/vi/8qb4_-rnmnE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:11:38+00:00",
+  "atualizado": "2026-12-10T01:11:38+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "farm-glitch-de-duplicacao-de-dinheiro-bolsas",
   "titulo": "Glitch de Duplicação de Dinheiro (Bolsas)",
   "categoria": "farm",
@@ -1177,43 +2255,6 @@
   ],
   "criado": "2026-12-09T17:21:56+00:00",
   "atualizado": "2026-12-09T17:21:56+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-invetero-spiderweb-coquette",
-  "titulo": "Invetero Spiderweb Coquette",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo raro possivelmente presente no GTA 6.",
-  "resumo_original": "Invetero Spiderweb Coquette rare car.",
-  "passos": [
-   "Procure pelo veículo em garagens ou locais de spawn específicos conforme indicado pelo conteúdo."
-  ],
-  "locais": [
-   {
-    "nome": "Localização não especificada",
-    "onde": "Não informado",
-    "detalhe": "A fonte apenas exibe uma imagem do carro em uma garagem, sem detalhes geográficos."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo curto (Shorts) que não fornece instruções de localização, mapa ou método de obtenção para os veículos citados.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=s6qUEs_U93U",
-    "autor": "shaunytegs",
-    "titulo": "3 SUPER RARE Car Locations in GTA 6",
-    "video_id": "s6qUEs_U93U",
-    "imagem": "https://i.ytimg.com/vi/s6qUEs_U93U/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-09T17:21:20+00:00",
-  "atualizado": "2026-12-09T17:21:20+00:00",
   "status": "retido"
  },
  {
@@ -3137,192 +4178,6 @@
   "criado": "2026-12-09T00:58:48+00:00",
   "atualizado": "2026-12-09T00:58:48+00:00",
   "status": "retido"
- },
- {
-  "id": "farm-suposto-glitch-de-dinheiro-infinito",
-  "titulo": "Suposto Glitch de Dinheiro Infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar itens de valor (bolsas) e ganhar dinheiro vendendo-os repetidamente.",
-  "resumo_original": "Basta soltar a bolsa no chão, pegar novamente e aproveitar o dinheiro. Depois, é só duplicar elas e vender tudo!",
-  "passos": [
-   "Solte a bolsa no chão.",
-   "Pegue a bolsa novamente.",
-   "Duplique as bolsas.",
-   "Venda os itens para obter dinheiro."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "rápido",
-  "ganho": 50000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
-    "autor": "Bubs",
-    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
-    "video_id": "NbplulUtnVk",
-    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
-    "autor": "Bubs",
-    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
-    "video_id": "cokySke2MBg",
-    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
-    "autor": "Xee Gaming",
-    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
-    "video_id": "4dWeuiLuqTA",
-    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
-    "autor": "YTLukeyy",
-    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
-    "video_id": "si_oAlgehIU",
-    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
-    "autor": "Universo Paralelo",
-    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
-    "video_id": "phZPrGW2230",
-    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
-    "autor": "Bosco Play",
-    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
-    "video_id": "UPJhDcC4LD8",
-    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
-    "autor": "MrDalekJD",
-    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
-    "video_id": "Xq7sZpES60w",
-    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
-    "autor": "MrRoflWaffles",
-    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
-    "video_id": "MLYmcKdmpcM",
-    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
-    "video_id": "vMDeoayejkY",
-    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=SExkjeDWKls",
-    "autor": "Gugaralho",
-    "titulo": "COMO GANHAR MILHÕES COM ESSE NOVO GLITCH DE DINHEIRO NO GTA 6 (EM MENOS DE 5 MINUTOS)",
-    "video_id": "SExkjeDWKls",
-    "imagem": "https://i.ytimg.com/vi/SExkjeDWKls/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2ZYFiCWQdd4",
-    "autor": "Mercena",
-    "titulo": "GTA 6 - O MELHOR GLITCH DE DINHEIRO INFINITO!!! NOVO após atualização",
-    "video_id": "2ZYFiCWQdd4",
-    "imagem": "https://i.ytimg.com/vi/2ZYFiCWQdd4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=IEZ3VkYK7g8",
-    "autor": "AnderLyneGames",
-    "titulo": "O GLITCH DE DINHEIRO INFINITO MAIS TOP DE TODOS! - 1 MILHÃO EM POUCOS MINUTOS APÓS A ATUALIZAÇÃO!",
-    "video_id": "IEZ3VkYK7g8",
-    "imagem": "https://i.ytimg.com/vi/IEZ3VkYK7g8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kZ9OWQ2ao_A",
-    "autor": "OiAvogadro",
-    "titulo": "NEW GTA 6 Unlimited Money Glitch - AFTER PATCH🤑 #GTA6",
-    "video_id": "kZ9OWQ2ao_A",
-    "imagem": "https://i.ytimg.com/vi/kZ9OWQ2ao_A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0vJ3FQUwEbw",
-    "autor": "VEENDETTA",
-    "titulo": "NUEVO GLITCH DE DINERO INFINITO GTA 6 DESPUES DEL PARCHE / TRUCO para VENDER MASIVO en GTA VI",
-    "video_id": "0vJ3FQUwEbw",
-    "imagem": "https://i.ytimg.com/vi/0vJ3FQUwEbw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=hWBS6mEwFBk",
-    "autor": "DPJ",
-    "titulo": "*NEW* BEST GTA 6 UNLIMITED MONEY GLITCH After Latest Patch! (NEW FASTER METHOD)",
-    "video_id": "hWBS6mEwFBk",
-    "imagem": "https://i.ytimg.com/vi/hWBS6mEwFBk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vQ9h82dFKKM",
-    "autor": "Astronordico | CanalSaveRoom",
-    "titulo": "🔥 BUG DE DINHEIRO INFINITO NO GTA 6! 💰",
-    "video_id": "vQ9h82dFKKM",
-    "imagem": "https://i.ytimg.com/vi/vQ9h82dFKKM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=KYUAOPNVzkY",
-    "autor": "Gugaralho",
-    "titulo": "NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6! FUNCIONANDO APÓS A ÚLTIMA ATUALIZAÇÃO!",
-    "video_id": "KYUAOPNVzkY",
-    "imagem": "https://i.ytimg.com/vi/KYUAOPNVzkY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=6YIVomSEDZs",
-    "autor": "Kromer",
-    "titulo": "GTA 6 - O INFAME GLITCH DE DINHEIRO INFINITO 💸🤑 #shorts",
-    "video_id": "6YIVomSEDZs",
-    "imagem": "https://i.ytimg.com/vi/6YIVomSEDZs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=nvfsBDob1fU",
-    "autor": "Bubs",
-    "titulo": "*DO ASAP* 5 SECOND INFINITE GTA 6 MONEY GLITCH YOU NEED! (GTA 6 GLITCHES) #gta6 #gtavi",
-    "video_id": "nvfsBDob1fU",
-    "imagem": "https://i.ytimg.com/vi/nvfsBDob1fU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=4UpPXuvFQ_4",
-    "autor": "Neon",
-    "titulo": "GTA 6 MONEY GLITCH! *AFTER PATCH* INFINITE MILLIONS EASY FAST GTA 6 MONEY GLITCH GTA 6 GLITCHES!",
-    "video_id": "4UpPXuvFQ_4",
-    "imagem": "https://i.ytimg.com/vi/4UpPXuvFQ_4/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:47:13+00:00",
-  "atualizado": "2026-12-09T00:58:43+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-conversivel-camaleao",
@@ -18562,78 +19417,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-roubo-a-joalheria",
-  "titulo": "Roubo a Joalheria",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Guia de 10 passos para otimizar o roubo a joalherias, abordando desde a preparação e vigilância até a fuga da polícia.",
-  "resumo_original": "10 Advanced Jewelry Store Heist Tips",
-  "passos": [
-   "Realize a preparação do roubo (Jewel Heist Prep).",
-   "Faça o reconhecimento da loja (Scout the Store).",
-   "Estacione o veículo de fuga no local recomendado.",
-   "Gerencie testemunhas e guardas.",
-   "Execute procedimentos de segurança antes de iniciar o assalto.",
-   "Identifique e acesse os cofres.",
-   "Utilize técnicas eficientes de saque.",
-   "Gerencie o nível de procurado (Police Heat).",
-   "Utilize métodos para limpar o nível de procurado.",
-   "Escolha os melhores pontos para realizar o roubo."
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 17000,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=9OsRCr6Zgdc",
-    "autor": "WantedGator",
-    "titulo": "GTA 6 Money Methods RANKED: ATMs, Jewelry Stores & Banks",
-    "video_id": "9OsRCr6Zgdc",
-    "imagem": "https://i.ytimg.com/vi/9OsRCr6Zgdc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=wXjNQeurE20",
-    "autor": "TheUntouchableWolf",
-    "titulo": "GTA 6 How To Rob A Jewelry Store Ultimate Guide!",
-    "video_id": "wXjNQeurE20",
-    "imagem": "https://i.ytimg.com/vi/wXjNQeurE20/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=10gME4kQYjY",
-    "autor": "No Fast Travel",
-    "titulo": "GTA 6 Robbery Guide: How to Make Money and Get Away Clean",
-    "video_id": "10gME4kQYjY",
-    "imagem": "https://i.ytimg.com/vi/10gME4kQYjY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pqt5g9DgLO4",
-    "autor": "Riot Clipping | GTA 6 News, Clips & Viral Moments",
-    "titulo": "How to Rob a Jewelry Store in GTA 6 (Up to $25K) 💎",
-    "video_id": "pqt5g9DgLO4",
-    "imagem": "https://i.ytimg.com/vi/pqt5g9DgLO4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=iiZ2HHcmXfU",
-    "autor": "Sleepy Drago",
-    "titulo": "10 Advanced Jewelry Store Heist Tips GTA 6 Doesn't Tell You",
-    "video_id": "iiZ2HHcmXfU",
-    "imagem": "https://i.ytimg.com/vi/iiZ2HHcmXfU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T02:58:57+00:00",
-  "atualizado": "2026-12-04T13:04:07+00:00",
-  "status": "confirmado"
- },
- {
   "id": "col-tunel-secreto-de-fuga-da-prisao",
   "titulo": "Túnel Secreto de Fuga da Prisão",
   "categoria": "col",
@@ -20122,87 +20905,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-assalto-a-bancos",
-  "titulo": "Assalto a Bancos",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Guia para roubar bancos e maximizar lucros, incluindo cofres, caixas e depósitos.",
-  "resumo_original": "Learn how to rob banks in GTA 6 and steal up to $200,000 per bank robbery.",
-  "passos": [
-   "Esgueire-se para dentro do banco",
-   "Roube os caixas",
-   "Obtenha o código do cofre para roubá-lo",
-   "Roube o cofre principal e as caixas de depósito de segurança",
-   "Fuja da polícia"
-  ],
-  "locais": [
-   {
-    "nome": "Lombank",
-    "onde": "Downtown",
-    "detalhe": "Local do assalto de exemplo no vídeo"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 140000,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=in0rg1FNcGA",
-    "autor": "Vice City Dispatch",
-    "titulo": "15 Ways to Make Money in GTA 6, Ranked Worst to Best",
-    "video_id": "in0rg1FNcGA",
-    "imagem": "https://i.ytimg.com/vi/in0rg1FNcGA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
-    "video_id": "5IAL9lWCN-A",
-    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=LSBjOyZpSTg",
-    "autor": "Hazard",
-    "titulo": "The ONLY Bank Robbery Guide You'll EVER Need in GTA 6 (No BS Guide)",
-    "video_id": "LSBjOyZpSTg",
-    "imagem": "https://i.ytimg.com/vi/LSBjOyZpSTg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=3mbhwpJD3Xc",
-    "autor": "Hazard",
-    "titulo": "The BEST Ways to Make Money in EVERY CHAPTER of GTA 6 (Ultimate Money Guide)",
-    "video_id": "3mbhwpJD3Xc",
-    "imagem": "https://i.ytimg.com/vi/3mbhwpJD3Xc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RGVTcvbi_0M",
-    "autor": "Misleading",
-    "titulo": "How to Rob Banks in GTA 6! $126,900 Heist Guide",
-    "video_id": "RGVTcvbi_0M",
-    "imagem": "https://i.ytimg.com/vi/RGVTcvbi_0M/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ZRtV2PTZG2s",
-    "autor": "IKONation",
-    "titulo": "Here's the EASIEST way to rob LARGE BANKS in GTA 6!  #gta6 #gta #gaming #grandtheftauto",
-    "video_id": "ZRtV2PTZG2s",
-    "imagem": "https://i.ytimg.com/vi/ZRtV2PTZG2s/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:04:35+00:00",
-  "atualizado": "2026-12-04T01:55:51+00:00",
-  "status": "confirmado"
- },
- {
   "id": "heist-roubo-ao-cartel-cofre-perfeito",
   "titulo": "Roubo ao Cartel - Cofre Perfeito",
   "categoria": "heist",
@@ -20646,48 +21348,6 @@
   "criado": "2026-12-03T21:45:29+00:00",
   "atualizado": "2026-12-03T21:45:29+00:00",
   "status": "retido"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-com-bolsas-de-stash",
-  "titulo": "Glitch de Dinheiro Infinito com Bolsas de Stash",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar o valor de bolsas de itens saqueados no modo história.",
-  "resumo_original": "Money glitch using stash bags to multiply loot value in story mode.",
-  "passos": [
-   "Obtenha uma bolsa de saque.",
-   "Agache-se e solte a bolsa através do menu de armas (aba de itens).",
-   "Recolha a bolsa sem se mover do lugar.",
-   "Repita o processo até 8–12 vezes por bolsa, depois troque para outra."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 500000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O conteúdo é sensacionalista, utiliza clickbait e não apresenta evidências concretas ou localização clara, tratando-se provavelmente de um vídeo de exploração de engajamento sobre um jogo ainda não lançado ou em estado de desenvolvimento.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=UG8HohNJt2s",
-    "autor": "Bubs",
-    "titulo": "DON'T MISS *NEW* 500K EVERY 10 MINS! UNLIMITED MONEY BAG GLITCH! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
-    "video_id": "UG8HohNJt2s",
-    "imagem": "https://i.ytimg.com/vi/UG8HohNJt2s/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=VuGbIZJ2wd8",
-    "autor": "6Stars",
-    "titulo": "GTA 6 Patched Today… But This Money Glitch Still Works 😳 #gta6",
-    "video_id": "VuGbIZJ2wd8",
-    "imagem": "https://i.ytimg.com/vi/VuGbIZJ2wd8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T04:56:50+00:00",
-  "atualizado": "2026-12-03T21:45:23+00:00",
-  "status": "aguardando"
  },
  {
   "id": "car-carro-raro-1",
@@ -22349,35 +23009,6 @@
   "status": "retido"
  },
  {
-  "id": "car-truffade-andrew-node-s-thrax",
-  "titulo": "Truffade Andrew Node's Thrax",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo de luxo da marca Truffade.",
-  "resumo_original": "Truffade Andrew Node's Thrax",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
-    "autor": "Le Sparks",
-    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
-    "video_id": "oIotknMNxLc",
-    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-02T21:50:37+00:00",
-  "atualizado": "2026-12-02T21:50:37+00:00",
-  "status": "retido"
- },
- {
   "id": "car-vanessa-s-pfister-growler",
   "titulo": "Vanessa's Pfister Growler",
   "categoria": "car",
@@ -22521,43 +23152,6 @@
   "criado": "2026-12-02T21:50:37+00:00",
   "atualizado": "2026-12-02T21:50:37+00:00",
   "status": "retido"
- },
- {
-  "id": "car-gauntlet-interceptor-viatura",
-  "titulo": "Gauntlet Interceptor (Viatura)",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Viatura policial baseada no modelo Gauntlet Hellfire, utilizada pela Leonida Highway Patrol.",
-  "resumo_original": "Police variant of the Gauntlet Hellfire with a black and tan livery.",
-  "passos": [
-   "Identifique a viatura pelas cores preta e bege (tan) nas rodovias de Leonida."
-  ],
-  "locais": [
-   {
-    "nome": "Rodovias de Leonida",
-    "onde": "Estado de Leonida",
-    "detalhe": "Avistada no primeiro trailer do jogo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Leonida_Highway_Patrol",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Leonida Highway Patrol",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-30T16:54:14+00:00",
-  "atualizado": "2026-12-02T13:47:59+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-carros-de-containers",
