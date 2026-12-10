@@ -1,5 +1,116 @@
 [
  {
+  "id": "farm-glitch-de-dinheiro-infinito-stash-bag",
+  "titulo": "Glitch de Dinheiro Infinito (Stash Bag)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar o conteúdo da bolsa de espólios alternando entre os personagens Jason e Lucia.",
+  "resumo_original": "Glitch de dinheiro infinito ao duplicar a bolsa de espólios entre Jason e Lucia.",
+  "passos": [
+   "Posicione-se próximo a um veículo e utilize a cobertura.",
+   "Realize o comando de troca de bolsa entre Jason e Lucia sincronizando o timing exato para duplicar o valor."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um material sensacionalista que utiliza imagens de um jogo que ainda não foi lançado (GTA 6), tratando-se de conteúdo especulativo ou fake.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kryAseu3Rgk",
+    "autor": "Bosco Play",
+    "titulo": "NOVO GLITCH DA BOLSA de DINHEIRO INFINITO no GTA 6",
+    "video_id": "kryAseu3Rgk",
+    "imagem": "https://i.ytimg.com/vi/kryAseu3Rgk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T05:33:41+00:00",
+  "atualizado": "2026-12-10T05:33:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-modelo-conversivel",
+  "titulo": "Carro Raro (Modelo Conversível)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo conversível de luxo com design esportivo que o criador de conteúdo alega ser o mais raro do jogo.",
+  "resumo_original": "ACHEI O CARRO MAIS RARO DO GTA 6",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Vice City (estimado)",
+    "onde": "",
+    "detalhe": "O veículo aparece em uma área urbana que remete a Vice City."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de rede social sem prova concreta da raridade ou localização precisa do veículo. O carro em questão aparenta ser uma edição ou especulação sobre modelos presentes no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=L6_HRZ_YVmE",
+    "autor": "gohannfps",
+    "titulo": "ACHEI O CARRO MAIS RARO DO GTA 6 #gta6 #gtavi #gta",
+    "video_id": "L6_HRZ_YVmE",
+    "imagem": "https://i.ytimg.com/vi/L6_HRZ_YVmE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T05:33:37+00:00",
+  "atualizado": "2026-12-10T05:33:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-localizacao-secreta-de-liberty-city",
+  "titulo": "Localização Secreta de Liberty City",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização oculta utilizada apenas em cutscenes, acessível ao voar para fora dos limites do mapa do jogo.",
+  "resumo_original": "Liberty City exists in GTA 6 but only as a cutscene location! You can get to Liberty City in GTA 6 by flying outside of the map boundaries and finding the cutscene location!",
+  "passos": [
+   "Voe para fora dos limites do mapa principal de Leonida.",
+   "Procure pela área designada como Liberty City, que contém o safehouse de Lucia."
+  ],
+  "locais": [
+   {
+    "nome": "Liberty City (Safehouse de Lucia)",
+    "onde": "Fora dos limites do mapa",
+    "detalhe": "Localização de cutscene"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação e exploração de limites do mapa (out of bounds). Não há confirmação oficial ou método comprovado de gameplay na fonte, apenas a afirmação de que seria uma área de cutscene.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lm1dVAbqsN4",
+    "autor": "ZacCoxTV",
+    "titulo": "GTA 6 LIBERTY CITY SECRET LOCATION!",
+    "video_id": "lm1dVAbqsN4",
+    "imagem": "https://i.ytimg.com/vi/lm1dVAbqsN4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T05:33:29+00:00",
+  "atualizado": "2026-12-10T05:33:29+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-gauntlet-interceptor-viatura",
   "titulo": "Gauntlet Interceptor (Viatura)",
   "categoria": "car",
