@@ -1,5 +1,354 @@
 [
  {
+  "id": "farm-glitch-de-dinheiro-infinito-com-bolsas-de-stash",
+  "titulo": "Glitch de Dinheiro Infinito com Bolsas de Stash",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar o valor de bolsas de itens saqueados no modo história.",
+  "resumo_original": "Money glitch using stash bags to multiply loot value in story mode.",
+  "passos": [
+   "Obtenha uma bolsa de saque.",
+   "Agache-se e solte a bolsa através do menu de armas (aba de itens).",
+   "Recolha a bolsa sem se mover do lugar.",
+   "Repita o processo até 8–12 vezes por bolsa, depois troque para outra."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 500000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é sensacionalista, utiliza clickbait e não apresenta evidências concretas ou localização clara, tratando-se provavelmente de um vídeo de exploração de engajamento sobre um jogo ainda não lançado ou em estado de desenvolvimento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UG8HohNJt2s",
+    "autor": "Bubs",
+    "titulo": "DON'T MISS *NEW* 500K EVERY 10 MINS! UNLIMITED MONEY BAG GLITCH! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "UG8HohNJt2s",
+    "imagem": "https://i.ytimg.com/vi/UG8HohNJt2s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VuGbIZJ2wd8",
+    "autor": "6Stars",
+    "titulo": "GTA 6 Patched Today… But This Money Glitch Still Works 😳 #gta6",
+    "video_id": "VuGbIZJ2wd8",
+    "imagem": "https://i.ytimg.com/vi/VuGbIZJ2wd8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZCme7_8hOyA",
+    "autor": "Neon",
+    "titulo": "NEW GTA 6 MONEY GLITCH! *ITS BACK* STASH BAG UNSEEN UNLIMITED MILLIONS MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "ZCme7_8hOyA",
+    "imagem": "https://i.ytimg.com/vi/ZCme7_8hOyA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MVfxd3mldfs",
+    "autor": "AnderLyneGames",
+    "titulo": "NOVO GLITCH DE DINHEIRO INFINITO COM A BOLSA! - 1 MILHÃO EM MINUTOS APROVEITE AGORA! (GTA 6)",
+    "video_id": "MVfxd3mldfs",
+    "imagem": "https://i.ytimg.com/vi/MVfxd3mldfs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:50+00:00",
+  "atualizado": "2026-12-11T17:14:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-ao-banco-fleeca-vice-city",
+  "titulo": "Roubo ao Banco Fleeca (Vice City)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Método furtivo para roubar o banco Fleeca sem atrair atenção imediata da polícia.",
+  "resumo_original": "The Cleanest Bank Robbery In GTA 6",
+  "passos": [
+   "Entre pelos fundos (identificados pela placa de alta voltagem).",
+   "Destrua todas as câmeras de segurança.",
+   "Obtenha o código do cofre através do e-mail na sala de segurança.",
+   "Utilize um rifle com silenciador.",
+   "Evite erros na fuga de carro para não ser perseguido."
+  ],
+  "locais": [
+   {
+    "nome": "Banco Fleeca",
+    "onde": "Downtown Vice City",
+    "detalhe": "Entrada pelos fundos com placa de alta voltagem."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "não informado",
+  "ganho": 21240,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é tratado como especulação ou montagem, pois GTA VI ainda não foi lançado. A fonte mistura imagens de gameplay de procedência duvidosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OMs1tGOhBvU",
+    "autor": "Loredonia",
+    "titulo": "The Cleanest Bank Robbery In GTA 6",
+    "video_id": "OMs1tGOhBvU",
+    "imagem": "https://i.ytimg.com/vi/OMs1tGOhBvU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T17:14:21+00:00",
+  "atualizado": "2026-12-11T17:14:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-de-carros-em-lote",
+  "titulo": "Roubo de Carros em Lote",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Utilize uma embarcação para transportar e roubar até dez veículos simultaneamente através de vias aquáticas.",
+  "resumo_original": "Steal up to ten cars at once",
+  "passos": [
+   "Posicione uma balsa ou embarcação de transporte em um canal ou curso d'água.",
+   "Embarque os veículos roubados na plataforma da embarcação.",
+   "Navegue pela via aquática para escapar com os veículos."
+  ],
+  "locais": [
+   {
+    "nome": "Canais e Vias Aquáticas de Leonida",
+    "onde": "Leonida",
+    "detalhe": "Qualquer curso d'água com profundidade e largura adequadas para navegação de balsas."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é baseado em um vídeo de especulação/clickbait que utiliza imagens de um trailer ou edição para sugerir uma mecânica que ainda não foi confirmada oficialmente como uma missão ou sistema de jogo no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FufsR4ENFeg",
+    "autor": "StillWanted",
+    "titulo": "How to Pull Off The Biggest Car Heist In GTA 6!",
+    "video_id": "FufsR4ENFeg",
+    "imagem": "https://i.ytimg.com/vi/FufsR4ENFeg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T17:14:13+00:00",
+  "atualizado": "2026-12-11T17:14:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-a-bancos",
+  "titulo": "Assalto a Bancos",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia para roubar bancos e maximizar lucros, incluindo cofres, caixas e depósitos.",
+  "resumo_original": "Learn how to rob banks in GTA 6 and steal up to $200,000 per bank robbery.",
+  "passos": [
+   "Esgueire-se para dentro do banco",
+   "Roube os caixas",
+   "Obtenha o código do cofre para roubá-lo",
+   "Roube o cofre principal e as caixas de depósito de segurança",
+   "Fuja da polícia"
+  ],
+  "locais": [
+   {
+    "nome": "Lombank",
+    "onde": "Downtown",
+    "detalhe": "Local do assalto de exemplo no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 140000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=in0rg1FNcGA",
+    "autor": "Vice City Dispatch",
+    "titulo": "15 Ways to Make Money in GTA 6, Ranked Worst to Best",
+    "video_id": "in0rg1FNcGA",
+    "imagem": "https://i.ytimg.com/vi/in0rg1FNcGA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
+    "video_id": "5IAL9lWCN-A",
+    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LSBjOyZpSTg",
+    "autor": "Hazard",
+    "titulo": "The ONLY Bank Robbery Guide You'll EVER Need in GTA 6 (No BS Guide)",
+    "video_id": "LSBjOyZpSTg",
+    "imagem": "https://i.ytimg.com/vi/LSBjOyZpSTg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3mbhwpJD3Xc",
+    "autor": "Hazard",
+    "titulo": "The BEST Ways to Make Money in EVERY CHAPTER of GTA 6 (Ultimate Money Guide)",
+    "video_id": "3mbhwpJD3Xc",
+    "imagem": "https://i.ytimg.com/vi/3mbhwpJD3Xc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RGVTcvbi_0M",
+    "autor": "Misleading",
+    "titulo": "How to Rob Banks in GTA 6! $126,900 Heist Guide",
+    "video_id": "RGVTcvbi_0M",
+    "imagem": "https://i.ytimg.com/vi/RGVTcvbi_0M/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZRtV2PTZG2s",
+    "autor": "IKONation",
+    "titulo": "Here's the EASIEST way to rob LARGE BANKS in GTA 6!  #gta6 #gta #gaming #grandtheftauto",
+    "video_id": "ZRtV2PTZG2s",
+    "imagem": "https://i.ytimg.com/vi/ZRtV2PTZG2s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uGZ_gptlZEU",
+    "autor": "Sleepy Drago",
+    "titulo": "15 Advanced Bank Robbery Tips GTA 6 Doesn't Tell You",
+    "video_id": "uGZ_gptlZEU",
+    "imagem": "https://i.ytimg.com/vi/uGZ_gptlZEU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EYr65Xy5jeU",
+    "autor": "D_Los1",
+    "titulo": "\"The EASIEST Bank to Rob for $180,000 in GTA 6!\"  #gta6",
+    "video_id": "EYr65Xy5jeU",
+    "imagem": "https://i.ytimg.com/vi/EYr65Xy5jeU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:04:35+00:00",
+  "atualizado": "2026-12-11T17:14:08+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-garagem-de-armas-e-equipamentos",
+  "titulo": "Garagem de Armas e Equipamentos",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma garagem contendo armas, coletes e explosivos gratuitos para o jogador.",
+  "resumo_original": "A garage containing free weapons, armor, and explosives for the player.",
+  "passos": [
+   "Localize a garagem mostrada no vídeo para coletar os itens gratuitos."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem Secreta",
+    "onde": "Não especificado",
+    "detalhe": "Ambiente interno com prateleiras contendo armas, coletes e caixas de munição/explosivos."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto genérico que não especifica a localização geográfica no mapa, tornando a informação vaga.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gd3rsbjgdMM",
+    "autor": "Hazard",
+    "titulo": "GTA 6 Has a Secret Garage Full of Weapons…",
+    "video_id": "gd3rsbjgdMM",
+    "imagem": "https://i.ytimg.com/vi/gd3rsbjgdMM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T17:14:04+00:00",
+  "atualizado": "2026-12-11T17:14:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-metodo-de-dinheiro-facil-inicio-do-jogo",
+  "titulo": "Método de dinheiro fácil (início do jogo)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para obter uma grande quantia de dinheiro rapidamente no início do jogo.",
+  "resumo_original": "This secret method gets you a TON of cash early in the game",
+  "passos": [
+   "Siga o método mencionado no vídeo (não detalhado na fonte)",
+   "Observe que o procedimento só pode ser realizado uma vez"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto que promete um 'método secreto', mas não mostra o local ou o passo a passo necessário para realizar a ação. Trata-se de um conteúdo sensacionalista (clickbait) comum em redes sociais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_Eo2i6Nl-7g",
+    "autor": "FlayHQ",
+    "titulo": "Get EASY Money FAST in GTA 6! (Secret Method)",
+    "video_id": "_Eo2i6Nl-7g",
+    "imagem": "https://i.ytimg.com/vi/_Eo2i6Nl-7g/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lRfM3ovenfY",
+    "autor": "Musty Sky",
+    "titulo": "*UNSEEN* GTA 6 FAST MONEY GLITCH - NEW Simple Glitch! *Not Bag Dup* (Insane)",
+    "video_id": "lRfM3ovenfY",
+    "imagem": "https://i.ytimg.com/vi/lRfM3ovenfY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:03:42+00:00",
+  "atualizado": "2026-12-11T17:13:56+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-buckingham-diamond-jubilee-edicao-diamond",
+  "titulo": "Buckingham Diamond Jubilee (Edição Diamond)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Versão rara e customizada do SUV de luxo Buckingham Diamond Jubilee, parte da coleção 'Blinged Up Standout Vehicles'.",
+  "resumo_original": "Rare and custom diamond version of the Buckingham Diamond Jubilee luxury SUV, part of the 'Blinged Up Standout Vehicles' collection.",
+  "passos": [
+   "Vá até Washington Beach para localizar este veículo exclusivo."
+  ],
+  "locais": [
+   {
+    "nome": "Washington Beach",
+    "onde": "Vice City",
+    "detalhe": "Local de spawn do veículo raro."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo especulativo/clique, dado que o GTA 6 ainda não foi lançado e não há confirmação oficial de mecânicas de spawn de veículos raros específicos ou da existência dessa coleção no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bGmmoSxae6c",
+    "autor": "CONE 11",
+    "titulo": "GTA 6 - RARE Buckingham Diamond Jubilee Location! (Rolls-Royce Cullinan)",
+    "video_id": "bGmmoSxae6c",
+    "imagem": "https://i.ytimg.com/vi/bGmmoSxae6c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T17:13:50+00:00",
+  "atualizado": "2026-12-11T17:13:50+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
   "titulo": "Assalto ao Aeroporto Internacional de Vice City",
   "categoria": "heist",
@@ -3163,56 +3512,6 @@
   "status": "confirmado"
  },
  {
-  "id": "farm-glitch-de-dinheiro-infinito-com-bolsas-de-stash",
-  "titulo": "Glitch de Dinheiro Infinito com Bolsas de Stash",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar o valor de bolsas de itens saqueados no modo história.",
-  "resumo_original": "Money glitch using stash bags to multiply loot value in story mode.",
-  "passos": [
-   "Obtenha uma bolsa de saque.",
-   "Agache-se e solte a bolsa através do menu de armas (aba de itens).",
-   "Recolha a bolsa sem se mover do lugar.",
-   "Repita o processo até 8–12 vezes por bolsa, depois troque para outra."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 500000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O conteúdo é sensacionalista, utiliza clickbait e não apresenta evidências concretas ou localização clara, tratando-se provavelmente de um vídeo de exploração de engajamento sobre um jogo ainda não lançado ou em estado de desenvolvimento.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=UG8HohNJt2s",
-    "autor": "Bubs",
-    "titulo": "DON'T MISS *NEW* 500K EVERY 10 MINS! UNLIMITED MONEY BAG GLITCH! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
-    "video_id": "UG8HohNJt2s",
-    "imagem": "https://i.ytimg.com/vi/UG8HohNJt2s/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=VuGbIZJ2wd8",
-    "autor": "6Stars",
-    "titulo": "GTA 6 Patched Today… But This Money Glitch Still Works 😳 #gta6",
-    "video_id": "VuGbIZJ2wd8",
-    "imagem": "https://i.ytimg.com/vi/VuGbIZJ2wd8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ZCme7_8hOyA",
-    "autor": "Neon",
-    "titulo": "NEW GTA 6 MONEY GLITCH! *ITS BACK* STASH BAG UNSEEN UNLIMITED MILLIONS MONEY GLITCH! GTA 6 GLITCHES!",
-    "video_id": "ZCme7_8hOyA",
-    "imagem": "https://i.ytimg.com/vi/ZCme7_8hOyA/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T04:56:50+00:00",
-  "atualizado": "2026-12-10T01:12:38+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-invetero-spiderweb-coquette",
   "titulo": "Invetero Spiderweb Coquette",
   "categoria": "car",
@@ -3530,95 +3829,6 @@
   "criado": "2026-12-10T01:12:17+00:00",
   "atualizado": "2026-12-10T01:12:17+00:00",
   "status": "retido"
- },
- {
-  "id": "heist-assalto-a-bancos",
-  "titulo": "Assalto a Bancos",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Guia para roubar bancos e maximizar lucros, incluindo cofres, caixas e depósitos.",
-  "resumo_original": "Learn how to rob banks in GTA 6 and steal up to $200,000 per bank robbery.",
-  "passos": [
-   "Esgueire-se para dentro do banco",
-   "Roube os caixas",
-   "Obtenha o código do cofre para roubá-lo",
-   "Roube o cofre principal e as caixas de depósito de segurança",
-   "Fuja da polícia"
-  ],
-  "locais": [
-   {
-    "nome": "Lombank",
-    "onde": "Downtown",
-    "detalhe": "Local do assalto de exemplo no vídeo"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 140000,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=in0rg1FNcGA",
-    "autor": "Vice City Dispatch",
-    "titulo": "15 Ways to Make Money in GTA 6, Ranked Worst to Best",
-    "video_id": "in0rg1FNcGA",
-    "imagem": "https://i.ytimg.com/vi/in0rg1FNcGA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
-    "video_id": "5IAL9lWCN-A",
-    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=LSBjOyZpSTg",
-    "autor": "Hazard",
-    "titulo": "The ONLY Bank Robbery Guide You'll EVER Need in GTA 6 (No BS Guide)",
-    "video_id": "LSBjOyZpSTg",
-    "imagem": "https://i.ytimg.com/vi/LSBjOyZpSTg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=3mbhwpJD3Xc",
-    "autor": "Hazard",
-    "titulo": "The BEST Ways to Make Money in EVERY CHAPTER of GTA 6 (Ultimate Money Guide)",
-    "video_id": "3mbhwpJD3Xc",
-    "imagem": "https://i.ytimg.com/vi/3mbhwpJD3Xc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RGVTcvbi_0M",
-    "autor": "Misleading",
-    "titulo": "How to Rob Banks in GTA 6! $126,900 Heist Guide",
-    "video_id": "RGVTcvbi_0M",
-    "imagem": "https://i.ytimg.com/vi/RGVTcvbi_0M/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ZRtV2PTZG2s",
-    "autor": "IKONation",
-    "titulo": "Here's the EASIEST way to rob LARGE BANKS in GTA 6!  #gta6 #gta #gaming #grandtheftauto",
-    "video_id": "ZRtV2PTZG2s",
-    "imagem": "https://i.ytimg.com/vi/ZRtV2PTZG2s/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=uGZ_gptlZEU",
-    "autor": "Sleepy Drago",
-    "titulo": "15 Advanced Bank Robbery Tips GTA 6 Doesn't Tell You",
-    "video_id": "uGZ_gptlZEU",
-    "imagem": "https://i.ytimg.com/vi/uGZ_gptlZEU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:04:35+00:00",
-  "atualizado": "2026-12-10T01:12:13+00:00",
-  "status": "confirmado"
  },
  {
   "id": "heist-estrategias-de-fuga",
@@ -55379,38 +55589,6 @@
   ],
   "criado": "2026-11-23T05:03:50+00:00",
   "atualizado": "2026-11-23T05:03:50+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-metodo-de-dinheiro-facil-inicio-do-jogo",
-  "titulo": "Método de dinheiro fácil (início do jogo)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para obter uma grande quantia de dinheiro rapidamente no início do jogo.",
-  "resumo_original": "This secret method gets you a TON of cash early in the game",
-  "passos": [
-   "Siga o método mencionado no vídeo (não detalhado na fonte)",
-   "Observe que o procedimento só pode ser realizado uma vez"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo curto que promete um 'método secreto', mas não mostra o local ou o passo a passo necessário para realizar a ação. Trata-se de um conteúdo sensacionalista (clickbait) comum em redes sociais.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=_Eo2i6Nl-7g",
-    "autor": "FlayHQ",
-    "titulo": "Get EASY Money FAST in GTA 6! (Secret Method)",
-    "video_id": "_Eo2i6Nl-7g",
-    "imagem": "https://i.ytimg.com/vi/_Eo2i6Nl-7g/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:03:42+00:00",
-  "atualizado": "2026-11-23T05:03:42+00:00",
   "status": "retido"
  },
  {
