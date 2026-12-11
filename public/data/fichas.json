@@ -1,5 +1,351 @@
 [
  {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltrar-se na organização de Kordell Grant",
+   "Coletar informações sobre a segurança",
+   "Executar o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-11T13:12:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-11T13:12:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-sinfrontera-national-bank",
+  "titulo": "Assalto ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
+  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
+  "passos": [
+   "Conectar-se com Raul Bautista em Vice City",
+   "Executar o planejamento da equipe",
+   "Realizar o assalto ao Sinfrontera National Bank"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Nicole_Park",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Nicole Park",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:38+00:00",
+  "atualizado": "2026-12-11T13:12:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-delights",
+  "titulo": "Roubo ao Delights",
+  "categoria": "heist",
+  "regiao": "Port Gellhorn",
+  "resumo": "Roubo a um estabelecimento local realizado com a ajuda de Vicki, uma dançarina do local.",
+  "resumo_original": "They begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
+  "passos": [
+   "Conheça Vicki no Delights",
+   "Planeje o roubo",
+   "Execute o assalto ao Delights"
+  ],
+  "locais": [
+   {
+    "nome": "Delights",
+    "onde": "Port Gellhorn",
+    "detalhe": "Clube frequentado por Vicki"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:38+00:00",
+  "atualizado": "2026-12-11T13:12:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-ocultas-em-gta-6",
+  "titulo": "Armas ocultas em GTA 6",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O vídeo menciona a existência de armas ocultas no jogo, mas não apresenta localizações específicas ou nomes dos itens.",
+  "resumo_original": "3 of the Best Hidden Weapons in GTA 6",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo do vídeo é puramente sensacionalista (clickbait); as imagens exibidas são de outros jogos ou edições, sem qualquer prova ou informação útil sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qgyZ1OSMdKo",
+    "autor": "Hazard",
+    "titulo": "3 of the Best Hidden Weapons in GTA 6",
+    "video_id": "qgyZ1OSMdKo",
+    "imagem": "https://i.ytimg.com/vi/qgyZ1OSMdKo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T13:12:52+00:00",
+  "atualizado": "2026-12-11T13:12:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-revolver-de-ouro-do-donnie",
+  "titulo": "Revolver de Ouro do Donnie",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma arma rara encontrada durante o Capítulo 1.",
+  "resumo_original": "Donnie’s Gold Revolver",
+  "passos": [
+   "Explore os locais de loot do Capítulo 1 para localizar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Locais de loot do Capítulo 1",
+    "onde": "",
+    "detalhe": "Item listado como parte dos colecionáveis e armas ocultas do capítulo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait sobre GTA 6; não há imagens de gameplay real ou localizações específicas confirmadas na fonte, tratando-se de especulação ou material não verificado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yGCkm80zXh8",
+    "autor": "Merch HD",
+    "titulo": "GTA 6 Chapter 1 – BEST Loot Locations, Hidden Weapons & ALL Collectibles Guide",
+    "video_id": "yGCkm80zXh8",
+    "imagem": "https://i.ytimg.com/vi/yGCkm80zXh8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T13:12:48+00:00",
+  "atualizado": "2026-12-11T13:12:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-daytona-abandonado",
+  "titulo": "Daytona Abandonado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um modelo clássico do Daytona escondido em um celeiro para ser restaurado.",
+  "resumo_original": "A barn-find Daytona.",
+  "passos": [
+   "Localize o celeiro onde o veículo está escondido",
+   "Interaja com o veículo para iniciar o processo de restauração"
+  ],
+  "locais": [
+   {
+    "nome": "Celeiro",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Localização específica não revelada no vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "não informado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra a localização real no mapa ou a gameplay da descoberta, tratando-se de conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=fVaXuK5uWRc",
+    "autor": "TheGTALobby",
+    "titulo": "How to Find 3 SECRET Abandoned Classics in GTA 6",
+    "video_id": "fVaXuK5uWRc",
+    "imagem": "https://i.ytimg.com/vi/fVaXuK5uWRc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T13:12:44+00:00",
+  "atualizado": "2026-12-11T13:12:44+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-viper-de-ferro-velho",
+  "titulo": "Viper de Ferro-Velho",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um modelo Viper localizado em um ferro-velho, disponível para recuperação.",
+  "resumo_original": "A junkyard Viper.",
+  "passos": [
+   "Dirija-se ao ferro-velho",
+   "Localize o veículo entre os destroços",
+   "Inicie a restauração"
+  ],
+  "locais": [
+   {
+    "nome": "Ferro-velho",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Localização específica não revelada no vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "não informado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não apresenta evidências visuais reais da localização ou do procedimento de coleta no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=fVaXuK5uWRc",
+    "autor": "TheGTALobby",
+    "titulo": "How to Find 3 SECRET Abandoned Classics in GTA 6",
+    "video_id": "fVaXuK5uWRc",
+    "imagem": "https://i.ytimg.com/vi/fVaXuK5uWRc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T13:12:44+00:00",
+  "atualizado": "2026-12-11T13:12:44+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-corvette-em-conteiner",
+  "titulo": "Corvette em Contêiner",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um Corvette clássico trancado dentro de um contêiner de transporte.",
+  "resumo_original": "A Corvette sealed inside a shipping container.",
+  "passos": [
+   "Encontre o contêiner de transporte",
+   "Abra o contêiner para acessar o veículo",
+   "Realize a restauração"
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner de transporte",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Localização específica não revelada no vídeo"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "não informado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é vago e não fornece provas visuais ou coordenadas de onde esses itens podem ser encontrados no mapa oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=fVaXuK5uWRc",
+    "autor": "TheGTALobby",
+    "titulo": "How to Find 3 SECRET Abandoned Classics in GTA 6",
+    "video_id": "fVaXuK5uWRc",
+    "imagem": "https://i.ytimg.com/vi/fVaXuK5uWRc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T13:12:44+00:00",
+  "atualizado": "2026-12-11T13:12:44+00:00",
+  "status": "retido"
+ },
+ {
   "id": "gun-lista-de-armas-de-gta-vi",
   "titulo": "Lista de Armas de GTA VI",
   "categoria": "gun",
@@ -4261,131 +4607,6 @@
   ],
   "criado": "2026-12-09T20:59:30+00:00",
   "atualizado": "2026-12-09T20:59:30+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltrar-se na organização de Kordell Grant",
-   "Coletar informações sobre a segurança",
-   "Executar o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-09T17:23:04+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-09T17:23:04+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-sinfrontera-national-bank",
-  "titulo": "Assalto ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
-  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
-  "passos": [
-   "Conectar-se com Raul Bautista em Vice City",
-   "Executar o planejamento da equipe",
-   "Realizar o assalto ao Sinfrontera National Bank"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Nicole_Park",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Nicole Park",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:38+00:00",
-  "atualizado": "2026-12-09T17:23:04+00:00",
   "status": "retido"
  },
  {
@@ -21934,45 +22155,6 @@
   ],
   "criado": "2026-12-04T13:03:29+00:00",
   "atualizado": "2026-12-04T13:03:29+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-delights",
-  "titulo": "Roubo ao Delights",
-  "categoria": "heist",
-  "regiao": "Port Gellhorn",
-  "resumo": "Roubo a um estabelecimento local realizado com a ajuda de Vicki, uma dançarina do local.",
-  "resumo_original": "They begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
-  "passos": [
-   "Conheça Vicki no Delights",
-   "Planeje o roubo",
-   "Execute o assalto ao Delights"
-  ],
-  "locais": [
-   {
-    "nome": "Delights",
-    "onde": "Port Gellhorn",
-    "detalhe": "Clube frequentado por Vicki"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:38+00:00",
-  "atualizado": "2026-12-04T08:59:13+00:00",
   "status": "retido"
  },
  {
