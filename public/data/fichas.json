@@ -1,5 +1,861 @@
 [
  {
+  "id": "gun-lista-de-armas-de-gta-vi",
+  "titulo": "Lista de Armas de GTA VI",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Relação de armas de fogo, brancas e explosivos confirmados no jogo através de dados extraídos.",
+  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
+  "passos": [
+   "Consulte a lista de categorias como Pistolas, Revolveres, SMGs, Shotguns, Rifles e Armas Brancas."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-03T01:54:55+00:00",
+  "atualizado": "2026-12-11T05:27:44+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-duplicacao-de-bolsas",
+  "titulo": "Glitch de Dinheiro Infinito (Duplicação de Bolsas)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar bolsas e vendê-las repetidamente para obter dinheiro rápido no modo história.",
+  "resumo_original": "GTA 6 Money Glitch that you can use to get money fast in GTA VI and this can be done by anyone!",
+  "passos": [
+   "Prepare a duplicação das bolsas",
+   "Realize a duplicação para obter bolsas ilimitadas",
+   "Venda as bolsas utilizando o novo método apresentado"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "10-15 minutos",
+  "ganho": 2000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo clássico de clickbait. Como o GTA 6 ainda não foi lançado, o conteúdo é inteiramente falso e especulativo, utilizando imagens de outros jogos ou edições para enganar o espectador.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JJQQj0DS9Zs",
+    "autor": "Obese Giraffe",
+    "titulo": "New GTA 6 MONEY GLITCH (AFTER PATCH) - Unlimited Money!",
+    "video_id": "JJQQj0DS9Zs",
+    "imagem": "https://i.ytimg.com/vi/JJQQj0DS9Zs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qKh5NRT2f5A",
+    "autor": "Silent Nine",
+    "titulo": "NEW GTA 6 UNLIMITED MONEY GLITCH AFTER PATCH! EASY MILLION DOLLAR GLITCH CAR DUPLICATION!",
+    "video_id": "qKh5NRT2f5A",
+    "imagem": "https://i.ytimg.com/vi/qKh5NRT2f5A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-zWSIkKZ3SI",
+    "autor": "M4nTo",
+    "titulo": "NOVO GLITCH de DINHEIRO INFINITO no GTA 6! MUITO FÁCIL! GANHE MILHÕES!",
+    "video_id": "-zWSIkKZ3SI",
+    "imagem": "https://i.ytimg.com/vi/-zWSIkKZ3SI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T10:25:10+00:00",
+  "atualizado": "2026-12-11T05:27:31+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-ao-cofre-do-lombank-downtown",
+  "titulo": "Assalto ao Cofre do Lombank Downtown",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Realize um assalto solo ao cofre de segurança máxima do Lombank Downtown para obter mais de $210 mil, focando em uma abordagem calma e sem pressa.",
+  "resumo_original": "Solo heist at the high-security Lombank Downtown vault for over $210K with a calmer approach.",
+  "passos": [
+   "Prepare o assalto sem truques adicionais.",
+   "Evite correr desnecessariamente para não atrair a polícia.",
+   "Colete os itens de valor de forma organizada dentro do cofre."
+  ],
+  "locais": [
+   {
+    "nome": "Lombank Downtown",
+    "onde": "Vice City",
+    "detalhe": "Banco com cofre de segurança máxima."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 210000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo parece ser um conteúdo especulativo ou baseado em mods/versões de GTA V, já que GTA 6 ainda não foi lançado. Não há provas concretas de que este local ou mecânica existam no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ad0ujb_wCXM",
+    "autor": "GameCraft",
+    "titulo": "Solo GTA 6 Bank Vault Heist Where Nobody Can Interrupt Me",
+    "video_id": "ad0ujb_wCXM",
+    "imagem": "https://i.ytimg.com/vi/ad0ujb_wCXM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:27:09+00:00",
+  "atualizado": "2026-12-11T05:27:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-customizados-em-locais-secretos",
+  "titulo": "Carros customizados em locais secretos",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo promete mostrar 4 locais secretos para encontrar carros customizados únicos no GTA 6, mas não apresenta as localizações ou os métodos no conteúdo fornecido.",
+  "resumo_original": "4 secret locations to find awesome custom unique cars in GTA 6.",
+  "passos": [
+   "O vídeo não fornece passos ou localizações específicas."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Não especificado",
+    "detalhe": "O autor do vídeo não mostra ou descreve os locais no conteúdo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de redes sociais ('clickbait') que não cumpre o que promete no título, não exibindo as localizações mencionadas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yZ8S99Gz6NQ",
+    "autor": "GioDrives",
+    "titulo": "4 SECRET LOCATIONS TO FIND CUSTOM CARS ✅ #gta6 #gtavi #gta6clips",
+    "video_id": "yZ8S99Gz6NQ",
+    "imagem": "https://i.ytimg.com/vi/yZ8S99Gz6NQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:27:01+00:00",
+  "atualizado": "2026-12-11T05:27:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-loot-na-cachoeira",
+  "titulo": "Loot na Cachoeira",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização de um item de saque escondido atrás de uma cachoeira.",
+  "resumo_original": "Secret waterfall loot location.",
+  "passos": [
+   "Vá até a área da cachoeira",
+   "Procure o item de loot no caminho de madeira atrás da queda d'água"
+  ],
+  "locais": [
+   {
+    "nome": "Cachoeira",
+    "onde": "Leonida",
+    "detalhe": "Caminho de madeira atrás da queda d'água"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é genérico e não apresenta imagens comprovadas de gameplay real do GTA 6, tratando-se de conteúdo especulativo ou clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_rlszEJDsCk",
+    "autor": "Ultimate Survival",
+    "titulo": "SECRET Waterfall Loot Location in GTA 6!",
+    "video_id": "_rlszEJDsCk",
+    "imagem": "https://i.ytimg.com/vi/_rlszEJDsCk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:51+00:00",
+  "atualizado": "2026-12-11T05:26:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-smokescreen-carbon-rs",
+  "titulo": "Smokescreen Carbon RS",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Motocicleta ou carro esportivo escondido em contêiner.",
+  "resumo_original": "Smokescreen Carbon RS inside a container.",
+  "passos": [
+   "Use a ferramenta de corte (Cut-Off Tool) no contêiner.",
+   "Realize o registro do veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner bloqueado",
+    "onde": "Leonida",
+    "detalhe": "Localização conforme mapa no vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Fonte de baixa confiabilidade.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v3GgAFh37H4",
+    "autor": "Misleading",
+    "titulo": "5 GTA 6 Crates You NEED to Open! Hidden Cars & Weapons",
+    "video_id": "v3GgAFh37H4",
+    "imagem": "https://i.ytimg.com/vi/v3GgAFh37H4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
+    "autor": "Kody McHugh",
+    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
+    "video_id": "QNcVs7IJa8M",
+    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:51:48+00:00",
+  "atualizado": "2026-12-11T05:26:43+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-copperheads-w-14-rifle",
+  "titulo": "Copperheads W-14 Rifle",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Rifle com supressor encontrado em contêiner.",
+  "resumo_original": "Suppressed Rifle (Copperheads W-14)",
+  "passos": [
+   "Abra o contêiner #5 para obter a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner #5",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Contêiner 'Scoop' número 5."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não apresenta a localização, tratando-se apenas de uma lista de itens sem demonstração de como obtê-los.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
+    "autor": "Caspahz",
+    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
+    "video_id": "-3sXgmXlubI",
+    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
+    "autor": "Kody McHugh",
+    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
+    "video_id": "QNcVs7IJa8M",
+    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T20:38:19+00:00",
+  "atualizado": "2026-12-11T05:26:43+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-black-widow-emerus-supercarro",
+  "titulo": "Black Widow Emerus (Supercarro)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Supercarro gratuito encontrado em um contêiner 'Scoop'.",
+  "resumo_original": "Free Supercar (Black Widow Emerus)",
+  "passos": [
+   "Localize o contêiner #1 no mapa para obter o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner #1",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Procure pelo contêiner identificado no guia."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista sobre o GTA 6, que ainda não foi lançado. As informações e nomes de veículos parecem fictícios ou baseados em mods/especulação.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
+    "autor": "Kody McHugh",
+    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
+    "video_id": "QNcVs7IJa8M",
+    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:43+00:00",
+  "atualizado": "2026-12-11T05:26:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-mercenary-lmg-6-arma",
+  "titulo": "Mercenary LMG 6 (Arma)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Metralhadora leve única encontrada dentro de um contêiner.",
+  "resumo_original": "Unique LMG (Mercenary LMG 6)",
+  "passos": [
+   "Localize o contêiner #2 e abra-o para coletar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner #2",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Contêiner 'Scoop' número 2."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
+    "autor": "Kody McHugh",
+    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
+    "video_id": "QNcVs7IJa8M",
+    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:43+00:00",
+  "atualizado": "2026-12-11T05:26:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bullion-gauntlet-dodge-challenger",
+  "titulo": "Bullion Gauntlet (Dodge Challenger)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro modelo Dodge Challenger com listras douradas dentro de um contêiner.",
+  "resumo_original": "Gold-Stripe Dodge Challenger (Bullion Gauntlet)",
+  "passos": [
+   "Localize o contêiner #3 para obter o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner #3",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Contêiner 'Scoop' número 3."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
+    "autor": "Kody McHugh",
+    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
+    "video_id": "QNcVs7IJa8M",
+    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:43+00:00",
+  "atualizado": "2026-12-11T05:26:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-dinheiro-e-relogio-de-luxo",
+  "titulo": "Dinheiro e Relógio de Luxo",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Esconderijo contendo $10.000 e um relógio elegante.",
+  "resumo_original": "$10,000 Cash + Fancy Watch",
+  "passos": [
+   "Abra o contêiner #4 para coletar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner #4",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Contêiner 'Scoop' número 4."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 10000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
+    "autor": "Kody McHugh",
+    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
+    "video_id": "QNcVs7IJa8M",
+    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:43+00:00",
+  "atualizado": "2026-12-11T05:26:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-blue-drake-penumbra-eclipse-personalizado",
+  "titulo": "Blue Drake Penumbra (Eclipse Personalizado)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo Eclipse customizado encontrado em contêiner.",
+  "resumo_original": "Custom Eclipse (Blue Drake Penumbra)",
+  "passos": [
+   "Localize o contêiner #6 para obter o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner #6",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Contêiner 'Scoop' número 6."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
+    "autor": "Kody McHugh",
+    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
+    "video_id": "QNcVs7IJa8M",
+    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:43+00:00",
+  "atualizado": "2026-12-11T05:26:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pixel-elegy-skyline-personalizado",
+  "titulo": "Pixel Elegy (Skyline Personalizado)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo Skyline customizado encontrado em contêiner.",
+  "resumo_original": "Custom Skyline (Pixel Elegy)",
+  "passos": [
+   "Localize o contêiner #7 para obter o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner #7",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Contêiner 'Scoop' número 7."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
+    "autor": "Kody McHugh",
+    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
+    "video_id": "QNcVs7IJa8M",
+    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:43+00:00",
+  "atualizado": "2026-12-11T05:26:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-oubliette-coquette-64-corvette",
+  "titulo": "Oubliette Coquette ('64 Corvette)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo clássico Corvette ano '64 encontrado em contêiner.",
+  "resumo_original": "'64 Corvette (Oubliette Coquette)",
+  "passos": [
+   "Localize o contêiner #8 para obter o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner #8",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Contêiner 'Scoop' número 8."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
+    "autor": "Kody McHugh",
+    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
+    "video_id": "QNcVs7IJa8M",
+    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:43+00:00",
+  "atualizado": "2026-12-11T05:26:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-burning-cypher-bmw-m2",
+  "titulo": "Burning Cypher (BMW M2)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo BMW M2 encontrado em contêiner.",
+  "resumo_original": "BMW M2 (Burning Cypher)",
+  "passos": [
+   "Localize o contêiner #9 para obter o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner #9",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Contêiner 'Scoop' número 9."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
+    "autor": "Kody McHugh",
+    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
+    "video_id": "QNcVs7IJa8M",
+    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:43+00:00",
+  "atualizado": "2026-12-11T05:26:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-cuban-hermes-carro-classico-com-chamas",
+  "titulo": "Cuban Hermes (Carro Clássico com chamas)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro clássico decorado com chamas encontrado em contêiner.",
+  "resumo_original": "Classic Car with Flames (Cuban Hermes)",
+  "passos": [
+   "Localize o contêiner #11 para obter o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner #11",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Contêiner 'Scoop' número 11."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
+    "autor": "Kody McHugh",
+    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
+    "video_id": "QNcVs7IJa8M",
+    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:43+00:00",
+  "atualizado": "2026-12-11T05:26:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-boomer-launcher-arma-pesada",
+  "titulo": "Boomer Launcher (Arma Pesada)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lançador de explosivos em um cache de armas.",
+  "resumo_original": "Boomer Launcher (Weapons Cache)",
+  "passos": [
+   "Abra o contêiner #12 para coletar o lançador."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner #12",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Contêiner 'Scoop' número 12."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
+    "autor": "Kody McHugh",
+    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
+    "video_id": "QNcVs7IJa8M",
+    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:43+00:00",
+  "atualizado": "2026-12-11T05:26:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-murica-dominator",
+  "titulo": "Murica Dominator",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro com pintura da bandeira americana encontrado em contêiner.",
+  "resumo_original": "American Flag Car (Murica Dominator)",
+  "passos": [
+   "Localize o contêiner #13 para obter o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner #13",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Contêiner 'Scoop' número 13."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
+    "autor": "Kody McHugh",
+    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
+    "video_id": "QNcVs7IJa8M",
+    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:43+00:00",
+  "atualizado": "2026-12-11T05:26:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-stash-bag",
+  "titulo": "Glitch de Dinheiro Infinito (Stash Bag)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar o conteúdo da bolsa de espólios alternando entre os personagens Jason e Lucia.",
+  "resumo_original": "Glitch de dinheiro infinito ao duplicar a bolsa de espólios entre Jason e Lucia.",
+  "passos": [
+   "Posicione-se próximo a um veículo e utilize a cobertura.",
+   "Realize o comando de troca de bolsa entre Jason e Lucia sincronizando o timing exato para duplicar o valor."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um material sensacionalista que utiliza imagens de um jogo que ainda não foi lançado (GTA 6), tratando-se de conteúdo especulativo ou fake.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kryAseu3Rgk",
+    "autor": "Bosco Play",
+    "titulo": "NOVO GLITCH DA BOLSA de DINHEIRO INFINITO no GTA 6",
+    "video_id": "kryAseu3Rgk",
+    "imagem": "https://i.ytimg.com/vi/kryAseu3Rgk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pelgJuJSknM",
+    "autor": "Bubs",
+    "titulo": "UNSEEN *NEW* 600K/MIN! BETTER INFINITE GTA 6 MONEY GLITCH TO USE! 100% SUCCESS RATE! GTA 6 GLITCHES!",
+    "video_id": "pelgJuJSknM",
+    "imagem": "https://i.ytimg.com/vi/pelgJuJSknM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T05:33:41+00:00",
+  "atualizado": "2026-12-11T05:26:30+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-glitch-de-status-de-relacionamento-4-4",
+  "titulo": "Glitch de Status de Relacionamento 4/4",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Método para maximizar o status de relacionamento instantaneamente.",
+  "resumo_original": "INSTANT 4/4 RELATIONSHIP STATUS GLITCH",
+  "passos": [
+   "Acesse a seção de relacionamento conforme indicado no vídeo (timestamp 0:54).",
+   "Aplique o procedimento para forçar o status 4/4."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza clickbait comum sobre um jogo que ainda não está disponível para o público, sendo impossível verificar a veracidade.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pelgJuJSknM",
+    "autor": "Bubs",
+    "titulo": "UNSEEN *NEW* 600K/MIN! BETTER INFINITE GTA 6 MONEY GLITCH TO USE! 100% SUCCESS RATE! GTA 6 GLITCHES!",
+    "video_id": "pelgJuJSknM",
+    "imagem": "https://i.ytimg.com/vi/pelgJuJSknM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:30+00:00",
+  "atualizado": "2026-12-11T05:26:30+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecao-de-carros-do-wyman",
+  "titulo": "Coleção de Carros do Wyman",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Encontre e escaneie 15 carcaças de carros espalhadas pelo mapa para restaurar e desbloquear 6 veículos clássicos e recompensas exclusivas.",
+  "resumo_original": "Find and scan 15 car wreck locations to unlock and keep 6 classic vehicles through Wyman’s car collection.",
+  "passos": [
+   "Complete a missão 'Thrillbillies' após 'Coffee Break' no Capítulo 2.",
+   "Pegue o Vapid Dominator Buggy do Wyman na Paradise Garage para iniciar.",
+   "Use o aplicativo WAiNK para localizar e escanear as 15 carcaças.",
+   "Aguarde as mensagens de Wyman e realize os pagamentos via BuckMe.",
+   "Para um dos 'Kit Cars', é necessário o 'Cut-Off Tool' obtido no Capítulo 3."
+  ],
+  "locais": [
+   {
+    "nome": "Paradise Garage",
+    "onde": "",
+    "detalhe": "Local onde o Vapid Dominator Buggy é coletado para iniciar a busca."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Longa duração",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tG-mZ1tE7sQ",
+    "autor": "Mr Lawrence",
+    "titulo": "GTA 6: ALL 5 Classic Car Locations (How To Complete Wymans Car Collection)",
+    "video_id": "tG-mZ1tE7sQ",
+    "imagem": "https://i.ytimg.com/vi/tG-mZ1tE7sQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TMWVqx3xUs4",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - All 15 Wyman Car Wreck Locations & Rewards! (Ultimate Edition)",
+    "video_id": "TMWVqx3xUs4",
+    "imagem": "https://i.ytimg.com/vi/TMWVqx3xUs4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T16:57:23+00:00",
+  "atualizado": "2026-12-11T05:26:26+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-localizacao-de-crate-raro",
+  "titulo": "Localização de Crate Raro",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização de um contêiner (crate) que pode conter itens de saque raros.",
+  "resumo_original": "New rare loot location",
+  "passos": [
+   "Localize o contêiner amarelo em uma área arborizada."
+  ],
+  "locais": [
+   {
+    "nome": "Crate Raro",
+    "onde": "Desconhecido",
+    "detalhe": "Um contêiner de carga amarelo com a inscrição 'SCHIP'."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é vago e não fornece coordenadas ou contexto geográfico sobre a localização real do objeto, tratando-se de um conteúdo sensacionalista.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ledu77b_aXo",
+    "autor": "Gfreezy",
+    "titulo": "NEW rare loot location you don’t want to miss! GTA 6",
+    "video_id": "ledu77b_aXo",
+    "imagem": "https://i.ytimg.com/vi/ledu77b_aXo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:19+00:00",
+  "atualizado": "2026-12-11T05:26:19+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-exploit-de-dinheiro-infinito",
   "titulo": "Exploit de Dinheiro Infinito",
   "categoria": "heist",
@@ -1847,44 +2703,6 @@
   ],
   "criado": "2026-12-10T21:01:01+00:00",
   "atualizado": "2026-12-10T21:01:01+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-stash-bag",
-  "titulo": "Glitch de Dinheiro Infinito (Stash Bag)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar o conteúdo da bolsa de espólios alternando entre os personagens Jason e Lucia.",
-  "resumo_original": "Glitch de dinheiro infinito ao duplicar a bolsa de espólios entre Jason e Lucia.",
-  "passos": [
-   "Posicione-se próximo a um veículo e utilize a cobertura.",
-   "Realize o comando de troca de bolsa entre Jason e Lucia sincronizando o timing exato para duplicar o valor."
-  ],
-  "locais": [
-   {
-    "nome": "",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Variável",
-  "ganho": 999999,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um material sensacionalista que utiliza imagens de um jogo que ainda não foi lançado (GTA 6), tratando-se de conteúdo especulativo ou fake.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kryAseu3Rgk",
-    "autor": "Bosco Play",
-    "titulo": "NOVO GLITCH DA BOLSA de DINHEIRO INFINITO no GTA 6",
-    "video_id": "kryAseu3Rgk",
-    "imagem": "https://i.ytimg.com/vi/kryAseu3Rgk/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-10T05:33:41+00:00",
-  "atualizado": "2026-12-10T05:33:41+00:00",
   "status": "retido"
  },
  {
@@ -4692,47 +5510,6 @@
   "criado": "2026-11-29T04:57:59+00:00",
   "atualizado": "2026-12-09T05:20:37+00:00",
   "status": "confirmado"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-duplicacao-de-bolsas",
-  "titulo": "Glitch de Dinheiro Infinito (Duplicação de Bolsas)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar bolsas e vendê-las repetidamente para obter dinheiro rápido no modo história.",
-  "resumo_original": "GTA 6 Money Glitch that you can use to get money fast in GTA VI and this can be done by anyone!",
-  "passos": [
-   "Prepare a duplicação das bolsas",
-   "Realize a duplicação para obter bolsas ilimitadas",
-   "Venda as bolsas utilizando o novo método apresentado"
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "10-15 minutos",
-  "ganho": 2000000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um exemplo clássico de clickbait. Como o GTA 6 ainda não foi lançado, o conteúdo é inteiramente falso e especulativo, utilizando imagens de outros jogos ou edições para enganar o espectador.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=JJQQj0DS9Zs",
-    "autor": "Obese Giraffe",
-    "titulo": "New GTA 6 MONEY GLITCH (AFTER PATCH) - Unlimited Money!",
-    "video_id": "JJQQj0DS9Zs",
-    "imagem": "https://i.ytimg.com/vi/JJQQj0DS9Zs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=qKh5NRT2f5A",
-    "autor": "Silent Nine",
-    "titulo": "NEW GTA 6 UNLIMITED MONEY GLITCH AFTER PATCH! EASY MILLION DOLLAR GLITCH CAR DUPLICATION!",
-    "video_id": "qKh5NRT2f5A",
-    "imagem": "https://i.ytimg.com/vi/qKh5NRT2f5A/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-02T10:25:10+00:00",
-  "atualizado": "2026-12-09T05:20:28+00:00",
-  "status": "aguardando"
  },
  {
   "id": "farm-glitch-de-duplicacao-de-carros-e-dinheiro-infinito",
@@ -10380,37 +11157,6 @@
   "criado": "2026-12-07T20:48:54+00:00",
   "atualizado": "2026-12-07T20:48:54+00:00",
   "status": "retido"
- },
- {
-  "id": "gun-lista-de-armas-de-gta-vi",
-  "titulo": "Lista de Armas de GTA VI",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Relação de armas de fogo, brancas e explosivos confirmados no jogo através de dados extraídos.",
-  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
-  "passos": [
-   "Consulte a lista de categorias como Pistolas, Revolveres, SMGs, Shotguns, Rifles e Armas Brancas."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-03T01:54:55+00:00",
-  "atualizado": "2026-12-07T09:20:36+00:00",
-  "status": "confirmado"
  },
  {
   "id": "heist-assalto-ao-banco-capitulo-3",
@@ -20643,44 +21389,6 @@
   ],
   "criado": "2026-12-04T16:52:10+00:00",
   "atualizado": "2026-12-04T16:52:10+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-smokescreen-carbon-rs",
-  "titulo": "Smokescreen Carbon RS",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Motocicleta ou carro esportivo escondido em contêiner.",
-  "resumo_original": "Smokescreen Carbon RS inside a container.",
-  "passos": [
-   "Use a ferramenta de corte (Cut-Off Tool) no contêiner.",
-   "Realize o registro do veículo."
-  ],
-  "locais": [
-   {
-    "nome": "Contêiner bloqueado",
-    "onde": "Leonida",
-    "detalhe": "Localização conforme mapa no vídeo"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Rápido",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Fonte de baixa confiabilidade.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=v3GgAFh37H4",
-    "autor": "Misleading",
-    "titulo": "5 GTA 6 Crates You NEED to Open! Hidden Cars & Weapons",
-    "video_id": "v3GgAFh37H4",
-    "imagem": "https://i.ytimg.com/vi/v3GgAFh37H4/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-04T16:51:48+00:00",
-  "atualizado": "2026-12-04T16:51:48+00:00",
   "status": "retido"
  },
  {
@@ -37023,35 +37731,6 @@
   "status": "retido"
  },
  {
-  "id": "gun-copperheads-w-14-rifle",
-  "titulo": "Copperheads W-14 Rifle",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Rifle silenciado de elite com dano superior à versão padrão.",
-  "resumo_original": "Silenced elite rifle with higher damage than standard version.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo não apresenta a localização, tratando-se apenas de uma lista de itens sem demonstração de como obtê-los.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
-    "autor": "Caspahz",
-    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
-    "video_id": "-3sXgmXlubI",
-    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T20:38:19+00:00",
-  "atualizado": "2026-11-28T20:38:19+00:00",
-  "status": "retido"
- },
- {
   "id": "gun-la-polilla-negra-vf-g1-assault-rifle",
   "titulo": "La Polilla Negra VF-G1 Assault Rifle",
   "categoria": "gun",
@@ -42204,39 +42883,6 @@
   "criado": "2026-11-26T16:57:46+00:00",
   "atualizado": "2026-11-26T16:57:46+00:00",
   "status": "retido"
- },
- {
-  "id": "col-colecao-de-carros-do-wyman",
-  "titulo": "Coleção de Carros do Wyman",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Complete a coleção de 5 carros clássicos restaurando peças espalhadas pelo mapa para liberar recompensas.",
-  "resumo_original": "Complete Wyman's Car Collection by finding hidden car parts and restoring 5 classic vehicles.",
-  "passos": [
-   "Inicie a missão no Capítulo 2",
-   "Encontre todas as 15 partes de carros espalhadas pelo mapa",
-   "Restaure os 5 veículos clássicos"
-  ],
-  "locais": [],
-  "dificuldade": 3,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tG-mZ1tE7sQ",
-    "autor": "Mr Lawrence",
-    "titulo": "GTA 6: ALL 5 Classic Car Locations (How To Complete Wymans Car Collection)",
-    "video_id": "tG-mZ1tE7sQ",
-    "imagem": "https://i.ytimg.com/vi/tG-mZ1tE7sQ/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T16:57:23+00:00",
-  "atualizado": "2026-11-26T16:57:23+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-transgressor",
