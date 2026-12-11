@@ -1,5 +1,405 @@
 [
  {
+  "id": "car-carro-raro-1",
+  "titulo": "Carro Raro 1",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Localização de um veículo raro na região de Port Gellhorn.",
+  "resumo_original": "Localização de um veículo raro na região de Port Gellhorn.",
+  "passos": [
+   "Vá até a marcação de tempo 0:20 no vídeo para identificar o local."
+  ],
+  "locais": [
+   {
+    "nome": "Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de especulação/clickbait sobre GTA 6, utilizando imagens genéricas de outros jogos ou mods sem comprovação real de jogabilidade ou localização confirmada no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AjY94rEYk3I",
+    "autor": "Efieni",
+    "titulo": "4 Localizações de CARROS RAROS Encondidos no GTA 6!",
+    "video_id": "AjY94rEYk3I",
+    "imagem": "https://i.ytimg.com/vi/AjY94rEYk3I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hfEP0oi3ras",
+    "autor": "Lukster",
+    "titulo": "5 BEST Ways to Make Money FAST in GTA 6!",
+    "video_id": "hfEP0oi3ras",
+    "imagem": "https://i.ytimg.com/vi/hfEP0oi3ras/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_847P3PN4_M",
+    "autor": "Belotteplayers ",
+    "titulo": "GTA 6 Localização do Carro Raro Onde Achar no GTA 6 Carro Raro do GTA 6",
+    "video_id": "_847P3PN4_M",
+    "imagem": "https://i.ytimg.com/vi/_847P3PN4_M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T04:59:22+00:00",
+  "atualizado": "2026-12-11T20:59:38+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-suv-esportivo-inspirado-na-lamborghini-urus",
+  "titulo": "SUV esportivo (inspirado na Lamborghini Urus)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um veículo raro e esportivo de alto desempenho para adicionar à sua garagem.",
+  "resumo_original": "Um SUV esportivo com visual incrível e que merece um lugar na sua garagem!",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Localização não revelada",
+    "onde": "",
+    "detalhe": "O vídeo não exibe o mapa ou as instruções para encontrar o veículo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é vago, sensacionalista e não apresenta a localização ou método de obtenção do carro, servindo apenas como conteúdo promocional para o canal.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AdTUjxCVbNk",
+    "autor": "Olv",
+    "titulo": "ESSE CARRO ESCONDE UM SEGREDO - GTA 6",
+    "video_id": "AdTUjxCVbNk",
+    "imagem": "https://i.ytimg.com/vi/AdTUjxCVbNk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T20:59:34+00:00",
+  "atualizado": "2026-12-11T20:59:34+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-missao-de-abducao-por-ovnis",
+  "titulo": "Missão de Abdução por OVNIs",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma linha de missões opcional envolvendo a investigação de OVNIs, resolução de quebra-cabeças e resgate de um aliado.",
+  "resumo_original": "The UFO Abduction questline is one of the coolest optional missions in GTA 6.",
+  "passos": [
+   "Encontre o carro para iniciar a missão",
+   "Avance pelos estágios (Parte 2)",
+   "Atravesse a câmara de ovos",
+   "Resolva códigos de teclado e painéis de luz",
+   "Complete os quebra-cabeças das portas",
+   "Escolte o aliado para fora da instalação"
+  ],
+  "locais": [
+   {
+    "nome": "Instalação Secreta",
+    "onde": "Desconhecido",
+    "detalhe": "Localização revelada após despertar na missão"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TVXRxHVVOiA",
+    "autor": "IGN",
+    "titulo": "GTA 6 - UFO Abduction Mission Guide (All Puzzle Solutions)",
+    "video_id": "TVXRxHVVOiA",
+    "imagem": "https://i.ytimg.com/vi/TVXRxHVVOiA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T20:59:29+00:00",
+  "atualizado": "2026-12-11T20:59:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-duplicacao-de-bolsas",
+  "titulo": "Glitch de Dinheiro Infinito (Duplicação de Bolsas)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar bolsas e vendê-las repetidamente para obter dinheiro rápido no modo história.",
+  "resumo_original": "GTA 6 Money Glitch that you can use to get money fast in GTA VI and this can be done by anyone!",
+  "passos": [
+   "Prepare a duplicação das bolsas",
+   "Realize a duplicação para obter bolsas ilimitadas",
+   "Venda as bolsas utilizando o novo método apresentado"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "10-15 minutos",
+  "ganho": 2000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo clássico de clickbait. Como o GTA 6 ainda não foi lançado, o conteúdo é inteiramente falso e especulativo, utilizando imagens de outros jogos ou edições para enganar o espectador.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JJQQj0DS9Zs",
+    "autor": "Obese Giraffe",
+    "titulo": "New GTA 6 MONEY GLITCH (AFTER PATCH) - Unlimited Money!",
+    "video_id": "JJQQj0DS9Zs",
+    "imagem": "https://i.ytimg.com/vi/JJQQj0DS9Zs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qKh5NRT2f5A",
+    "autor": "Silent Nine",
+    "titulo": "NEW GTA 6 UNLIMITED MONEY GLITCH AFTER PATCH! EASY MILLION DOLLAR GLITCH CAR DUPLICATION!",
+    "video_id": "qKh5NRT2f5A",
+    "imagem": "https://i.ytimg.com/vi/qKh5NRT2f5A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-zWSIkKZ3SI",
+    "autor": "M4nTo",
+    "titulo": "NOVO GLITCH de DINHEIRO INFINITO no GTA 6! MUITO FÁCIL! GANHE MILHÕES!",
+    "video_id": "-zWSIkKZ3SI",
+    "imagem": "https://i.ytimg.com/vi/-zWSIkKZ3SI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=99jiMyiXQJs",
+    "autor": "G6X",
+    "titulo": "GTA 6’s NEW Unlimited Money Glitch! (Post-Patch $1,000,000 Method) 💸🔥",
+    "video_id": "99jiMyiXQJs",
+    "imagem": "https://i.ytimg.com/vi/99jiMyiXQJs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T10:25:10+00:00",
+  "atualizado": "2026-12-11T20:59:26+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-cartas-colecionaveis-em-capri",
+  "titulo": "Cartas Colecionáveis em Capri",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Guia para localizar todas as cartas colecionáveis escondidas na região de Capri.",
+  "resumo_original": "All Capri Collectable Cards Locations nice and clear to follow!!",
+  "passos": [
+   "Siga as indicações visuais do vídeo para localizar as cartas espalhadas pela região de Capri."
+  ],
+  "locais": [
+   {
+    "nome": "Capri",
+    "onde": "Região de Capri",
+    "detalhe": "Consulte o mapa apresentado no vídeo para os pontos exatos de cada carta."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BtQKPtnFQ_8",
+    "autor": "JustGamingFella",
+    "titulo": "Gta 6 All CAPRI Collectable Card Locations #18",
+    "video_id": "BtQKPtnFQ_8",
+    "imagem": "https://i.ytimg.com/vi/BtQKPtnFQ_8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T20:59:21+00:00",
+  "atualizado": "2026-12-11T20:59:21+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-equipamento-de-mergulho-scuba-gear",
+  "titulo": "Equipamento de Mergulho (Scuba Gear)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Item essencial para explorar as profundezas e alcançar os 33 pontos de descoberta subaquáticos.",
+  "resumo_original": "Scuba gear location to reach deeper underwater locations.",
+  "passos": [
+   "Localize o equipamento de mergulho",
+   "Equipe-o para permitir o mergulho em locais de grande profundidade"
+  ],
+  "locais": [
+   {
+    "nome": "Equipamento de Mergulho",
+    "onde": "Oceano",
+    "detalhe": "Localização específica não detalhada no texto base"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8qb4_-rnmnE",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - All Underwater Discoveries Locations Guide",
+    "video_id": "8qb4_-rnmnE",
+    "imagem": "https://i.ytimg.com/vi/8qb4_-rnmnE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=G6c_6uRzW-8",
+    "autor": "Gaming With Josie",
+    "titulo": "GTA 6 All 33 Underwater Discoveries (Every Location Guide)",
+    "video_id": "G6c_6uRzW-8",
+    "imagem": "https://i.ytimg.com/vi/G6c_6uRzW-8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:11:38+00:00",
+  "atualizado": "2026-12-11T20:59:17+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-descobertas-subaquaticas",
+  "titulo": "Descobertas Subaquáticas",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Coleção de 33 pontos de interesse submersos espalhados por Leonida, necessários para atingir 100% de conclusão do jogo.",
+  "resumo_original": "33 underwater points of interest for 100% completion.",
+  "passos": [
+   "Obtenha o equipamento de mergulho (scuba gear) para acessar áreas profundas",
+   "Explore o oceano para localizar naufrágios, submarinos, aviões e estruturas como a Escultura Kraken"
+  ],
+  "locais": [
+   {
+    "nome": "Locais Subaquáticos",
+    "onde": "Oceano ao redor de Leonida",
+    "detalhe": "Inclui navios naufragados, submarinos, aviões de caça, helicópteros, instalações BURG e a Escultura Kraken"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo sem evidências visuais de gameplay verificável.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cGz3bJ9tlK0",
+    "autor": "Robbin Rams",
+    "titulo": "GTA 6 Hidden Places & Secret Locations (GTA 6 Hidden Locations)",
+    "video_id": "cGz3bJ9tlK0",
+    "imagem": "https://i.ytimg.com/vi/cGz3bJ9tlK0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=G6c_6uRzW-8",
+    "autor": "Gaming With Josie",
+    "titulo": "GTA 6 All 33 Underwater Discoveries (Every Location Guide)",
+    "video_id": "G6c_6uRzW-8",
+    "imagem": "https://i.ytimg.com/vi/G6c_6uRzW-8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T00:57:58+00:00",
+  "atualizado": "2026-12-11T20:59:17+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-estilos-de-revista",
+  "titulo": "Colecionáveis: Estilos de Revista",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 45 revistas espalhadas por Leonida que desbloqueiam personalizações como cabelos, maquiagem, pelos faciais e tatuagens para Jason e Lucia.",
+  "resumo_original": "There are 45 Magazine Styles hidden across Leonida in Grand Theft Auto 6. Finding these magazines contributes to your Discovered Styles collection progress and unlocks brand-new character customization options.",
+  "passos": [
+   "Explore o mapa de Leonida para encontrar as 45 revistas coletáveis.",
+   "Ao encontrar uma revista, o item correspondente (cabelo, maquiagem ou tatuagem) será desbloqueado no menu de personalização."
+  ],
+  "locais": [
+   {
+    "nome": "Mapa de Leonida",
+    "onde": "Vários locais",
+    "detalhe": "Existem 15 revistas de maquiagem/cabelo para Lucia, 13 de cabelo/pelos faciais para Jason e 17 de tatuagens."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9MSP8l0S0wQ",
+    "autor": "IGN",
+    "titulo": "GTA 6: All 45 Magazine Locations – Unlock Hidden Hairstyles, Makeup, and Tattoos",
+    "video_id": "9MSP8l0S0wQ",
+    "imagem": "https://i.ytimg.com/vi/9MSP8l0S0wQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T20:58:19+00:00",
+  "atualizado": "2026-12-11T20:58:19+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-cartas-colecionaveis-los-santos-panic",
+  "titulo": "Cartas Colecionáveis - Los Santos Panic",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colete todos os 24 cards de basquete espalhados pelo mapa para progredir rumo aos 100% de conclusão do jogo.",
+  "resumo_original": "Collect all 24 Los Santos Panic basketball cards scattered across the map so you can complete the set and work toward 100% completion.",
+  "passos": [
+   "Procure pelos 24 cards colecionáveis espalhados pelo mapa do jogo.",
+   "Colete todos os itens para completar o conjunto."
+  ],
+  "locais": [
+   {
+    "nome": "Mapa de Leonida",
+    "onde": "Espalhados pelo cenário",
+    "detalhe": "Localizações exatas não detalhadas no texto/miniatura."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=avbmQs-FPHc",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Los Santos Panic - All Collectible Cards Locations Guide",
+    "video_id": "avbmQs-FPHc",
+    "imagem": "https://i.ytimg.com/vi/avbmQs-FPHc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RZLlVqXx_iM",
+    "autor": "PokeCam",
+    "titulo": "GTA 6 - All 24 Los Santos Panic Collectible Cards - Full Locations Guide",
+    "video_id": "RZLlVqXx_iM",
+    "imagem": "https://i.ytimg.com/vi/RZLlVqXx_iM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:49:36+00:00",
+  "atualizado": "2026-12-11T20:58:15+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "farm-glitch-de-dinheiro-infinito-com-bolsas-de-stash",
   "titulo": "Glitch de Dinheiro Infinito com Bolsas de Stash",
   "categoria": "farm",
@@ -723,55 +1123,6 @@
   ],
   "criado": "2026-12-03T01:54:55+00:00",
   "atualizado": "2026-12-11T05:27:44+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-duplicacao-de-bolsas",
-  "titulo": "Glitch de Dinheiro Infinito (Duplicação de Bolsas)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar bolsas e vendê-las repetidamente para obter dinheiro rápido no modo história.",
-  "resumo_original": "GTA 6 Money Glitch that you can use to get money fast in GTA VI and this can be done by anyone!",
-  "passos": [
-   "Prepare a duplicação das bolsas",
-   "Realize a duplicação para obter bolsas ilimitadas",
-   "Venda as bolsas utilizando o novo método apresentado"
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "10-15 minutos",
-  "ganho": 2000000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um exemplo clássico de clickbait. Como o GTA 6 ainda não foi lançado, o conteúdo é inteiramente falso e especulativo, utilizando imagens de outros jogos ou edições para enganar o espectador.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=JJQQj0DS9Zs",
-    "autor": "Obese Giraffe",
-    "titulo": "New GTA 6 MONEY GLITCH (AFTER PATCH) - Unlimited Money!",
-    "video_id": "JJQQj0DS9Zs",
-    "imagem": "https://i.ytimg.com/vi/JJQQj0DS9Zs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=qKh5NRT2f5A",
-    "autor": "Silent Nine",
-    "titulo": "NEW GTA 6 UNLIMITED MONEY GLITCH AFTER PATCH! EASY MILLION DOLLAR GLITCH CAR DUPLICATION!",
-    "video_id": "qKh5NRT2f5A",
-    "imagem": "https://i.ytimg.com/vi/qKh5NRT2f5A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-zWSIkKZ3SI",
-    "autor": "M4nTo",
-    "titulo": "NOVO GLITCH de DINHEIRO INFINITO no GTA 6! MUITO FÁCIL! GANHE MILHÕES!",
-    "video_id": "-zWSIkKZ3SI",
-    "imagem": "https://i.ytimg.com/vi/-zWSIkKZ3SI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-02T10:25:10+00:00",
-  "atualizado": "2026-12-11T05:27:31+00:00",
   "status": "confirmado"
  },
  {
@@ -4163,43 +4514,6 @@
   ],
   "dificuldade": 1,
   "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8qb4_-rnmnE",
-    "autor": "HarryNinetyFour",
-    "titulo": "GTA 6 - All Underwater Discoveries Locations Guide",
-    "video_id": "8qb4_-rnmnE",
-    "imagem": "https://i.ytimg.com/vi/8qb4_-rnmnE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-10T01:11:38+00:00",
-  "atualizado": "2026-12-10T01:11:38+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "col-equipamento-de-mergulho-scuba-gear",
-  "titulo": "Equipamento de Mergulho (Scuba Gear)",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Localização do equipamento necessário para realizar as explorações subaquáticas.",
-  "resumo_original": "Scuba Gear Location",
-  "passos": [
-   "Siga até a localização marcada no início do guia (0:00) para obter o equipamento de mergulho."
-  ],
-  "locais": [
-   {
-    "nome": "Local inicial de mergulho",
-    "onde": "Subaquático",
-    "detalhe": "Refira-se ao timestamp 0:00 do vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Curto",
   "ganho": 0,
   "spoiler": false,
   "confianca": "alta",
@@ -7628,43 +7942,6 @@
   "spoiler": false,
   "confianca": "baixa",
   "alerta": "O vídeo afirma encontrar locais 'sob o mapa', o que é comum em conteúdo especulativo de GTA antes do lançamento oficial.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=cGz3bJ9tlK0",
-    "autor": "Robbin Rams",
-    "titulo": "GTA 6 Hidden Places & Secret Locations (GTA 6 Hidden Locations)",
-    "video_id": "cGz3bJ9tlK0",
-    "imagem": "https://i.ytimg.com/vi/cGz3bJ9tlK0/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-09T00:57:58+00:00",
-  "atualizado": "2026-12-09T00:57:58+00:00",
-  "status": "retido"
- },
- {
-  "id": "col-descobertas-subaquaticas",
-  "titulo": "Descobertas Subaquáticas",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Locais secretos e descobertas localizadas no fundo do oceano ou áreas alagadas.",
-  "resumo_original": "Secret locations and discoveries found underwater.",
-  "passos": [
-   "Nade ou utilize veículos aquáticos para explorar áreas submersas"
-  ],
-  "locais": [
-   {
-    "nome": "Áreas subaquáticas",
-    "onde": "Oceano/Corpos d'água",
-    "detalhe": "Locais de exploração subaquática"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem evidências visuais de gameplay verificável.",
   "fontes": [
    {
     "tipo": "YouTube",
@@ -24005,51 +24282,6 @@
   "status": "retido"
  },
  {
-  "id": "car-carro-raro-1",
-  "titulo": "Carro Raro 1",
-  "categoria": "car",
-  "regiao": "Port Gellhorn",
-  "resumo": "Localização de um veículo raro na região de Port Gellhorn.",
-  "resumo_original": "Localização de um veículo raro na região de Port Gellhorn.",
-  "passos": [
-   "Vá até a marcação de tempo 0:20 no vídeo para identificar o local."
-  ],
-  "locais": [
-   {
-    "nome": "Port Gellhorn",
-    "onde": "Port Gellhorn",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata de especulação/clickbait sobre GTA 6, utilizando imagens genéricas de outros jogos ou mods sem comprovação real de jogabilidade ou localização confirmada no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=AjY94rEYk3I",
-    "autor": "Efieni",
-    "titulo": "4 Localizações de CARROS RAROS Encondidos no GTA 6!",
-    "video_id": "AjY94rEYk3I",
-    "imagem": "https://i.ytimg.com/vi/AjY94rEYk3I/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=hfEP0oi3ras",
-    "autor": "Lukster",
-    "titulo": "5 BEST Ways to Make Money FAST in GTA 6!",
-    "video_id": "hfEP0oi3ras",
-    "imagem": "https://i.ytimg.com/vi/hfEP0oi3ras/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T04:59:22+00:00",
-  "atualizado": "2026-12-03T21:45:18+00:00",
-  "status": "aguardando"
- },
- {
   "id": "farm-metodos-de-ganho-de-dinheiro-geral",
   "titulo": "Métodos de Ganho de Dinheiro (Geral)",
   "categoria": "farm",
@@ -27810,43 +28042,6 @@
   "criado": "2026-12-01T21:49:46+00:00",
   "atualizado": "2026-12-01T21:49:46+00:00",
   "status": "retido"
- },
- {
-  "id": "col-cartas-colecionaveis-los-santos-panic",
-  "titulo": "Cartas Colecionáveis - Los Santos Panic",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Coleção de 24 cartas de basquete do conjunto Los Santos Panic espalhadas pelo mapa de GTA 6.",
-  "resumo_original": "All Collectible Card Locations for the Los Santos Panic Collectible Cards Set.",
-  "passos": [
-   "Localize as 24 cartas individuais espalhadas pelo mundo do jogo seguindo os registros temporais do guia."
-  ],
-  "locais": [
-   {
-    "nome": "Conjunto Los Santos Panic",
-    "onde": "Diversos locais",
-    "detalhe": "Santiago Lopez (0:00), Marquise Bernard (0:22), Nikkander Orlov (Silver 0:45, Yellow 1:08, Purple 8:04), Jakob Markic (Purple 1:31, Silver 4:02, Yellow 10:02), Lloyd Robinson (2:01), Terrance Ericks (Gold 2:32, Bronze 5:27, Silver 7:31), Jackson Belton (3:35), Chibuike Bello (Silver 4:27, Gold 9:21, Bronze 12:05), Oluwa Mohammed (5:01), Damarion Carter (Purple 6:01, Silver 6:33, Yellow 8:32), Quinton Allen (Bronze 10:28, Silver 11:01, Gold 12:37), Carl Jump (11:39)."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=avbmQs-FPHc",
-    "autor": "HarryNinetyFour",
-    "titulo": "GTA 6 - Los Santos Panic - All Collectible Cards Locations Guide",
-    "video_id": "avbmQs-FPHc",
-    "imagem": "https://i.ytimg.com/vi/avbmQs-FPHc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T21:49:36+00:00",
-  "atualizado": "2026-12-01T21:49:36+00:00",
-  "status": "confirmado"
  },
  {
   "id": "farm-trafico-com-brian-s-boat-works-marina",
