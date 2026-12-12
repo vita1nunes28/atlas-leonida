@@ -1,5 +1,624 @@
 [
  {
+  "id": "farm-aplicativo-bancario-buckme",
+  "titulo": "Aplicativo Bancário BuckMe",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Ferramenta digital no celular para gerenciar finanças pessoais e poupança conjunta entre Jason e Lucia.",
+  "resumo_original": "BuckMe is a digital banking and payment application featured in Grand Theft Auto VI.",
+  "passos": [
+   "Acesse o aplicativo pelo celular no jogo.",
+   "Use o 'ATM Finder' no app para localizar caixas eletrônicos e depositar dinheiro vivo na conta corrente.",
+   "Transfira fundos para a 'Family Savings' usando a opção 'Buck Yourself'."
+  ],
+  "locais": [
+   {
+    "nome": "Agência Fleeca",
+    "onde": "Key Lento",
+    "detalhe": "Local onde Jason e Lucia abrem a conta inicialmente."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Disponível a partir do Capítulo 1",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/BuckMe",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "BuckMe",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-12T09:12:51+00:00",
+  "atualizado": "2026-12-12T20:55:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-farm-de-mercadorias",
+  "titulo": "Farm de mercadorias",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para coletar mercadorias repetidamente em uma localização específica para encher bolsas de espólios.",
+  "resumo_original": "Uma localização que permite farmar mercadorias repetidamente, facilitando muito o processo de encher nossas bolsas de espólios.",
+  "passos": [
+   "Localize o ponto de farm",
+   "Colete as mercadorias",
+   "Abasteça o veículo com as bolsas"
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Não especificado",
+    "detalhe": "O vídeo não fornece a localização no mapa ou instruções visuais claras."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, usa imagem genérica/editada (o GTA 6 ainda não foi lançado) e não apresenta nenhuma localização, método real ou prova de funcionamento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5Jh1wAWzL_U",
+    "autor": "Guedes Games",
+    "titulo": "NOVO GLITCH FARM INFINITO NO GTA 6!",
+    "video_id": "5Jh1wAWzL_U",
+    "imagem": "https://i.ytimg.com/vi/5Jh1wAWzL_U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T20:55:15+00:00",
+  "atualizado": "2026-12-12T20:55:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-localizacao-do-thrax",
+  "titulo": "Localização do Thrax",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "O supercarro Thrax pode ser encontrado no Spa Splendido, em Dalton Island.",
+  "resumo_original": "O Thrax fica escondido no Spa Splendido, na Dalton Island",
+  "passos": [
+   "Vá até Dalton Island",
+   "Entre no Spa Splendido e pegue o carro",
+   "Dirija até o porto",
+   "Suba o carro na balsa",
+   "Fuja da perseguição policial e guarde o carro na garagem"
+  ],
+  "locais": [
+   {
+    "nome": "Spa Splendido",
+    "onde": "Dalton Island",
+    "detalhe": "Local onde o veículo está estacionado"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de rede social sem comprovação factual de gameplay legítima de GTA VI, sendo possível tratar-se de mod ou jogo anterior.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=shTSoccIIGs",
+    "autor": "ClipadasUniversoGTAVI",
+    "titulo": "O SUPERCARRO MAIS RARO do GTA 6 está numa localização SECRETA 😱🏎️ #shorts",
+    "video_id": "shTSoccIIGs",
+    "imagem": "https://i.ytimg.com/vi/shTSoccIIGs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T20:55:08+00:00",
+  "atualizado": "2026-12-12T20:55:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-imponte-deluxo",
+  "titulo": "Imponte Deluxo",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo inspirado no DeLorean de De Volta para o Futuro, apresentado como um carro secreto e raro em GTA 6.",
+  "resumo_original": "Rare secret Back to the Future-style car in Grand Theft Auto VI.",
+  "passos": [
+   "Assista ao vídeo para tentar identificar a localização mencionada pelo autor."
+  ],
+  "locais": [
+   {
+    "nome": "Localização secreta do Deluxo",
+    "onde": "Não especificado",
+    "detalhe": "O vídeo não fornece um local ou método claro de obtenção do veículo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagem de capa sensacionalista (clickbait) e não apresenta evidências concretas ou localização confirmada dentro do jogo GTA 6, tratando-se apenas de especulação baseada em veículos de títulos anteriores.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DSePfg9dxNc",
+    "autor": "KingAlexHD",
+    "titulo": "How to Get RARE SECRET Back to the Future Car in GTA 6! (Deluxo Location)",
+    "video_id": "DSePfg9dxNc",
+    "imagem": "https://i.ytimg.com/vi/DSePfg9dxNc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T20:55:04+00:00",
+  "atualizado": "2026-12-12T20:55:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-esportivo-modelo-nao-identificado",
+  "titulo": "Carro Esportivo (Modelo não identificado)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo de cor azul capturado em exibição dentro de um ambiente fechado (garagem).",
+  "resumo_original": "Carro esportivo de cor azul.",
+  "passos": [
+   "Não informado"
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo consiste em uma única imagem estática de um veículo, sem mostrar a localização no mapa, o método de obtenção ou o nome do modelo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QKQW5JrzgXQ",
+    "autor": "CinhaX",
+    "titulo": "LOCALIZAÇÕES DE CARROS RAROS e BLINDADOS no GTA 6",
+    "video_id": "QKQW5JrzgXQ",
+    "imagem": "https://i.ytimg.com/vi/QKQW5JrzgXQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T20:55:00+00:00",
+  "atualizado": "2026-12-12T20:55:00+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-heist-do-capitulo-3",
+  "titulo": "Heist do Capítulo 3",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia para obter o final perfeito no roubo do Capítulo 3 em GTA 6.",
+  "resumo_original": "Get the PERFECT ending to the Chapter 3 heist in GTA 6.",
+  "passos": [
+   "Siga o procedimento específico de missão para garantir o desfecho ideal no Capítulo 3."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O conteúdo do vídeo/fonte não detalha o método ou localização específica, servindo apenas como uma chamada (clickbait) para o guia.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nqiNL2kGAF8",
+    "autor": "Legacy Gaming",
+    "titulo": "Get the PERFECT ending to the Chapter 3 heist in GTA 6. #gta6 #grandtheftauto6 #grandtheftauto",
+    "video_id": "nqiNL2kGAF8",
+    "imagem": "https://i.ytimg.com/vi/nqiNL2kGAF8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T20:54:56+00:00",
+  "atualizado": "2026-12-12T20:54:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-easter-egg-da-radio-circoloco-records",
+  "titulo": "Easter Egg da Rádio - CircoLoco Records",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma voz distorcida com instruções ocultas pode ser ouvida durante a música 'Rhythm of the Night' de Michael Bibi.",
+  "resumo_original": "A distorted voice buried in a song on CircoLoco Records Radio, and it sounds like it's giving you directions.",
+  "passos": [
+   "Sintonize na rádio CircoLoco Records no jogo.",
+   "Ouça atentamente a música 'Rhythm of the Night' de Michael Bibi para identificar a mensagem oculta."
+  ],
+  "locais": [
+   {
+    "nome": "CircoLoco Records Radio",
+    "onde": "Rádio do jogo",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O autor afirma ser uma teoria e um mistério não resolvido, sem confirmação oficial de funcionalidade ou recompensa no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3CwgNhQbplA",
+    "autor": "MrDalekJD",
+    "titulo": "GTA 6's BIGGEST UNSOLVED EASTER EGG Is Hiding On The Radio...",
+    "video_id": "3CwgNhQbplA",
+    "imagem": "https://i.ytimg.com/vi/3CwgNhQbplA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T20:54:52+00:00",
+  "atualizado": "2026-12-12T20:54:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-registros-da-torre-de-incendio-mount-kalaga",
+  "titulo": "Registros da Torre de Incêndio - Mount Kalaga",
+  "categoria": "col",
+  "regiao": "Mount Kalaga",
+  "resumo": "Registros encontrados em uma torre queimada em Mount Kalaga que podem estar conectados ao mistério do 'Gliding Man'.",
+  "resumo_original": "The Gliding Man logbooks and the burned tower.",
+  "passos": [
+   "Explore a torre de incêndio queimada em Mount Kalaga.",
+   "Procure pelos logbooks (diários de bordo) no local."
+  ],
+  "locais": [
+   {
+    "nome": "Torre de Incêndio",
+    "onde": "Mount Kalaga",
+    "detalhe": "Torre queimada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O autor vincula este local a um mistério especulativo ('Gliding Man') sem evidências concretas de conclusão.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3CwgNhQbplA",
+    "autor": "MrDalekJD",
+    "titulo": "GTA 6's BIGGEST UNSOLVED EASTER EGG Is Hiding On The Radio...",
+    "video_id": "3CwgNhQbplA",
+    "imagem": "https://i.ytimg.com/vi/3CwgNhQbplA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T20:54:52+00:00",
+  "atualizado": "2026-12-12T20:54:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-porta-misteriosa-de-dalton-island",
+  "titulo": "Porta Misteriosa de Dalton Island",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma porta em Dalton Island que permanece trancada e faz parte de uma série de mistérios interligados.",
+  "resumo_original": "Visit the door on Dalton Island that won't open.",
+  "passos": [
+   "Vá até a ilha de Dalton Island.",
+   "Procure pela porta específica que não abre."
+  ],
+  "locais": [
+   {
+    "nome": "Dalton Island",
+    "onde": "Mapa do jogo",
+    "detalhe": "Porta que não abre"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A importância desta porta é puramente especulativa dentro da teoria apresentada no vídeo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3CwgNhQbplA",
+    "autor": "MrDalekJD",
+    "titulo": "GTA 6's BIGGEST UNSOLVED EASTER EGG Is Hiding On The Radio...",
+    "video_id": "3CwgNhQbplA",
+    "imagem": "https://i.ytimg.com/vi/3CwgNhQbplA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T20:54:52+00:00",
+  "atualizado": "2026-12-12T20:54:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-caverna-do-tesouro-de-300k",
+  "titulo": "Caverna do Tesouro de $300K",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma suposta caverna escondida nas montanhas de Leonida contendo $300.000 em itens de valor.",
+  "resumo_original": "Hidden $300K GOLDMINE CAVE in GTA 6!",
+  "passos": [
+   "Procure pela entrada da caverna em uma região montanhosa de Leonida.",
+   "Entre na fenda da rocha para coletar o saque."
+  ],
+  "locais": [
+   {
+    "nome": "Caverna Escondida",
+    "onde": "Montanhas de Leonida",
+    "detalhe": "Localizada em uma fenda estreita entre formações rochosas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Não especificado",
+  "ganho": 300000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de Clickbait padrão, utilizando imagens genéricas que não confirmam a localização real no jogo ou a existência da recompensa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=avLAcUBoTwY",
+    "autor": "Termite Gamer",
+    "titulo": "Hidden $300K GOLDMINE CAVE in GTA 6! 🤯",
+    "video_id": "avLAcUBoTwY",
+    "imagem": "https://i.ytimg.com/vi/avLAcUBoTwY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T20:54:39+00:00",
+  "atualizado": "2026-12-12T20:54:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-arsenal-do-deposito-black-eagle",
+  "titulo": "Arsenal do Depósito Black Eagle",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Local para obter um fuzil de precisão com silenciador e uma pistola lendária logo no início do jogo.",
+  "resumo_original": "Get a legendary suppressed sniper and a legendary pistol early at the Black Eagle warehouse.",
+  "passos": [
+   "Limpe o depósito Black Eagle.",
+   "Passe pelo portão e use a empilhadeira para mover os pallets.",
+   "Pegue o fuzil de precisão M306 silenciado atrás dos pallets.",
+   "Vá até a sala da frente, insira o código 789987 no painel da porta.",
+   "Abra o cofre dentro da sala usando o código 031462 para pegar a pistola lendária.",
+   "Apague a filmagem da câmera de segurança antes de sair."
+  ],
+  "locais": [
+   {
+    "nome": "Depósito Black Eagle",
+    "onde": "Ao lado da loja de armas (gun shop).",
+    "detalhe": "Sala com painel de acesso e área com pallets para mover."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se apresenta como guia de um jogo ainda não lançado. As informações sobre códigos, armas e localizações podem ser fictícias ou baseadas em mods/jogos anteriores.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s8q9VfQcYWY",
+    "autor": "Savage",
+    "titulo": "2 BEST GTA 6 Loot Spots From the Start",
+    "video_id": "s8q9VfQcYWY",
+    "imagem": "https://i.ytimg.com/vi/s8q9VfQcYWY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T20:54:35+00:00",
+  "atualizado": "2026-12-12T20:54:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-saque-ao-complexo-la-polilla-negra",
+  "titulo": "Saque ao Complexo La Polilla Negra",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Invasão ao complexo para coletar itens valiosos, armas e um veículo de alto valor.",
+  "resumo_original": "Raid the La Polilla Negra compound for loot, the VFG1 rifle, and a rare Jeep.",
+  "passos": [
+   "Elimine os guardas do complexo (silencioso ou barulhento).",
+   "Colete o fuzil de assalto VFG1, dinheiro e pó de bebê (valor estimado de 15K) e um relógio lendário.",
+   "Use o código 1819 (encontrado em um post-it próximo) para abrir o cofre.",
+   "Pegue o Jeep raro na garagem e venda-o."
+  ],
+  "locais": [
+   {
+    "nome": "Complexo La Polilla Negra",
+    "onde": "Área externa de mapa.",
+    "detalhe": "Possui uma garagem com um Jeep raro."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 35000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se apresenta como guia de um jogo ainda não lançado. As informações sobre códigos, armas e localizações podem ser fictícias ou baseadas em mods/jogos anteriores.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s8q9VfQcYWY",
+    "autor": "Savage",
+    "titulo": "2 BEST GTA 6 Loot Spots From the Start",
+    "video_id": "s8q9VfQcYWY",
+    "imagem": "https://i.ytimg.com/vi/s8q9VfQcYWY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T20:54:35+00:00",
+  "atualizado": "2026-12-12T20:54:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-arma-lendaria-cockroach-xtreme-556",
+  "titulo": "Arma Lendária: Cockroach Xtreme 556",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Fuzil de assalto lendário com silenciador e mira integrados que você mantém permanentemente.",
+  "resumo_original": "A free silenced legendary weapon in GTA 6 Chapter 3: an assault rifle with a suppressor and scope built in, and you keep it for good.",
+  "passos": [
+   "Vá até o Sunrise Motel em Tequesta.",
+   "Contorne o prédio até a parte de trás.",
+   "Procure pela porta de garagem com rolos de papel higiênico do lado de fora.",
+   "Entre na garagem e colete a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Sunrise Motel",
+    "onde": "Tequesta, Vice Dale County",
+    "detalhe": "Garage shutter (porta de enrolar) com papel higiênico na entrada."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo e a descrição apresentam informações sobre um jogo ainda não lançado oficialmente. A existência deste item e local é baseada em conteúdo especulativo ou não verificado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Di6zFx6Gypk",
+    "autor": "Six Star State",
+    "titulo": "Free Silenced Legendary Weapon in GTA 6 Chapter 3 (Secret Location) #gta6 #gtavi #gta",
+    "video_id": "Di6zFx6Gypk",
+    "imagem": "https://i.ytimg.com/vi/Di6zFx6Gypk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T20:54:30+00:00",
+  "atualizado": "2026-12-12T20:54:30+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-safe-do-sunrise-motel",
+  "titulo": "Safe do Sunrise Motel",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Cofre contendo uma pistola Kalinga .50 e um card colecionável lendário.",
+  "resumo_original": "a safe with a Kalinga .50 pistol and a Legend collectible card",
+  "passos": [
+   "Entre na garagem destrancada na parte de trás do Sunrise Motel.",
+   "Localize o cofre no interior para coletar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Sunrise Motel",
+    "onde": "Tequesta, Vice Dale County",
+    "detalhe": "Interior da garagem nos fundos do motel."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação não verificada; refere-se a um jogo em desenvolvimento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Di6zFx6Gypk",
+    "autor": "Six Star State",
+    "titulo": "Free Silenced Legendary Weapon in GTA 6 Chapter 3 (Secret Location) #gta6 #gtavi #gta",
+    "video_id": "Di6zFx6Gypk",
+    "imagem": "https://i.ytimg.com/vi/Di6zFx6Gypk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T20:54:30+00:00",
+  "atualizado": "2026-12-12T20:54:30+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-farm-de-dinheiro-infinito-dope-spawn",
+  "titulo": "Farm de Dinheiro Infinito (Dope Spawn)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para obter dinheiro rápido aproveitando o ressurgimento ilimitado de substâncias (dope) após a atualização 1.003.",
+  "resumo_original": "Unlimited dope spawn money farm method after update 1.003.",
+  "passos": [
+   "Vá até o local indicado no vídeo",
+   "Colete os itens de 'dope' que ressurgem"
+  ],
+  "locais": [
+   {
+    "nome": "Local do Farm",
+    "onde": "Não especificado no texto ou vídeo",
+    "detalhe": "O local não é descrito textualmente, apenas exibido na minutagem 0:39 do vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 500000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza clickbait comum de YouTube. Não há evidências no texto ou na imagem que confirmem a existência do GTA 6 ou de um sistema de 'dope spawn' funcional, dado que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qsulMGhUbIs",
+    "autor": "Karpo Gaming",
+    "titulo": "GTA 6 - NEW UNLIMITED MONEY FARM! *UNSEEN* NO GLITCHES NEEDED! FAST & EASY MONEY (Farm Guide)",
+    "video_id": "qsulMGhUbIs",
+    "imagem": "https://i.ytimg.com/vi/qsulMGhUbIs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T20:54:04+00:00",
+  "atualizado": "2026-12-12T20:54:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-a-prova-de-balas",
+  "titulo": "Carro Raro à Prova de Balas",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo raro na cor laranja com rodas douradas, notável por ser à prova de balas.",
+  "resumo_original": "Carro raro laranja com rodas douradas, completamente à prova de balas.",
+  "passos": [
+   "Vá até o norte de Vice City para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Norte de Vice City",
+    "onde": "Vice City",
+    "detalhe": "Localização geral fornecida pelo vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que não mostra gameplay real ou prova concreta da funcionalidade descrita, tratando-se provavelmente de sensacionalismo para engajamento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4l8MUzOPso8",
+    "autor": "Yami Bruno",
+    "titulo": "NUNCA VENDA ESSE CARRO NO GTA 6!",
+    "video_id": "4l8MUzOPso8",
+    "imagem": "https://i.ytimg.com/vi/4l8MUzOPso8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_Zoi2gZXJSU",
+    "autor": "No Cap Space",
+    "titulo": "Bulletproof Car Locations in GTA6! #gta6 #fyp",
+    "video_id": "_Zoi2gZXJSU",
+    "imagem": "https://i.ytimg.com/vi/_Zoi2gZXJSU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:39+00:00",
+  "atualizado": "2026-12-12T20:54:00+00:00",
+  "status": "aguardando"
+ },
+ {
   "id": "heist-roubo-ao-aeroporto-internacional-de-vice-city-vcia",
   "titulo": "Roubo ao Aeroporto Internacional de Vice City (VCIA)",
   "categoria": "heist",
@@ -1513,45 +2132,6 @@
    }
   ],
   "criado": "2026-11-26T16:58:39+00:00",
-  "atualizado": "2026-12-12T09:12:51+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-aplicativo-bancario-buckme",
-  "titulo": "Aplicativo Bancário BuckMe",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Ferramenta digital no celular para gerenciar finanças pessoais e poupança conjunta entre Jason e Lucia.",
-  "resumo_original": "BuckMe is a digital banking and payment application featured in Grand Theft Auto VI.",
-  "passos": [
-   "Acesse o aplicativo pelo celular no jogo.",
-   "Use o 'ATM Finder' no app para localizar caixas eletrônicos e depositar dinheiro vivo na conta corrente.",
-   "Transfira fundos para a 'Family Savings' usando a opção 'Buck Yourself'."
-  ],
-  "locais": [
-   {
-    "nome": "Agência Fleeca",
-    "onde": "Key Lento",
-    "detalhe": "Local onde Jason e Lucia abrem a conta inicialmente."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Disponível a partir do Capítulo 1",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/BuckMe",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "BuckMe",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-12T09:12:51+00:00",
   "atualizado": "2026-12-12T09:12:51+00:00",
   "status": "retido"
  },
@@ -8733,43 +9313,6 @@
   ],
   "criado": "2026-12-09T17:22:45+00:00",
   "atualizado": "2026-12-09T17:22:45+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-carro-raro-a-prova-de-balas",
-  "titulo": "Carro Raro à Prova de Balas",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo raro na cor laranja com rodas douradas, notável por ser à prova de balas.",
-  "resumo_original": "Carro raro laranja com rodas douradas, completamente à prova de balas.",
-  "passos": [
-   "Vá até o norte de Vice City para encontrar o veículo."
-  ],
-  "locais": [
-   {
-    "nome": "Norte de Vice City",
-    "onde": "Vice City",
-    "detalhe": "Localização geral fornecida pelo vídeo"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "indeterminado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo curto (Shorts) que não mostra gameplay real ou prova concreta da funcionalidade descrita, tratando-se provavelmente de sensacionalismo para engajamento.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=4l8MUzOPso8",
-    "autor": "Yami Bruno",
-    "titulo": "NUNCA VENDA ESSE CARRO NO GTA 6!",
-    "video_id": "4l8MUzOPso8",
-    "imagem": "https://i.ytimg.com/vi/4l8MUzOPso8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-09T17:22:39+00:00",
-  "atualizado": "2026-12-09T17:22:39+00:00",
   "status": "retido"
  },
  {
