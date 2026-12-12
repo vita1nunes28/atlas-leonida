@@ -1,5 +1,1028 @@
 [
  {
+  "id": "heist-roubo-ao-aeroporto-internacional-de-vice-city-vcia",
+  "titulo": "Roubo ao Aeroporto Internacional de Vice City (VCIA)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um assalto de grande porte planejado pela gangue de Kordell Grant.",
+  "resumo_original": "A major robbery at Vice City International Airport.",
+  "passos": [
+   "Siga a progressão das missões da gangue de Kordell Grant",
+   "Participe da operação final no aeroporto durante a missão VCIA Takedown"
+  ],
+  "locais": [
+   {
+    "nome": "Aeroporto Internacional de Vice City",
+    "onde": "Vice City",
+    "detalhe": "Local principal do assalto"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Raina_Koleva",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Raina Koleva",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-12T16:56:50+00:00",
+  "atualizado": "2026-12-12T16:56:50+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-veiculo-yellow-mesa",
+  "titulo": "Veículo: Yellow Mesa",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo associado a Raina Koleva.",
+  "resumo_original": "Yellow Mesa.",
+  "passos": [
+   "Localize o veículo que pertence à personagem Raina Koleva"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Vice City",
+    "detalhe": "Propriedade de Raina Koleva"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Raina_Koleva",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Raina Koleva",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-12T16:56:50+00:00",
+  "atualizado": "2026-12-12T16:56:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-invetero-coquette-1964-abandonado",
+  "titulo": "Invetero Coquette (1964) abandonado",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um carro raro, o Invetero Coquette (1964), pode ser encontrado trancado dentro de um contêiner e obtido gratuitamente.",
+  "resumo_original": "Carro raro trancado num contêiner no GTA 6 (e é de graça)",
+  "passos": [
+   "Vá até o estacionamento atrás do brechó da Aline, próximo à Del Rio Boulevard e ao estádio.",
+   "Localize o contêiner laranja nos fundos do estacionamento.",
+   "Corte o cadeado do contêiner para abrir as portas.",
+   "Leve o veículo ao Pay 'n' Spray de La Perle para personalizar e guarde-o na garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Estacionamento próximo ao brechó da Aline",
+    "onde": "Del Rio Boulevard",
+    "detalhe": "Próximo ao estádio; procure pelo contêiner laranja nos fundos."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se apresenta como gameplay de GTA 6, mas o jogo ainda não foi lançado oficialmente. Trata-se de um conteúdo especulativo ou mod.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=h0550BhqYYs",
+    "autor": "Marco Zero Play ",
+    "titulo": "Carro raro trancado num contêiner no GTA 6 (e é de graça)",
+    "video_id": "h0550BhqYYs",
+    "imagem": "https://i.ytimg.com/vi/h0550BhqYYs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:46+00:00",
+  "atualizado": "2026-12-12T16:56:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-porsche-raro-takio-120",
+  "titulo": "Porsche Raro (Takio 120)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro que o autor afirma ser possível adquirir através de um macete de registro nas corridas.",
+  "resumo_original": "Porsche raro no GTA 6 que normalmente não pode ser adquirido pelo jogador.",
+  "passos": [
+   "Desbloqueie as categorias de corridas de carros, motos e supercarros.",
+   "Utilize o macete para entrar no Porsche durante o evento.",
+   "Realize o procedimento para registrar o veículo em seu nome."
+  ],
+  "locais": [
+   {
+    "nome": "Local de Corridas",
+    "onde": "",
+    "detalhe": "O vídeo menciona a localização das corridas, mas não especifica o ponto exato no mapa."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é sensacionalista e focado em clickbait. Não há evidências concretas no vídeo ou na descrição que confirmem que este veículo é um item oficial ou um 'segredo' legítimo do jogo; a imagem de capa parece ser uma montagem.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=fps7AmIsA0U",
+    "autor": "GraúdoGames",
+    "titulo": "COMO PEGAR O PORSCHE BLOQUEADO PELA ROCKSTAR NO GTA 6! 😱🔥 #gta6 #gta #gtacarreras #carrosraros",
+    "video_id": "fps7AmIsA0U",
+    "imagem": "https://i.ytimg.com/vi/fps7AmIsA0U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:43+00:00",
+  "atualizado": "2026-12-12T16:56:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-esconderijo-de-recursos",
+  "titulo": "Esconderijo de Recursos",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Local que agrupa um carro clássico, uma SuperMotard, carga ilícita e cartas colecionáveis.",
+  "resumo_original": "Local secreto onde você encontra dois veículos, cargas ilícitas para lucrar e cartas colecionáveis no mesmo lugar.",
+  "passos": [
+   "Vá até a localização indicada no vídeo para encontrar os itens reunidos."
+  ],
+  "locais": [
+   {
+    "nome": "Ponto secreto",
+    "onde": "",
+    "detalhe": "Localização não especificada no vídeo, apenas exibida visualmente como um terreno baldio com trilhos ao fundo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista típico de clickbait, sem fornecer a localização real, o mapa ou qualquer prova concreta de que as imagens pertencem ao jogo GTA 6 ou a uma versão final funcional.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-otI2Lp137w",
+    "autor": "Matt Zimm",
+    "titulo": "LOCAL SECRETO COM CARRO RARO, MOTO E COLECIONÁVEIS NO GTA 6! 🚨 #gtavi #gta6  #ps5 #carros #gaming",
+    "video_id": "-otI2Lp137w",
+    "imagem": "https://i.ytimg.com/vi/-otI2Lp137w/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:39+00:00",
+  "atualizado": "2026-12-12T16:56:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-banco-abordagem-furtiva",
+  "titulo": "Roubo ao Banco (Abordagem Furtiva)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia para realizar um roubo ao banco de forma furtiva.",
+  "resumo_original": "The PERFECT Bank Robbery Guide (Pro Stealth)",
+  "passos": [
+   "Utilize técnicas furtivas para realizar o assalto ao banco sem ser detectado."
+  ],
+  "locais": [
+   {
+    "nome": "Banco (Fleeca)",
+    "onde": "",
+    "detalhe": "O vídeo mostra a fachada de uma agência Fleeca, sugerindo ser o local do roubo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista ou especulativo, não demonstrando um guia real ou funcional dentro do jogo, mas utilizando o nome de GTA 6 para atrair visualizações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=XBWfUhqvBBU",
+    "autor": "Jaycerr",
+    "titulo": "The PERFECT Bank Robbery Guide (Pro Stealth) 🤯👀 | GTA 6",
+    "video_id": "XBWfUhqvBBU",
+    "imagem": "https://i.ytimg.com/vi/XBWfUhqvBBU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:35+00:00",
+  "atualizado": "2026-12-12T16:56:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-banco-sinfrontera",
+  "titulo": "Assalto ao Banco Sinfrontera",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Roubo do Capítulo 3 que permite resgatar Nicole e aumentar o pagamento de $100.000 para $150.000 ao coletar dez pilhas de dinheiro.",
+  "resumo_original": "The Cartel Heist in Chapter 3; save Nicole and increase payout from $100k to $150k by collecting ten cash stacks.",
+  "passos": [
+   "Conclua as missões preparatórias: Company Property, The Missing Link, Safe Word e Hidden Charges.",
+   "Desative o alarme de segurança no banco.",
+   "Vença o tiroteio no telhado.",
+   "Arrombe o cofre.",
+   "Siga as instruções específicas para resgatar Nicole durante a fuga."
+  ],
+  "locais": [
+   {
+    "nome": "Banco Nacional Sinfrontera",
+    "onde": "",
+    "detalhe": "Local do roubo no Capítulo 3"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Varia conforme preparo",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gZ0qLusUkOU",
+    "autor": "IGN",
+    "titulo": "GTA 6: How to Perform a Perfect Cartel Heist | How to Save Nicole (Chapter 3)",
+    "video_id": "gZ0qLusUkOU",
+    "imagem": "https://i.ytimg.com/vi/gZ0qLusUkOU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T08:59:13+00:00",
+  "atualizado": "2026-12-12T16:56:31+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-esconderijo-de-espolio-valioso",
+  "titulo": "Esconderijo de espólio valioso",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização secreta contendo uma faca lendária, um relógio Rolex de US$ 100.000 e US$ 67.000 em espécie.",
+  "resumo_original": "Find a LEGENDARY Knife, a $100,000 Rolex Watch, and $67,000 Cash in GTA 6!",
+  "passos": [
+   "Vá até a localização secreta indicada no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Local de loot secreto",
+    "onde": "Não especificado",
+    "detalhe": "Uma casa de madeira rústica"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Desconhecido",
+  "ganho": 167000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, usa títulos de 'clickbait' e não mostra a localização real ou o processo de obtenção dos itens no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=CNzxgWaEzdM",
+    "autor": "ErwinPlays",
+    "titulo": "SECRET Loot Location in GTA 6! 🤯 #gta6 #shorts #gaming",
+    "video_id": "CNzxgWaEzdM",
+    "imagem": "https://i.ytimg.com/vi/CNzxgWaEzdM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:27+00:00",
+  "atualizado": "2026-12-12T16:56:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-convict-kalinga-50",
+  "titulo": "Pistola Convict Kalinga .50",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma pistola única encontrada dentro de um túnel de prisão subterrâneo.",
+  "resumo_original": "Unique Convict Kalinga .50 pistol found inside an underground prison tunnel.",
+  "passos": [
+   "Vá até o túnel da prisão subterrânea.",
+   "Localize a arma no interior do túnel."
+  ],
+  "locais": [
+   {
+    "nome": "Túnel da prisão",
+    "onde": "Subterrâneo",
+    "detalhe": "Local onde se encontra a pistola Convict Kalinga .50"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto genérico (clickbait) que não fornece imagens reais do mapa ou do jogo, apenas afirmações sobre itens e códigos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ddrqR6Zn-7M",
+    "autor": "Maverick ",
+    "titulo": "4 Hidden GTA 6 Locations for Secret Cars & Weapons! #gta6 #shorts",
+    "video_id": "ddrqR6Zn-7M",
+    "imagem": "https://i.ytimg.com/vi/ddrqR6Zn-7M/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1tUA4iX4ObM",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - HIDDEN Bulletproof Muscle Car Location! (Prison Break Easter Egg)",
+    "video_id": "1tUA4iX4ObM",
+    "imagem": "https://i.ytimg.com/vi/1tUA4iX4ObM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T20:48:48+00:00",
+  "atualizado": "2026-12-12T16:56:24+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-muscle-car-stallion-68-blindado",
+  "titulo": "Muscle Car Stallion '68 Blindado",
+  "categoria": "car",
+  "regiao": "Ambrosia",
+  "resumo": "Um veículo muscle car equipado com vidros e pneus à prova de balas, obtido através de um easter egg.",
+  "resumo_original": "Hidden bulletproof '68 Stallion muscle car obtained via Prison Break Easter egg.",
+  "passos": [
+   "Vá até a localização do túnel perto da Prisão Estadual de Leonida.",
+   "Complete o Easter Egg da Fuga da Prisão.",
+   "Dirija-se à garagem localizada a oeste de Ambrosia.",
+   "Insira o código 120113 no teclado numérico.",
+   "Pague a taxa de registro de $10.650."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem do Stallion",
+    "onde": "Oeste de Ambrosia",
+    "detalhe": "Garagem secreta acessada por teclado numérico."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se refere a GTA 6, que ainda não foi lançado. As informações contidas na fonte tratam-se de especulação ou material fictício, não condizendo com a realidade do jogo atual.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1tUA4iX4ObM",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - HIDDEN Bulletproof Muscle Car Location! (Prison Break Easter Egg)",
+    "video_id": "1tUA4iX4ObM",
+    "imagem": "https://i.ytimg.com/vi/1tUA4iX4ObM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:24+00:00",
+  "atualizado": "2026-12-12T16:56:24+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-tsunami-zorrusso",
+  "titulo": "Tsunami Zorrusso",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro classificado como Street Racer.",
+  "resumo_original": "Tsunami Zorrusso",
+  "passos": [
+   "Localize o veículo no ponto indicado aos 5:04."
+  ],
+  "locais": [
+   {
+    "nome": "Tsunami Zorrusso",
+    "onde": "",
+    "detalhe": "Localização aos 5:04 do vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ddrqR6Zn-7M",
+    "autor": "Maverick ",
+    "titulo": "4 Hidden GTA 6 Locations for Secret Cars & Weapons! #gta6 #shorts",
+    "video_id": "ddrqR6Zn-7M",
+    "imagem": "https://i.ytimg.com/vi/ddrqR6Zn-7M/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WH6vDjo-wpc",
+    "autor": "Digital Car Addict",
+    "titulo": "GTA 6 - All BULLETPROOF Cars & Locations!",
+    "video_id": "WH6vDjo-wpc",
+    "imagem": "https://i.ytimg.com/vi/WH6vDjo-wpc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-12T16:56:11+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-windsor",
+  "titulo": "Windsor",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo à prova de balas listado como disponível no jogo.",
+  "resumo_original": "These include ... the Windsor.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 sem evidências concretas ou gameplay verificável.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WH6vDjo-wpc",
+    "autor": "Digital Car Addict",
+    "titulo": "GTA 6 - All BULLETPROOF Cars & Locations!",
+    "video_id": "WH6vDjo-wpc",
+    "imagem": "https://i.ytimg.com/vi/WH6vDjo-wpc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:11+00:00",
+  "atualizado": "2026-12-12T16:56:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bourbon-windsor",
+  "titulo": "Bourbon Windsor",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo à prova de balas mencionado na lista de carros do jogo.",
+  "resumo_original": "These include ... the Bourbon Windsor.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 sem evidências concretas ou gameplay verificável.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WH6vDjo-wpc",
+    "autor": "Digital Car Addict",
+    "titulo": "GTA 6 - All BULLETPROOF Cars & Locations!",
+    "video_id": "WH6vDjo-wpc",
+    "imagem": "https://i.ytimg.com/vi/WH6vDjo-wpc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:11+00:00",
+  "atualizado": "2026-12-12T16:56:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-emancipator-stallion",
+  "titulo": "Emancipator Stallion",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo à prova de balas listado como disponível no jogo.",
+  "resumo_original": "These include ... the Emancipator Stallion.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 sem evidências concretas ou gameplay verificável.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WH6vDjo-wpc",
+    "autor": "Digital Car Addict",
+    "titulo": "GTA 6 - All BULLETPROOF Cars & Locations!",
+    "video_id": "WH6vDjo-wpc",
+    "imagem": "https://i.ytimg.com/vi/WH6vDjo-wpc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:11+00:00",
+  "atualizado": "2026-12-12T16:56:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-devil-s-rope-gauntlet",
+  "titulo": "Devil's Rope Gauntlet",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo à prova de balas mencionado como um dos quatro disponíveis.",
+  "resumo_original": "These include ... the Devil's Rope Gauntlet!",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 sem evidências concretas ou gameplay verificável.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WH6vDjo-wpc",
+    "autor": "Digital Car Addict",
+    "titulo": "GTA 6 - All BULLETPROOF Cars & Locations!",
+    "video_id": "WH6vDjo-wpc",
+    "imagem": "https://i.ytimg.com/vi/WH6vDjo-wpc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:11+00:00",
+  "atualizado": "2026-12-12T16:56:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-progen-seaspray-emerus",
+  "titulo": "Progen Seaspray Emerus",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Carro de alta performance escondido que requer o Key Cloner.",
+  "resumo_original": "Hidden high-performance car requiring Key Cloner.",
+  "passos": [
+   "Obtenha o item Key Cloner.",
+   "Localize o veículo.",
+   "Use o Key Cloner para acessar.",
+   "Pague a taxa de $59.900 para registrar ou venda por $19.900."
+  ],
+  "locais": [
+   {
+    "nome": "Progen Seaspray Emerus",
+    "onde": "Não especificado na fonte",
+    "detalhe": "Requer Key Cloner."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "médio",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
+    "autor": "PAPAMIKE EM QTI ",
+    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
+    "video_id": "kXOWDX8yaP8",
+    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=t0K6HQYyoqs",
+    "autor": "Nexus Retrobyte",
+    "titulo": "CARRO DE 3 MILHÕES NO GTA 6?! 😱🔥 ONDE FICA O EMERUS? #shorts  #gta6 #gta",
+    "video_id": "t0K6HQYyoqs",
+    "imagem": "https://i.ytimg.com/vi/t0K6HQYyoqs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2KPEy6LA8Qc",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 – All 7 Hidden Stock Cars (Locations + Cost to Register & Sell)",
+    "video_id": "2KPEy6LA8Qc",
+    "imagem": "https://i.ytimg.com/vi/2KPEy6LA8Qc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:43:58+00:00",
+  "atualizado": "2026-12-12T16:56:06+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-maibatsu-blue-drake-penumbra",
+  "titulo": "Maibatsu Blue Drake Penumbra",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
+  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
+  "passos": [
+   "Vá ao local indicado",
+   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
+  ],
+  "locais": [
+   {
+    "nome": "Maibatsu Blue Drake Penumbra",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
+    "autor": "PAPAMIKE EM QTI ",
+    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
+    "video_id": "kXOWDX8yaP8",
+    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2KPEy6LA8Qc",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 – All 7 Hidden Stock Cars (Locations + Cost to Register & Sell)",
+    "video_id": "2KPEy6LA8Qc",
+    "imagem": "https://i.ytimg.com/vi/2KPEy6LA8Qc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:43:58+00:00",
+  "atualizado": "2026-12-12T16:56:06+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-vapid-murica-dominator",
+  "titulo": "Vapid Murica Dominator",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro escondido disponível para registro ou venda.",
+  "resumo_original": "Hidden stock car available to register or sell.",
+  "passos": [
+   "Localize o veículo no mundo do jogo.",
+   "Pague a taxa de $11.250 para registrar ou venda por $3.050."
+  ],
+  "locais": [
+   {
+    "nome": "Vapid Murica Dominator",
+    "onde": "Não especificado na fonte",
+    "detalhe": "Consulte o vídeo para localização exata."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 3050,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte não fornece as coordenadas geográficas específicas dos veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2KPEy6LA8Qc",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 – All 7 Hidden Stock Cars (Locations + Cost to Register & Sell)",
+    "video_id": "2KPEy6LA8Qc",
+    "imagem": "https://i.ytimg.com/vi/2KPEy6LA8Qc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:06+00:00",
+  "atualizado": "2026-12-12T16:56:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-grotti-status-rsx",
+  "titulo": "Grotti Status RSX",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro de luxo escondido que requer o Key Cloner para desbloqueio.",
+  "resumo_original": "Hidden luxury car requiring Key Cloner to unlock.",
+  "passos": [
+   "Obtenha o item Key Cloner.",
+   "Localize o veículo.",
+   "Use o Key Cloner para acessar.",
+   "Pague a taxa de $40.650 para registrar ou venda por $8.455."
+  ],
+  "locais": [
+   {
+    "nome": "Grotti Status RSX",
+    "onde": "Não especificado na fonte",
+    "detalhe": "Requer Key Cloner."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "médio",
+  "ganho": 8455,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte não fornece as coordenadas geográficas específicas dos veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2KPEy6LA8Qc",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 – All 7 Hidden Stock Cars (Locations + Cost to Register & Sell)",
+    "video_id": "2KPEy6LA8Qc",
+    "imagem": "https://i.ytimg.com/vi/2KPEy6LA8Qc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:06+00:00",
+  "atualizado": "2026-12-12T16:56:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-declasse-battler-picador",
+  "titulo": "Declasse Battler Picador",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro escondido disponível para registro ou venda.",
+  "resumo_original": "Hidden stock car available to register or sell.",
+  "passos": [
+   "Localize o veículo no mundo do jogo.",
+   "Pague a taxa de $9.900 para registrar ou venda por $2.700."
+  ],
+  "locais": [
+   {
+    "nome": "Declasse Battler Picador",
+    "onde": "Não especificado na fonte",
+    "detalhe": "Consulte o vídeo para localização exata."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 2700,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte não fornece as coordenadas geográficas específicas dos veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2KPEy6LA8Qc",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 – All 7 Hidden Stock Cars (Locations + Cost to Register & Sell)",
+    "video_id": "2KPEy6LA8Qc",
+    "imagem": "https://i.ytimg.com/vi/2KPEy6LA8Qc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:06+00:00",
+  "atualizado": "2026-12-12T16:56:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-ubermacht-burning-cypher",
+  "titulo": "Ubermacht Burning Cypher",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro escondido disponível para registro ou venda.",
+  "resumo_original": "Hidden stock car available to register or sell.",
+  "passos": [
+   "Localize o veículo no mundo do jogo.",
+   "Pague a taxa de $23.000 para registrar ou venda por $3.245."
+  ],
+  "locais": [
+   {
+    "nome": "Ubermacht Burning Cypher",
+    "onde": "Não especificado na fonte",
+    "detalhe": "Consulte o vídeo para localização exata."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 3245,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte não fornece as coordenadas geográficas específicas dos veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2KPEy6LA8Qc",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 – All 7 Hidden Stock Cars (Locations + Cost to Register & Sell)",
+    "video_id": "2KPEy6LA8Qc",
+    "imagem": "https://i.ytimg.com/vi/2KPEy6LA8Qc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:06+00:00",
+  "atualizado": "2026-12-12T16:56:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-vapid-darkling-dominator",
+  "titulo": "Vapid Darkling Dominator",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro escondido disponível para registro ou venda.",
+  "resumo_original": "Hidden stock car available to register or sell.",
+  "passos": [
+   "Localize o veículo no mundo do jogo.",
+   "Pague a taxa de $11.250 para registrar ou venda por $3.230."
+  ],
+  "locais": [
+   {
+    "nome": "Vapid Darkling Dominator",
+    "onde": "Não especificado na fonte",
+    "detalhe": "Consulte o vídeo para localização exata."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 3230,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte não fornece as coordenadas geográficas específicas dos veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2KPEy6LA8Qc",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 – All 7 Hidden Stock Cars (Locations + Cost to Register & Sell)",
+    "video_id": "2KPEy6LA8Qc",
+    "imagem": "https://i.ytimg.com/vi/2KPEy6LA8Qc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:06+00:00",
+  "atualizado": "2026-12-12T16:56:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionavel-flamant-rosa",
+  "titulo": "Colecionável: Flamant Rosa",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Destrua estátuas de flamant rosa espalhadas pelo mapa para progredir rumo aos 100% de conclusão do jogo.",
+  "resumo_original": "Détruisez les flamants roses pour le 100 %",
+  "passos": [
+   "Localize uma estátua de flamant rosa no cenário.",
+   "Destrua a estátua.",
+   "Colete o pacote de itens que aparece após a destruição."
+  ],
+  "locais": [
+   {
+    "nome": "Mapa de Leonida",
+    "onde": "Espalhados por todo o estado",
+    "detalhe": "Existem 125 locais espalhados pelo mapa, sendo necessários 100 para o 100%."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Varia conforme a exploração",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo que ainda não foi lançado. As informações sobre mecânicas de 100% e localizações de itens baseadas no GTA 6 são fictícias ou derivadas de rumores.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PxucHfXYgsA",
+    "autor": "SNIR",
+    "titulo": "GTA 6 : TOUS les Flamants Roses (Guide 100%) les 125 Emplacements",
+    "video_id": "PxucHfXYgsA",
+    "imagem": "https://i.ytimg.com/vi/PxucHfXYgsA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:55:59+00:00",
+  "atualizado": "2026-12-12T16:55:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-revistas-livros-e-hqs",
+  "titulo": "Colecionáveis: Revistas, Livros e HQs",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 27 itens colecionáveis do tipo revista, livro e HQ espalhados por Leonida.",
+  "resumo_original": "Find all 27 Magazines, Books & Comics collectibles in GTA 6.",
+  "passos": [
+   "Vá até a casa do Jason em Key Lento para encontrar os primeiros itens.",
+   "Explore Port Gellhorn para localizar o item 'Trigger Happy'.",
+   "Procure pelo item 'Law & Litigation in Leonida' na região de Hamlet.",
+   "Colete os 27 itens espalhados pelo mapa conforme os timestamps indicados no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Casa do Jason",
+    "onde": "Key Lento",
+    "detalhe": "Local inicial para alguns itens."
+   },
+   {
+    "nome": "Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local onde se encontra a revista Trigger Happy."
+   },
+   {
+    "nome": "Hamlet",
+    "onde": "Leonida",
+    "detalhe": "Local onde se encontra o livro Law & Litigation in Leonida."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oiExDpXsap8",
+    "autor": "Golden Wombat ",
+    "titulo": "All 27 Magazines, Books & Comics Locations | GTA 6",
+    "video_id": "oiExDpXsap8",
+    "imagem": "https://i.ytimg.com/vi/oiExDpXsap8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_zsyzZOF8sw",
+    "autor": "OCGames",
+    "titulo": "GTA 6 - All Magazines, Books & Comics Locations | Collectibles Guide | PS5 4K",
+    "video_id": "_zsyzZOF8sw",
+    "imagem": "https://i.ytimg.com/vi/_zsyzZOF8sw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ApKErklqUzw",
+    "autor": "Gaming With Josie",
+    "titulo": "GTA 6 All 34 Magazines, Books, Comics & Book Swaps Locations | 100% Guide",
+    "video_id": "ApKErklqUzw",
+    "imagem": "https://i.ytimg.com/vi/ApKErklqUzw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T12:45:33+00:00",
+  "atualizado": "2026-12-12T16:55:55+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-locais-de-troca-de-livros-book-swaps",
+  "titulo": "Locais de Troca de Livros (Book Swaps)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 7 locais de 'Book Swap' (bibliotecas comunitárias) no mapa. Coletar um total de 30 itens entre revistas, livros, HQs e trocas é necessário para 100% do jogo.",
+  "resumo_original": "7 Book Swap locations. You'll need any 30 of these 34 collectibles for GTA 6 100% completion.",
+  "passos": [
+   "Localize as 7 bibliotecas comunitárias (Book Swaps) espalhadas pelo estado.",
+   "Colete o suficiente para atingir a meta de 30 itens de leitura no total."
+  ],
+  "locais": [
+   {
+    "nome": "Book Swaps",
+    "onde": "Leonida",
+    "detalhe": "7 pontos de troca distribuídos pelo mapa."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ApKErklqUzw",
+    "autor": "Gaming With Josie",
+    "titulo": "GTA 6 All 34 Magazines, Books, Comics & Book Swaps Locations | 100% Guide",
+    "video_id": "ApKErklqUzw",
+    "imagem": "https://i.ytimg.com/vi/ApKErklqUzw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:55:55+00:00",
+  "atualizado": "2026-12-12T16:55:55+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "heist-sistema-de-finais-de-gta-vi",
   "titulo": "Sistema de Finais de GTA VI",
   "categoria": "heist",
@@ -9599,64 +10622,6 @@
   "status": "aguardando"
  },
  {
-  "id": "col-colecionaveis-revistas-livros-e-hqs",
-  "titulo": "Colecionáveis: Revistas, Livros e HQs",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Existem 27 itens colecionáveis do tipo revista, livro e HQ espalhados por Leonida.",
-  "resumo_original": "Find all 27 Magazines, Books & Comics collectibles in GTA 6.",
-  "passos": [
-   "Vá até a casa do Jason em Key Lento para encontrar os primeiros itens.",
-   "Explore Port Gellhorn para localizar o item 'Trigger Happy'.",
-   "Procure pelo item 'Law & Litigation in Leonida' na região de Hamlet.",
-   "Colete os 27 itens espalhados pelo mapa conforme os timestamps indicados no vídeo."
-  ],
-  "locais": [
-   {
-    "nome": "Casa do Jason",
-    "onde": "Key Lento",
-    "detalhe": "Local inicial para alguns itens."
-   },
-   {
-    "nome": "Port Gellhorn",
-    "onde": "Port Gellhorn",
-    "detalhe": "Local onde se encontra a revista Trigger Happy."
-   },
-   {
-    "nome": "Hamlet",
-    "onde": "Leonida",
-    "detalhe": "Local onde se encontra o livro Law & Litigation in Leonida."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oiExDpXsap8",
-    "autor": "Golden Wombat ",
-    "titulo": "All 27 Magazines, Books & Comics Locations | GTA 6",
-    "video_id": "oiExDpXsap8",
-    "imagem": "https://i.ytimg.com/vi/oiExDpXsap8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=_zsyzZOF8sw",
-    "autor": "OCGames",
-    "titulo": "GTA 6 - All Magazines, Books & Comics Locations | Collectibles Guide | PS5 4K",
-    "video_id": "_zsyzZOF8sw",
-    "imagem": "https://i.ytimg.com/vi/_zsyzZOF8sw/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T12:45:33+00:00",
-  "atualizado": "2026-12-09T05:19:10+00:00",
-  "status": "confirmado"
- },
- {
   "id": "heist-assalto-ao-aeroporto-de-vice-city-vcia-takedown",
   "titulo": "Assalto ao Aeroporto de Vice City (VCIA Takedown)",
   "categoria": "heist",
@@ -10884,51 +11849,6 @@
   "status": "confirmado"
  },
  {
-  "id": "car-tsunami-zorrusso",
-  "titulo": "Tsunami Zorrusso",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Carro raro classificado como Street Racer.",
-  "resumo_original": "Tsunami Zorrusso",
-  "passos": [
-   "Localize o veículo no ponto indicado aos 5:04."
-  ],
-  "locais": [
-   {
-    "nome": "Tsunami Zorrusso",
-    "onde": "",
-    "detalhe": "Localização aos 5:04 do vídeo"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
-    "autor": "BreeZe GTA",
-    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
-    "video_id": "d8OdY-z8y_Q",
-    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ddrqR6Zn-7M",
-    "autor": "Maverick ",
-    "titulo": "4 Hidden GTA 6 Locations for Secret Cars & Weapons! #gta6 #shorts",
-    "video_id": "ddrqR6Zn-7M",
-    "imagem": "https://i.ytimg.com/vi/ddrqR6Zn-7M/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-07T00:43:38+00:00",
-  "atualizado": "2026-12-08T20:48:48+00:00",
-  "status": "aguardando"
- },
- {
   "id": "gun-mercenary-lmg-6",
   "titulo": "Mercenary LMG 6",
   "categoria": "gun",
@@ -10997,44 +11917,6 @@
   "criado": "2026-11-29T04:57:15+00:00",
   "atualizado": "2026-12-08T20:48:48+00:00",
   "status": "confirmado"
- },
- {
-  "id": "gun-pistola-convict-kalinga-50",
-  "titulo": "Pistola Convict Kalinga .50",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Uma pistola única encontrada dentro de um túnel de prisão subterrâneo.",
-  "resumo_original": "Unique Convict Kalinga .50 pistol found inside an underground prison tunnel.",
-  "passos": [
-   "Vá até o túnel da prisão subterrânea.",
-   "Localize a arma no interior do túnel."
-  ],
-  "locais": [
-   {
-    "nome": "Túnel da prisão",
-    "onde": "Subterrâneo",
-    "detalhe": "Local onde se encontra a pistola Convict Kalinga .50"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo curto genérico (clickbait) que não fornece imagens reais do mapa ou do jogo, apenas afirmações sobre itens e códigos.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ddrqR6Zn-7M",
-    "autor": "Maverick ",
-    "titulo": "4 Hidden GTA 6 Locations for Secret Cars & Weapons! #gta6 #shorts",
-    "video_id": "ddrqR6Zn-7M",
-    "imagem": "https://i.ytimg.com/vi/ddrqR6Zn-7M/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-08T20:48:48+00:00",
-  "atualizado": "2026-12-08T20:48:48+00:00",
-  "status": "retido"
  },
  {
   "id": "car-classique-emancipator-stallion",
@@ -24661,45 +25543,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-assalto-ao-banco-sinfrontera",
-  "titulo": "Assalto ao Banco Sinfrontera",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Roubo de um banco onde o dinheiro de um cartel estava sendo lavado, organizado pela equipe de Raul Bautista.",
-  "resumo_original": "Raul recruits the pair into his crew... involving them in the robbery of Sinfrontera National Bank.",
-  "passos": [
-   "Reúna a equipe de Raul Bautista",
-   "Infiltre-se no Sinfrontera National Bank",
-   "Execute o assalto"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-04T08:59:13+00:00",
-  "atualizado": "2026-12-04T08:59:13+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-roubo-ao-aeroporto-internacional",
   "titulo": "Roubo ao Aeroporto Internacional",
   "categoria": "heist",
@@ -30121,60 +30964,6 @@
   "status": "retido"
  },
  {
-  "id": "car-progen-seaspray-emerus",
-  "titulo": "Progen Seaspray Emerus",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Progen Seaspray Emerus",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
-    "autor": "PAPAMIKE EM QTI ",
-    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
-    "video_id": "kXOWDX8yaP8",
-    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=t0K6HQYyoqs",
-    "autor": "Nexus Retrobyte",
-    "titulo": "CARRO DE 3 MILHÕES NO GTA 6?! 😱🔥 ONDE FICA O EMERUS? #shorts  #gta6 #gta",
-    "video_id": "t0K6HQYyoqs",
-    "imagem": "https://i.ytimg.com/vi/t0K6HQYyoqs/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:43:58+00:00",
-  "atualizado": "2026-12-01T17:45:23+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-localizacao-do-pegassi-infernus",
   "titulo": "Localização do Pegassi Infernus",
   "categoria": "car",
@@ -34068,52 +34857,6 @@
   "criado": "2026-11-30T09:21:57+00:00",
   "atualizado": "2026-11-30T09:21:57+00:00",
   "status": "retido"
- },
- {
-  "id": "car-maibatsu-blue-drake-penumbra",
-  "titulo": "Maibatsu Blue Drake Penumbra",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Maibatsu Blue Drake Penumbra",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
-    "autor": "PAPAMIKE EM QTI ",
-    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
-    "video_id": "kXOWDX8yaP8",
-    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:43:58+00:00",
-  "atualizado": "2026-11-30T09:21:51+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-annis-chameleon-elegy",
