@@ -1,5 +1,513 @@
 [
  {
+  "id": "farm-poupanca-familiar-family-savings",
+  "titulo": "Poupança Familiar (Family Savings)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Conta compartilhada para poupança que pode influenciar o desenrolar da trama e interações entre os protagonistas.",
+  "resumo_original": "Family Savings is a joint account allowing Jason and Lucia to contribute money toward their shared future.",
+  "passos": [
+   "Abra o app BuckMe.",
+   "Selecione a opção 'Buck Yourself' para depositar fundos.",
+   "Atingir metas de poupança libera bônus de juros."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "Ao longo da história",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "O dinheiro depositado na Family Savings é permanentemente bloqueado e não pode ser sacado ou gasto.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/BuckMe",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "BuckMe",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-26T16:58:39+00:00",
+  "atualizado": "2026-12-12T09:12:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-aplicativo-bancario-buckme",
+  "titulo": "Aplicativo Bancário BuckMe",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Ferramenta digital no celular para gerenciar finanças pessoais e poupança conjunta entre Jason e Lucia.",
+  "resumo_original": "BuckMe is a digital banking and payment application featured in Grand Theft Auto VI.",
+  "passos": [
+   "Acesse o aplicativo pelo celular no jogo.",
+   "Use o 'ATM Finder' no app para localizar caixas eletrônicos e depositar dinheiro vivo na conta corrente.",
+   "Transfira fundos para a 'Family Savings' usando a opção 'Buck Yourself'."
+  ],
+  "locais": [
+   {
+    "nome": "Agência Fleeca",
+    "onde": "Key Lento",
+    "detalhe": "Local onde Jason e Lucia abrem a conta inicialmente."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Disponível a partir do Capítulo 1",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/BuckMe",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "BuckMe",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-12T09:12:51+00:00",
+  "atualizado": "2026-12-12T09:12:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-dinka-enduro",
+  "titulo": "Dinka Enduro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo exclusivo disponível apenas durante o Capítulo 1.",
+  "resumo_original": "Dinka Enduro available only in Chapter 1.",
+  "passos": [
+   "Acesse a lista de bônus no jogo",
+   "Resgate o veículo durante o Capítulo 1"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Capítulo 1",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo é de um canal de fãs e as informações sobre o jogo GTA 6 parecem ser especulativas ou baseadas em mods/fan-fiction, dado que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pheD80KhVn4",
+    "autor": "Dante Vega",
+    "titulo": "GTA 6 Ultimate Edition: How to Claim All 16 Bonuses",
+    "video_id": "pheD80KhVn4",
+    "imagem": "https://i.ytimg.com/vi/pheD80KhVn4/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T02:37:48+00:00",
+  "atualizado": "2026-12-12T09:12:45+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-ganado-retro-build",
+  "titulo": "Ganado Retro Build",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo personalizado disponível apenas durante o Capítulo 1.",
+  "resumo_original": "Ganado Retro Build available only in Chapter 1.",
+  "passos": [
+   "Acesse a lista de bônus no jogo",
+   "Resgate o veículo durante o Capítulo 1"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Capítulo 1",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo ou fictício sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pheD80KhVn4",
+    "autor": "Dante Vega",
+    "titulo": "GTA 6 Ultimate Edition: How to Claim All 16 Bonuses",
+    "video_id": "pheD80KhVn4",
+    "imagem": "https://i.ytimg.com/vi/pheD80KhVn4/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T02:37:48+00:00",
+  "atualizado": "2026-12-12T09:12:45+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-shitzu-squalo",
+  "titulo": "Shitzu Squalo",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Lancha de alta velocidade exclusiva da edição.",
+  "resumo_original": "Shitzu Squalo",
+  "passos": [
+   "Acesse através dos conteúdos da Ultimate Edition."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T03:02:40+00:00",
+  "atualizado": "2026-12-12T09:12:45+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-vapid-dominator-buggy",
+  "titulo": "Vapid Dominator Buggy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo off-road baseado no Vapid Dominator.",
+  "resumo_original": "Vapid Dominator Buggy",
+  "passos": [
+   "Acesse através dos conteúdos da Ultimate Edition."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T03:02:40+00:00",
+  "atualizado": "2026-12-12T09:12:45+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-vapid-stanier-sedan",
+  "titulo": "Vapid Stanier Sedan",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo bônus de pré-venda da Ultimate Edition.",
+  "resumo_original": "Vapid Stanier Sedan",
+  "passos": [
+   "Realize a compra antecipada (pre-order) antes de 20 de novembro de 2026."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T03:02:40+00:00",
+  "atualizado": "2026-12-12T09:12:45+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-crest-kayak",
+  "titulo": "Crest Kayak",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Item de transporte disponível apenas durante o Capítulo 1.",
+  "resumo_original": "Crest Kayak available only in Chapter 1.",
+  "passos": [
+   "Acesse a lista de bônus no jogo",
+   "Resgate o item durante o Capítulo 1"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Capítulo 1",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo ou fictício sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pheD80KhVn4",
+    "autor": "Dante Vega",
+    "titulo": "GTA 6 Ultimate Edition: How to Claim All 16 Bonuses",
+    "video_id": "pheD80KhVn4",
+    "imagem": "https://i.ytimg.com/vi/pheD80KhVn4/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T02:37:48+00:00",
+  "atualizado": "2026-12-12T09:12:45+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-95-grotti-cheetah",
+  "titulo": "'95 Grotti Cheetah",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo exclusivo incluído na edição Ultimate.",
+  "resumo_original": "'95 Grotti Cheetah",
+  "passos": [
+   "Adquira a versão Ultimate Edition do jogo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T03:02:40+00:00",
+  "atualizado": "2026-12-12T09:12:45+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-personalized-weapon-variants",
+  "titulo": "Personalized Weapon Variants",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Variantes de armas customizadas exclusivas da edição Ultimate.",
+  "resumo_original": "Personalized Weapon Variants",
+  "passos": [
+   "Obtenha através da Ultimate Edition."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI: Ultimate Edition",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-12T09:12:45+00:00",
+  "atualizado": "2026-12-12T09:12:45+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-ao-aeroporto",
+  "titulo": "Roubo ao Aeroporto",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto audacioso ao depósito de dinheiro do aeroporto utilizando transporte de vinho como disfarce.",
+  "resumo_original": "Kordell's crew planned to rob the money deposit at the airport, using transported wine as a means of entry.",
+  "passos": [
+   "Infiltre-se no aeroporto disfarçado de sommelier de vinhos.",
+   "Renda os seguranças e tranque-os em uma sala.",
+   "Acesse o cofre e extraia as bolsas de dinheiro.",
+   "Transporte o dinheiro para um avião público."
+  ],
+  "locais": [
+   {
+    "nome": "Aeroporto de Vice City",
+    "onde": "Vice City",
+    "detalhe": "Local do depósito de dinheiro."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=XqvDJ0c6OJ0",
+    "autor": "CrazyyLore",
+    "titulo": "How to 100% the $250K Airport Heist in GTA 6 (Don't Miss the LMG-6) #gta6 #gtavi #gta",
+    "video_id": "XqvDJ0c6OJ0",
+    "imagem": "https://i.ytimg.com/vi/XqvDJ0c6OJ0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T12:48:52+00:00",
+  "atualizado": "2026-12-12T09:12:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-golpe-do-cartel-cartel-heist",
+  "titulo": "Golpe do Cartel (Cartel Heist)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Missão complexa para roubar $10 milhões, salvar a personagem Nicole e garantir uma fuga perfeita.",
+  "resumo_original": "Complete the PERFECT Cartel Heist in GTA 6, save Nicole and escape with the full $10 million.",
+  "passos": [
+   "Complete as 4 missões de preparação (Brian, Safe, Monty e Hidden Charges).",
+   "Localize e interaja com as 3 torres de celular.",
+   "Renda os reféns.",
+   "Elimine a segurança e limpe o terraço.",
+   "Resolva o minijogo do cofre para acessar os $10 milhões.",
+   "Execute a fuga garantindo que o motorista apareça e Nicole sobreviva."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo menciona missões de GTA 6 que ainda não foram lançadas oficialmente pela Rockstar Games. O conteúdo parece ser baseado em mods ou especulações tratadas como fato.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kh-TdEg1KIo",
+    "autor": "Jay Dunna ",
+    "titulo": "How to PREPARE & Complete the PERFECT CARTEL HEIST in GTA 6 (Full Guide)",
+    "video_id": "kh-TdEg1KIo",
+    "imagem": "https://i.ytimg.com/vi/kh-TdEg1KIo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T09:12:37+00:00",
+  "atualizado": "2026-12-12T09:12:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-fabricacao-de-comprimidos",
+  "titulo": "Fabricação de Comprimidos",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Local secreto para produção e processamento de comprimidos (pills) para ganhar dinheiro.",
+  "resumo_original": "Secret location for making pills to earn millions.",
+  "passos": [
+   "Localize a bancada de trabalho com balança e insumos",
+   "Interaja com a bancada usando o comando indicado para processar os itens"
+  ],
+  "locais": [
+   {
+    "nome": "Bancada de produção",
+    "onde": "Desconhecido",
+    "detalhe": "Ambiente interno com caixas, pneus e mesas de trabalho"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto genérico (YouTube Short) com título sensacionalista. Não há identificação clara do mapa, evidências reais de que se trata do jogo final ou prova de que o método gera 'milhões'.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cLsHkxCwTeQ",
+    "autor": "Monolithic",
+    "titulo": "GTA 6 Secret Location Makes Millions..",
+    "video_id": "cLsHkxCwTeQ",
+    "imagem": "https://i.ytimg.com/vi/cLsHkxCwTeQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T09:12:32+00:00",
+  "atualizado": "2026-12-12T09:12:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-esconderijo-de-armas",
+  "titulo": "Esconderijo de Armas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um local escondido onde é possível cortar o cadeado de um container para encontrar armas secretas.",
+  "resumo_original": "Hidden “Armory” Location where you can cut the lock of a container to find secret weapons.",
+  "passos": [
+   "Localize o container fechado com cadeado",
+   "Equipe a ferramenta de corte",
+   "Mantenha o botão R2 pressionado para cortar o lacre"
+  ],
+  "locais": [
+   {
+    "nome": "Container com armamento",
+    "onde": "vazio",
+    "detalhe": "Container metálico com tranca de cadeado"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico que usa cenas de jogos diversos (possivelmente modificados ou outros títulos de ação) para atrair cliques. Não há evidências de que este local específico exista no mapa de GTA 6 ou que seja uma mecânica real do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2Dkmrj1OCYw",
+    "autor": "TakeNotez ",
+    "titulo": "Hidden “Armory” Location 🙏🏼🔥 (Secret Weapons) #gta6 #free #hiddengems #weapons #explorepage✨",
+    "video_id": "2Dkmrj1OCYw",
+    "imagem": "https://i.ytimg.com/vi/2Dkmrj1OCYw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T09:12:21+00:00",
+  "atualizado": "2026-12-12T09:12:21+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-suposto-glitch-de-dinheiro-infinito",
   "titulo": "Suposto Glitch de Dinheiro Infinito",
   "categoria": "farm",
@@ -19833,219 +20341,6 @@
   "status": "retido"
  },
  {
-  "id": "car-dinka-enduro",
-  "titulo": "Dinka Enduro",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo exclusivo disponível apenas durante o Capítulo 1.",
-  "resumo_original": "Dinka Enduro available only in Chapter 1.",
-  "passos": [
-   "Acesse a lista de bônus no jogo",
-   "Resgate o veículo durante o Capítulo 1"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Capítulo 1",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo é de um canal de fãs e as informações sobre o jogo GTA 6 parecem ser especulativas ou baseadas em mods/fan-fiction, dado que o jogo ainda não foi lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pheD80KhVn4",
-    "autor": "Dante Vega",
-    "titulo": "GTA 6 Ultimate Edition: How to Claim All 16 Bonuses",
-    "video_id": "pheD80KhVn4",
-    "imagem": "https://i.ytimg.com/vi/pheD80KhVn4/hqdefault.jpg"
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI: Ultimate Edition",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T02:37:48+00:00",
-  "atualizado": "2026-12-05T16:41:30+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-ganado-retro-build",
-  "titulo": "Ganado Retro Build",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo personalizado disponível apenas durante o Capítulo 1.",
-  "resumo_original": "Ganado Retro Build available only in Chapter 1.",
-  "passos": [
-   "Acesse a lista de bônus no jogo",
-   "Resgate o veículo durante o Capítulo 1"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Capítulo 1",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "Conteúdo especulativo ou fictício sobre um jogo ainda não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pheD80KhVn4",
-    "autor": "Dante Vega",
-    "titulo": "GTA 6 Ultimate Edition: How to Claim All 16 Bonuses",
-    "video_id": "pheD80KhVn4",
-    "imagem": "https://i.ytimg.com/vi/pheD80KhVn4/hqdefault.jpg"
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI: Ultimate Edition",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T02:37:48+00:00",
-  "atualizado": "2026-12-05T16:41:30+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-shitzu-squalo",
-  "titulo": "Shitzu Squalo",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Lancha de alta velocidade exclusiva da edição.",
-  "resumo_original": "Shitzu Squalo",
-  "passos": [
-   "Acesse através dos conteúdos da Ultimate Edition."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI: Ultimate Edition",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T03:02:40+00:00",
-  "atualizado": "2026-12-05T16:41:30+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-vapid-dominator-buggy",
-  "titulo": "Vapid Dominator Buggy",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo off-road baseado no Vapid Dominator.",
-  "resumo_original": "Vapid Dominator Buggy",
-  "passos": [
-   "Acesse através dos conteúdos da Ultimate Edition."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI: Ultimate Edition",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T03:02:40+00:00",
-  "atualizado": "2026-12-05T16:41:30+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-vapid-stanier-sedan",
-  "titulo": "Vapid Stanier Sedan",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo bônus de pré-venda da Ultimate Edition.",
-  "resumo_original": "Vapid Stanier Sedan",
-  "passos": [
-   "Realize a compra antecipada (pre-order) antes de 20 de novembro de 2026."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI: Ultimate Edition",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T03:02:40+00:00",
-  "atualizado": "2026-12-05T16:41:30+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-crest-kayak",
-  "titulo": "Crest Kayak",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Item de transporte disponível apenas durante o Capítulo 1.",
-  "resumo_original": "Crest Kayak available only in Chapter 1.",
-  "passos": [
-   "Acesse a lista de bônus no jogo",
-   "Resgate o item durante o Capítulo 1"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Capítulo 1",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "Conteúdo especulativo ou fictício sobre um jogo ainda não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pheD80KhVn4",
-    "autor": "Dante Vega",
-    "titulo": "GTA 6 Ultimate Edition: How to Claim All 16 Bonuses",
-    "video_id": "pheD80KhVn4",
-    "imagem": "https://i.ytimg.com/vi/pheD80KhVn4/hqdefault.jpg"
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI: Ultimate Edition",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T02:37:48+00:00",
-  "atualizado": "2026-12-05T16:41:30+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-grotti-cheetah-95",
   "titulo": "Grotti Cheetah '95",
   "categoria": "car",
@@ -29862,39 +30157,6 @@
   "status": "retido"
  },
  {
-  "id": "farm-poupanca-familiar-family-savings",
-  "titulo": "Poupança Familiar (Family Savings)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Conta compartilhada para poupança que pode influenciar o desenrolar da trama e interações entre os protagonistas.",
-  "resumo_original": "Family Savings is a joint account allowing Jason and Lucia to contribute money toward their shared future.",
-  "passos": [
-   "Abra o app BuckMe.",
-   "Selecione a opção 'Buck Yourself' para depositar fundos.",
-   "Atingir metas de poupança libera bônus de juros."
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "Ao longo da história",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "O dinheiro depositado na Family Savings é permanentemente bloqueado e não pode ser sacado ou gasto.",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/BuckMe",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "BuckMe",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-26T16:58:39+00:00",
-  "atualizado": "2026-12-01T10:32:11+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-assalto-ao-aeroporto-internacional",
   "titulo": "Assalto ao Aeroporto Internacional",
   "categoria": "heist",
@@ -37556,46 +37818,6 @@
    }
   ],
   "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-29T12:48:52+00:00",
-  "atualizado": "2026-11-29T12:48:52+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-aeroporto",
-  "titulo": "Roubo ao Aeroporto",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Assalto audacioso ao depósito de dinheiro do aeroporto utilizando transporte de vinho como disfarce.",
-  "resumo_original": "Kordell's crew planned to rob the money deposit at the airport, using transported wine as a means of entry.",
-  "passos": [
-   "Infiltre-se no aeroporto disfarçado de sommelier de vinhos.",
-   "Renda os seguranças e tranque-os em uma sala.",
-   "Acesse o cofre e extraia as bolsas de dinheiro.",
-   "Transporte o dinheiro para um avião público."
-  ],
-  "locais": [
-   {
-    "nome": "Aeroporto de Vice City",
-    "onde": "Vice City",
-    "detalhe": "Local do depósito de dinheiro."
-   }
-  ],
-  "dificuldade": 1,
   "tempo": "",
   "ganho": 0,
   "spoiler": true,
@@ -57324,35 +57546,6 @@
   ],
   "criado": "2026-11-23T05:03:23+00:00",
   "atualizado": "2026-11-23T05:03:23+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-95-grotti-cheetah",
-  "titulo": "'95 Grotti Cheetah",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo esportivo clássico incluído na Ultimate Edition.",
-  "resumo_original": "'95 Grotti Cheetah",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI:_Ultimate_Edition",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI: Ultimate Edition",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T03:02:40+00:00",
-  "atualizado": "2026-11-23T03:02:40+00:00",
   "status": "confirmado"
  },
  {
