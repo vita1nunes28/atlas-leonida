@@ -1,5 +1,466 @@
 [
  {
+  "id": "heist-sistema-de-finais-de-gta-vi",
+  "titulo": "Sistema de Finais de GTA VI",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "O final do jogo depende de decisões em missões, nível de reputação criminal, status do relacionamento com Jason/Lucia e saldo na conta BuckMe Family Savings.",
+  "resumo_original": "The game's ending is determined by multiple factors: BuckMe Family Savings, Jason and Lucia's relationship, Criminal Profile, and Story and finale choices.",
+  "passos": [
+   "Mantenha o perfil criminal baixo ou alto conforme o final desejado",
+   "Gerencie o relacionamento entre Jason e Lucia",
+   "Atinja a meta de $2.000.000 na conta BuckMe Family Savings para habilitar epílogos positivos"
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Final do jogo",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "A fonte é uma Wiki da comunidade contendo informações não confirmadas oficialmente pela Rockstar Games sobre a trama.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Endings in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-12T12:56:17+00:00",
+  "atualizado": "2026-12-12T12:56:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-conta-buckme-family-savings",
+  "titulo": "Conta BuckMe Family Savings",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Deposite dinheiro na conta poupança da família para Tomás; atingir $2.000.000 desbloqueia variações positivas nos epílogos de finais trágicos.",
+  "resumo_original": "Money deposited into the family savings account for Tomás affects the epilogue. Reaching the $2 million target before the final missions can unlock a future in which the family reunites.",
+  "passos": [
+   "Deposite dinheiro na conta BuckMe Family Savings",
+   "Alcance a meta de $2.000.000 antes das missões finais"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "Durante a campanha",
+  "ganho": 2000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Fonte baseada em Wiki da comunidade sem confirmação oficial.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Endings in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-12T12:56:17+00:00",
+  "atualizado": "2026-12-12T12:56:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-12T12:56:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-sinfrontera-national-bank",
+  "titulo": "Assalto ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
+  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
+  "passos": [
+   "Conectar-se com Raul Bautista em Vice City",
+   "Executar o planejamento da equipe",
+   "Realizar o assalto ao Sinfrontera National Bank"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Nicole_Park",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Nicole Park",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:38+00:00",
+  "atualizado": "2026-12-12T12:56:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-delights",
+  "titulo": "Assalto ao Delights",
+  "categoria": "heist",
+  "regiao": "Port Gellhorn",
+  "resumo": "Roubo realizado pela dupla com a ajuda de Vicki, uma dançarina do local.",
+  "resumo_original": "Jason and Lucia begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
+  "passos": [
+   "Conheça Vicki em Delights",
+   "Planeje o roubo",
+   "Execute a ação"
+  ],
+  "locais": [
+   {
+    "nome": "Delights",
+    "onde": "Port Gellhorn",
+    "detalhe": "Clube onde Vicki trabalha"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 2",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T13:05:13+00:00",
+  "atualizado": "2026-12-12T12:56:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional",
+  "titulo": "Assalto ao Aeroporto Internacional",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Roubo a uma organização criminosa liderada por Kordell Grant operando no aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltre-se na organização de Kordell Grant",
+   "Reúna informações sobre a operação",
+   "Execute o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T04:59:08+00:00",
+  "atualizado": "2026-12-12T12:56:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-caminhonete-anfibia-com-gancho",
+  "titulo": "Caminhonete Anfíbia com Gancho",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo capaz de transitar na água, equipado com gancho para furtos e alta capacidade de carga para fugas.",
+  "resumo_original": "Esse carro é uma verdadeira máquina no GTA 6! 🌊 Ele anda debaixo d’água, tem espaço para 6 bolsas, gancho para arrancar caixas eletrônicos e ainda é perfeito para fugir da polícia!",
+  "passos": [
+   "Utilize o gancho para arrancar caixas eletrônicos",
+   "Use a capacidade anfíbia para fugir da polícia por rotas aquáticas"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de clickbait/especulação comum em redes sociais. Não há provas visuais de jogabilidade, localização exata ou confirmação de que este veículo específico (com essas funções combinadas) existe no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Q7TRi9jIO64",
+    "autor": "JotaPlayer",
+    "titulo": "🚙 COMO PEGAR O CARRO MAIS FORTE DO GTA 6! 🤯 #gta6 #gtavi #gta #rockstargames",
+    "video_id": "Q7TRi9jIO64",
+    "imagem": "https://i.ytimg.com/vi/Q7TRi9jIO64/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T12:56:09+00:00",
+  "atualizado": "2026-12-12T12:56:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-missao-de-resgate-furry",
+  "titulo": "Missão de Resgate Furry",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Uma missão secreta que envolve resgatar um personagem caracterizado como raposa e levá-lo a uma mansão, culminando em uma escolha de recompensa.",
+  "resumo_original": "Secret Furry Rescue mission where you rescue a fox furry and travel to a mansion to choose a reward.",
+  "passos": [
+   "Vá até a localização do encontro inicial.",
+   "Ajude a raposa furry no evento.",
+   "Dirija até a mansão furry.",
+   "Escolha entre receber dinheiro ou a arma especial (Furry SMG)."
+  ],
+  "locais": [
+   {
+    "nome": "Local de início do evento",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "Localização do encontro para resgate da raposa."
+   },
+   {
+    "nome": "Mansão Furry",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "Destino final da missão para coletar a recompensa."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Aprox. 8-10 minutos",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo apresenta um cenário que parece ser uma modificação (mod) ou conteúdo não oficial, dado que GTA 6 ainda não foi lançado. O conteúdo é tratado como verídico pelo autor, mas carece de confirmação oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ej0KpBNuxiw",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 - Secret Furry Rescue Mission Guide (Location & Missable Furry SMG)",
+    "video_id": "ej0KpBNuxiw",
+    "imagem": "https://i.ytimg.com/vi/ej0KpBNuxiw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T12:56:05+00:00",
+  "atualizado": "2026-12-12T12:56:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-furry-smg-submetralhadora-furry",
+  "titulo": "Furry SMG (Submetralhadora Furry)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma submetralhadora exclusiva que pode ser obtida como recompensa ao completar a missão de resgate furry.",
+  "resumo_original": "Unique missable Furry SMG weapon obtained by choosing it as a reward in the furry mission.",
+  "passos": [
+   "Complete a missão de resgate furry.",
+   "Na etapa final da missão, escolha a recompensa da arma em vez do dinheiro."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Informação provavelmente baseada em mods ou material falso, uma vez que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ej0KpBNuxiw",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 - Secret Furry Rescue Mission Guide (Location & Missable Furry SMG)",
+    "video_id": "ej0KpBNuxiw",
+    "imagem": "https://i.ytimg.com/vi/ej0KpBNuxiw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T12:56:05+00:00",
+  "atualizado": "2026-12-12T12:56:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-emancipator-stallion-a-prova-de-balas",
+  "titulo": "Emancipator Stallion à prova de balas",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um veículo com proteção balística contra tiros, ideal para fugas e tiroteios com a polícia.",
+  "resumo_original": "Bulletproof Emancipator Stallion vehicle.",
+  "passos": [
+   "Siga a localização indicada no guia de vídeo aos 01:05.",
+   "Obtenha o veículo conforme demonstrado."
+  ],
+  "locais": [
+   {
+    "nome": "Emancipator Stallion",
+    "onde": "Consultar vídeo aos 01:05",
+    "detalhe": "Localização específica fornecida pelo autor no vídeo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Aprox. 2 minutos de vídeo",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é sensacionalista e não apresenta provas concretas de que o jogo final GTA VI possui mecânicas de carros 'à prova de balas' da forma como descrito, tratando-se provavelmente de especulação ou clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6QqUv4JbdCI",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - How To Get 4 SECRET BULLETPROOF CARS! (NEW DISCOVERIES)",
+    "video_id": "6QqUv4JbdCI",
+    "imagem": "https://i.ytimg.com/vi/6QqUv4JbdCI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QmCc9dctAZo",
+    "autor": "WHEL GAMING",
+    "titulo": "This Secret Muscle Car in GTA 6 is 100% BULLETPROOF! 🛡️🚗💥 (Location Guide)",
+    "video_id": "QmCc9dctAZo",
+    "imagem": "https://i.ytimg.com/vi/QmCc9dctAZo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-08T08:55:04+00:00",
+  "atualizado": "2026-12-12T12:56:00+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-pfister-comet-s2-hardtop",
+  "titulo": "Pfister Comet S2 (Hardtop)",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Veículo raro do tipo superesportivo que pode ser obtido gratuitamente no autódromo de Port Gellhorn.",
+  "resumo_original": "The rare hardtop Pfister Comet S2 in GTA 6 can be obtained for free at Port Gellhorn Speedway.",
+  "passos": [
+   "Complete as corridas iniciais de Wade.",
+   "Conclua as corridas off-road e de superbike para desbloquear os eventos de supercarros.",
+   "Vá até o Port Gellhorn Speedway onde o veículo aparece.",
+   "Utilize o glitch para entrar no carro trancado e registrá-lo para uso pessoal."
+  ],
+  "locais": [
+   {
+    "nome": "Port Gellhorn Speedway",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local onde o veículo aparece após a conclusão dos requisitos de corrida."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo parece ser um conteúdo especulativo ou clickbait, uma vez que o jogo GTA 6 ainda não foi lançado. O uso de termos como 'glitch' e a promessa de obter itens 'de graça' são comuns em vídeos de desinformação sobre jogos ainda não disponíveis.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3CLn-rFiF0Q",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 – How To Get The Hardtop Comet S2 (Porsche Location) For Free",
+    "video_id": "3CLn-rFiF0Q",
+    "imagem": "https://i.ytimg.com/vi/3CLn-rFiF0Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T12:55:55+00:00",
+  "atualizado": "2026-12-12T12:55:55+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-nos-park-apartments",
+  "titulo": "Colecionáveis nos Park Apartments",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização contendo três itens colecionáveis nos Park Apartments.",
+  "resumo_original": "3 Collectibles in ONE Location at the Park Apartments.",
+  "passos": [
+   "Vá até o local dos Park Apartments indicado na imagem."
+  ],
+  "locais": [
+   {
+    "nome": "Park Apartments",
+    "onde": "Região não especificada",
+    "detalhe": "Procure pelo letreiro dos Park Apartments na fachada do prédio."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra a localização exata, método de coleta ou quais são os itens; o título é clickbait de baixa qualidade.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=b02RmMKlaPo",
+    "autor": "GTAnt ",
+    "titulo": "GTA 6: 3 Collectibles in ONE Location!",
+    "video_id": "b02RmMKlaPo",
+    "imagem": "https://i.ytimg.com/vi/b02RmMKlaPo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T12:55:51+00:00",
+  "atualizado": "2026-12-12T12:55:51+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-poupanca-familiar-family-savings",
   "titulo": "Poupança Familiar (Family Savings)",
   "categoria": "farm",
@@ -3030,92 +3491,6 @@
    }
   ],
   "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-11T13:12:56+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-11T13:12:56+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-sinfrontera-national-bank",
-  "titulo": "Assalto ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
-  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
-  "passos": [
-   "Conectar-se com Raul Bautista em Vice City",
-   "Executar o planejamento da equipe",
-   "Realizar o assalto ao Sinfrontera National Bank"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Nicole_Park",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Nicole Park",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:38+00:00",
   "atualizado": "2026-12-11T13:12:56+00:00",
   "status": "retido"
  },
@@ -12105,44 +12480,6 @@
   "status": "retido"
  },
  {
-  "id": "car-emancipator-stallion-a-prova-de-balas",
-  "titulo": "Emancipator Stallion à prova de balas",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Um veículo com proteção balística contra tiros, ideal para fugas e tiroteios com a polícia.",
-  "resumo_original": "Bulletproof Emancipator Stallion vehicle.",
-  "passos": [
-   "Siga a localização indicada no guia de vídeo aos 01:05.",
-   "Obtenha o veículo conforme demonstrado."
-  ],
-  "locais": [
-   {
-    "nome": "Emancipator Stallion",
-    "onde": "Consultar vídeo aos 01:05",
-    "detalhe": "Localização específica fornecida pelo autor no vídeo."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Aprox. 2 minutos de vídeo",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O conteúdo é sensacionalista e não apresenta provas concretas de que o jogo final GTA VI possui mecânicas de carros 'à prova de balas' da forma como descrito, tratando-se provavelmente de especulação ou clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=6QqUv4JbdCI",
-    "autor": "DPJ",
-    "titulo": "GTA 6 - How To Get 4 SECRET BULLETPROOF CARS! (NEW DISCOVERIES)",
-    "video_id": "6QqUv4JbdCI",
-    "imagem": "https://i.ytimg.com/vi/6QqUv4JbdCI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-08T08:55:04+00:00",
-  "atualizado": "2026-12-08T08:55:04+00:00",
-  "status": "retido"
- },
- {
   "id": "car-supercarro-com-protecao-balistica-parcial",
   "titulo": "Supercarro com proteção balística parcial",
   "categoria": "car",
@@ -20299,45 +20636,6 @@
   ],
   "criado": "2026-12-05T20:40:42+00:00",
   "atualizado": "2026-12-05T20:40:42+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-delights",
-  "titulo": "Assalto ao Delights",
-  "categoria": "heist",
-  "regiao": "Port Gellhorn",
-  "resumo": "Roubo realizado pela dupla com a ajuda de Vicki, uma dançarina do local.",
-  "resumo_original": "Jason and Lucia begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
-  "passos": [
-   "Conheça Vicki em Delights",
-   "Planeje o roubo",
-   "Execute a ação"
-  ],
-  "locais": [
-   {
-    "nome": "Delights",
-    "onde": "Port Gellhorn",
-    "detalhe": "Clube onde Vicki trabalha"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 2",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-25T13:05:13+00:00",
-  "atualizado": "2026-12-05T16:41:34+00:00",
   "status": "retido"
  },
  {
@@ -30154,45 +30452,6 @@
   ],
   "criado": "2026-11-24T20:47:56+00:00",
   "atualizado": "2026-12-01T10:32:11+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional",
-  "titulo": "Assalto ao Aeroporto Internacional",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Roubo a uma organização criminosa liderada por Kordell Grant operando no aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltre-se na organização de Kordell Grant",
-   "Reúna informações sobre a operação",
-   "Execute o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-25T04:59:08+00:00",
-  "atualizado": "2026-12-01T10:32:07+00:00",
   "status": "retido"
  },
  {
