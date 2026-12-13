@@ -1,5 +1,509 @@
 [
  {
+  "id": "heist-ataque-ao-caminhao-da-gruppe-sechs",
+  "titulo": "Ataque ao Caminhão da Gruppe Sechs",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Criminosos armados realizam uma emboscada contra um caminhão de transporte de valores da empresa Gruppe Sechs.",
+  "resumo_original": "a group of armed criminals surrounds one of the company's security trucks. One of the robbers pulls a security officer from the rear of the truck.",
+  "passos": [
+   "Aborde o caminhão da Gruppe Sechs quando ele estiver em trânsito",
+   "Renda o oficial de segurança que protege a carga na parte traseira do veículo"
+  ],
+  "locais": [
+   {
+    "nome": "Estado de Leonida",
+    "onde": "Visto no material promocional",
+    "detalhe": "Local exato não especificado no preview"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Gruppe_Sechs_(HD_Universe)",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Gruppe Sechs (HD Universe)",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-13T16:56:38+00:00",
+  "atualizado": "2026-12-13T16:56:38+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-13T16:56:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-sinfrontera-national-bank",
+  "titulo": "Assalto ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
+  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
+  "passos": [
+   "Conectar-se com Raul Bautista em Vice City",
+   "Executar o planejamento da equipe",
+   "Realizar o assalto ao Sinfrontera National Bank"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Nicole_Park",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Nicole Park",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:38+00:00",
+  "atualizado": "2026-12-13T16:56:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltrar-se na organização de Kordell Grant",
+   "Coletar informações sobre a segurança",
+   "Executar o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-13T16:56:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-delights",
+  "titulo": "Roubo ao Delights",
+  "categoria": "heist",
+  "regiao": "Port Gellhorn",
+  "resumo": "Roubo a um estabelecimento local realizado com a ajuda de Vicki, uma dançarina do local.",
+  "resumo_original": "They begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
+  "passos": [
+   "Conheça Vicki no Delights",
+   "Planeje o roubo",
+   "Execute o assalto ao Delights"
+  ],
+  "locais": [
+   {
+    "nome": "Delights",
+    "onde": "Port Gellhorn",
+    "detalhe": "Clube frequentado por Vicki"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:38+00:00",
+  "atualizado": "2026-12-13T16:56:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-dubsta-dre-quan",
+  "titulo": "Dubsta Dre Quan",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro e único que pode ser perdido permanentemente se não for obtido no momento correto.",
+  "resumo_original": "Carro raro e único que pode ser perdido para sempre.",
+  "passos": [
+   "Fique atento à missão ou momento específico onde o Dubsta Dre Quan aparece.",
+   "Garanta a aquisição do veículo antes de avançar na progressão da história para não perdê-lo."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo e não fornece evidências concretas ou locais específicos dentro do mapa de Leonida, tratando-se de um conteúdo sensacionalista sobre raridade.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3qrYWjBXkPY",
+    "autor": "Galoni Joga",
+    "titulo": "VOCÊ NÃO TERÁ OUTRA CHANCE para pegar esses CARROS RAROS em GTA 6",
+    "video_id": "3qrYWjBXkPY",
+    "imagem": "https://i.ytimg.com/vi/3qrYWjBXkPY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T16:56:29+00:00",
+  "atualizado": "2026-12-13T16:56:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-windsor-bourbon-blindado",
+  "titulo": "Windsor Bourbon Blindado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão blindada do Windsor Bourbon.",
+  "resumo_original": "Windsor Bourbon Blindado.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Sem detalhes sobre localização ou método de obtenção fornecidos pela fonte.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3qrYWjBXkPY",
+    "autor": "Galoni Joga",
+    "titulo": "VOCÊ NÃO TERÁ OUTRA CHANCE para pegar esses CARROS RAROS em GTA 6",
+    "video_id": "3qrYWjBXkPY",
+    "imagem": "https://i.ytimg.com/vi/3qrYWjBXkPY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T16:56:29+00:00",
+  "atualizado": "2026-12-13T16:56:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-gauntlet-blindado",
+  "titulo": "Gauntlet Blindado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo com blindagem especial.",
+  "resumo_original": "Gauntlet Blindado.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Sem detalhes sobre localização ou método de obtenção fornecidos pela fonte.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3qrYWjBXkPY",
+    "autor": "Galoni Joga",
+    "titulo": "VOCÊ NÃO TERÁ OUTRA CHANCE para pegar esses CARROS RAROS em GTA 6",
+    "video_id": "3qrYWjBXkPY",
+    "imagem": "https://i.ytimg.com/vi/3qrYWjBXkPY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T16:56:29+00:00",
+  "atualizado": "2026-12-13T16:56:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-banshee",
+  "titulo": "Banshee",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo clássico da série presente no GTA 6.",
+  "resumo_original": "Banshee.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Sem detalhes sobre localização ou método de obtenção fornecidos pela fonte.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3qrYWjBXkPY",
+    "autor": "Galoni Joga",
+    "titulo": "VOCÊ NÃO TERÁ OUTRA CHANCE para pegar esses CARROS RAROS em GTA 6",
+    "video_id": "3qrYWjBXkPY",
+    "imagem": "https://i.ytimg.com/vi/3qrYWjBXkPY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T16:56:29+00:00",
+  "atualizado": "2026-12-13T16:56:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-garagem-gratis-ganado",
+  "titulo": "Garagem Grátis & Ganado",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Local ou método para obter uma garagem sem custos.",
+  "resumo_original": "Garagem Grátis & Ganado.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo do vídeo apenas menciona o tema, sem explicar o método ou o local exato.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3qrYWjBXkPY",
+    "autor": "Galoni Joga",
+    "titulo": "VOCÊ NÃO TERÁ OUTRA CHANCE para pegar esses CARROS RAROS em GTA 6",
+    "video_id": "3qrYWjBXkPY",
+    "imagem": "https://i.ytimg.com/vi/3qrYWjBXkPY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T16:56:29+00:00",
+  "atualizado": "2026-12-13T16:56:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-sala-ritual-dos-quatro-cavalos",
+  "titulo": "Sala Ritual dos Quatro Cavalos",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Local de um ritual secreto contendo uma faca lendária e uma recompensa em dinheiro.",
+  "resumo_original": "The Four Horses ritual room ($67,000 + legendary knife)",
+  "passos": [
+   "Localize a sala do ritual dos Quatro Cavalos."
+  ],
+  "locais": [
+   {
+    "nome": "Sala dos Quatro Cavalos",
+    "onde": "vazio",
+    "detalhe": "Contém uma faca lendária e $67.000."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "vazio",
+  "ganho": 67000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BDOmLSjChmo",
+    "autor": "MrDalekJD",
+    "titulo": "GTA 6: NEW SECRET ATLANTIS CITY DISCOVERED!",
+    "video_id": "BDOmLSjChmo",
+    "imagem": "https://i.ytimg.com/vi/BDOmLSjChmo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T16:56:20+00:00",
+  "atualizado": "2026-12-13T16:56:20+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-cidade-submersa-atlantida",
+  "titulo": "Cidade Submersa (Atlântida)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Ruínas subaquáticas localizadas no fundo da Baía de Leonida, contendo um laboratório com runas e uma entrada inacessível.",
+  "resumo_original": "The underwater ruins players are calling Atlantis",
+  "passos": [
+   "Siga a voz oculta na música 'Rhythm of the Night' na rádio CircoLoco Records.",
+   "Passe pelos pântanos e pelo farol.",
+   "Mergulhe até o fundo da Baía de Leonida para encontrar as ruínas e o laboratório."
+  ],
+  "locais": [
+   {
+    "nome": "Ruínas subaquáticas/Laboratório",
+    "onde": "Leonida Bay",
+    "detalhe": "Localizado no fundo da baía, possui runas e uma entrada que não pode ser aberta."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "vazio",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se baseia em teorias e easter eggs; a existência de uma 'cidade' interativa ou entrada acessível não foi confirmada pelo jogo, sendo classificada como especulação.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BDOmLSjChmo",
+    "autor": "MrDalekJD",
+    "titulo": "GTA 6: NEW SECRET ATLANTIS CITY DISCOVERED!",
+    "video_id": "BDOmLSjChmo",
+    "imagem": "https://i.ytimg.com/vi/BDOmLSjChmo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T16:56:20+00:00",
+  "atualizado": "2026-12-13T16:56:20+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-brancas-em-leonida",
+  "titulo": "Armas Brancas em Leonida",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma ampla seleção de armas corpo a corpo está disponível, variando de ferramentas comuns como martelos e pás até itens esportivos e facas especializadas.",
+  "resumo_original": "A variety of melee weapons are featured, ranging from bats and clubs to specialized knives.",
+  "passos": [
+   "Procure por itens como o Bastão de Alumínio, Machete, Pé de Cabra, facas de caça ou equipamentos esportivos como tacos de golfe."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xJFvd3sD0RM",
+    "autor": "Explain It Again",
+    "titulo": "5 Rare Weapons Hidden in GTA 6!",
+    "video_id": "xJFvd3sD0RM",
+    "imagem": "https://i.ytimg.com/vi/xJFvd3sD0RM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T08:59:08+00:00",
+  "atualizado": "2026-12-13T16:56:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-cartas-right-wing-america-s-hero",
+  "titulo": "Colecionáveis: Cartas Right Wing: America's Hero",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Conjunto de 36 cartas colecionáveis espalhadas por Leonida. Podem ser guardadas no esconderijo ou vendidas em casas de penhores.",
+  "resumo_original": "Find all 36 Right Wing: America's Hero Collectible Cards in Grand Theft Auto VI and complete the set.",
+  "passos": [
+   "Explore o estado de Leonida para encontrar as 36 cartas que compõem este set específico.",
+   "Guarde as cartas no seu esconderijo ou leve-as a uma casa de penhores (Pawn Shop).",
+   "Venda cartas individuais ou conjuntos completos para obter dinheiro, com valores baseados na cor e raridade."
+  ],
+  "locais": [
+   {
+    "nome": "Estado de Leonida",
+    "onde": "Vários locais",
+    "detalhe": "Cartas espalhadas pelo mundo do jogo; consulte o mapa interativo sugerido para coordenadas exatas."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rtzSnVa_eAs",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 36 Right Wing: America's Hero Card Locations (Collectibles Guide)",
+    "video_id": "rtzSnVa_eAs",
+    "imagem": "https://i.ytimg.com/vi/rtzSnVa_eAs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T16:56:12+00:00",
+  "atualizado": "2026-12-13T16:56:12+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "car-corvette-1970-coquette-blackfin",
   "titulo": "Corvette 1970 (Coquette BlackFin)",
   "categoria": "car",
@@ -5297,92 +5801,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-12T12:56:13+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-sinfrontera-national-bank",
-  "titulo": "Assalto ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
-  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
-  "passos": [
-   "Conectar-se com Raul Bautista em Vice City",
-   "Executar o planejamento da equipe",
-   "Realizar o assalto ao Sinfrontera National Bank"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Nicole_Park",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Nicole Park",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:38+00:00",
-  "atualizado": "2026-12-12T12:56:13+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-assalto-ao-delights",
   "titulo": "Assalto ao Delights",
   "categoria": "heist",
@@ -8646,84 +9064,6 @@
   ],
   "criado": "2026-12-11T17:13:50+00:00",
   "atualizado": "2026-12-11T17:13:50+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltrar-se na organização de Kordell Grant",
-   "Coletar informações sobre a segurança",
-   "Executar o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-11T13:12:56+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-delights",
-  "titulo": "Roubo ao Delights",
-  "categoria": "heist",
-  "regiao": "Port Gellhorn",
-  "resumo": "Roubo a um estabelecimento local realizado com a ajuda de Vicki, uma dançarina do local.",
-  "resumo_original": "They begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
-  "passos": [
-   "Conheça Vicki no Delights",
-   "Planeje o roubo",
-   "Execute o assalto ao Delights"
-  ],
-  "locais": [
-   {
-    "nome": "Delights",
-    "onde": "Port Gellhorn",
-    "detalhe": "Clube frequentado por Vicki"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:38+00:00",
-  "atualizado": "2026-12-11T13:12:56+00:00",
   "status": "retido"
  },
  {
@@ -29461,37 +29801,6 @@
   "criado": "2026-12-04T08:59:13+00:00",
   "atualizado": "2026-12-04T08:59:13+00:00",
   "status": "retido"
- },
- {
-  "id": "gun-armas-brancas-em-leonida",
-  "titulo": "Armas Brancas em Leonida",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Uma ampla seleção de armas corpo a corpo está disponível, variando de ferramentas comuns como martelos e pás até itens esportivos e facas especializadas.",
-  "resumo_original": "A variety of melee weapons are featured, ranging from bats and clubs to specialized knives.",
-  "passos": [
-   "Procure por itens como o Bastão de Alumínio, Machete, Pé de Cabra, facas de caça ou equipamentos esportivos como tacos de golfe."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-04T08:59:08+00:00",
-  "atualizado": "2026-12-04T08:59:08+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-pegassi-charred-toros",
