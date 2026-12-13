@@ -1,5 +1,412 @@
 [
  {
+  "id": "col-esconderijo-anti-nivel-6",
+  "titulo": "Esconderijo Anti-Nível 6",
+  "categoria": "col",
+  "regiao": "Grassrivers",
+  "resumo": "Um bunker subterrâneo em Grassrivers permite perder o nível máximo de procurado (6 estrelas), que normalmente é impossível de escapar.",
+  "resumo_original": "It is possible to escape a 6-star wanted level, by going to and entering an underground bunker in Grassrivers Big Pine Coastal Forest Preservation.",
+  "passos": [
+   "Alcance o nível de procurado 6 estrelas.",
+   "Dirija-se à Grassrivers, especificamente à 'Big Pine Coastal Forest Preservation'.",
+   "Localize e entre pela porta escondida que leva ao bunker subterrâneo."
+  ],
+  "locais": [
+   {
+    "nome": "Bunker Subterrâneo",
+    "onde": "Big Pine Coastal Forest Preservation, Grassrivers",
+    "detalhe": "Porta escondida que dá acesso ao nível inferior."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Wanted_Level_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Wanted Level in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-13T01:17:45+00:00",
+  "atualizado": "2026-12-13T01:17:45+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-suposto-glitch-de-dinheiro-infinito",
+  "titulo": "Suposto Glitch de Dinheiro Infinito",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Vídeo sensacionalista que promete um método para dinheiro infinito no GTA 6, utilizando imagens de bolsas de dinheiro e um caminhão-forte.",
+  "resumo_original": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / El TRUCO mas FACIL para conseguir DINERO en GTA VI",
+  "passos": [
+   "Nenhum passo é fornecido no conteúdo do vídeo ou na descrição."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 987654321098,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de clickbait que utiliza imagens genéricas e montagens para atrair visualizações. Não há instruções reais, prova de jogo ou método aplicável, tratando-se de desinformação.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-eVLkt7hYgc",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / El TRUCO mas FACIL para conseguir DINERO en GTA VI",
+    "video_id": "-eVLkt7hYgc",
+    "imagem": "https://i.ytimg.com/vi/-eVLkt7hYgc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T01:17:39+00:00",
+  "atualizado": "2026-12-13T01:17:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-poder-rosa",
+  "titulo": "Carro Raro - Poder Rosa",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo localizado em um estacionamento que contribui para o progresso do registro \"Poder Rosa\".",
+  "resumo_original": "ACHEI UM CARRO RARO NO GTA 6 E VOU MOSTRAR ONDE ENCONTRAR!",
+  "passos": [
+   "Explore os estacionamentos do mapa para encontrar este veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Estacionamento",
+    "onde": "Não especificado",
+    "detalhe": "O veículo está estacionado em uma vaga de estacionamento comum."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de rede social que não exibe o mapa ou a localização precisa, apenas uma cena genérica de estacionamento. Não há evidências concretas no vídeo de que este local seja um ponto fixo de spawn ou que exista uma mecânica oficial chamada \"Poder Rosa\" no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-OAPWtvkNBU",
+    "autor": "ReiPlayer",
+    "titulo": "ACHEI ESSE CARRO RARO no GTA 6! 😱 #gta6 #gtavi #shorts #gaming #games",
+    "video_id": "-OAPWtvkNBU",
+    "imagem": "https://i.ytimg.com/vi/-OAPWtvkNBU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T01:17:34+00:00",
+  "atualizado": "2026-12-13T01:17:34+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-cofre-do-lombank-ocean-beach",
+  "titulo": "Roubo ao cofre do Lombank Ocean Beach",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Como realizar o roubo ao cofre e aos cofres individuais no Lombank Ocean Beach durante a missão \"That's Where the Money Is\".",
+  "resumo_original": "How to rob a Bank vault and deposit boxes at Lombank Ocean Beach.",
+  "passos": [
+   "Siga as instruções de Yasmani para iniciar o roubo.",
+   "Localize o código do cofre no Lombank Ocean Beach.",
+   "Realize o roubo do cofre principal e das caixas de depósito.",
+   "Siga o procedimento para escapar do local após o roubo."
+  ],
+  "locais": [
+   {
+    "nome": "Lombank Ocean Beach",
+    "onde": "Vice City",
+    "detalhe": "Local do cofre e das caixas de depósito."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bImbGTtHphE",
+    "autor": "GosuNoob",
+    "titulo": "GTA 6 That's Where the Money Is - How to Rob Vault - Security Van GTA 6 Bug Fix",
+    "video_id": "bImbGTtHphE",
+    "imagem": "https://i.ytimg.com/vi/bImbGTtHphE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T01:17:30+00:00",
+  "atualizado": "2026-12-13T01:17:30+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-correcao-de-bug-no-carro-de-seguranca",
+  "titulo": "Correção de bug no Carro de Segurança",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Solução para um erro comum na missão \"That's Where the Money Is\" que impede o progresso ao seguir o carro de segurança.",
+  "resumo_original": "How to fix the Security Van bug and continue the mission without getting stuck.",
+  "passos": [
+   "Identifique o bug ao seguir o carro de segurança solicitado por Yasmani.",
+   "Aplique a solução de contorno para destravar a missão e prosseguir."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bImbGTtHphE",
+    "autor": "GosuNoob",
+    "titulo": "GTA 6 That's Where the Money Is - How to Rob Vault - Security Van GTA 6 Bug Fix",
+    "video_id": "bImbGTtHphE",
+    "imagem": "https://i.ytimg.com/vi/bImbGTtHphE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T01:17:30+00:00",
+  "atualizado": "2026-12-13T01:17:30+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armeria-secreta-de-leonida",
+  "titulo": "Armeria Secreta de Leonida",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um local contendo diversos armamentos disponíveis para coleta sem a necessidade de combate.",
+  "resumo_original": "Entire Armory of Guns with no fighting",
+  "passos": [
+   "Explore o local indicado para encontrar as armas dispostas na parede"
+  ],
+  "locais": [
+   {
+    "nome": "Armeria Secreta",
+    "onde": "Leonida",
+    "detalhe": "Sala com armas fixadas na parede e caixas de munição sobre mesas"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo é um curto (short) que apresenta uma compilação de lugares, mas não mostra o mapa ou a localização exata no mundo do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9TjHU2RxFyQ",
+    "autor": "Millzaa",
+    "titulo": "3 SECRET LOOT SPOTS WITH NO FIGHTING IN GTA 6! Entire Armory of Guns & a Secret Waterfall 🔥 #gta6",
+    "video_id": "9TjHU2RxFyQ",
+    "imagem": "https://i.ytimg.com/vi/9TjHU2RxFyQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T01:17:25+00:00",
+  "atualizado": "2026-12-13T01:17:25+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-veiculos-gratuitos-em-containers-scoop",
+  "titulo": "Veículos gratuitos em Containers SCOOP",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Obtenha 16 veículos exclusivos escondidos em containers amarelos marcados como 'SCOOP' espalhados pelo mapa.",
+  "resumo_original": "Get 16 exclusive vehicles hidden in yellow 'SCOOP' containers scattered across the map.",
+  "passos": [
+   "Obtenha a ferramenta 'Cut-Off Tool' (desbloqueada no Capítulo 3)",
+   "Localize os containers amarelos marcados com 'SCOOP'",
+   "Use a ferramenta para abrir o container e liberar o veículo"
+  ],
+  "locais": [
+   {
+    "nome": "Vários locais",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Inclui locais como Draper Island, North Mariana County, Port Vice City, Vice Beach, La Perle, Hamlet, Millport Docks, Kelly County, Port Gellhorn e Lummox County"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo refere-se a um mod ou material de fã especulativo, pois o GTA 6 ainda não foi lançado e não possui um sistema de 'containers SCOOP' confirmado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LOai-SBOeW0",
+    "autor": "Vicenox",
+    "titulo": "GTA 6 All 16 SCOOP Container Locations (Free Cars)",
+    "video_id": "LOai-SBOeW0",
+    "imagem": "https://i.ytimg.com/vi/LOai-SBOeW0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T01:17:19+00:00",
+  "atualizado": "2026-12-13T01:17:19+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-valiant-tempesta-policial",
+  "titulo": "Pegassi Valiant Tempesta (Policial)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Supercarro de polícia raro.",
+  "resumo_original": "The Police Supercar",
+  "passos": [
+   "Localize o veículo no mundo do jogo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo menciona ser uma lista de veículos secretos, mas não fornece os locais ou métodos específicos, apenas cita os nomes dos modelos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
+    "autor": "Survitt Studios",
+    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
+    "video_id": "2bOGKT18nxw",
+    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ng1Qoi4M6Cs",
+    "autor": "Boozineh",
+    "titulo": "GTA 6: How to Get the RARE Pegassi Tempesta! (All Secret Locations)",
+    "video_id": "ng1Qoi4M6Cs",
+    "imagem": "https://i.ytimg.com/vi/ng1Qoi4M6Cs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:07:38+00:00",
+  "atualizado": "2026-12-13T01:17:08+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-pegassi-gold-rush-tempesta",
+  "titulo": "Pegassi Gold Rush Tempesta",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão dourada do Tempesta.",
+  "resumo_original": "The Gold One",
+  "passos": [
+   "Localize o veículo no mundo do jogo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Fonte não descreve a localização.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
+    "autor": "Survitt Studios",
+    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
+    "video_id": "2bOGKT18nxw",
+    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ng1Qoi4M6Cs",
+    "autor": "Boozineh",
+    "titulo": "GTA 6: How to Get the RARE Pegassi Tempesta! (All Secret Locations)",
+    "video_id": "ng1Qoi4M6Cs",
+    "imagem": "https://i.ytimg.com/vi/ng1Qoi4M6Cs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:07:38+00:00",
+  "atualizado": "2026-12-13T01:17:08+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-pegassi-mojito-tempesta",
+  "titulo": "Pegassi Mojito Tempesta",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão na cor verde neon do esportivo Pegassi Tempesta.",
+  "resumo_original": "Neon green version of the Pegassi Tempesta.",
+  "passos": [
+   "Siga a localização indicada no vídeo aos 2:52."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "",
+    "detalhe": "Localização apresentada no vídeo em 2:52."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo/fan-made sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ng1Qoi4M6Cs",
+    "autor": "Boozineh",
+    "titulo": "GTA 6: How to Get the RARE Pegassi Tempesta! (All Secret Locations)",
+    "video_id": "ng1Qoi4M6Cs",
+    "imagem": "https://i.ytimg.com/vi/ng1Qoi4M6Cs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T01:17:08+00:00",
+  "atualizado": "2026-12-13T01:17:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-raul-s-tempesta",
+  "titulo": "Pegassi Raul's Tempesta",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão exclusiva do Pegassi Tempesta pertencente ao personagem Raul.",
+  "resumo_original": "Unique version of the Tempesta owned by Raul.",
+  "passos": [
+   "Vá até a localização indicada aos 6:59 do vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "",
+    "detalhe": "Localização apresentada no vídeo em 6:59."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo/fan-made sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ng1Qoi4M6Cs",
+    "autor": "Boozineh",
+    "titulo": "GTA 6: How to Get the RARE Pegassi Tempesta! (All Secret Locations)",
+    "video_id": "ng1Qoi4M6Cs",
+    "imagem": "https://i.ytimg.com/vi/ng1Qoi4M6Cs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T01:17:08+00:00",
+  "atualizado": "2026-12-13T01:17:08+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-aplicativo-bancario-buckme",
   "titulo": "Aplicativo Bancário BuckMe",
   "categoria": "farm",
@@ -34380,68 +34787,6 @@
   "criado": "2026-11-25T08:58:56+00:00",
   "atualizado": "2026-12-01T01:07:38+00:00",
   "status": "confirmado"
- },
- {
-  "id": "car-pegassi-valiant-tempesta-policial",
-  "titulo": "Pegassi Valiant Tempesta (Policial)",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Supercarro de polícia raro.",
-  "resumo_original": "The Police Supercar",
-  "passos": [
-   "Localize o veículo no mundo do jogo."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo menciona ser uma lista de veículos secretos, mas não fornece os locais ou métodos específicos, apenas cita os nomes dos modelos.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
-    "autor": "Survitt Studios",
-    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
-    "video_id": "2bOGKT18nxw",
-    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T01:07:38+00:00",
-  "atualizado": "2026-12-01T01:07:38+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-pegassi-gold-rush-tempesta",
-  "titulo": "Pegassi Gold Rush Tempesta",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Versão dourada do Tempesta.",
-  "resumo_original": "The Gold One",
-  "passos": [
-   "Localize o veículo no mundo do jogo."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Fonte não descreve a localização.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
-    "autor": "Survitt Studios",
-    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
-    "video_id": "2bOGKT18nxw",
-    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T01:07:38+00:00",
-  "atualizado": "2026-12-01T01:07:38+00:00",
-  "status": "retido"
  },
  {
   "id": "car-piccia-big-cat-furia",
