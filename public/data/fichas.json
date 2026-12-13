@@ -4,18 +4,19 @@
   "titulo": "Esconderijo no Bunker de Grassrivers",
   "categoria": "heist",
   "regiao": "Grassrivers",
-  "resumo": "Única forma conhecida de escapar de um Nível de Procurado de 6 estrelas, impossível de remover pelos métodos convencionais.",
-  "resumo_original": "The only way to escape a 6-star wanted level is by entering an underground bunker in Grassrivers Big Pine Coastal Forest Preservation.",
+  "resumo": "Única forma conhecida de escapar de um Nível de Procurado de 6 estrelas, onde a fuga é impossível.",
+  "resumo_original": "Despite the information shown on the pop-up, it is possible to escape a 6-star wanted level, by going to and entering an underground bunker in Grassrivers Big Pine Coastal Forest Preservation.",
   "passos": [
-   "Alcance o nível de procurado de 6 estrelas",
-   "Dirija até a reserva Big Pine Coastal Forest Preservation em Grassrivers",
-   "Localize a porta escondida e entre no bunker"
+   "Alcance 6 estrelas de procurado",
+   "Vá até a área de preservação Big Pine Coastal em Grassrivers",
+   "Procure por uma porta escondida",
+   "Entre na porta para acessar o bunker subterrâneo e aguarde a busca ser encerrada"
   ],
   "locais": [
    {
-    "nome": "Bunker de Grassrivers",
+    "nome": "Bunker Subterrâneo",
     "onde": "Big Pine Coastal Forest Preservation, Grassrivers",
-    "detalhe": "Porta escondida que leva a um complexo subterrâneo"
+    "detalhe": "Acesso via porta escondida"
    }
   ],
   "dificuldade": 1,
@@ -35,8 +36,1069 @@
    }
   ],
   "criado": "2026-12-13T05:56:54+00:00",
-  "atualizado": "2026-12-13T05:56:54+00:00",
+  "atualizado": "2026-12-13T09:35:36+00:00",
   "status": "confirmado"
+ },
+ {
+  "id": "car-burning-cypher-bmw-m2",
+  "titulo": "Burning Cypher (BMW M2)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro esportivo listado como um dos mais rápidos escondidos em containers.",
+  "resumo_original": "Burning Cypher (BMW M2) escondido dentro de um container.",
+  "passos": [
+   "Localize o container específico contendo o veículo",
+   "Registre o veículo na sua garagem (custo não especificado)"
+  ],
+  "locais": [
+   {
+    "nome": "Container de armazenamento",
+    "onde": "",
+    "detalhe": "O veículo está guardado dentro de um container."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
+    "autor": "Kody McHugh",
+    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
+    "video_id": "QNcVs7IJa8M",
+    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7svY-Dw7skQ",
+    "autor": "Louerre",
+    "titulo": "Os 3 Carros Mais Rápidos Escondidos em Containers no GTA 6!",
+    "video_id": "7svY-Dw7skQ",
+    "imagem": "https://i.ytimg.com/vi/7svY-Dw7skQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-11T05:26:43+00:00",
+  "atualizado": "2026-12-13T09:35:32+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-lagoon-schafter-mercedes-amg",
+  "titulo": "Lagoon Schafter (Mercedes-AMG)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de alta velocidade encontrado escondido dentro de um container no mapa.",
+  "resumo_original": "Lagoon Schafter (Mercedes-AMG) escondido dentro de um container.",
+  "passos": [
+   "Localize o container específico contendo o veículo",
+   "Registre o veículo na sua garagem (custo não especificado)"
+  ],
+  "locais": [
+   {
+    "nome": "Container de armazenamento",
+    "onde": "",
+    "detalhe": "O veículo está guardado dentro de um container."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se baseia em conteúdo de GTA 6 que ainda não foi lançado oficialmente, tratando-se provavelmente de um 'mod', 'concept' ou clickbait, dado que o jogo ainda não está disponível para confirmar tais localizações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7svY-Dw7skQ",
+    "autor": "Louerre",
+    "titulo": "Os 3 Carros Mais Rápidos Escondidos em Containers no GTA 6!",
+    "video_id": "7svY-Dw7skQ",
+    "imagem": "https://i.ytimg.com/vi/7svY-Dw7skQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:32+00:00",
+  "atualizado": "2026-12-13T09:35:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-black-widow-emerus-mclaren-senna",
+  "titulo": "Black Widow Emerus (McLaren Senna)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de performance escondido em containers, disponível para registro na garagem.",
+  "resumo_original": "Black Widow Emerus (McLaren Senna) escondido dentro de um container.",
+  "passos": [
+   "Localize o container específico contendo o veículo",
+   "Registre o veículo na sua garagem (custo não especificado)"
+  ],
+  "locais": [
+   {
+    "nome": "Container de armazenamento",
+    "onde": "",
+    "detalhe": "O veículo está guardado dentro de um container."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se baseia em conteúdo de GTA 6 que ainda não foi lançado oficialmente, tratando-se provavelmente de um 'mod', 'concept' ou clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7svY-Dw7skQ",
+    "autor": "Louerre",
+    "titulo": "Os 3 Carros Mais Rápidos Escondidos em Containers no GTA 6!",
+    "video_id": "7svY-Dw7skQ",
+    "imagem": "https://i.ytimg.com/vi/7svY-Dw7skQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:32+00:00",
+  "atualizado": "2026-12-13T09:35:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-truffade-andrew-node-s-thrax",
+  "titulo": "Truffade Andrew Node's Thrax",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro obtido através da atividade 'No Flusher' em Starfish Island.",
+  "resumo_original": "Truffade Andrew Node's Thrax (Atividade No Flusher • Esconderijo 8554013 • Starfish Island)",
+  "passos": [
+   "Complete a atividade 'No Flusher'",
+   "Acesse o esconderijo 8554013"
+  ],
+  "locais": [
+   {
+    "nome": "Starfish Island",
+    "onde": "Starfish Island",
+    "detalhe": "Local do esconderijo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6LEaIQu4C2s",
+    "autor": "KillãoBR",
+    "titulo": "5 CARROS RAROS DE GRAÇA que o GTA 6 ESCONDE de você! (+ BÔNUS)",
+    "video_id": "6LEaIQu4C2s",
+    "imagem": "https://i.ytimg.com/vi/6LEaIQu4C2s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xaa2DersHAw",
+    "autor": "viceverso",
+    "titulo": "​ACHEI O CARRO DO PAUL WALKER E MAIS 3 RAROS NO GTA 6! 😱🔥 #gta #gta6 #gtav #jogos #gtaonline #gtarp",
+    "video_id": "xaa2DersHAw",
+    "imagem": "https://i.ytimg.com/vi/xaa2DersHAw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2026-12-13T09:35:27+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-progen-purple-drank-emerus",
+  "titulo": "Progen Purple Drank Emerus",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão do Emerus equipada com NOS.",
+  "resumo_original": "Progen Purple Drank Emerus with NOS",
+  "passos": [
+   "Vá até o local indicado."
+  ],
+  "locais": [
+   {
+    "nome": "Progen Purple Drank Emerus",
+    "onde": "",
+    "detalhe": "Localização no vídeo aos 7:14."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
+    "video_id": "0NIez05L0YE",
+    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
+    "video_id": "5f6c9HkezD8",
+    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xaa2DersHAw",
+    "autor": "viceverso",
+    "titulo": "​ACHEI O CARRO DO PAUL WALKER E MAIS 3 RAROS NO GTA 6! 😱🔥 #gta #gta6 #gtav #jogos #gtaonline #gtarp",
+    "video_id": "xaa2DersHAw",
+    "imagem": "https://i.ytimg.com/vi/xaa2DersHAw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:56:56+00:00",
+  "atualizado": "2026-12-13T09:35:27+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-maibatsu-97-penumbra-ff-paul-walker",
+  "titulo": "Maibatsu '97 Penumbra FF (Paul Walker)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Referência secreta a Velozes e Furiosos encontrada em Vesputi Island.",
+  "resumo_original": "Maibatsu '97 Penumbra FF - Paul Walker (Vesputi Island)",
+  "passos": [
+   "Dirija-se a Vesputi Island para localizar esta referência oculta."
+  ],
+  "locais": [
+   {
+    "nome": "Vesputi Island",
+    "onde": "Vesputi Island",
+    "detalhe": "Referência ao carro do Paul Walker"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xaa2DersHAw",
+    "autor": "viceverso",
+    "titulo": "​ACHEI O CARRO DO PAUL WALKER E MAIS 3 RAROS NO GTA 6! 😱🔥 #gta #gta6 #gtav #jogos #gtaonline #gtarp",
+    "video_id": "xaa2DersHAw",
+    "imagem": "https://i.ytimg.com/vi/xaa2DersHAw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2026-12-13T09:35:27+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-declasse-akane-anime",
+  "titulo": "Declasse Akane (Anime)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo com estampa de anime obtido através de um evento aleatório no jogo.",
+  "resumo_original": "Declasse Akane - Anime (Evento Aleatório)",
+  "passos": [
+   "Fique atento aos eventos aleatórios no mapa para conseguir encontrar este veículo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xaa2DersHAw",
+    "autor": "viceverso",
+    "titulo": "​ACHEI O CARRO DO PAUL WALKER E MAIS 3 RAROS NO GTA 6! 😱🔥 #gta #gta6 #gtav #jogos #gtaonline #gtarp",
+    "video_id": "xaa2DersHAw",
+    "imagem": "https://i.ytimg.com/vi/xaa2DersHAw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2026-12-13T09:35:27+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-carro-inspirado-em-jurassic-park",
+  "titulo": "Carro inspirado em Jurassic Park",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo secreto inspirado no filme Jurassic Park (1993) presente como easter egg no jogo.",
+  "resumo_original": "Carro raro inspirado no clássico Jurassic Park de 1993.",
+  "passos": [
+   "Assista ao vídeo para ver a localização exata do veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "",
+    "detalhe": "O vídeo não fornece a localização textual ou visual clara, apenas menciona a existência do Easter Egg."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de 'clickbait' de redes sociais (Shorts). Não há evidências reais ou imagens concretas do GTA 6 no vídeo que confirmem a existência deste carro no jogo até o momento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-YE4JEXWzoo",
+    "autor": "Felipe Farias TV",
+    "titulo": "COMO ENCONTRAR O CARRO RARO DO JURASSIC PARK NO GTA 6! 🦖🚙 #shorts",
+    "video_id": "-YE4JEXWzoo",
+    "imagem": "https://i.ytimg.com/vi/-YE4JEXWzoo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:21+00:00",
+  "atualizado": "2026-12-13T09:35:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pfister-growler",
+  "titulo": "Pfister Growler",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo considerado raro em GTA 6.",
+  "resumo_original": "Localização do carro raro Pfister Growler no GTA 6.",
+  "passos": [
+   "Siga as instruções exibidas no vídeo para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Mapa de Leonida",
+    "onde": "Não especificado no texto",
+    "detalhe": "Localização exata demonstrada no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo de clickbait comum. O GTA 6 ainda não foi lançado, tornando impossível a existência de um guia real de localização de veículos específicos dentro do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-VsuOxUwuUY",
+    "autor": "A23 Gameplay",
+    "titulo": "LOCALIZAÇÃO PFISTER GROWLER | ONDE ENCONTRAR O CARRO RARO NO GTA 6 #playcomyoutube  #gtavi",
+    "video_id": "-VsuOxUwuUY",
+    "imagem": "https://i.ytimg.com/vi/-VsuOxUwuUY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:18+00:00",
+  "atualizado": "2026-12-13T09:35:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-a-joalheria",
+  "titulo": "Assalto a Joalheria",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia para realizar assaltos perfeitos em joalherias, focando em furtividade, gestão de alarmes e maximização de lucro.",
+  "resumo_original": "Master Jewelry Store heists in GTA 6 with advanced tips, perfect getaway strategies, alarm and CCTV tricks, loot priorities, and clean robbery setups.",
+  "passos": [
+   "Gerencie o sistema de alarmes e câmeras de segurança (CCTV).",
+   "Priorize os itens de maior valor durante o saque.",
+   "Utilize uma pistola como arma principal, pois é suficiente.",
+   "Gerencie a ganância para evitar atenção policial excessiva.",
+   "Crie distrações e bloqueie a visão de guardas e câmeras.",
+   "Use o seu parceiro estrategicamente para otimizar o roubo.",
+   "Mude de roupas e oculte seus rastros para fugir da polícia."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo; não há evidências visuais no texto fornecido que confirmem a mecânica específica de roubos a joalherias no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TYcNjVKinl8",
+    "autor": "Big Dan Gaming",
+    "titulo": "How to Do PERFECT HEISTS in GTA 6 (NO COPS)",
+    "video_id": "TYcNjVKinl8",
+    "imagem": "https://i.ytimg.com/vi/TYcNjVKinl8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wXjx__ZiREQ",
+    "autor": "GameCraft",
+    "titulo": "GTA 6 Chapter 3 Money Guide Up to $11K Per Minute",
+    "video_id": "wXjx__ZiREQ",
+    "imagem": "https://i.ytimg.com/vi/wXjx__ZiREQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ycphR7kiG3M",
+    "autor": "Sleepy Drago",
+    "titulo": "30 Advanced Stealth Tips GTA 6 Doesn’t Tell You",
+    "video_id": "ycphR7kiG3M",
+    "imagem": "https://i.ytimg.com/vi/ycphR7kiG3M/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0n8b_5W9BFs",
+    "autor": "JRPG Samurai",
+    "titulo": "100% PERFECT Heist Always! Ultimate Jewelry Heist Masterclass - 21 Advanced Tips in GTA 6",
+    "video_id": "0n8b_5W9BFs",
+    "imagem": "https://i.ytimg.com/vi/0n8b_5W9BFs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T04:58:41+00:00",
+  "atualizado": "2026-12-13T09:35:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-tesouro-alien-rock",
+  "titulo": "Tesouro Alien Rock",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Uma suposta rocha alienígena que oferece um prêmio em dinheiro de $300.000.",
+  "resumo_original": "Hidden $300,000 treasure from an alien rock.",
+  "passos": [
+   "Localizar a rocha com brilho radiante em área aberta.",
+   "Coletar o loot no local indicado."
+  ],
+  "locais": [
+   {
+    "nome": "Local da Rocha Alienígena",
+    "onde": "",
+    "detalhe": "Área de campo descrita como 'Alien Rock'."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 300000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é do tipo clickbait típico de canais que publicam rumores sobre GTA 6 antes do lançamento. Não há evidências reais ou gameplay verificado que comprovem a existência desse item ou desse valor no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hAByLG3urmM",
+    "autor": "Termite Gamer",
+    "titulo": "Hidden $300K ALIEN ROCK in GTA 6! 🤯🪎",
+    "video_id": "hAByLG3urmM",
+    "imagem": "https://i.ytimg.com/vi/hAByLG3urmM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:11+00:00",
+  "atualizado": "2026-12-13T09:35:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-casa-da-barbie",
+  "titulo": "Casa da Barbie",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Possível easter egg relacionado à temática da Barbie, incluindo uma casa rosa com piscina e itens decorativos de flamingos.",
+  "resumo_original": "A CASA DA BARBIE escondida no GTA 6",
+  "passos": [
+   "Explore o mapa em busca de uma propriedade de cor rosa vibrante com piscina e decoração temática de flamingos."
+  ],
+  "locais": [
+   {
+    "nome": "Casa da Barbie",
+    "onde": "Não especificado",
+    "detalhe": "Casa na cor rosa com piscina e flamingos de jardim."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de curiosidade sem provas concretas ou localização confirmada dentro do jogo; trata-se provavelmente de um meme ou especulação visual.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=09iZE_495kc",
+    "autor": "Jaquix Games",
+    "titulo": "A CASA DA BARBIE escondida no GTA 6 #shorts",
+    "video_id": "09iZE_495kc",
+    "imagem": "https://i.ytimg.com/vi/09iZE_495kc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JVtS6rp-3Wk",
+    "autor": "TheThirdMeteorite",
+    "titulo": "12 UNMARKED Loot Locations in GTA 6 That Most Players MISS!",
+    "video_id": "JVtS6rp-3Wk",
+    "imagem": "https://i.ytimg.com/vi/JVtS6rp-3Wk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:56:11+00:00",
+  "atualizado": "2026-12-13T09:35:07+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "heist-encontro-secreto-no-vape-store",
+  "titulo": "Encontro Secreto no Vape Store",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Um encontro aleatório secreto localizado atrás de uma loja de vapes.",
+  "resumo_original": "Secret Encounter - Park Behind the Vape Store",
+  "passos": [
+   "Vá até o estacionamento localizado atrás da loja de vapes."
+  ],
+  "locais": [
+   {
+    "nome": "Vape Store",
+    "onde": "Estacionamento traseiro",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait, pois o GTA 6 ainda não foi lançado. As informações não podem ser verificadas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JVtS6rp-3Wk",
+    "autor": "TheThirdMeteorite",
+    "titulo": "12 UNMARKED Loot Locations in GTA 6 That Most Players MISS!",
+    "video_id": "JVtS6rp-3Wk",
+    "imagem": "https://i.ytimg.com/vi/JVtS6rp-3Wk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:07+00:00",
+  "atualizado": "2026-12-13T09:35:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-casa-do-kylento",
+  "titulo": "Casa do Kylento",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Local para encontrar um relógio de luxo e o veículo Spiderweb Coquette.",
+  "resumo_original": "Kylento House - Luxury Watch & Spiderweb Coquette",
+  "passos": [
+   "Dirija-se à casa de Kylento para coletar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Casa do Kylento",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JVtS6rp-3Wk",
+    "autor": "TheThirdMeteorite",
+    "titulo": "12 UNMARKED Loot Locations in GTA 6 That Most Players MISS!",
+    "video_id": "JVtS6rp-3Wk",
+    "imagem": "https://i.ytimg.com/vi/JVtS6rp-3Wk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:07+00:00",
+  "atualizado": "2026-12-13T09:35:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-fazenda-de-dinheiro-nos-cargueiros",
+  "titulo": "Fazenda de Dinheiro nos Cargueiros",
+  "categoria": "farm",
+  "regiao": "Port Gellhorn",
+  "resumo": "Método repetível de ganho de dinheiro em navios de carga.",
+  "resumo_original": "Cargo Ships - Port Gellhorn Money Farm",
+  "passos": [
+   "Vá até os navios de carga em Port Gellhorn."
+  ],
+  "locais": [
+   {
+    "nome": "Navios de Carga",
+    "onde": "Port Gellhorn",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JVtS6rp-3Wk",
+    "autor": "TheThirdMeteorite",
+    "titulo": "12 UNMARKED Loot Locations in GTA 6 That Most Players MISS!",
+    "video_id": "JVtS6rp-3Wk",
+    "imagem": "https://i.ytimg.com/vi/JVtS6rp-3Wk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:07+00:00",
+  "atualizado": "2026-12-13T09:35:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-fazenda-de-dinheiro-nos-trens",
+  "titulo": "Fazenda de Dinheiro nos Trens",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método repetível para coletar dinheiro em trens de carga.",
+  "resumo_original": "Freight Trains - Repeatable Cash Farm",
+  "passos": [
+   "Localize os trens de carga para farmar dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Trens de carga",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JVtS6rp-3Wk",
+    "autor": "TheThirdMeteorite",
+    "titulo": "12 UNMARKED Loot Locations in GTA 6 That Most Players MISS!",
+    "video_id": "JVtS6rp-3Wk",
+    "imagem": "https://i.ytimg.com/vi/JVtS6rp-3Wk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:07+00:00",
+  "atualizado": "2026-12-13T09:35:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-casas-de-amberosa",
+  "titulo": "Casas de Amberosa",
+  "categoria": "col",
+  "regiao": "Ambrosia",
+  "resumo": "Local para encontrar uma carta assinada e o veículo Gauntlet.",
+  "resumo_original": "Amberosa Houses - Signed Card & Gauntlet",
+  "passos": [
+   "Explore as casas em Amberosa."
+  ],
+  "locais": [
+   {
+    "nome": "Casas de Amberosa",
+    "onde": "Ambrosia",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JVtS6rp-3Wk",
+    "autor": "TheThirdMeteorite",
+    "titulo": "12 UNMARKED Loot Locations in GTA 6 That Most Players MISS!",
+    "video_id": "JVtS6rp-3Wk",
+    "imagem": "https://i.ytimg.com/vi/JVtS6rp-3Wk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:07+00:00",
+  "atualizado": "2026-12-13T09:35:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-esconderijos-de-bellpoint-island",
+  "titulo": "Esconderijos de Bellpoint Island",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Vários esconderijos espalhados pela ilha.",
+  "resumo_original": "Bellpoint Island - Flamingo Stashes Everywhere",
+  "passos": [
+   "Procure pelos esconderijos (Flamingo Stashes) pela ilha."
+  ],
+  "locais": [
+   {
+    "nome": "Bellpoint Island",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JVtS6rp-3Wk",
+    "autor": "TheThirdMeteorite",
+    "titulo": "12 UNMARKED Loot Locations in GTA 6 That Most Players MISS!",
+    "video_id": "JVtS6rp-3Wk",
+    "imagem": "https://i.ytimg.com/vi/JVtS6rp-3Wk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:07+00:00",
+  "atualizado": "2026-12-13T09:35:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-naufragio-em-featherstone",
+  "titulo": "Naufrágio em Featherstone",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Local de um naufrágio com itens de valor.",
+  "resumo_original": "Shipwreck - Featherstone Islands",
+  "passos": [
+   "Vá até as ilhas Featherstone para encontrar o navio naufragado."
+  ],
+  "locais": [
+   {
+    "nome": "Featherstone Islands",
+    "onde": "",
+    "detalhe": "Naufrágio"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JVtS6rp-3Wk",
+    "autor": "TheThirdMeteorite",
+    "titulo": "12 UNMARKED Loot Locations in GTA 6 That Most Players MISS!",
+    "video_id": "JVtS6rp-3Wk",
+    "imagem": "https://i.ytimg.com/vi/JVtS6rp-3Wk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:07+00:00",
+  "atualizado": "2026-12-13T09:35:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-instalacao-de-pesquisa",
+  "titulo": "Instalação de Pesquisa",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Instalação secreta contendo saques valiosos.",
+  "resumo_original": "Research Facility - Pelican Valley Swamp",
+  "passos": [
+   "Localize a instalação no pântano de Pelican Valley."
+  ],
+  "locais": [
+   {
+    "nome": "Instalação de Pesquisa",
+    "onde": "Pelican Valley Swamp",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JVtS6rp-3Wk",
+    "autor": "TheThirdMeteorite",
+    "titulo": "12 UNMARKED Loot Locations in GTA 6 That Most Players MISS!",
+    "video_id": "JVtS6rp-3Wk",
+    "imagem": "https://i.ytimg.com/vi/JVtS6rp-3Wk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:07+00:00",
+  "atualizado": "2026-12-13T09:35:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-esconderijo-do-donnie",
+  "titulo": "Esconderijo do Donnie",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Esconderijo localizado no topo de um hangar.",
+  "resumo_original": "Donnie's Stash - Top of the Hangar",
+  "passos": [
+   "Suba até o topo do hangar para acessar o stash."
+  ],
+  "locais": [
+   {
+    "nome": "Hangar",
+    "onde": "",
+    "detalhe": "Topo do hangar"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JVtS6rp-3Wk",
+    "autor": "TheThirdMeteorite",
+    "titulo": "12 UNMARKED Loot Locations in GTA 6 That Most Players MISS!",
+    "video_id": "JVtS6rp-3Wk",
+    "imagem": "https://i.ytimg.com/vi/JVtS6rp-3Wk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:07+00:00",
+  "atualizado": "2026-12-13T09:35:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-baleia-encalhada",
+  "titulo": "Baleia Encalhada",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma carcaça de baleia que funciona como uma 'pinata' de itens.",
+  "resumo_original": "Beached Whale - An Exploding Loot Pinata",
+  "passos": [
+   "Interaja com a baleia encalhada para liberar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Baleia Encalhada",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JVtS6rp-3Wk",
+    "autor": "TheThirdMeteorite",
+    "titulo": "12 UNMARKED Loot Locations in GTA 6 That Most Players MISS!",
+    "video_id": "JVtS6rp-3Wk",
+    "imagem": "https://i.ytimg.com/vi/JVtS6rp-3Wk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:07+00:00",
+  "atualizado": "2026-12-13T09:35:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-aviao-de-contrabandistas",
+  "titulo": "Avião de Contrabandistas",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Carga de avião encontrada em uma pista de pouso.",
+  "resumo_original": "Smuggler Plane - Kelly County Airstrip",
+  "passos": [
+   "Vá até a pista de pouso de Kelly County."
+  ],
+  "locais": [
+   {
+    "nome": "Pista de Pouso",
+    "onde": "Kelly County",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JVtS6rp-3Wk",
+    "autor": "TheThirdMeteorite",
+    "titulo": "12 UNMARKED Loot Locations in GTA 6 That Most Players MISS!",
+    "video_id": "JVtS6rp-3Wk",
+    "imagem": "https://i.ytimg.com/vi/JVtS6rp-3Wk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:35:07+00:00",
+  "atualizado": "2026-12-13T09:35:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-metodos-de-dinheiro-rapido",
+  "titulo": "Métodos de dinheiro rápido",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Guia focado em métodos de obtenção rápida de dinheiro para os estágios inicial e intermediário do jogo.",
+  "resumo_original": "This is how you make money FAST and EASY in GTA 6 right now! These methods are great for early and mid game.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait/SEO com tags de busca. Não há demonstração visual ou detalhamento de localização de itens, rotas ou métodos específicos na transcrição fornecida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e2FT03MGNxI",
+    "autor": "RaidAway",
+    "titulo": "GTA 6 Easy Money Guide – Hidden Cash & Loot Locations",
+    "video_id": "e2FT03MGNxI",
+    "imagem": "https://i.ytimg.com/vi/e2FT03MGNxI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nRmOrIn-_M8",
+    "autor": "Musty Sky",
+    "titulo": "*BEST WAY* GTA 6 FAST MONEY GLITCH - Simple Method! *No Car Dup* (Insane)",
+    "video_id": "nRmOrIn-_M8",
+    "imagem": "https://i.ytimg.com/vi/nRmOrIn-_M8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:44:12+00:00",
+  "atualizado": "2026-12-13T09:35:00+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-colecao-de-34-relogios-de-luxo",
+  "titulo": "Coleção de 34 Relógios de Luxo",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colete 34 relógios de luxo espalhados por Leonida para progredir no 100% do jogo e desbloquear cheats de tempo.",
+  "resumo_original": "Les 34 montres de luxe de GTA 6",
+  "passos": [
+   "Encontre relógios em residências, durante roubos e em eventos aleatórios (como com o VR Gamer ou Domestobot).",
+   "Colete 10 relógios para desbloquear o cheat de avançar o tempo.",
+   "Colete 20 relógios para desbloquear o cheat de congelar o tempo.",
+   "Para o 100%, é necessário ter 70 itens de estilo (combinação de relógios e revistas)."
+  ],
+  "locais": [
+   {
+    "nome": "Diversos locais em Leonida",
+    "onde": "Espalhados em residências, assaltos e eventos específicos (ex: Aeroporto, Bowling, Vice City).",
+    "detalhe": "Consulte o índice do vídeo para as 34 localizações específicas."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SN3GxsvNe_Q",
+    "autor": "SNIR",
+    "titulo": "GTA 6 : TOUTES les Montres de Luxe (Guide 100%) les 34 Emplacements",
+    "video_id": "SN3GxsvNe_Q",
+    "imagem": "https://i.ytimg.com/vi/SN3GxsvNe_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:34:55+00:00",
+  "atualizado": "2026-12-13T09:34:55+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-relogio-manquavel",
+  "titulo": "Relógio Manquável",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existe um relógio específico que pode ser perdido permanentemente se não for coletado no momento certo.",
+  "resumo_original": "une montre MANQUABLE à ne surtout pas rater",
+  "passos": [
+   "Assista ao início do guia (00:00) para identificar o momento da missão ou evento onde o relógio aparece.",
+   "Não avance na história antes de garantir a coleta deste item específico."
+  ],
+  "locais": [
+   {
+    "nome": "Localização do evento específico",
+    "onde": "Consulte o minuto 00:00 do vídeo para a localização exata.",
+    "detalhe": "Item único e perdível."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "Este item pode ser perdido permanentemente se você avançar na missão sem coletá-lo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SN3GxsvNe_Q",
+    "autor": "SNIR",
+    "titulo": "GTA 6 : TOUTES les Montres de Luxe (Guide 100%) les 34 Emplacements",
+    "video_id": "SN3GxsvNe_Q",
+    "imagem": "https://i.ytimg.com/vi/SN3GxsvNe_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T09:34:55+00:00",
+  "atualizado": "2026-12-13T09:34:55+00:00",
+  "status": "retido"
  },
  {
   "id": "gun-armas-de-fogo-e-equipamentos-de-combate",
@@ -458,43 +1520,6 @@
   ],
   "criado": "2026-12-13T05:56:15+00:00",
   "atualizado": "2026-12-13T05:56:15+00:00",
-  "status": "retido"
- },
- {
-  "id": "col-casa-da-barbie",
-  "titulo": "Casa da Barbie",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Possível easter egg relacionado à temática da Barbie, incluindo uma casa rosa com piscina e itens decorativos de flamingos.",
-  "resumo_original": "A CASA DA BARBIE escondida no GTA 6",
-  "passos": [
-   "Explore o mapa em busca de uma propriedade de cor rosa vibrante com piscina e decoração temática de flamingos."
-  ],
-  "locais": [
-   {
-    "nome": "Casa da Barbie",
-    "onde": "Não especificado",
-    "detalhe": "Casa na cor rosa com piscina e flamingos de jardim."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo de curiosidade sem provas concretas ou localização confirmada dentro do jogo; trata-se provavelmente de um meme ou especulação visual.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=09iZE_495kc",
-    "autor": "Jaquix Games",
-    "titulo": "A CASA DA BARBIE escondida no GTA 6 #shorts",
-    "video_id": "09iZE_495kc",
-    "imagem": "https://i.ytimg.com/vi/09iZE_495kc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-13T05:56:11+00:00",
-  "atualizado": "2026-12-13T05:56:11+00:00",
   "status": "retido"
  },
  {
@@ -7921,43 +8946,6 @@
   "status": "retido"
  },
  {
-  "id": "car-burning-cypher-bmw-m2",
-  "titulo": "Burning Cypher (BMW M2)",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo BMW M2 encontrado em contêiner.",
-  "resumo_original": "BMW M2 (Burning Cypher)",
-  "passos": [
-   "Localize o contêiner #9 para obter o veículo."
-  ],
-  "locais": [
-   {
-    "nome": "Contêiner #9",
-    "onde": "Mapa de Leonida",
-    "detalhe": "Contêiner 'Scoop' número 9."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Curto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre GTA 6 não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QNcVs7IJa8M",
-    "autor": "Kody McHugh",
-    "titulo": "GTA 6: 13 Best Scoop Container Locations [Super Cars, Weapons, Cash]",
-    "video_id": "QNcVs7IJa8M",
-    "imagem": "https://i.ytimg.com/vi/QNcVs7IJa8M/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-11T05:26:43+00:00",
-  "atualizado": "2026-12-11T05:26:43+00:00",
-  "status": "retido"
- },
- {
   "id": "car-cuban-hermes-carro-classico-com-chamas",
   "titulo": "Cuban Hermes (Carro Clássico com chamas)",
   "categoria": "car",
@@ -9971,52 +10959,6 @@
    }
   ],
   "criado": "2026-12-09T17:21:20+00:00",
-  "atualizado": "2026-12-10T01:12:28+00:00",
-  "status": "aguardando"
- },
- {
-  "id": "car-truffade-andrew-node-s-thrax",
-  "titulo": "Truffade Andrew Node's Thrax",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Carro obtido através da atividade 'No Flusher' em Starfish Island.",
-  "resumo_original": "Truffade Andrew Node's Thrax (Atividade No Flusher • Esconderijo 8554013 • Starfish Island)",
-  "passos": [
-   "Complete a atividade 'No Flusher'",
-   "Acesse o esconderijo 8554013"
-  ],
-  "locais": [
-   {
-    "nome": "Starfish Island",
-    "onde": "Starfish Island",
-    "detalhe": "Local do esconderijo"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
-    "autor": "Le Sparks",
-    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
-    "video_id": "oIotknMNxLc",
-    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=6LEaIQu4C2s",
-    "autor": "KillãoBR",
-    "titulo": "5 CARROS RAROS DE GRAÇA que o GTA 6 ESCONDE de você! (+ BÔNUS)",
-    "video_id": "6LEaIQu4C2s",
-    "imagem": "https://i.ytimg.com/vi/6LEaIQu4C2s/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-02T21:50:37+00:00",
   "atualizado": "2026-12-10T01:12:28+00:00",
   "status": "aguardando"
  },
@@ -17994,54 +18936,6 @@
   "criado": "2026-12-07T05:06:18+00:00",
   "atualizado": "2026-12-07T05:06:18+00:00",
   "status": "retido"
- },
- {
-  "id": "heist-assalto-a-joalheria",
-  "titulo": "Assalto a Joalheria",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Técnica para assaltar joalherias de forma profissional e garantir uma fuga limpa.",
-  "resumo_original": "Jewelry store heists... make a clean getaway without cops getting on your back.",
-  "passos": [
-   "Planeje a entrada e saída",
-   "Execute o roubo com precisão para não atrair a polícia"
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "Não especificado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo; não há evidências visuais no texto fornecido que confirmem a mecânica específica de roubos a joalherias no jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=TYcNjVKinl8",
-    "autor": "Big Dan Gaming",
-    "titulo": "How to Do PERFECT HEISTS in GTA 6 (NO COPS)",
-    "video_id": "TYcNjVKinl8",
-    "imagem": "https://i.ytimg.com/vi/TYcNjVKinl8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=wXjx__ZiREQ",
-    "autor": "GameCraft",
-    "titulo": "GTA 6 Chapter 3 Money Guide Up to $11K Per Minute",
-    "video_id": "wXjx__ZiREQ",
-    "imagem": "https://i.ytimg.com/vi/wXjx__ZiREQ/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ycphR7kiG3M",
-    "autor": "Sleepy Drago",
-    "titulo": "30 Advanced Stealth Tips GTA 6 Doesn’t Tell You",
-    "video_id": "ycphR7kiG3M",
-    "imagem": "https://i.ytimg.com/vi/ycphR7kiG3M/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T04:58:41+00:00",
-  "atualizado": "2026-12-07T05:06:14+00:00",
-  "status": "confirmado"
  },
  {
   "id": "gun-uso-de-supressores",
@@ -31006,59 +31900,6 @@
   "status": "confirmado"
  },
  {
-  "id": "car-progen-purple-drank-emerus",
-  "titulo": "Progen Purple Drank Emerus",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Versão do Emerus equipada com NOS.",
-  "resumo_original": "Progen Purple Drank Emerus with NOS",
-  "passos": [
-   "Vá até o local indicado."
-  ],
-  "locais": [
-   {
-    "nome": "Progen Purple Drank Emerus",
-    "onde": "",
-    "detalhe": "Localização no vídeo aos 7:14."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
-    "video_id": "0NIez05L0YE",
-    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
-    "video_id": "5f6c9HkezD8",
-    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
-    "autor": "Le Sparks",
-    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
-    "video_id": "oIotknMNxLc",
-    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:56:56+00:00",
-  "atualizado": "2026-12-02T21:50:37+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-canis-black-moth-kamacho",
   "titulo": "Canis Black Moth Kamacho",
   "categoria": "car",
@@ -31226,64 +32067,6 @@
   "regiao": "",
   "resumo": "Veículo temático de Caça Fantasmas.",
   "resumo_original": "DECLASSE GHOSTS EXPOSED PARKLAND (CAÇA FANTASMAS)",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
-    "autor": "Le Sparks",
-    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
-    "video_id": "oIotknMNxLc",
-    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-02T21:50:37+00:00",
-  "atualizado": "2026-12-02T21:50:37+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-maibatsu-97-penumbra-ff-paul-walker",
-  "titulo": "Maibatsu '97 Penumbra FF (Paul Walker)",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Easter egg em homenagem ao ator Paul Walker.",
-  "resumo_original": "MAIBATSU '97 PENUMBRA FF (PAUL WALKER)",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
-    "autor": "Le Sparks",
-    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
-    "video_id": "oIotknMNxLc",
-    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-02T21:50:37+00:00",
-  "atualizado": "2026-12-02T21:50:37+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-declasse-akane-anime",
-  "titulo": "Declasse Akane (Anime)",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Moto com pintura temática de anime.",
-  "resumo_original": "DECLASSE AKANE (ANIME)",
   "passos": [],
   "locais": [],
   "dificuldade": 1,
@@ -55568,35 +56351,6 @@
   ],
   "criado": "2026-11-24T20:44:18+00:00",
   "atualizado": "2026-11-24T20:44:18+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-metodos-de-dinheiro-rapido",
-  "titulo": "Métodos de dinheiro rápido",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Guia focado em métodos de obtenção rápida de dinheiro para os estágios inicial e intermediário do jogo.",
-  "resumo_original": "This is how you make money FAST and EASY in GTA 6 right now! These methods are great for early and mid game.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo genérico de clickbait/SEO com tags de busca. Não há demonstração visual ou detalhamento de localização de itens, rotas ou métodos específicos na transcrição fornecida.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=e2FT03MGNxI",
-    "autor": "RaidAway",
-    "titulo": "GTA 6 Easy Money Guide – Hidden Cash & Loot Locations",
-    "video_id": "e2FT03MGNxI",
-    "imagem": "https://i.ytimg.com/vi/e2FT03MGNxI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:44:12+00:00",
-  "atualizado": "2026-11-24T20:44:12+00:00",
   "status": "retido"
  },
  {
