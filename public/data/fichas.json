@@ -1,5 +1,299 @@
 [
  {
+  "id": "col-hamlet-correctional-facility",
+  "titulo": "Hamlet Correctional Facility",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Instalação prisional onde Lucia Caminos cumpre pena.",
+  "resumo_original": "Hamlet Correctional Facility in Vice-Dale County, where Lucia Caminos is incarcerated.",
+  "passos": [
+   "Siga para Vice-Dale County para localizar a instalação."
+  ],
+  "locais": [
+   {
+    "nome": "Hamlet Correctional Facility",
+    "onde": "Vice-Dale County",
+    "detalhe": "Instalação operacional do Leonida Department of Corrections (LDC)."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Leonida_Department_of_Corrections",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Leonida Department of Corrections",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Leonida_State_Prison",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Leonida State Prison",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-08T20:49:25+00:00",
+  "atualizado": "2026-12-13T20:45:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-leonida-state-prison",
+  "titulo": "Leonida State Prison",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Complexo prisional identificado através de dados de depuração e vazamentos de desenvolvimento.",
+  "resumo_original": "Prison complex identified via debug data and leaks.",
+  "passos": [
+   "Vá para a região de Kelly County.",
+   "Siga para o leste do Gellhorn International Raceway, próximo a Port Gellhorn."
+  ],
+  "locais": [
+   {
+    "nome": "Leonida State Prison",
+    "onde": "Kelly County",
+    "detalhe": "Localizada a cerca de uma milha a leste do Gellhorn International Raceway."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "N/A",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "As informações são baseadas em dados de depuração e clipes de vazamentos de 2022, podendo não refletir o estado final do jogo.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Leonida_State_Prison",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Leonida State Prison",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-13T20:45:37+00:00",
+  "atualizado": "2026-12-13T20:45:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-de-fogo-e-equipamentos-de-combate",
+  "titulo": "Armas de Fogo e Equipamentos de Combate",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lista de armas de fogo, corpo a corpo e explosivos disponíveis em Leonida, fabricados por empresas como Duke, Girardi e Vom Feuer.",
+  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
+  "passos": [
+   "Equipe armas através do menu de seleção.",
+   "Utilize componentes como miras, supressores e pentes para personalização."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "A lista contém modelos extraídos via SIXNG; nem todos os itens listados podem estar disponíveis para uso direto do jogador ou em lojas.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-13T05:56:51+00:00",
+  "atualizado": "2026-12-13T20:45:33+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-bolsa-de-dinheiro-stash-bag",
+  "titulo": "Glitch de Duplicação de Bolsa de Dinheiro (Stash Bag)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo de clickbait sugerindo um método de duplicação de bolsas de dinheiro no GTA 6.",
+  "resumo_original": "NEW GTA 6 MONEY BAG DUPE GLITCH AFTER PATCH",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não apresenta qualquer prova visual, método ou explicação sobre o suposto glitch, tratando-se de conteúdo sensacionalista (clickbait) comum em canais de gaming.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cderP5n8660",
+    "autor": "View",
+    "titulo": "NEW GTA 6 MONEY BAG DUPE GLITCH AFTER PATCH 💰",
+    "video_id": "cderP5n8660",
+    "imagem": "https://i.ytimg.com/vi/cderP5n8660/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T20:45:27+00:00",
+  "atualizado": "2026-12-13T20:45:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-em-cottonmouth-lake",
+  "titulo": "Glitch de Dinheiro Infinito em Cottonmouth Lake",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Exploração de um ponto de respawn infinito de itens de valor em uma área de pântano.",
+  "resumo_original": "Infinite money glitch using respawning bricks at Cottonmouth Lake.",
+  "passos": [
+   "Vá até a localização especificada em Cottonmouth Lake.",
+   "Localize o ponto onde os itens aparecem.",
+   "Execute o ciclo de respawn conforme demonstrado no vídeo para acumular os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Cottonmouth Lake",
+    "onde": "Leonida",
+    "detalhe": "Área de pântano onde os blocos de dinheiro aparecem."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait comum em redes sociais. Não há provas concretas de que este método funcione no GTA 6, visto que o jogo ainda não foi lançado e a imagem parece ser uma montagem (IA ou renderização). Use com cautela.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hyLRnefxQek",
+    "autor": "Schlayer",
+    "titulo": "How to get INFINITE Money in GTA 6 (NEW) #gta6 #moneyglitch",
+    "video_id": "hyLRnefxQek",
+    "imagem": "https://i.ytimg.com/vi/hyLRnefxQek/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T20:45:22+00:00",
+  "atualizado": "2026-12-13T20:45:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-veiculos-raros-e-secretos",
+  "titulo": "Veículos Raros e Secretos",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo sobre como encontrar e obter veículos raros ou com modificações únicas em GTA 6, como carros sem portas ou com modificações de camber.",
+  "resumo_original": "How to FARM RARE & SECRET VEHICLES",
+  "passos": [
+   "Assista ao vídeo para verificar as localizações específicas de spawns raros."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Não especificado",
+    "detalhe": "O vídeo não fornece localizações ou instruções textuais na descrição."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de Clickbait/Speculation; a descrição não contém informações úteis, locais ou guias reais, apenas um título sensacionalista.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=c9PMxI_mEG4",
+    "autor": "Saintsfan",
+    "titulo": "GTA 6 - How to FARM RARE & SECRET VEHICLES",
+    "video_id": "c9PMxI_mEG4",
+    "imagem": "https://i.ytimg.com/vi/c9PMxI_mEG4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T20:45:18+00:00",
+  "atualizado": "2026-12-13T20:45:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-carta-colecionavel-em-leaf-links-island",
+  "titulo": "Carta Colecionável em Leaf Links Island",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Carta colecionável escondida na região de Leaf Links Island.",
+  "resumo_original": "Collectible Card location at Leaf Links Island.",
+  "passos": [
+   "Explore a área de Leaf Links Island para encontrar o item."
+  ],
+  "locais": [
+   {
+    "nome": "Leaf Links Island",
+    "onde": "Vice City",
+    "detalhe": "Local de spawn da carta colecionável."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=m0nY3M9Bnl4",
+    "autor": "GTAnt ",
+    "titulo": "GTA 6 Collectible Card & Luxury Watch Location (Leaf Links Island)",
+    "video_id": "m0nY3M9Bnl4",
+    "imagem": "https://i.ytimg.com/vi/m0nY3M9Bnl4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T20:45:14+00:00",
+  "atualizado": "2026-12-13T20:45:14+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-relogio-de-luxo-em-leaf-links-island",
+  "titulo": "Relógio de Luxo em Leaf Links Island",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Relógio de luxo encontrado em Leaf Links Island.",
+  "resumo_original": "Luxury Watch location at Leaf Links Island.",
+  "passos": [
+   "Procure pelo item de luxo na ilha de Leaf Links."
+  ],
+  "locais": [
+   {
+    "nome": "Leaf Links Island",
+    "onde": "Vice City",
+    "detalhe": "Local de spawn do relógio de luxo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=m0nY3M9Bnl4",
+    "autor": "GTAnt ",
+    "titulo": "GTA 6 Collectible Card & Luxury Watch Location (Leaf Links Island)",
+    "video_id": "m0nY3M9Bnl4",
+    "imagem": "https://i.ytimg.com/vi/m0nY3M9Bnl4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T20:45:14+00:00",
+  "atualizado": "2026-12-13T20:45:14+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "heist-ataque-ao-caminhao-da-gruppe-sechs",
   "titulo": "Ataque ao Caminhão da Gruppe Sechs",
   "categoria": "heist",
@@ -2061,38 +2355,6 @@
   "criado": "2026-12-13T09:34:55+00:00",
   "atualizado": "2026-12-13T09:34:55+00:00",
   "status": "retido"
- },
- {
-  "id": "gun-armas-de-fogo-e-equipamentos-de-combate",
-  "titulo": "Armas de Fogo e Equipamentos de Combate",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Lista de armas de fogo, corpo a corpo e explosivos disponíveis em Leonida, fabricados por empresas como Duke, Girardi e Vom Feuer.",
-  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
-  "passos": [
-   "Equipe armas através do menu de seleção.",
-   "Utilize componentes como miras, supressores e pentes para personalização."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "A lista contém modelos extraídos via SIXNG; nem todos os itens listados podem estar disponíveis para uso direto do jogador ou em lojas.",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-13T05:56:51+00:00",
-  "atualizado": "2026-12-13T05:56:51+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-dinka-chavos-xs",
@@ -16001,43 +16263,6 @@
   "criado": "2026-12-03T10:34:30+00:00",
   "atualizado": "2026-12-09T00:57:06+00:00",
   "status": "confirmado"
- },
- {
-  "id": "col-hamlet-correctional-facility",
-  "titulo": "Hamlet Correctional Facility",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Instalação prisional onde Lucia Caminos cumpre pena.",
-  "resumo_original": "Hamlet Correctional Facility in Vice-Dale County, where Lucia Caminos is incarcerated.",
-  "passos": [
-   "Siga para Vice-Dale County para localizar a instalação."
-  ],
-  "locais": [
-   {
-    "nome": "Hamlet Correctional Facility",
-    "onde": "Vice-Dale County",
-    "detalhe": "Instalação operacional do Leonida Department of Corrections (LDC)."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Leonida_Department_of_Corrections",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Leonida Department of Corrections",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-08T20:49:25+00:00",
-  "atualizado": "2026-12-08T20:49:25+00:00",
-  "status": "retido"
  },
  {
   "id": "farm-correcao-de-exploit-de-dinheiro",
