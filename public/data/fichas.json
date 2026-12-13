@@ -1,5 +1,1705 @@
 [
  {
+  "id": "heist-esconderijo-no-bunker-de-grassrivers",
+  "titulo": "Esconderijo no Bunker de Grassrivers",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Única forma conhecida de escapar de um Nível de Procurado de 6 estrelas, impossível de remover pelos métodos convencionais.",
+  "resumo_original": "The only way to escape a 6-star wanted level is by entering an underground bunker in Grassrivers Big Pine Coastal Forest Preservation.",
+  "passos": [
+   "Alcance o nível de procurado de 6 estrelas",
+   "Dirija até a reserva Big Pine Coastal Forest Preservation em Grassrivers",
+   "Localize a porta escondida e entre no bunker"
+  ],
+  "locais": [
+   {
+    "nome": "Bunker de Grassrivers",
+    "onde": "Big Pine Coastal Forest Preservation, Grassrivers",
+    "detalhe": "Porta escondida que leva a um complexo subterrâneo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Wanted_Level_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Wanted Level in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-13T05:56:54+00:00",
+  "atualizado": "2026-12-13T05:56:54+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-armas-de-fogo-e-equipamentos-de-combate",
+  "titulo": "Armas de Fogo e Equipamentos de Combate",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lista de armas de fogo, corpo a corpo e explosivos disponíveis em Leonida, fabricados por empresas como Duke, Girardi e Vom Feuer.",
+  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
+  "passos": [
+   "Equipe armas através do menu de seleção.",
+   "Utilize componentes como miras, supressores e pentes para personalização."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "A lista contém modelos extraídos via SIXNG; nem todos os itens listados podem estar disponíveis para uso direto do jogador ou em lojas.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-13T05:56:51+00:00",
+  "atualizado": "2026-12-13T05:56:51+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-dinka-chavos-xs",
+  "titulo": "Dinka Chavos XS",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um sedan de quatro portas, inspirado no Honda Accord, que circula pela região de Rockridge.",
+  "resumo_original": "The Dinka Chavos XS is a four-door sedan that appears in Grand Theft Auto VI.",
+  "passos": [
+   "Vá até a região de Rockridge, em Vice City."
+  ],
+  "locais": [
+   {
+    "nome": "Cipher Mall",
+    "onde": "Rockridge",
+    "detalhe": "O veículo foi visto circulando nas ruas próximas ao shopping."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Chavos_XS",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Chavos XS",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-13T05:56:48+00:00",
+  "atualizado": "2026-12-13T05:56:48+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-sacos-de-dinheiro",
+  "titulo": "Glitch de Duplicação de Sacos de Dinheiro",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Exploit para duplicar sacos de dinheiro no GTA 6, permitindo acumular quantias ilimitadas após a última atualização.",
+  "resumo_original": "Money bag duplication glitch to get infinite money after the latest patch.",
+  "passos": [
+   "Assista ao tutorial no vídeo para entender os requisitos iniciais.",
+   "Siga o método demonstrado a partir de 01:50 para realizar a duplicação dos sacos de dinheiro."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Rápido",
+  "ganho": 999999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo típico de 'clickbait' de jogos que não foram lançados ou que utilizam imagens de outros jogos para simular exploits que não existem na realidade do título, visto que o GTA 6 ainda não possui sistema de 'patches' de conteúdo desse tipo conforme descrito.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=A59vHr4QO3E",
+    "autor": "DPJ",
+    "titulo": "GTA 6 *NEW* MONEY BAG DUPE GLITCH Guide! (Infinite Money After Latest Patch Update)",
+    "video_id": "A59vHr4QO3E",
+    "imagem": "https://i.ytimg.com/vi/A59vHr4QO3E/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZNYHH9HbPGY",
+    "autor": "Bubs",
+    "titulo": "IT'S BACK *NEW* 3 MILLION/SECOND! MONEY BAG DUPE GLITCH! INFINITE GTA 6 MONEY GLITCH! GTA 6 GLITCHES",
+    "video_id": "ZNYHH9HbPGY",
+    "imagem": "https://i.ytimg.com/vi/ZNYHH9HbPGY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5VK4j98R_38",
+    "autor": "M4nTo",
+    "titulo": "URGENTE! NOVO GLITCH de DINHEIRO INFINITO no GTA 6! MUITO FÁCIL!",
+    "video_id": "5VK4j98R_38",
+    "imagem": "https://i.ytimg.com/vi/5VK4j98R_38/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:08+00:00",
+  "atualizado": "2026-12-13T05:56:43+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-da-bolsa-de-dinheiro",
+  "titulo": "Glitch da Bolsa de Dinheiro",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método de exploração de falhas (glitch) para obter dinheiro infinito através de bolsas de espólios dentro de um veículo.",
+  "resumo_original": "Glitch para obter dinheiro infinito através de bolsas de espólios dentro de um veículo.",
+  "passos": [
+   "Acesse o interior do veículo com as bolsas de espólios.",
+   "Interaja para coletar as bolsas repetidamente sem a necessidade de buscar cobertura (cover)."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; não há cenas reais de gameplay ou instruções claras que comprovem a existência de um glitch no GTA 6, jogo que sequer foi lançado no momento da criação desta resposta. O uso de termos como 'dinheiro infinito' e a falta de provas visuais sólidas indicam conteúdo enganoso.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yDL7GCFjdDI",
+    "autor": "ApelaoGamer BR 329",
+    "titulo": "COMO FAZER O NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6 (FUNCIONANDO 100%) 😱",
+    "video_id": "yDL7GCFjdDI",
+    "imagem": "https://i.ytimg.com/vi/yDL7GCFjdDI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:56:39+00:00",
+  "atualizado": "2026-12-13T05:56:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-com-pintura-de-chamas",
+  "titulo": "Carro raro com pintura de chamas",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo com personalização exclusiva de chamas, possivelmente um easter egg.",
+  "resumo_original": "Localização de um carro raro no GTA 6!",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que não mostra a localização real no mapa, apenas uma imagem de um carro que não foi confirmada como sendo de GTA 6. A fonte não fornece instruções de como encontrar o veículo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=E0QJzNtNWR0",
+    "autor": "SIMULA GAMER ",
+    "titulo": "Localização de um carro raro no GTA 6! #gta6eastereggs #gta6clips #gta6 #shorts",
+    "video_id": "E0QJzNtNWR0",
+    "imagem": "https://i.ytimg.com/vi/E0QJzNtNWR0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:56:36+00:00",
+  "atualizado": "2026-12-13T05:56:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-localizacao-de-carros-raros",
+  "titulo": "Localização de Carros Raros",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Encontre um veículo raro escondido em uma área florestal/pântano no mapa de Leonida.",
+  "resumo_original": "Localização de carro raro em área de pântano/floresta.",
+  "passos": [
+   "Siga pelas estradas de terra na região de mata",
+   "Procure pelo veículo estacionado em meio à vegetação densa"
+  ],
+  "locais": [
+   {
+    "nome": "Área florestal/pântano",
+    "onde": "Leonida",
+    "detalhe": "Local arborizado com solo de terra, fora das vias principais"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "5 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de um mapa não oficial ou editado, e GTA VI ainda não foi lançado. O conteúdo é especulativo ou baseado em mods/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pPQWH2ELkgc",
+    "autor": "KingAlexHD",
+    "titulo": "How to Find & Get ALL SECRET RARE CARS in GTA 6! (Rare Vehicle Locations)",
+    "video_id": "pPQWH2ELkgc",
+    "imagem": "https://i.ytimg.com/vi/pPQWH2ELkgc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8Ost1vByu3s",
+    "autor": "Nerpah",
+    "titulo": "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)",
+    "video_id": "8Ost1vByu3s",
+    "imagem": "https://i.ytimg.com/vi/8Ost1vByu3s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=F3Ugdyj288I",
+    "autor": "Amassa Frangos",
+    "titulo": "Localização dos Carros Raros no GTA 6 !",
+    "video_id": "F3Ugdyj288I",
+    "imagem": "https://i.ytimg.com/vi/F3Ugdyj288I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mwodu-cOA4s",
+    "autor": "MIYAMOTO 7",
+    "titulo": "localização de carro raro GTA 6 !📩 #gta6 #gtavi #gta6clips #shorts #viral #rockstargames",
+    "video_id": "mwodu-cOA4s",
+    "imagem": "https://i.ytimg.com/vi/mwodu-cOA4s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=g3MwO7-vCFg",
+    "autor": "RAFA GAMEPLAY",
+    "titulo": "LOCALIZAÇÃO SECRETA DE CARRO RARO + PISTOLA GTA6 #gta6 #localizacao",
+    "video_id": "g3MwO7-vCFg",
+    "imagem": "https://i.ytimg.com/vi/g3MwO7-vCFg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T02:38:31+00:00",
+  "atualizado": "2026-12-13T05:56:32+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-localizacao-de-pistola",
+  "titulo": "Localização de Pistola",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola encontrada como item de mundo em uma área de mata fechada.",
+  "resumo_original": "Pistola escondida no mapa.",
+  "passos": [
+   "Explore a área de vegetação densa",
+   "Procure pelo item próximo a destroços ou vegetação rasteira"
+  ],
+  "locais": [
+   {
+    "nome": "Área de mata",
+    "onde": "Leonida",
+    "detalhe": "Localização imprecisa próxima à área do carro raro"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "5 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não exibe o mapa ou a localização exata do item, tratando-se de uma filmagem ambígua de um local florestal.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=g3MwO7-vCFg",
+    "autor": "RAFA GAMEPLAY",
+    "titulo": "LOCALIZAÇÃO SECRETA DE CARRO RARO + PISTOLA GTA6 #gta6 #localizacao",
+    "video_id": "g3MwO7-vCFg",
+    "imagem": "https://i.ytimg.com/vi/g3MwO7-vCFg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:56:32+00:00",
+  "atualizado": "2026-12-13T05:56:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-patriot-1992-hummer",
+  "titulo": "Patriot 1992 (Hummer)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo blindado resistente que pode ser registrado na sua garagem pessoal através de um truque específico.",
+  "resumo_original": "Patriot 1992 (Hummer) blindado e truque de registro.",
+  "passos": [
+   "Obtenha o veículo Patriot 1992",
+   "Utilize o método de registro mencionado no vídeo para salvar o veículo na garagem"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se refere a um jogo que ainda não foi lançado (GTA 6). Trata-se de conteúdo especulativo ou clickbait, uma vez que o jogo não possui registros confirmados desses modelos ou mecânicas de registro de veículos dessa forma.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NAop-yj0s0k",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "MELHORES CARROS BLINDADOS DO JOGO + TRUQUE para REGISTRAR PATRIOT! GTA 6",
+    "video_id": "NAop-yj0s0k",
+    "imagem": "https://i.ytimg.com/vi/NAop-yj0s0k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:56:24+00:00",
+  "atualizado": "2026-12-13T05:56:24+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-lista-de-carros-blindados",
+  "titulo": "Lista de Carros Blindados",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Seleção de 5 veículos focados em proteção e resistência listados pelo criador do conteúdo.",
+  "resumo_original": "5 carros blindados que você precisa conhecer.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo afirma ser um guia de GTA 6, jogo que não foi lançado. As informações sobre modelos de carros e suas blindagens são hipotéticas ou baseadas em mods/jogos anteriores, não em gameplay oficial do GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NAop-yj0s0k",
+    "autor": "Dogma Samurai RPG",
+    "titulo": "MELHORES CARROS BLINDADOS DO JOGO + TRUQUE para REGISTRAR PATRIOT! GTA 6",
+    "video_id": "NAop-yj0s0k",
+    "imagem": "https://i.ytimg.com/vi/NAop-yj0s0k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:56:24+00:00",
+  "atualizado": "2026-12-13T05:56:24+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-raros-em-conteineres",
+  "titulo": "Carros raros em contêineres",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localize e abra contêineres espalhados pelo mapa para resgatar 17 carros raros de graça.",
+  "resumo_original": "17 carros raros trancados em contêineres pelo mapa, de graça.",
+  "passos": [
+   "Encontre um contêiner pelo mapa.",
+   "Use a esmerilhadeira para cortar o cadeado e abrir o contêiner."
+  ],
+  "locais": [
+   {
+    "nome": "Contêineres espalhados",
+    "onde": "Pelo mapa de Leonida",
+    "detalhe": "Contêm veículos como Black Widow Emerus, Pixel Elegy tunado, moto chopper customizada, Lagoon e um carro grafitado."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se trata de um conteúdo especulativo/clickbait comum sobre GTA VI. Não há provas concretas ou imagens reais confirmadas de que este sistema exista no jogo, visto que o título ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qDSSb9XfpC8",
+    "autor": "GTAMANIACOS",
+    "titulo": "Tem 17 CARROS RAROS trancados em CONTÊINERES no GTA 6 🔒🏎️",
+    "video_id": "qDSSb9XfpC8",
+    "imagem": "https://i.ytimg.com/vi/qDSSb9XfpC8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:56:20+00:00",
+  "atualizado": "2026-12-13T05:56:20+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-mais-raros-do-gta-6",
+  "titulo": "Carros mais raros do GTA 6",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo sensacionalista que promete mostrar a localização de cinco carros raros no jogo GTA 6.",
+  "resumo_original": "LOCALIZAÇÃO DE 5 CARROS MAIS RAROS DO GTA 6!",
+  "passos": [
+   "Assista ao vídeo para tentar identificar as localizações mencionadas."
+  ],
+  "locais": [
+   {
+    "nome": "Localizações não especificadas",
+    "onde": "Mapa de Leonida",
+    "detalhe": "O vídeo usa imagem ilustrativa (clickbait) de um carro dourado e um mapa genérico, sem mostrar a gameplay ou o local real no jogo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é um exemplo clássico de 'clickbait'. O GTA 6 ainda não foi lançado para o público, logo, não é possível confirmar a existência ou localização de veículos raros no jogo final. As imagens são meramente ilustrativas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WyldpnKfZf4",
+    "autor": "ZEUS RP",
+    "titulo": "LOCALIZAÇÃO DE 5 CARROS MAIS RAROS DO GTA 6! 🚗🔥",
+    "video_id": "WyldpnKfZf4",
+    "imagem": "https://i.ytimg.com/vi/WyldpnKfZf4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:56:15+00:00",
+  "atualizado": "2026-12-13T05:56:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-casa-da-barbie",
+  "titulo": "Casa da Barbie",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Possível easter egg relacionado à temática da Barbie, incluindo uma casa rosa com piscina e itens decorativos de flamingos.",
+  "resumo_original": "A CASA DA BARBIE escondida no GTA 6",
+  "passos": [
+   "Explore o mapa em busca de uma propriedade de cor rosa vibrante com piscina e decoração temática de flamingos."
+  ],
+  "locais": [
+   {
+    "nome": "Casa da Barbie",
+    "onde": "Não especificado",
+    "detalhe": "Casa na cor rosa com piscina e flamingos de jardim."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de curiosidade sem provas concretas ou localização confirmada dentro do jogo; trata-se provavelmente de um meme ou especulação visual.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=09iZE_495kc",
+    "autor": "Jaquix Games",
+    "titulo": "A CASA DA BARBIE escondida no GTA 6 #shorts",
+    "video_id": "09iZE_495kc",
+    "imagem": "https://i.ytimg.com/vi/09iZE_495kc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:56:11+00:00",
+  "atualizado": "2026-12-13T05:56:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-da-cabana-evergreen",
+  "titulo": "Roubo da Cabana Evergreen",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Um assalto dividido em três partes que recompensa o jogador com dinheiro, um item colecionável e uma faca exclusiva.",
+  "resumo_original": "A complete guide through all three parts on how to complete the Evergreen Cabin Heist.",
+  "passos": [
+   "Siga o guia de três partes para completar o roubo na Cabana Evergreen."
+  ],
+  "locais": [
+   {
+    "nome": "Cabana Evergreen",
+    "onde": "",
+    "detalhe": "Local do assalto"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 70000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo original não está disponível para análise visual detalhada dos passos, apenas o título e a descrição fornecidos. A existência de um 'GTA 6' real com este conteúdo específico é incerta, dado o estado atual de desenvolvimento do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rWIAe3zB85c",
+    "autor": "Outside Office Hours",
+    "titulo": "GTA VI - Evergreen Cabin Heist Complete Guide",
+    "video_id": "rWIAe3zB85c",
+    "imagem": "https://i.ytimg.com/vi/rWIAe3zB85c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:56:05+00:00",
+  "atualizado": "2026-12-13T05:56:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-carta-colecionavel-da-cabana-evergreen",
+  "titulo": "Carta Colecionável da Cabana Evergreen",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Item colecionável obtido ao completar o roubo na Cabana Evergreen.",
+  "resumo_original": "a collectible card",
+  "passos": [
+   "Complete o roubo da Cabana Evergreen para obter o item."
+  ],
+  "locais": [
+   {
+    "nome": "Cabana Evergreen",
+    "onde": "",
+    "detalhe": "Local do assalto"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado apenas na descrição do vídeo. A veracidade do item dentro do contexto de GTA 6 não pode ser confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rWIAe3zB85c",
+    "autor": "Outside Office Hours",
+    "titulo": "GTA VI - Evergreen Cabin Heist Complete Guide",
+    "video_id": "rWIAe3zB85c",
+    "imagem": "https://i.ytimg.com/vi/rWIAe3zB85c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:56:05+00:00",
+  "atualizado": "2026-12-13T05:56:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-faca-unica-da-cabana-evergreen",
+  "titulo": "Faca Única da Cabana Evergreen",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma faca exclusiva que pode ser adquirida durante o assalto à Cabana Evergreen.",
+  "resumo_original": "a unique knife",
+  "passos": [
+   "Complete as três partes do roubo na Cabana Evergreen."
+  ],
+  "locais": [
+   {
+    "nome": "Cabana Evergreen",
+    "onde": "",
+    "detalhe": "Local do assalto"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado apenas na descrição do vídeo. A veracidade do item dentro do contexto de GTA 6 não pode ser confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rWIAe3zB85c",
+    "autor": "Outside Office Hours",
+    "titulo": "GTA VI - Evergreen Cabin Heist Complete Guide",
+    "video_id": "rWIAe3zB85c",
+    "imagem": "https://i.ytimg.com/vi/rWIAe3zB85c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:56:05+00:00",
+  "atualizado": "2026-12-13T05:56:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-itens-de-vestuario-ocultos-chapeu-de-capitao-mascaras-e-acessorios",
+  "titulo": "Itens de vestuário ocultos (Chapéu de Capitão, Máscaras e Acessórios)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Diversos itens de vestuário raros e acessórios secretos para personalizar Jason e Lucia que não estão disponíveis em lojas comuns.",
+  "resumo_original": "Hidden and rare clothing items including secret clothing locations, unique accessories, and special unlocks.",
+  "passos": [
+   "Explore o mapa em busca de locais secretos e itens de colecionáveis não listados nas lojas padrão."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "O vídeo menciona a existência de itens ocultos, mas não fornece localizações específicas ou métodos de obtenção."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo do vídeo é puramente especulativo e clickbait sobre um jogo que ainda não foi lançado. Não há provas, locais reais ou métodos demonstrados no texto ou vídeo que confirmem a existência desses itens em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0y8vZGxmjGs",
+    "autor": "TJRH",
+    "titulo": "10 More Hidden Clothing Items in GTA 6!",
+    "video_id": "0y8vZGxmjGs",
+    "imagem": "https://i.ytimg.com/vi/0y8vZGxmjGs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:56:00+00:00",
+  "atualizado": "2026-12-13T05:56:00+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-tesouro-magico-de-400k",
+  "titulo": "Tesouro Mágico de $400k",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo alega a existência de um tesouro escondido de $400.000 dentro de uma van mágica em GTA 6.",
+  "resumo_original": "Discover a hidden $400,000 treasure in GTA 6!",
+  "passos": [
+   "Assista ao vídeo para localizar a van e coletar o dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Van Mágica",
+    "onde": "",
+    "detalhe": "O vídeo mostra uma van amarela flutuando em uma área de acampamento."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 400000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é sensacionalista e o jogo GTA 6 ainda não foi lançado. Trata-se de material especulativo ou conteúdo gerado por mods/clickbait em jogos anteriores.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=npRZiB7xhEQ",
+    "autor": "Termite Gamer",
+    "titulo": "Hidden $400K MAGIC Treasure in GTA 6! 🤯🪎",
+    "video_id": "npRZiB7xhEQ",
+    "imagem": "https://i.ytimg.com/vi/npRZiB7xhEQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:46+00:00",
+  "atualizado": "2026-12-13T05:55:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-black-widow-emerus",
+  "titulo": "Black Widow Emerus",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um veículo raro com estética de Batmóvel, equipado com nitro e fibra de carbono, escondido em um contêiner marítimo.",
+  "resumo_original": "The Black Widow Emerus is locked in a shipping container out on the water, and it looks exactly like the Batmobile.",
+  "passos": [
+   "Vá até o píer ao sul de Ocean Beach.",
+   "Roube um barco e navegue até o espaço entre os dois navios de carga.",
+   "Suba no navio, neutralize o segurança e localize o contêiner amarelo próximo a uma viatura policial e um veículo de construção laranja.",
+   "Elimine os guardas restantes e abra o contêiner com uma serra.",
+   "Após obter o veículo, registre-o no Pay 'n' Spray."
+  ],
+  "locais": [
+   {
+    "nome": "Navios de carga",
+    "onde": "Ao sul de Ocean Beach",
+    "detalhe": "Entre os dois navios de carga no mar."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "10 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de vídeo caça-cliques com título sensacionalista; a veracidade dos nomes dos itens e locais não foi confirmada oficialmente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v3GgAFh37H4",
+    "autor": "Misleading",
+    "titulo": "5 GTA 6 Crates You NEED to Open! Hidden Cars & Weapons",
+    "video_id": "v3GgAFh37H4",
+    "imagem": "https://i.ytimg.com/vi/v3GgAFh37H4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Pk3jG-LloGU",
+    "autor": "Savage",
+    "titulo": "GTA 6's Rarest Car Is Literally the BATMOBILE",
+    "video_id": "Pk3jG-LloGU",
+    "imagem": "https://i.ytimg.com/vi/Pk3jG-LloGU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-A12dTUbhf8",
+    "autor": "BDZ",
+    "titulo": "25 HIDDEN Vehicle Locations in GTA 6 (Get Them For FREE!)",
+    "video_id": "-A12dTUbhf8",
+    "imagem": "https://i.ytimg.com/vi/-A12dTUbhf8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T16:51:48+00:00",
+  "atualizado": "2026-12-13T05:55:41+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-thrax-do-andrew-node",
+  "titulo": "Thrax do Andrew Node",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo Thrax pertencente a Andrew Node, localizado no final de uma trilha.",
+  "resumo_original": "Andrew Node's Thrax at the end of the No Flusher trail",
+  "passos": [
+   "Siga pela trilha 'No Flusher' até o ponto indicado no mapa."
+  ],
+  "locais": [
+   {
+    "nome": "Trilha No Flusher",
+    "onde": "",
+    "detalhe": "Final da trilha"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6 sem comprovação de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=J-acC2iMpvM",
+    "autor": "Tio Dél",
+    "titulo": "TEM UM CARRO DE OURO ESCONDIDO NO GTA 6? TOP 5 RAROS #gta6 #gta #shorts #fyp #fy #games",
+    "video_id": "J-acC2iMpvM",
+    "imagem": "https://i.ytimg.com/vi/J-acC2iMpvM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-A12dTUbhf8",
+    "autor": "BDZ",
+    "titulo": "25 HIDDEN Vehicle Locations in GTA 6 (Get Them For FREE!)",
+    "video_id": "-A12dTUbhf8",
+    "imagem": "https://i.ytimg.com/vi/-A12dTUbhf8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T16:53:09+00:00",
+  "atualizado": "2026-12-13T05:55:41+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-van-flutuante",
+  "titulo": "Van Flutuante",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Uma van que aparece flutuando acima de um acampamento.",
+  "resumo_original": "A van floating above a campsite",
+  "passos": [
+   "Vá até o local do acampamento indicado no mapa do vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Acampamento",
+    "onde": "",
+    "detalhe": "Local onde a van flutua"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de jogos anteriores ou modificações, pois GTA 6 ainda não foi lançado. A fonte é especulativa/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-A12dTUbhf8",
+    "autor": "BDZ",
+    "titulo": "25 HIDDEN Vehicle Locations in GTA 6 (Get Them For FREE!)",
+    "video_id": "-A12dTUbhf8",
+    "imagem": "https://i.ytimg.com/vi/-A12dTUbhf8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:41+00:00",
+  "atualizado": "2026-12-13T05:55:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-van-de-controle-de-pragas",
+  "titulo": "Van de Controle de Pragas",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Van clássica de controle de pragas encontrada perto de uma casa com tenda.",
+  "resumo_original": "A GTA V pest-control van outside a Breaking Bad-style tent house",
+  "passos": [
+   "Procure pela casa com tenda (estilo Breaking Bad) marcada no mapa."
+  ],
+  "locais": [
+   {
+    "nome": "Casa com tenda",
+    "onde": "",
+    "detalhe": "Local próximo a uma casa com tenda"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-A12dTUbhf8",
+    "autor": "BDZ",
+    "titulo": "25 HIDDEN Vehicle Locations in GTA 6 (Get Them For FREE!)",
+    "video_id": "-A12dTUbhf8",
+    "imagem": "https://i.ytimg.com/vi/-A12dTUbhf8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:41+00:00",
+  "atualizado": "2026-12-13T05:55:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-grotti-cheetah-e-garagem",
+  "titulo": "Grotti Cheetah e Garagem",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo Grotti Cheetah com uma garagem secreta acessível atrás de murais.",
+  "resumo_original": "A free Grotti Cheetah and garage hidden behind five street murals",
+  "passos": [
+   "Encontre os cinco murais de rua indicados no mapa para acessar a garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Murais de rua",
+    "onde": "",
+    "detalhe": "Cinco murais que escondem a entrada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-A12dTUbhf8",
+    "autor": "BDZ",
+    "titulo": "25 HIDDEN Vehicle Locations in GTA 6 (Get Them For FREE!)",
+    "video_id": "-A12dTUbhf8",
+    "imagem": "https://i.ytimg.com/vi/-A12dTUbhf8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:41+00:00",
+  "atualizado": "2026-12-13T05:55:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-blindados-bulletproof",
+  "titulo": "Carros Blindados (Bulletproof)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo afirma a existência de quatro locais secretos de carros à prova de balas em GTA 6, demonstrando um veículo modelo Challenger/Mustang recebendo disparos sem sofrer danos físicos nos vidros ou lataria.",
+  "resumo_original": "4 SECRET Bulletproof Car Locations in GTA 6!",
+  "passos": [
+   "O vídeo não fornece os locais ou métodos para obter os veículos, exibindo apenas uma montagem de um carro sendo atingido por tiros sem sofrer dano."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; o título promete locais secretos, mas o conteúdo é composto apenas por uma montagem visual de um carro à prova de balas sem revelar nenhuma localização, mapa ou instrução de como encontrar os veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AG-_6s0_yxg",
+    "autor": "7Haytch",
+    "titulo": "4 SECRET Bulletproof Car Locations in GTA 6!",
+    "video_id": "AG-_6s0_yxg",
+    "imagem": "https://i.ytimg.com/vi/AG-_6s0_yxg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:31+00:00",
+  "atualizado": "2026-12-13T05:55:31+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-lamborghini-huracan-24k-pegassi-tempesta",
+  "titulo": "Lamborghini Huracán 24K (Pegassi Tempesta)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Supercarro dourado encontrado sem vigilância em uma rampa.",
+  "resumo_original": "24K Gold Lamborghini Huracán (Pegassi Tempesta) – Unguarded up the Crimson Palms ramp in Washington Beach",
+  "passos": [
+   "Vá até Crimson Palms em Washington Beach.",
+   "Suba a rampa para localizar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Crimson Palms",
+    "onde": "Washington Beach",
+    "detalhe": "No topo da rampa."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo que ainda não foi lançado. As localizações e nomes dos veículos não são confirmados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=i5uiLV-xRVE",
+    "autor": "FunnyFoz | GTA 6 Guides",
+    "titulo": "5 Best Secret Supercars in GTA 6! (FREE Bugatti & Carbon McLaren) BEST GTA 6 CAR NO TRACKER #gta6",
+    "video_id": "i5uiLV-xRVE",
+    "imagem": "https://i.ytimg.com/vi/i5uiLV-xRVE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:21+00:00",
+  "atualizado": "2026-12-13T05:55:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-ferrari-sf90-custom-grotti-itali-rsx",
+  "titulo": "Ferrari SF90 Custom (Grotti Itali RSX)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão customizada da Ferrari disponível em uma garagem residencial.",
+  "resumo_original": "Custom Ferrari SF90 (Grotti Itali RSX) – Northern Vespucci Island villa garage on Rialto Islands",
+  "passos": [
+   "Dirija-se à parte norte de Vespucci Island, nas Rialto Islands.",
+   "Procure pela garagem da mansão."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Rialto Islands",
+    "onde": "Norte de Vespucci Island",
+    "detalhe": "Dentro da garagem da villa."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo que ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=i5uiLV-xRVE",
+    "autor": "FunnyFoz | GTA 6 Guides",
+    "titulo": "5 Best Secret Supercars in GTA 6! (FREE Bugatti & Carbon McLaren) BEST GTA 6 CAR NO TRACKER #gta6",
+    "video_id": "i5uiLV-xRVE",
+    "imagem": "https://i.ytimg.com/vi/i5uiLV-xRVE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:21+00:00",
+  "atualizado": "2026-12-13T05:55:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-lamborghini-de-corrida-pegassi-dante-s-vitello",
+  "titulo": "Lamborghini de Corrida (Pegassi Dante's Vitello)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de corrida customizado estacionado em uma mansão.",
+  "resumo_original": "Custom Race Lambo (Pegassi Dante's Vitello) – Western Starfish Island mansion garage",
+  "passos": [
+   "Vá até a parte oeste de Starfish Island.",
+   "Acesse a garagem da mansão para encontrar o carro."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Starfish Island",
+    "onde": "Oeste de Starfish Island",
+    "detalhe": "Dentro da garagem."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo que ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=i5uiLV-xRVE",
+    "autor": "FunnyFoz | GTA 6 Guides",
+    "titulo": "5 Best Secret Supercars in GTA 6! (FREE Bugatti & Carbon McLaren) BEST GTA 6 CAR NO TRACKER #gta6",
+    "video_id": "i5uiLV-xRVE",
+    "imagem": "https://i.ytimg.com/vi/i5uiLV-xRVE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:21+00:00",
+  "atualizado": "2026-12-13T05:55:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-mclaren-batmobile-carbon-black-widow-emerus",
+  "titulo": "McLaren Batmobile Carbon (Black Widow Emerus)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro esportivo raro, sem rastreador e sem necessidade de clonador de chave.",
+  "resumo_original": "Carbon Fiber Batmobile McLaren (Black Widow Emerus) – Yellow Scoop container at Port Vice City",
+  "passos": [
+   "Vá até o Porto de Vice City.",
+   "Procure pelo contêiner amarelo (Yellow Scoop)."
+  ],
+  "locais": [
+   {
+    "nome": "Porto de Vice City",
+    "onde": "Port Vice City",
+    "detalhe": "Dentro de um contêiner amarelo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 30000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo que ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=i5uiLV-xRVE",
+    "autor": "FunnyFoz | GTA 6 Guides",
+    "titulo": "5 Best Secret Supercars in GTA 6! (FREE Bugatti & Carbon McLaren) BEST GTA 6 CAR NO TRACKER #gta6",
+    "video_id": "i5uiLV-xRVE",
+    "imagem": "https://i.ytimg.com/vi/i5uiLV-xRVE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:21+00:00",
+  "atualizado": "2026-12-13T05:55:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bugatti-de-andrew-node-truffade-thrax",
+  "titulo": "Bugatti de Andrew Node (Truffade Thrax)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O carro mais rápido do jogo; sem rastreador, requer desativação de segurança.",
+  "resumo_original": "Fastest Car in GTA 6 / 9.2 Speed Bugatti (Andrew Node's Truffade Thrax) – Southern Starfish Island",
+  "passos": [
+   "Vá até a parte sul de Starfish Island.",
+   "Desative o sistema de segurança para desbloquear o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Starfish Island",
+    "onde": "Sul da ilha",
+    "detalhe": "Localização do veículo de Andrew Node."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo que ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=i5uiLV-xRVE",
+    "autor": "FunnyFoz | GTA 6 Guides",
+    "titulo": "5 Best Secret Supercars in GTA 6! (FREE Bugatti & Carbon McLaren) BEST GTA 6 CAR NO TRACKER #gta6",
+    "video_id": "i5uiLV-xRVE",
+    "imagem": "https://i.ytimg.com/vi/i5uiLV-xRVE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:21+00:00",
+  "atualizado": "2026-12-13T05:55:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-pijama-de-coelho-da-lucia",
+  "titulo": "Pijama de Coelho da Lucia",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Traje secreto para a personagem Lucia, consistente em um conjunto de pijama com estampa de coelho.",
+  "resumo_original": "Lucia's secret bunny pyjamas",
+  "passos": [
+   "Siga o guia de vestuário para localizar o item secreto."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação ou clickbait, pois o GTA 6 ainda não foi lançado para jogadores confirmarem a existência e localização desses itens no modo história.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0hVv9bx4wfY",
+    "autor": "TJRH",
+    "titulo": "5 RARE Outfits You Can Get in GTA 6!",
+    "video_id": "0hVv9bx4wfY",
+    "imagem": "https://i.ytimg.com/vi/0hVv9bx4wfY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:14+00:00",
+  "atualizado": "2026-12-13T05:55:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-traje-de-caca-camuflado",
+  "titulo": "Traje de Caça Camuflado",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Conjunto completo de vestimenta camuflada voltado para atividades de caça.",
+  "resumo_original": "full camo hunting outfit",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação ou clickbait, pois o GTA 6 ainda não foi lançado para jogadores confirmarem a existência e localização desses itens no modo história.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0hVv9bx4wfY",
+    "autor": "TJRH",
+    "titulo": "5 RARE Outfits You Can Get in GTA 6!",
+    "video_id": "0hVv9bx4wfY",
+    "imagem": "https://i.ytimg.com/vi/0hVv9bx4wfY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:14+00:00",
+  "atualizado": "2026-12-13T05:55:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-macacao-vermelho",
+  "titulo": "Macacão Vermelho",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Traje de corpo inteiro na cor vermelha, classificado como um dos itens raros de vestuário.",
+  "resumo_original": "red coveralls",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação ou clickbait, pois o GTA 6 ainda não foi lançado para jogadores confirmarem a existência e localização desses itens no modo história.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0hVv9bx4wfY",
+    "autor": "TJRH",
+    "titulo": "5 RARE Outfits You Can Get in GTA 6!",
+    "video_id": "0hVv9bx4wfY",
+    "imagem": "https://i.ytimg.com/vi/0hVv9bx4wfY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:14+00:00",
+  "atualizado": "2026-12-13T05:55:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-traje-de-motocross-missao-mall-rats",
+  "titulo": "Traje de Motocross (Missão Mall Rats)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Traje exclusivo obtido através da missão 'Mall Rats'.",
+  "resumo_original": "motocross outfit from the Mall Rats mission",
+  "passos": [
+   "Complete a missão 'Mall Rats' para desbloquear o traje."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": "Missão Mall Rats"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação ou clickbait, pois o GTA 6 ainda não foi lançado para jogadores confirmarem a existência e localização desses itens no modo história.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0hVv9bx4wfY",
+    "autor": "TJRH",
+    "titulo": "5 RARE Outfits You Can Get in GTA 6!",
+    "video_id": "0hVv9bx4wfY",
+    "imagem": "https://i.ytimg.com/vi/0hVv9bx4wfY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:14+00:00",
+  "atualizado": "2026-12-13T05:55:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-traje-hazmat",
+  "titulo": "Traje Hazmat",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Roupa de proteção contra materiais perigosos (hazmat) completa.",
+  "resumo_original": "full hazmat suit",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação ou clickbait, pois o GTA 6 ainda não foi lançado para jogadores confirmarem a existência e localização desses itens no modo história.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0hVv9bx4wfY",
+    "autor": "TJRH",
+    "titulo": "5 RARE Outfits You Can Get in GTA 6!",
+    "video_id": "0hVv9bx4wfY",
+    "imagem": "https://i.ytimg.com/vi/0hVv9bx4wfY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:14+00:00",
+  "atualizado": "2026-12-13T05:55:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-encontro-com-leao",
+  "titulo": "Encontro com Leão",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Possível evento de encontro com um leão dentro de uma van, conforme mostrado em vídeo de redes sociais.",
+  "resumo_original": "Lokasi Rahasia SINGA di GTA 6",
+  "passos": [
+   "Localizar uma van estacionada em uma área de terra/lama.",
+   "Abordar a parte traseira do veículo para encontrar o animal."
+  ],
+  "locais": [
+   {
+    "nome": "Van com Leão",
+    "onde": "Desconhecido",
+    "detalhe": "O vídeo não mostra o mapa ou coordenadas específicas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (shorts) de natureza especulativa/clickbait. Não há confirmação de que este encontro exista no jogo final ou de onde se localiza.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=fH-c_6ST3L0",
+    "autor": "Raihan Channel",
+    "titulo": "Lokasi Rahasia SINGA di GTA 6 #shorts",
+    "video_id": "fH-c_6ST3L0",
+    "imagem": "https://i.ytimg.com/vi/fH-c_6ST3L0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:08+00:00",
+  "atualizado": "2026-12-13T05:55:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-boost-de-saude-via-droga-experimental",
+  "titulo": "Boost de Saúde via Droga Experimental",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Encontre um item de droga experimental para aumentar seus atributos de saúde.",
+  "resumo_original": "Experimental Drug Health Boost",
+  "passos": [
+   "Explore o mundo à procura do item de droga experimental."
+  ],
+  "locais": [
+   {
+    "nome": "Mundo do jogo",
+    "onde": "",
+    "detalhe": "Localização exata não especificada."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de Easter Eggs e curiosidades visuais, sem fornecer mapas precisos ou coordenadas de localização confirmadas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8Pw0nUIbZtI",
+    "autor": "dkdynamite",
+    "titulo": "21+ NEW GTA 6 Easter Eggs You’ve NEVER SEEN…",
+    "video_id": "8Pw0nUIbZtI",
+    "imagem": "https://i.ytimg.com/vi/8Pw0nUIbZtI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:05+00:00",
+  "atualizado": "2026-12-13T05:55:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-submetralhadora-little-friend-w-10-ocean-beach",
+  "titulo": "Submetralhadora Little Friend W-10 (Ocean Beach)",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Uma submetralhadora oculta com referência ao filme Scarface, localizada no quarto de hotel do Bobby Hurricane.",
+  "resumo_original": "Little Friend W-10 SMG in Bobby Hurricane's hotel room, Scarface nod",
+  "passos": [
+   "Vá até o quarto de hotel do Bobby Hurricane em Ocean Beach."
+  ],
+  "locais": [
+   {
+    "nome": "Quarto do Bobby Hurricane",
+    "onde": "Ocean Beach",
+    "detalhe": "Dentro do quarto de hotel."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se trata de uma montagem especulativa, comum em canais de 'leaks' ou 'clips' de GTA 6. Não há confirmação oficial de que esses itens ou locais existam no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dx31oEK6dc8",
+    "autor": "GTA6 Gaming Clips",
+    "titulo": "GTA 6 Secret Legendary Item Locations",
+    "video_id": "dx31oEK6dc8",
+    "imagem": "https://i.ytimg.com/vi/dx31oEK6dc8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:01+00:00",
+  "atualizado": "2026-12-13T05:55:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-1970-guanado-e-pistola-de-1922-south-hamlet",
+  "titulo": "Carro 1970 Guanado e Pistola de 1922 (South Hamlet)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um veículo clássico e uma arma de época escondidos em uma garagem em South Hamlet.",
+  "resumo_original": "Jason's 1970 Guanado and Brian's 1922 pistol at South Hamlet garage",
+  "passos": [
+   "Localize a garagem em South Hamlet."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem de South Hamlet",
+    "onde": "South Hamlet",
+    "detalhe": "Dentro da garagem."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo de canal de vídeos não oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dx31oEK6dc8",
+    "autor": "GTA6 Gaming Clips",
+    "titulo": "GTA 6 Secret Legendary Item Locations",
+    "video_id": "dx31oEK6dc8",
+    "imagem": "https://i.ytimg.com/vi/dx31oEK6dc8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:01+00:00",
+  "atualizado": "2026-12-13T05:55:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-chapeu-de-lucia-port-gellhorn",
+  "titulo": "Chapéu de Lucia (Port Gellhorn)",
+  "categoria": "col",
+  "regiao": "Port Gellhorn",
+  "resumo": "Um chapéu colecionável encontrado sobre um sofá em uma venda de garagem.",
+  "resumo_original": "Hat on the garage-sale couch (prompt reads Lucia's) in South Port Gellhorn",
+  "passos": [
+   "Procure pelo sofá em uma venda de garagem no sul de Port Gellhorn."
+  ],
+  "locais": [
+   {
+    "nome": "Venda de garagem",
+    "onde": "South Port Gellhorn",
+    "detalhe": "Sobre um sofá."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo de canal de vídeos não oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dx31oEK6dc8",
+    "autor": "GTA6 Gaming Clips",
+    "titulo": "GTA 6 Secret Legendary Item Locations",
+    "video_id": "dx31oEK6dc8",
+    "imagem": "https://i.ytimg.com/vi/dx31oEK6dc8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:01+00:00",
+  "atualizado": "2026-12-13T05:55:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-escopeta-dirty-drifter-extremo-norte",
+  "titulo": "Escopeta Dirty Drifter (Extremo Norte)",
+  "categoria": "gun",
+  "regiao": "Grassrivers",
+  "resumo": "Uma escopeta oculta guardada no porta-malas de um carro azul ao norte.",
+  "resumo_original": "Dirty Drifter shotgun in the blue car's trunk at the far north hill",
+  "passos": [
+   "Vá até a colina no extremo norte.",
+   "Abra o porta-malas do carro azul."
+  ],
+  "locais": [
+   {
+    "nome": "Carro azul",
+    "onde": "Extremo Norte (colina)",
+    "detalhe": "Dentro do porta-malas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo de canal de vídeos não oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dx31oEK6dc8",
+    "autor": "GTA6 Gaming Clips",
+    "titulo": "GTA 6 Secret Legendary Item Locations",
+    "video_id": "dx31oEK6dc8",
+    "imagem": "https://i.ytimg.com/vi/dx31oEK6dc8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:01+00:00",
+  "atualizado": "2026-12-13T05:55:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-escopeta-lendaria-western-vice-city",
+  "titulo": "Escopeta Lendária (Western Vice City)",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Uma escopeta lendária localizada no quarto 102.",
+  "resumo_original": "Legendary shotgun in room 102, Western Vice City",
+  "passos": [
+   "Procure no quarto 102 na parte oeste de Vice City."
+  ],
+  "locais": [
+   {
+    "nome": "Quarto 102",
+    "onde": "Western Vice City",
+    "detalhe": "Dentro do quarto."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo de canal de vídeos não oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dx31oEK6dc8",
+    "autor": "GTA6 Gaming Clips",
+    "titulo": "GTA 6 Secret Legendary Item Locations",
+    "video_id": "dx31oEK6dc8",
+    "imagem": "https://i.ytimg.com/vi/dx31oEK6dc8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:55:01+00:00",
+  "atualizado": "2026-12-13T05:55:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armazem-secreto-de-armas",
+  "titulo": "Armazém Secreto de Armas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um armazém secreto contendo diversas armas gratuitas, incluindo SMGs, pistolas, facas, bombas adesivas e coletes.",
+  "resumo_original": "This GTA 6 warehouse has a wall full of free weapons, including SMGs, pistols and knives, plus sticky bombs and armour.",
+  "passos": [
+   "Vá até o armazém mostrado no vídeo.",
+   "Certifique-se de estar com Jason e Lucia para coletar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém de Armas",
+    "onde": "Leonida",
+    "detalhe": "Interior com parede de armas e mesas com suprimentos."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo é um Short genérico e não mostra o mapa ou a localização exata do armazém, impossibilitando a identificação da região específica de Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OxClDrgMf_0",
+    "autor": "HELLOO",
+    "titulo": "This Secret Warehouse Is Full of FREE Weapons in GTA 6",
+    "video_id": "OxClDrgMf_0",
+    "imagem": "https://i.ytimg.com/vi/OxClDrgMf_0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:54:55+00:00",
+  "atualizado": "2026-12-13T05:54:55+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-no-patio-saber",
+  "titulo": "Glitch de Dinheiro no Pátio Saber",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Método para acumular fundos rapidamente usando uma caixa de eletricidade e um carro no pátio de embarque.",
+  "resumo_original": "Use this GTA 6 money glitch to boost your bank account fast. This guide shows the exact steps to execute the method at the Saber shipping yard.",
+  "passos": [
+   "Vá até o pátio de embarque (Saber shipping yard).",
+   "Interaja com a caixa de eletricidade.",
+   "Utilize o carro conforme demonstrado para ativar o processo."
+  ],
+  "locais": [
+   {
+    "nome": "Saber shipping yard",
+    "onde": "Vice City",
+    "detalhe": "Pátio de embarque"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "não especificado",
+  "ganho": 120000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo de conteúdo sensacionalista (clickbait) comum para GTA 6; não há evidências concretas ou gameplay que comprovem a existência deste glitch no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=H08NqaYqXIw",
+    "autor": "NoobBlox",
+    "titulo": "*NEW* EASIEST MONEY GLITCH in GTA 6 (Working After Patch)",
+    "video_id": "H08NqaYqXIw",
+    "imagem": "https://i.ytimg.com/vi/H08NqaYqXIw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:54:51+00:00",
+  "atualizado": "2026-12-13T05:54:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-em-celeiro",
+  "titulo": "Colecionáveis em Celeiro",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um celeiro contendo diversos itens colecionáveis pode ser explorado no mapa de GTA 6.",
+  "resumo_original": "This Barn is Full Of Collectibles in GTA 6",
+  "passos": [
+   "Localize o celeiro indicado no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Celeiro",
+    "onde": "Não especificado",
+    "detalhe": "Estrutura cheia de itens colecionáveis"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um Short genérico que não mostra o mapa, a localização exata ou quais são os colecionáveis. Apenas exibe uma carta esportiva de jogador fictício sobreposta à imagem do celeiro.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FMZD_A8uDOQ",
+    "autor": "AquaGTA",
+    "titulo": "This Barn is Full Of Collectibles in GTA 6",
+    "video_id": "FMZD_A8uDOQ",
+    "imagem": "https://i.ytimg.com/vi/FMZD_A8uDOQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:54:47+00:00",
+  "atualizado": "2026-12-13T05:54:47+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-cartas",
+  "titulo": "Colecionáveis: Cartas",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização de cartas colecionáveis espalhadas pela região de Kelly County.",
+  "resumo_original": "All collectibles Cards LOCATIONS in GTA6!",
+  "passos": [
+   "Navegue até Kelly County no mapa.",
+   "Identifique os ícones de cartas no mapa do jogo.",
+   "Desloque-se até os pontos marcados para coletar as cartas."
+  ],
+  "locais": [
+   {
+    "nome": "Kelly County",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Vários pontos marcados com ícones de cartas espalhados pela área urbana e arredores."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que mostra apenas um mapa genérico com ícones, sem demonstrar a coleta real ou confirmar a veracidade do conteúdo como sendo do GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=o1RlZU5cGhk",
+    "autor": "GTA6_.Clipsz",
+    "titulo": "All collectibles Cards LOCATIONS in GTA6!",
+    "video_id": "o1RlZU5cGhk",
+    "imagem": "https://i.ytimg.com/vi/o1RlZU5cGhk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:54:44+00:00",
+  "atualizado": "2026-12-13T05:54:44+00:00",
+  "status": "aguardando"
+ },
+ {
   "id": "col-esconderijo-anti-nivel-6",
   "titulo": "Esconderijo Anti-Nível 6",
   "categoria": "col",
@@ -9338,46 +11038,6 @@
   "status": "aguardando"
  },
  {
-  "id": "farm-glitch-de-duplicacao-de-sacos-de-dinheiro",
-  "titulo": "Glitch de Duplicação de Sacos de Dinheiro",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Exploit para duplicar sacos de dinheiro no GTA 6, permitindo acumular quantias ilimitadas após a última atualização.",
-  "resumo_original": "Money bag duplication glitch to get infinite money after the latest patch.",
-  "passos": [
-   "Assista ao tutorial no vídeo para entender os requisitos iniciais.",
-   "Siga o método demonstrado a partir de 01:50 para realizar a duplicação dos sacos de dinheiro."
-  ],
-  "locais": [],
-  "dificuldade": 3,
-  "tempo": "Rápido",
-  "ganho": 999999999,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um exemplo típico de 'clickbait' de jogos que não foram lançados ou que utilizam imagens de outros jogos para simular exploits que não existem na realidade do título, visto que o GTA 6 ainda não possui sistema de 'patches' de conteúdo desse tipo conforme descrito.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=A59vHr4QO3E",
-    "autor": "DPJ",
-    "titulo": "GTA 6 *NEW* MONEY BAG DUPE GLITCH Guide! (Infinite Money After Latest Patch Update)",
-    "video_id": "A59vHr4QO3E",
-    "imagem": "https://i.ytimg.com/vi/A59vHr4QO3E/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ZNYHH9HbPGY",
-    "autor": "Bubs",
-    "titulo": "IT'S BACK *NEW* 3 MILLION/SECOND! MONEY BAG DUPE GLITCH! INFINITE GTA 6 MONEY GLITCH! GTA 6 GLITCHES",
-    "video_id": "ZNYHH9HbPGY",
-    "imagem": "https://i.ytimg.com/vi/ZNYHH9HbPGY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-09T17:22:08+00:00",
-  "atualizado": "2026-12-09T20:59:44+00:00",
-  "status": "aguardando"
- },
- {
   "id": "heist-assalto-a-grandes-bancos-vault-robbery",
   "titulo": "Assalto a Grandes Bancos (Vault Robbery)",
   "categoria": "heist",
@@ -12740,63 +14400,6 @@
   "criado": "2026-12-08T20:49:02+00:00",
   "atualizado": "2026-12-08T20:49:02+00:00",
   "status": "retido"
- },
- {
-  "id": "car-black-widow-emerus",
-  "titulo": "Black Widow Emerus",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Um veículo raro com estética de Batmóvel, equipado com nitro e fibra de carbono, escondido em um contêiner marítimo.",
-  "resumo_original": "The Black Widow Emerus is locked in a shipping container out on the water, and it looks exactly like the Batmobile.",
-  "passos": [
-   "Vá até o píer ao sul de Ocean Beach.",
-   "Roube um barco e navegue até o espaço entre os dois navios de carga.",
-   "Suba no navio, neutralize o segurança e localize o contêiner amarelo próximo a uma viatura policial e um veículo de construção laranja.",
-   "Elimine os guardas restantes e abra o contêiner com uma serra.",
-   "Após obter o veículo, registre-o no Pay 'n' Spray."
-  ],
-  "locais": [
-   {
-    "nome": "Navios de carga",
-    "onde": "Ao sul de Ocean Beach",
-    "detalhe": "Entre os dois navios de carga no mar."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "10 minutos",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo de vídeo caça-cliques com título sensacionalista; a veracidade dos nomes dos itens e locais não foi confirmada oficialmente.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=v3GgAFh37H4",
-    "autor": "Misleading",
-    "titulo": "5 GTA 6 Crates You NEED to Open! Hidden Cars & Weapons",
-    "video_id": "v3GgAFh37H4",
-    "imagem": "https://i.ytimg.com/vi/v3GgAFh37H4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
-    "autor": "BreeZe GTA",
-    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
-    "video_id": "d8OdY-z8y_Q",
-    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Pk3jG-LloGU",
-    "autor": "Savage",
-    "titulo": "GTA 6's Rarest Car Is Literally the BATMOBILE",
-    "video_id": "Pk3jG-LloGU",
-    "imagem": "https://i.ytimg.com/vi/Pk3jG-LloGU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-04T16:51:48+00:00",
-  "atualizado": "2026-12-08T20:48:57+00:00",
-  "status": "confirmado"
  },
  {
   "id": "gun-mercenary-lmg-6",
@@ -23684,67 +25287,6 @@
   ],
   "criado": "2026-12-05T04:53:13+00:00",
   "atualizado": "2026-12-05T04:53:13+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-localizacao-de-carros-raros",
-  "titulo": "Localização de Carros Raros",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Guia visual para localizar veículos raros e secretos espalhados pelo mapa de Mariana County.",
-  "resumo_original": "How to find and get rare vehicles, hidden cars, and special vehicle locations throughout Grand Theft Auto 6.",
-  "passos": [
-   "Siga os marcadores indicados no mapa fornecido no vídeo para encontrar os veículos raros."
-  ],
-  "locais": [
-   {
-    "nome": "Mariana County",
-    "onde": "Mapa de Leonida",
-    "detalhe": "Diversos pontos de spawn de veículos marcados com ícones de carro na imagem."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo utiliza imagens de um mapa não oficial ou editado, e GTA VI ainda não foi lançado. O conteúdo é especulativo ou baseado em mods/clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pPQWH2ELkgc",
-    "autor": "KingAlexHD",
-    "titulo": "How to Find & Get ALL SECRET RARE CARS in GTA 6! (Rare Vehicle Locations)",
-    "video_id": "pPQWH2ELkgc",
-    "imagem": "https://i.ytimg.com/vi/pPQWH2ELkgc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8Ost1vByu3s",
-    "autor": "Nerpah",
-    "titulo": "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)",
-    "video_id": "8Ost1vByu3s",
-    "imagem": "https://i.ytimg.com/vi/8Ost1vByu3s/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=F3Ugdyj288I",
-    "autor": "Amassa Frangos",
-    "titulo": "Localização dos Carros Raros no GTA 6 !",
-    "video_id": "F3Ugdyj288I",
-    "imagem": "https://i.ytimg.com/vi/F3Ugdyj288I/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=mwodu-cOA4s",
-    "autor": "MIYAMOTO 7",
-    "titulo": "localização de carro raro GTA 6 !📩 #gta6 #gtavi #gta6clips #shorts #viral #rockstargames",
-    "video_id": "mwodu-cOA4s",
-    "imagem": "https://i.ytimg.com/vi/mwodu-cOA4s/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T02:38:31+00:00",
-  "atualizado": "2026-12-05T04:53:08+00:00",
   "status": "confirmado"
  },
  {
@@ -35140,35 +36682,6 @@
   "regiao": "",
   "resumo": "Variante rara do veículo Emerus com pintura personalizada.",
   "resumo_original": "Emerus Purple Drank",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre GTA 6 sem comprovação de localização ou método de obtenção.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=J-acC2iMpvM",
-    "autor": "Tio Dél",
-    "titulo": "TEM UM CARRO DE OURO ESCONDIDO NO GTA 6? TOP 5 RAROS #gta6 #gta #shorts #fyp #fy #games",
-    "video_id": "J-acC2iMpvM",
-    "imagem": "https://i.ytimg.com/vi/J-acC2iMpvM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-30T16:53:09+00:00",
-  "atualizado": "2026-11-30T16:53:09+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-thrax-do-andrew-node",
-  "titulo": "Thrax do Andrew Node",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo descrito como o mais rápido do jogo.",
-  "resumo_original": "Thrax do Andrew Node, o carro mais rápido do jogo",
   "passos": [],
   "locais": [],
   "dificuldade": 1,
