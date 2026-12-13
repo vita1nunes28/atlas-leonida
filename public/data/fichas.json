@@ -1,5 +1,463 @@
 [
  {
+  "id": "car-corvette-1970-coquette-blackfin",
+  "titulo": "Corvette 1970 (Coquette BlackFin)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo clássico que pode ser obtido gratuitamente dentro de um contêiner no jogo.",
+  "resumo_original": "I found this 1970 Corvette car in a container in GTA 6 and got it for free.",
+  "passos": [
+   "Localize o contêiner onde o veículo está guardado.",
+   "Interaja com o veículo para obtê-lo.",
+   "Realize o processo de restauração para melhorar a aparência do carro."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner não especificado",
+    "onde": "Mapa do jogo",
+    "detalhe": "O vídeo não mostra o local exato nem as coordenadas no mapa."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de rede social que não fornece uma localização clara, coordenadas ou evidências visuais suficientes para identificar o ponto exato no mapa de Leonida. Pode tratar-se de clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uhIiOxWyxfk",
+    "autor": "HELLOO",
+    "titulo": "How to Get a FREE 1970 Corvette in GTA 6",
+    "video_id": "uhIiOxWyxfk",
+    "imagem": "https://i.ytimg.com/vi/uhIiOxWyxfk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T12:58:18+00:00",
+  "atualizado": "2026-12-13T12:58:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-progen-emerus-roxo",
+  "titulo": "Progen Emerus Roxo",
+  "categoria": "car",
+  "regiao": "Leonida Keys",
+  "resumo": "Carro raro localizado dentro de um contêiner no pátio da Chatfield.",
+  "resumo_original": "Progen Emerus roxo num contêiner do pátio da Chatfield",
+  "passos": [
+   "Vá até o pátio da Chatfield na ilha Waxman.",
+   "Localize o contêiner onde o veículo está escondido.",
+   "Escaneie o veículo com o celular (certifique-se de que o rastreador esteja como 'nenhum').",
+   "Registre o carro na oficina do Moses em Port Gellhorn."
+  ],
+  "locais": [
+   {
+    "nome": "Pátio da Chatfield",
+    "onde": "Ilha Waxman",
+    "detalhe": "Dentro de um contêiner"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo e o texto tratam de supostos conteúdos de GTA 6 que ainda não foram confirmados oficialmente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rS8BTiHngAo",
+    "autor": "JTM",
+    "titulo": "GTA 6: 4 CARROS RAROS ESCONDIDOS (E COMO FICAR COM ELES)",
+    "video_id": "rS8BTiHngAo",
+    "imagem": "https://i.ytimg.com/vi/rS8BTiHngAo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6-PQK-MIs4s",
+    "autor": "Se7enPlay",
+    "titulo": "Localização carro Lendário no GTA 6! #gta6 #grandtheftauto #segredosgta6 #gta6clips",
+    "video_id": "6-PQK-MIs4s",
+    "imagem": "https://i.ytimg.com/vi/6-PQK-MIs4s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-27T00:53:23+00:00",
+  "atualizado": "2026-12-13T12:58:13+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-slamvan-1956",
+  "titulo": "Slamvan 1956",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro, modelo clássico tipo Slamvan, disponível no mundo do jogo.",
+  "resumo_original": "Slamvan 1956 rare car location in GTA VI.",
+  "passos": [
+   "Dirija-se até a residência luxuosa com garagem mostrada no vídeo.",
+   "O veículo estará estacionado no pátio da entrada."
+  ],
+  "locais": [
+   {
+    "nome": "Residência de luxo",
+    "onde": "Leonida",
+    "detalhe": "Mansão com garagem, conforme exibido nas imagens."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma montagem de especulação/mod sobre GTA VI, não confirmando a existência deste carro ou desta localização específica no jogo oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=F82SZ4Llbuw",
+    "autor": "jotavê",
+    "titulo": "LOCALIZAÇÃO SLAMVAN 1956 CARRO RARO GTA VI",
+    "video_id": "F82SZ4Llbuw",
+    "imagem": "https://i.ytimg.com/vi/F82SZ4Llbuw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T12:58:09+00:00",
+  "atualizado": "2026-12-13T12:58:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-lombank-west-ocean-beach",
+  "titulo": "Lombank West Ocean Beach",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Oitavo banco da lista, classificado como o de menor potencial.",
+  "resumo_original": "Ranked #8, the worst bank to rob.",
+  "passos": [
+   "Vá até o Lombank em West Ocean Beach e acesse o cofre."
+  ],
+  "locais": [
+   {
+    "nome": "Lombank West Ocean Beach",
+    "onde": "West Ocean Beach",
+    "detalhe": "Banco classificado na posição 8"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5zThThEO1JY",
+    "autor": "IGN",
+    "titulo": "GTA 6: The 8 Best Banks to Rob (Ranked Worst to Best)",
+    "video_id": "5zThThEO1JY",
+    "imagem": "https://i.ytimg.com/vi/5zThThEO1JY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T12:58:05+00:00",
+  "atualizado": "2026-12-13T12:58:05+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-fleeca-vcia",
+  "titulo": "Fleeca VCIA",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Sétimo banco da lista de assaltos.",
+  "resumo_original": "Ranked #7, Fleeca bank at VCIA.",
+  "passos": [
+   "Localize o banco Fleeca em VCIA e realize o roubo ao cofre."
+  ],
+  "locais": [
+   {
+    "nome": "Fleeca VCIA",
+    "onde": "VCIA",
+    "detalhe": "Banco classificado na posição 7"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5zThThEO1JY",
+    "autor": "IGN",
+    "titulo": "GTA 6: The 8 Best Banks to Rob (Ranked Worst to Best)",
+    "video_id": "5zThThEO1JY",
+    "imagem": "https://i.ytimg.com/vi/5zThThEO1JY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T12:58:05+00:00",
+  "atualizado": "2026-12-13T12:58:05+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-fleeca-tequesta",
+  "titulo": "Fleeca Tequesta",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Sexto banco da lista de assaltos.",
+  "resumo_original": "Ranked #6, Fleeca bank in Tequesta.",
+  "passos": [
+   "Localize o banco Fleeca em Tequesta e realize o roubo ao cofre."
+  ],
+  "locais": [
+   {
+    "nome": "Fleeca Tequesta",
+    "onde": "Tequesta",
+    "detalhe": "Banco classificado na posição 6"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5zThThEO1JY",
+    "autor": "IGN",
+    "titulo": "GTA 6: The 8 Best Banks to Rob (Ranked Worst to Best)",
+    "video_id": "5zThThEO1JY",
+    "imagem": "https://i.ytimg.com/vi/5zThThEO1JY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T12:58:05+00:00",
+  "atualizado": "2026-12-13T12:58:05+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-lombank-downtown",
+  "titulo": "Lombank Downtown",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Quinto banco da lista de assaltos.",
+  "resumo_original": "Ranked #5, Lombank in Downtown.",
+  "passos": [
+   "Vá ao Lombank em Downtown para realizar o roubo."
+  ],
+  "locais": [
+   {
+    "nome": "Lombank Downtown",
+    "onde": "Downtown",
+    "detalhe": "Banco classificado na posição 5"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5zThThEO1JY",
+    "autor": "IGN",
+    "titulo": "GTA 6: The 8 Best Banks to Rob (Ranked Worst to Best)",
+    "video_id": "5zThThEO1JY",
+    "imagem": "https://i.ytimg.com/vi/5zThThEO1JY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T12:58:05+00:00",
+  "atualizado": "2026-12-13T12:58:05+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-fleeca-downtown",
+  "titulo": "Fleeca Downtown",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Quarto banco da lista de assaltos.",
+  "resumo_original": "Ranked #4, Fleeca bank in Downtown.",
+  "passos": [
+   "Localize o banco Fleeca em Downtown e acesse o cofre."
+  ],
+  "locais": [
+   {
+    "nome": "Fleeca Downtown",
+    "onde": "Downtown",
+    "detalhe": "Banco classificado na posição 4"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5zThThEO1JY",
+    "autor": "IGN",
+    "titulo": "GTA 6: The 8 Best Banks to Rob (Ranked Worst to Best)",
+    "video_id": "5zThThEO1JY",
+    "imagem": "https://i.ytimg.com/vi/5zThThEO1JY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T12:58:05+00:00",
+  "atualizado": "2026-12-13T12:58:05+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-fleeca-ocean-beach",
+  "titulo": "Fleeca Ocean Beach",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Terceiro banco da lista de assaltos.",
+  "resumo_original": "Ranked #3, Fleeca bank in Ocean Beach.",
+  "passos": [
+   "Vá até o Fleeca em Ocean Beach para o assalto."
+  ],
+  "locais": [
+   {
+    "nome": "Fleeca Ocean Beach",
+    "onde": "Ocean Beach",
+    "detalhe": "Banco classificado na posição 3"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5zThThEO1JY",
+    "autor": "IGN",
+    "titulo": "GTA 6: The 8 Best Banks to Rob (Ranked Worst to Best)",
+    "video_id": "5zThThEO1JY",
+    "imagem": "https://i.ytimg.com/vi/5zThThEO1JY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T12:58:05+00:00",
+  "atualizado": "2026-12-13T12:58:05+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-shorefront-bank-ocean-beach",
+  "titulo": "Shorefront Bank Ocean Beach",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Primeiro colocado da lista, considerado o melhor banco para roubar.",
+  "resumo_original": "Ranked #1, the best bank to rob in Ocean Beach.",
+  "passos": [
+   "Vá até o Shorefront Bank em Ocean Beach para realizar o assalto principal."
+  ],
+  "locais": [
+   {
+    "nome": "Shorefront Bank",
+    "onde": "Ocean Beach",
+    "detalhe": "Banco classificado na posição 1"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5zThThEO1JY",
+    "autor": "IGN",
+    "titulo": "GTA 6: The 8 Best Banks to Rob (Ranked Worst to Best)",
+    "video_id": "5zThThEO1JY",
+    "imagem": "https://i.ytimg.com/vi/5zThThEO1JY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T12:58:05+00:00",
+  "atualizado": "2026-12-13T12:58:05+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-ocean-beach-mall",
+  "titulo": "Ocean Beach Mall",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Local bônus para conseguir dinheiro extra entre assaltos a carros-fortes.",
+  "resumo_original": "Bonus location for extra money between armored van robberies.",
+  "passos": [
+   "Visite o shopping em Ocean Beach para buscar renda extra."
+  ],
+  "locais": [
+   {
+    "nome": "Ocean Beach Mall",
+    "onde": "Ocean Beach",
+    "detalhe": "Local de bônus financeiro"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5zThThEO1JY",
+    "autor": "IGN",
+    "titulo": "GTA 6: The 8 Best Banks to Rob (Ranked Worst to Best)",
+    "video_id": "5zThThEO1JY",
+    "imagem": "https://i.ytimg.com/vi/5zThThEO1JY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T12:58:05+00:00",
+  "atualizado": "2026-12-13T12:58:05+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-localizacao-de-dinheiro-e-arma-unica",
+  "titulo": "Localização de Dinheiro e Arma Única",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo curto que alega mostrar um local para conseguir dinheiro e uma arma única, sem fornecer contexto ou gameplay detalhado.",
+  "resumo_original": "Insane Money & Unique Weapon Location – GTA 6.",
+  "passos": [
+   "Assista ao vídeo para tentar identificar a localização visualmente através do mini-mapa."
+  ],
+  "locais": [
+   {
+    "nome": "Local não especificado",
+    "onde": "",
+    "detalhe": "O vídeo apenas mostra uma marcação no mini-mapa e uma cena genérica de um personagem com uma arma, sem identificar o nome do local."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de formato curto (Shorts) genérico, sensacionalista e não apresenta provas concretas, nome de localidade ou mecânica funcional que possa ser verificada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UnukTiS2Qw4",
+    "autor": "Walking in Games",
+    "titulo": "Insane Money & Unique Weapon Location – GTA 6 #shorts #gta",
+    "video_id": "UnukTiS2Qw4",
+    "imagem": "https://i.ytimg.com/vi/UnukTiS2Qw4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T12:57:53+00:00",
+  "atualizado": "2026-12-13T12:57:53+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-esconderijo-no-bunker-de-grassrivers",
   "titulo": "Esconderijo no Bunker de Grassrivers",
   "categoria": "heist",
@@ -47508,46 +47966,6 @@
   ],
   "criado": "2026-11-27T00:53:28+00:00",
   "atualizado": "2026-11-27T00:53:28+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-progen-emerus-roxo",
-  "titulo": "Progen Emerus Roxo",
-  "categoria": "car",
-  "regiao": "Leonida Keys",
-  "resumo": "Carro raro localizado dentro de um contêiner no pátio da Chatfield.",
-  "resumo_original": "Progen Emerus roxo num contêiner do pátio da Chatfield",
-  "passos": [
-   "Vá até o pátio da Chatfield na ilha Waxman.",
-   "Localize o contêiner onde o veículo está escondido.",
-   "Escaneie o veículo com o celular (certifique-se de que o rastreador esteja como 'nenhum').",
-   "Registre o carro na oficina do Moses em Port Gellhorn."
-  ],
-  "locais": [
-   {
-    "nome": "Pátio da Chatfield",
-    "onde": "Ilha Waxman",
-    "detalhe": "Dentro de um contêiner"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo e o texto tratam de supostos conteúdos de GTA 6 que ainda não foram confirmados oficialmente.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=rS8BTiHngAo",
-    "autor": "JTM",
-    "titulo": "GTA 6: 4 CARROS RAROS ESCONDIDOS (E COMO FICAR COM ELES)",
-    "video_id": "rS8BTiHngAo",
-    "imagem": "https://i.ytimg.com/vi/rS8BTiHngAo/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-27T00:53:23+00:00",
-  "atualizado": "2026-11-27T00:53:23+00:00",
   "status": "retido"
  },
  {
