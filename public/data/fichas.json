@@ -1,5 +1,710 @@
 [
  {
+  "id": "car-raina-s-mesa",
+  "titulo": "Raina's Mesa",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo off-road Canis Mesa raro e de cor amarela.",
+  "resumo_original": "Secret yellow Canis Mesa off-road vehicle.",
+  "passos": [
+   "Localize o veículo conforme o mapa exibido no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Raina's Mesa",
+    "onde": "Desconhecido",
+    "detalhe": "A localização exata não é revelada no texto da fonte, apenas mencionada como presente no mapa do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se trata de conteúdo especulativo/clickbait sobre um jogo que ainda não foi lançado. Não há evidências reais de que este veículo ou localização existam no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UqYr8o7d7J8",
+    "autor": "KingAlexHD",
+    "titulo": "How to Find Raina's Mesa SECRET RARE Car in GTA 6! (Rare Vehicle Location)",
+    "video_id": "UqYr8o7d7J8",
+    "imagem": "https://i.ytimg.com/vi/UqYr8o7d7J8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:37:11+00:00",
+  "atualizado": "2026-12-14T13:37:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-lamborghini-secreta",
+  "titulo": "Lamborghini Secreta",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo esportivo exclusivo e raro que pode ser desbloqueado como um easter egg em Vice City.",
+  "resumo_original": "Secret Lamborghini in GTA 6.",
+  "passos": [
+   "Siga o guia passo a passo detalhado no vídeo para desbloquear o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Vice City",
+    "detalhe": "Localização detalhada revelada no vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista de clickbait sobre um jogo que ainda não foi lançado, portanto não há provas concretas de que este veículo ou método existam no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IQY6pepLXOc",
+    "autor": "CtrlAltPlay",
+    "titulo": "Get This Unique Lambo in GTA 6!",
+    "video_id": "IQY6pepLXOc",
+    "imagem": "https://i.ytimg.com/vi/IQY6pepLXOc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:37:06+00:00",
+  "atualizado": "2026-12-14T13:37:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-solo-a-banco",
+  "titulo": "Assalto Solo a Banco",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Técnicas de furtividade para realizar assaltos a cofres de bancos sozinho em modo free roam.",
+  "resumo_original": "Solo bank robbery stealth techniques in GTA 6 free roam.",
+  "passos": [
+   "Utilize técnicas de manipulação de NPCs para evitar detecção.",
+   "Execute o roubo de múltiplos cofres de banco sem ser visto."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma reação/conteúdo de entretenimento e não apresenta provas concretas de mecânicas de jogo reais de GTA 6, tratando-se provavelmente de mod ou simulação.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uhdPh0DwBvc",
+    "autor": "Swagg",
+    "titulo": "He PERFECTED Silent Bank Robberies in GTA 6!",
+    "video_id": "uhdPh0DwBvc",
+    "imagem": "https://i.ytimg.com/vi/uhdPh0DwBvc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:36:32+00:00",
+  "atualizado": "2026-12-14T13:36:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-missao-secreta-presidente-russo",
+  "titulo": "Missão Secreta: Presidente Russo",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Uma série de missões secretas envolvendo bunkers, quebra-cabeças de lavagem cerebral e o assassinato final do Presidente Russo.",
+  "resumo_original": "President Russo Secret Bunker Full Quest & Easter Egg Guide",
+  "passos": [
+   "Inicie a missão no apartamento de Jose Bermudez.",
+   "Localize os dois bunkers secretos e insira os códigos de acesso.",
+   "Resolva o quebra-cabeça de lavagem cerebral (Project Rumba).",
+   "Acesse a sala de controle usando senhas de computador.",
+   "Conclua a missão de assassinato no Lampedusa Hotel."
+  ],
+  "locais": [
+   {
+    "nome": "Apartamento de Jose Bermudez",
+    "onde": "",
+    "detalhe": "Ponto de início da missão e reunião final."
+   },
+   {
+    "nome": "Lampedusa Hotel",
+    "onde": "",
+    "detalhe": "Local da missão de assassinato final."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=djdUW6cRWfE",
+    "autor": "Dan Allen Gaming",
+    "titulo": "GTA 6 - President Russo Secret Bunker Full Quest & Easter Egg Guide",
+    "video_id": "djdUW6cRWfE",
+    "imagem": "https://i.ytimg.com/vi/djdUW6cRWfE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:36:24+00:00",
+  "atualizado": "2026-12-14T13:36:24+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-tanque-e-arma-lendaria",
+  "titulo": "Tanque e Arma Lendária",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Recompensas desbloqueáveis após completar os objetivos da missão do Presidente Russo.",
+  "resumo_original": "Unlock a free tank, rare weapons, increased Focus and the secret President Russo assassination mission",
+  "passos": [
+   "Complete a exploração dos bunkers.",
+   "Tire as fotos solicitadas para desbloquear os itens."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=djdUW6cRWfE",
+    "autor": "Dan Allen Gaming",
+    "titulo": "GTA 6 - President Russo Secret Bunker Full Quest & Easter Egg Guide",
+    "video_id": "djdUW6cRWfE",
+    "imagem": "https://i.ytimg.com/vi/djdUW6cRWfE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:36:24+00:00",
+  "atualizado": "2026-12-14T13:36:24+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-sniper-lendario-na-ilha-saw",
+  "titulo": "Sniper Lendário na Ilha SAW",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Encontre um rifle sniper lendário em uma armadilha temática de SAW.",
+  "resumo_original": "Legendary sniper found in a SAW island trap.",
+  "passos": [
+   "Vá até a ilha inspirada em SAW",
+   "Localize a armadilha"
+  ],
+  "locais": [
+   {
+    "nome": "Ilha SAW",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo lista o conteúdo de forma vaga e sensacionalista sem mostrar imagens claras dos locais ou métodos detalhados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=L8QgWR4oxIM",
+    "autor": "MrDalekJD",
+    "titulo": "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2",
+    "video_id": "L8QgWR4oxIM",
+    "imagem": "https://i.ytimg.com/vi/L8QgWR4oxIM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:36:17+00:00",
+  "atualizado": "2026-12-14T13:36:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-espingarda-lendaria-no-arresto-de-capri",
+  "titulo": "Espingarda Lendária no Arresto de Capri",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Obtenha uma espingarda lendária através do evento secreto do arresto de Capri.",
+  "resumo_original": "Legendary shotgun rewarded from the secret Capri arrest.",
+  "passos": [
+   "Encontre o evento secreto do arresto de Capri"
+  ],
+  "locais": [
+   {
+    "nome": "Capri",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um título de clickbait genérico e não fornece as coordenadas ou o gatilho exato para o evento no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=L8QgWR4oxIM",
+    "autor": "MrDalekJD",
+    "titulo": "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2",
+    "video_id": "L8QgWR4oxIM",
+    "imagem": "https://i.ytimg.com/vi/L8QgWR4oxIM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:36:17+00:00",
+  "atualizado": "2026-12-14T13:36:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-faca-lendaria-e-recompensa-em-dinheiro",
+  "titulo": "Faca Lendária e Recompensa em Dinheiro",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Encontre a sala de ritual secreta para obter $67.200 e uma faca lendária.",
+  "resumo_original": "Secret ritual room containing $67,200 and a legendary knife.",
+  "passos": [
+   "Localize a sala de ritual secreta"
+  ],
+  "locais": [
+   {
+    "nome": "Sala de Ritual",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 67200,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte apenas cita a existência do local sem descrever como acessá-lo ou onde fica no mapa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=L8QgWR4oxIM",
+    "autor": "MrDalekJD",
+    "titulo": "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2",
+    "video_id": "L8QgWR4oxIM",
+    "imagem": "https://i.ytimg.com/vi/L8QgWR4oxIM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:36:17+00:00",
+  "atualizado": "2026-12-14T13:36:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-rifles-de-precisao-ufo",
+  "titulo": "Rifles de Precisão UFO",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Obtenha 3 rifles de graça relacionados ao segredo dos UFOs.",
+  "resumo_original": "3 free rifles found as part of the UFO secret.",
+  "passos": [
+   "Complete os requisitos do segredo dos UFOs"
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo muito vago, não detalha a localização dos rifles.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=L8QgWR4oxIM",
+    "autor": "MrDalekJD",
+    "titulo": "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2",
+    "video_id": "L8QgWR4oxIM",
+    "imagem": "https://i.ytimg.com/vi/L8QgWR4oxIM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:36:17+00:00",
+  "atualizado": "2026-12-14T13:36:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-tanque-gratuito-em-bunker-secreto",
+  "titulo": "Tanque Gratuito em Bunker Secreto",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localize o bunker secreto para obter um tanque gratuito.",
+  "resumo_original": "Secret bunker containing a free tank.",
+  "passos": [
+   "Encontre o bunker secreto"
+  ],
+  "locais": [
+   {
+    "nome": "Bunker",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Nenhuma localização ou instrução de como entrar no bunker é fornecida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=L8QgWR4oxIM",
+    "autor": "MrDalekJD",
+    "titulo": "50 INSANE GTA 6 Easter Eggs & Secrets You Didn't Know Existed! #2",
+    "video_id": "L8QgWR4oxIM",
+    "imagem": "https://i.ytimg.com/vi/L8QgWR4oxIM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:36:17+00:00",
+  "atualizado": "2026-12-14T13:36:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-stash-bag",
+  "titulo": "Glitch de Duplicação de Stash Bag",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar sacos de espólio (stash bags) e vendê-los repetidamente para ganhar dinheiro rápido.",
+  "resumo_original": "Duplicate your stash bags and sell them every 30 seconds for an easy way to make tons of money.",
+  "passos": [
+   "Prepare a duplicação dos itens da stash bag conforme o tutorial",
+   "Duplique as stash bags",
+   "Venda os itens a cada 30 segundos"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "30 segundos por venda",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de 'clickbait' sensacionalista sobre um jogo que ainda não foi lançado. Não há evidências reais de que o método funcione em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=g80bNqMA1kM",
+    "autor": "Caveman 2ez",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH! Make Millions in a few mins!",
+    "video_id": "g80bNqMA1kM",
+    "imagem": "https://i.ytimg.com/vi/g80bNqMA1kM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jDk1FJTN6PI",
+    "autor": "OiAvogadro",
+    "titulo": "NEW GTA 6 Unlimited Money Dupe Glitch - ITS BACK! 🤑 #GTA6",
+    "video_id": "jDk1FJTN6PI",
+    "imagem": "https://i.ytimg.com/vi/jDk1FJTN6PI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T08:43:26+00:00",
+  "atualizado": "2026-12-14T13:36:09+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-edicao-de-save-save-garage-para-ps5",
+  "titulo": "Edição de Save (Save Garage) para PS5",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Ferramenta externa utilizada para modificar arquivos de salvamento do jogo, permitindo alteração de dinheiro, trajes e progressão.",
+  "resumo_original": "Save Editor to modify game save files for money and outfits.",
+  "passos": [
+   "Faça backup do seu arquivo de save do PS5.",
+   "Baixe e instale a ferramenta 'Save Garage' (v1.59.5).",
+   "Carregue o arquivo de save na ferramenta e aplique as modificações desejadas (dinheiro, itens, roupas).",
+   "Transfira o arquivo modificado de volta para o console."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "15 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista e especulativo, pois o GTA 6 ainda não foi lançado. O link e o software fornecidos podem ser maliciosos ou ineficazes.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Gi3YbaqKb6A",
+    "autor": "Eli2Fly",
+    "titulo": "HOW TO MOD GTA 6 ON PS5 WITHOUT A JAILBREAK! MAX MONEY, UNLOCK ALL, 100% COMPLETION & MORE!",
+    "video_id": "Gi3YbaqKb6A",
+    "imagem": "https://i.ytimg.com/vi/Gi3YbaqKb6A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:36:02+00:00",
+  "atualizado": "2026-12-14T13:36:02+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-de-caixas-eletronicos-atm-robberies",
+  "titulo": "Roubo de Caixas Eletrônicos (ATM Robberies)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para arrancar caixas eletrônicos externos da parede usando veículos equipados com guincho para obter dinheiro rápido.",
+  "resumo_original": "In this GTA 6 guide I show how to rob ATMs by ripping them straight out of the wall.",
+  "passos": [
+   "Consiga um caminhão de reboque ou uma picape com guincho instalado na oficina.",
+   "Localize caixas eletrônicos externos através do menu: Mapa → Roubos → Caixas Eletrônicos Rebocáveis.",
+   "Prenda o guincho ao caixa eletrônico e arraste-o para fora da parede.",
+   "Use bombas adesivas para explodir o caixa e acessar as notas marcadas.",
+   "Venda as notas marcadas para Yasmani."
+  ],
+  "locais": [
+   {
+    "nome": "Caixas Eletrônicos Rebocáveis",
+    "onde": "Áreas externas",
+    "detalhe": "Apenas caixas eletrônicos em ambientes externos podem ser removidos."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Rápido",
+  "ganho": 136400,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de clickbait, utilizando imagens genéricas e texto que sugere jogabilidade de GTA 6 que não existe no momento (o jogo não foi lançado ou não possui essa mecânica específica conforme descrito). Trata-se de desinformação.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kEcLjM3cI9A",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 – Make $135,000 FAST With ATM Robberies (Easy Money Method!)",
+    "video_id": "kEcLjM3cI9A",
+    "imagem": "https://i.ytimg.com/vi/kEcLjM3cI9A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kuY5WvKRf9U",
+    "autor": "Bawsarnold",
+    "titulo": "GTA 6 ATM Robbery Guide – Best Truck & Easy Money",
+    "video_id": "kuY5WvKRf9U",
+    "imagem": "https://i.ytimg.com/vi/kuY5WvKRf9U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T21:01:35+00:00",
+  "atualizado": "2026-12-14T13:35:55+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-equipamento-bloqueador-de-mancha-de-tinta",
+  "titulo": "Equipamento: Bloqueador de Mancha de Tinta",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Item essencial para realizar o roubo de caixas eletrônicos sem danificar as notas.",
+  "resumo_original": "The Dye Pack Jammer from the Chapter 3 mission Credit Check",
+  "passos": [
+   "Complete a missão 'Credit Check' no Capítulo 3 para obter o bloqueador."
+  ],
+  "locais": [
+   {
+    "nome": "Missão 'Credit Check'",
+    "onde": "Capítulo 3",
+    "detalhe": "Recompensa de conclusão de missão."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Informação sobre missão e item em GTA 6 sem confirmação oficial de existência no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kuY5WvKRf9U",
+    "autor": "Bawsarnold",
+    "titulo": "GTA 6 ATM Robbery Guide – Best Truck & Easy Money",
+    "video_id": "kuY5WvKRf9U",
+    "imagem": "https://i.ytimg.com/vi/kuY5WvKRf9U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:35:55+00:00",
+  "atualizado": "2026-12-14T13:35:55+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-aumento-de-limite-de-dinheiro-com-tyrone",
+  "titulo": "Aumento de limite de dinheiro com Tyrone",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "No Capítulo 3, é possível expandir o limite de dinheiro e o valor pago por transações ao negociar com Tyrone.",
+  "resumo_original": "In Chapter 3 you can expand your limit even further with Tyrone and even level up the amount of money he will pay you per deal.",
+  "passos": [
+   "Avance até o Capítulo 3 do jogo",
+   "Localize Tyrone",
+   "Realize negociações de venda de mercadorias para aumentar o valor recebido"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 954600,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo especulativo ou sensacionalista sobre GTA 6, utilizando elementos visuais que não necessariamente comprovam a mecânica descrita no jogo real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tdQ-PSTr8ms",
+    "autor": "BltzZ",
+    "titulo": "How to MAX Money Cap ASAP in GTA 6 Chapter 3",
+    "video_id": "tdQ-PSTr8ms",
+    "imagem": "https://i.ytimg.com/vi/tdQ-PSTr8ms/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:35:44+00:00",
+  "atualizado": "2026-12-14T13:35:44+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-grotti-cheetah-1010",
+  "titulo": "Grotti Cheetah 1010",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um veículo raro e perdível que pode ser desbloqueado ao completar a missão dos murais 1010 Snapmatic.",
+  "resumo_original": "A missable vehicle that you can unlock during Chapter 3 or Chapter 4.",
+  "passos": [
+   "Inicie a missão encontrando o post 1010 Snapmatic",
+   "Fotografe os 5 murais espalhados pelo mapa",
+   "Localize o trem com o mural 1010 (dica: utilize as estações para forçar o spawn)",
+   "Vá até a garagem secreta e insira o código para desbloquear o veículo"
+  ],
+  "locais": [
+   {
+    "nome": "Parlor Apartments",
+    "onde": "Vice City",
+    "detalhe": "Local do Mural 1"
+   },
+   {
+    "nome": "Vice City Rooftop",
+    "onde": "Vice City",
+    "detalhe": "Local do Mural 2"
+   },
+   {
+    "nome": "Vice City Rooftop",
+    "onde": "Vice City",
+    "detalhe": "Local do Mural 3"
+   },
+   {
+    "nome": "Vice Beach",
+    "onde": "Vice City",
+    "detalhe": "Local do Mural 4"
+   },
+   {
+    "nome": "Crosstown Train",
+    "onde": "Vice City",
+    "detalhe": "Local do Mural 5"
+   },
+   {
+    "nome": "Garagem Secreta",
+    "onde": "Vice City",
+    "detalhe": "Onde o veículo é resgatado"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Aprox. 8 horas de busca",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo trata de um suposto conteúdo de GTA 6, jogo que ainda não foi lançado. Como o vídeo menciona a necessidade de corrigir bugs de spawn de trem e missões em capítulos específicos, existe uma alta probabilidade de se tratar de um mod ou desinformação.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=I52-kVeQJKw",
+    "autor": "Jay Dunna ",
+    "titulo": "How to Get the FREE 1010 GROTTI CHEETAH in GTA 6 (All 5 Mural Locations)",
+    "video_id": "I52-kVeQJKw",
+    "imagem": "https://i.ytimg.com/vi/I52-kVeQJKw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:35:38+00:00",
+  "atualizado": "2026-12-14T13:35:38+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-relogio-de-luxo-platinum-blue-ark-royal-ashore",
+  "titulo": "Relógio de Luxo (Platinum & Blue Ark Royal Ashore)",
+  "categoria": "col",
+  "regiao": "Leonida Keys",
+  "resumo": "Item colecionável de luxo localizado na região de Capri.",
+  "resumo_original": "Platinum & Blue Ark Royal Ashore watch collectible in Capri.",
+  "passos": [
+   "Vá até a região de Capri em Leonida Keys.",
+   "Procure pelo item colecionável de relógio de luxo."
+  ],
+  "locais": [
+   {
+    "nome": "Capri",
+    "onde": "Leonida Keys",
+    "detalhe": "Localização geral do colecionável conforme título do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui apenas título e uma imagem estática de um relógio, sem mostrar o mapa ou o método exato de obtenção no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DXOQBxiIcYg",
+    "autor": "GTAnt ",
+    "titulo": "GTA 6: Luxury Watch & Collectible Card Location in Capri (2 Collectibles, 1 House)",
+    "video_id": "DXOQBxiIcYg",
+    "imagem": "https://i.ytimg.com/vi/DXOQBxiIcYg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:35:33+00:00",
+  "atualizado": "2026-12-14T13:35:33+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-carta-colecionavel",
+  "titulo": "Carta Colecionável",
+  "categoria": "col",
+  "regiao": "Leonida Keys",
+  "resumo": "Item colecionável do tipo carta, localizado em Capri.",
+  "resumo_original": "Collectible card location in Capri.",
+  "passos": [
+   "Vá até a região de Capri em Leonida Keys.",
+   "Procure pela carta colecionável."
+  ],
+  "locais": [
+   {
+    "nome": "Capri",
+    "onde": "Leonida Keys",
+    "detalhe": "Localização geral do colecionável conforme título do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra a localização visual ou o método para encontrar a carta, apenas menciona a existência no título.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DXOQBxiIcYg",
+    "autor": "GTAnt ",
+    "titulo": "GTA 6: Luxury Watch & Collectible Card Location in Capri (2 Collectibles, 1 House)",
+    "video_id": "DXOQBxiIcYg",
+    "imagem": "https://i.ytimg.com/vi/DXOQBxiIcYg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T13:35:33+00:00",
+  "atualizado": "2026-12-14T13:35:33+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-remocao-de-rastreadores-avancados",
   "titulo": "Remoção de Rastreadores Avançados",
   "categoria": "car",
@@ -13057,39 +13762,6 @@
   ],
   "criado": "2026-12-10T21:01:40+00:00",
   "atualizado": "2026-12-10T21:01:40+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-de-caixas-eletronicos-atm-robberies",
-  "titulo": "Roubo de Caixas Eletrônicos (ATM Robberies)",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Método para realizar roubos de caixas eletrônicos em dupla utilizando caminhonetes potentes para obter grandes quantias em dinheiro.",
-  "resumo_original": "ATM robbery method step by step, running it as a duo with Jason & Lucia.",
-  "passos": [
-   "Utilize um veículo robusto (caminhonete) para o roubo.",
-   "Realize o roubo em dupla com Jason e Lucia.",
-   "Venda o estoque acumulado para maximizar o lucro."
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 136400,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata-se de clickbait, utilizando imagens genéricas e texto que sugere jogabilidade de GTA 6 que não existe no momento (o jogo não foi lançado ou não possui essa mecânica específica conforme descrito). Trata-se de desinformação.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kEcLjM3cI9A",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6 – Make $135,000 FAST With ATM Robberies (Easy Money Method!)",
-    "video_id": "kEcLjM3cI9A",
-    "imagem": "https://i.ytimg.com/vi/kEcLjM3cI9A/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-10T21:01:35+00:00",
-  "atualizado": "2026-12-10T21:01:35+00:00",
   "status": "retido"
  },
  {
@@ -28528,39 +29200,6 @@
   ],
   "criado": "2026-12-05T08:43:30+00:00",
   "atualizado": "2026-12-05T08:43:30+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-glitch-de-duplicacao-de-stash-bag",
-  "titulo": "Glitch de Duplicação de Stash Bag",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar sacos de espólio (stash bags) e vendê-los repetidamente para ganhar dinheiro rápido.",
-  "resumo_original": "Duplicate your stash bags and sell them every 30 seconds for an easy way to make tons of money.",
-  "passos": [
-   "Prepare a duplicação dos itens da stash bag conforme o tutorial",
-   "Duplique as stash bags",
-   "Venda os itens a cada 30 segundos"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "30 segundos por venda",
-  "ganho": 999999,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo de 'clickbait' sensacionalista sobre um jogo que ainda não foi lançado. Não há evidências reais de que o método funcione em GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=g80bNqMA1kM",
-    "autor": "Caveman 2ez",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH! Make Millions in a few mins!",
-    "video_id": "g80bNqMA1kM",
-    "imagem": "https://i.ytimg.com/vi/g80bNqMA1kM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-05T08:43:26+00:00",
-  "atualizado": "2026-12-05T08:43:26+00:00",
   "status": "retido"
  },
  {
