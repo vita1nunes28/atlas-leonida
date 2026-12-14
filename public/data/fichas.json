@@ -1,5 +1,469 @@
 [
  {
+  "id": "farm-glitch-de-duplicacao-de-carros",
+  "titulo": "Glitch de Duplicação de Carros",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar veículos e realizar vendas ilimitadas para ganhar dinheiro no jogo.",
+  "resumo_original": "Money duplication glitch to duplicate any car and sell unlimited times.",
+  "passos": [
+   "Roubar o carro (Emerus).",
+   "Registrar o veículo na garagem.",
+   "Realizar o processo de duplicação.",
+   "Vender o veículo duplicado."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem",
+    "onde": "",
+    "detalhe": "Local de registro e armazenamento do veículo para o glitch."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Aproximadamente 7 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que não demonstra o método, não exibe gameplay real de GTA 6 e utiliza títulos sensacionalistas comuns em golpes de visualizações sobre jogos que ainda não foram lançados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ng5xWtFOgg0",
+    "autor": "XMBWesley",
+    "titulo": "*NEW* GTA 6 CAR DUPLICATION GLITCH = INFINITE MONEY 🤯 #gta6",
+    "video_id": "Ng5xWtFOgg0",
+    "imagem": "https://i.ytimg.com/vi/Ng5xWtFOgg0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sFq8SgqPHQc",
+    "autor": "Bubs",
+    "titulo": "DON'T MISS *NEW* CAR DUPLICATION! INFINITE MONEY GLITCH MILLIONS! GTA 6 MONEY GLITCH! GTA 6 GLITCHES",
+    "video_id": "sFq8SgqPHQc",
+    "imagem": "https://i.ytimg.com/vi/sFq8SgqPHQc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8RbnD1N-k8c",
+    "autor": "Cbass",
+    "titulo": "*NEW METHOD* GTA 6 MONEY GLITCH After UPDATE! (DUPLICATE ANY CAR / SELL UNLIMITED TIMES) XBOX & PS5",
+    "video_id": "8RbnD1N-k8c",
+    "imagem": "https://i.ytimg.com/vi/8RbnD1N-k8c/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5UHZGo7Amks",
+    "autor": "Louerre",
+    "titulo": "O Último Glitch de Dinheiro Funcionando no GTA 6!",
+    "video_id": "5UHZGo7Amks",
+    "imagem": "https://i.ytimg.com/vi/5UHZGo7Amks/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:58+00:00",
+  "atualizado": "2026-12-14T21:06:45+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-progen-royal-ruby-emerus",
+  "titulo": "Progen Royal Ruby Emerus",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro que pode ser obtido sem rastreador e registrado pelo jogador.",
+  "resumo_original": "Progen Royal Ruby Emerus, carro sem rastreador que você pode registrar.",
+  "passos": [
+   "Siga a rota sugerida no mapa interativo do Rota Gamer.",
+   "Localize o veículo no cenário.",
+   "Realize o registro do veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Localização do Progen Royal Ruby Emerus",
+    "onde": "Não especificado",
+    "detalhe": "Consulte o mapa interativo do Rota Gamer"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
+    "video_id": "0NIez05L0YE",
+    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
+    "video_id": "5f6c9HkezD8",
+    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FYvrV5vYptc",
+    "autor": "Rota Gamer",
+    "titulo": "Como pegar 2 carros únicos sem rastreador no GTA 6 | SF90 e Emerus #shorts #gta6",
+    "video_id": "FYvrV5vYptc",
+    "imagem": "https://i.ytimg.com/vi/FYvrV5vYptc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:56:56+00:00",
+  "atualizado": "2026-12-14T21:06:41+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-ferrari-sf90-personalizada",
+  "titulo": "Ferrari SF90 Personalizada",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo único que pode ser encontrado e registrado sem a necessidade de um rastreador.",
+  "resumo_original": "Ferrari SF90 personalizada, carro sem rastreador que você pode registrar.",
+  "passos": [
+   "Siga a rota sugerida no mapa interativo do Rota Gamer.",
+   "Localize o veículo no cenário.",
+   "Realize o registro do veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Localização da Ferrari SF90",
+    "onde": "Não especificado",
+    "detalhe": "Consulte o mapa interativo do Rota Gamer"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de rede social que utiliza artes promocionais genéricas (o GTA 6 ainda não foi lançado para jogadores testarem localizações de carros). Não há evidência concreta da existência desses veículos no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FYvrV5vYptc",
+    "autor": "Rota Gamer",
+    "titulo": "Como pegar 2 carros únicos sem rastreador no GTA 6 | SF90 e Emerus #shorts #gta6",
+    "video_id": "FYvrV5vYptc",
+    "imagem": "https://i.ytimg.com/vi/FYvrV5vYptc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T21:06:41+00:00",
+  "atualizado": "2026-12-14T21:06:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-relogio-raro-e-carta-colecionavel",
+  "titulo": "Relógio Raro e Carta Colecionável",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Itens colecionáveis que podem ser encontrados durante a rota dos carros.",
+  "resumo_original": "Rota passa por duas localizações e ainda rende um relógio raro, uma carta colecionável.",
+  "passos": [
+   "Siga a rota dos carros para encontrar os itens pelo caminho."
+  ],
+  "locais": [
+   {
+    "nome": "Rota dos colecionáveis",
+    "onde": "Não especificado",
+    "detalhe": "Consulte o mapa interativo do Rota Gamer"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo baseado em prévia de lançamento de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FYvrV5vYptc",
+    "autor": "Rota Gamer",
+    "titulo": "Como pegar 2 carros únicos sem rastreador no GTA 6 | SF90 e Emerus #shorts #gta6",
+    "video_id": "FYvrV5vYptc",
+    "imagem": "https://i.ytimg.com/vi/FYvrV5vYptc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T21:06:41+00:00",
+  "atualizado": "2026-12-14T21:06:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-cofres-de-dinheiro",
+  "titulo": "Cofres de Dinheiro",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Três cofres contendo dinheiro localizados ao longo da rota.",
+  "resumo_original": "Rota... rende... dinheiro de três cofres.",
+  "passos": [
+   "Identifique os cofres durante a rota sugerida.",
+   "Abra os cofres para coletar o dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Três cofres",
+    "onde": "Não especificado",
+    "detalhe": "Consulte o mapa interativo do Rota Gamer"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo baseado em prévia de lançamento de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FYvrV5vYptc",
+    "autor": "Rota Gamer",
+    "titulo": "Como pegar 2 carros únicos sem rastreador no GTA 6 | SF90 e Emerus #shorts #gta6",
+    "video_id": "FYvrV5vYptc",
+    "imagem": "https://i.ytimg.com/vi/FYvrV5vYptc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T21:06:41+00:00",
+  "atualizado": "2026-12-14T21:06:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-esportivo-com-rastreador",
+  "titulo": "Carro esportivo com rastreador",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo encontrado dentro de uma garagem, equipado com rastreador padrão e exigindo taxa de registro.",
+  "resumo_original": "Carro esportivo encontrado dentro de uma garagem com rastreador padrão e custo de registro.",
+  "passos": [
+   "Explore garagens no mapa para encontrar o veículo.",
+   "Pague a taxa de $23.000 para registrar o carro em seu nome."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem desconhecida",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "O veículo foi encontrado estacionado dentro de uma garagem coberta."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo de clickbait comum em redes sociais. Não há evidências sólidas de que este seja um veículo real ou acessível no GTA 6, e o autor pode estar utilizando mods ou gameplay de outros jogos da franquia (como GTA Online) para simular o GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sgA8I08cCFw",
+    "autor": "ReiPlayer",
+    "titulo": "ACHEI OUTRO CARRO RARO no GTA 6! 😱 #gta6 #gtavi #shorts #gaming #games",
+    "video_id": "sgA8I08cCFw",
+    "imagem": "https://i.ytimg.com/vi/sgA8I08cCFw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T21:06:32+00:00",
+  "atualizado": "2026-12-14T21:06:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-la-polilla-negra-vf-g1",
+  "titulo": "La Polilla Negra VF-G1",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Variante exclusiva da pistola VF-G1.",
+  "resumo_original": "La Polilla Negra VF-G1",
+  "passos": [
+   "Vá até o ponto de coleta detalhado pelo criador no minuto 11:40."
+  ],
+  "locais": [
+   {
+    "nome": "Localização VF-G1",
+    "onde": "Consultar vídeo no minuto 11:40",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
+    "autor": "TheGigaDad",
+    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
+    "video_id": "MeqaTaCGIHs",
+    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lb9mRL3PuEA",
+    "autor": "Sleepy Drago",
+    "titulo": "3 SECRET Legendary Gun Locations In GTA 6  #gaming #gta6",
+    "video_id": "lb9mRL3PuEA",
+    "imagem": "https://i.ytimg.com/vi/lb9mRL3PuEA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
+    "video_id": "jUkemUjH-08",
+    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wvcAl9ripaU",
+    "autor": "THE Patman Studios",
+    "titulo": "5 BEST Secret Suppressed Weapon Locations in GTA 6!",
+    "video_id": "wvcAl9ripaU",
+    "imagem": "https://i.ytimg.com/vi/wvcAl9ripaU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0N0dBwmHlEU",
+    "autor": "Gh0$tGaming",
+    "titulo": "GTA 6: 3 Legendary Silenced Weapons🔫👀+ $81,000 Loot (Locations)",
+    "video_id": "0N0dBwmHlEU",
+    "imagem": "https://i.ytimg.com/vi/0N0dBwmHlEU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T00:47:19+00:00",
+  "atualizado": "2026-12-14T21:06:21+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-chromium-w10-smg-silenciada",
+  "titulo": "Chromium W10 (SMG Silenciada)",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "SMG banhada a prata com silenciador e pente estendido.",
+  "resumo_original": "Chromium W10 silenced SMG: small house in La Puerta, Vice City (silver-plated, extended mag)",
+  "passos": [
+   "Vá até a casa pequena em La Puerta."
+  ],
+  "locais": [
+   {
+    "nome": "La Puerta",
+    "onde": "Vice City",
+    "detalhe": "Casa pequena"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; o conteúdo do vídeo é especulativo ou falso.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0N0dBwmHlEU",
+    "autor": "Gh0$tGaming",
+    "titulo": "GTA 6: 3 Legendary Silenced Weapons🔫👀+ $81,000 Loot (Locations)",
+    "video_id": "0N0dBwmHlEU",
+    "imagem": "https://i.ytimg.com/vi/0N0dBwmHlEU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T21:06:21+00:00",
+  "atualizado": "2026-12-14T21:06:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-black-eagle-m306-tmr",
+  "titulo": "Black Eagle M306 TMR",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Fuzil de precisão com silenciador e mira de alto calibre.",
+  "resumo_original": "Black Eagle M306 TMR sniper rifle: warehouse in Balsaro near South Leonard County (silencer, high-caliber scope)",
+  "passos": [
+   "Procure dentro do armazém em Balsaro."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém em Balsaro",
+    "onde": "Perto de South Leonard County",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; o conteúdo do vídeo é especulativo ou falso.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0N0dBwmHlEU",
+    "autor": "Gh0$tGaming",
+    "titulo": "GTA 6: 3 Legendary Silenced Weapons🔫👀+ $81,000 Loot (Locations)",
+    "video_id": "0N0dBwmHlEU",
+    "imagem": "https://i.ytimg.com/vi/0N0dBwmHlEU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T21:06:21+00:00",
+  "atualizado": "2026-12-14T21:06:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-loot-e-veiculos",
+  "titulo": "Loot e Veículos",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Coleta de dinheiro e venda de veículos raros.",
+  "resumo_original": "Extra loot on the way: $15,000 from the house, a gold vinyl Pegassi Toros you can sell for $29,000, $20,000 cash from the safe and a Black Moth Camacho army truck worth $17,000.",
+  "passos": [
+   "Colete $15.000 na casa em La Puerta.",
+   "Obtenha o Pegassi Toros com vinil dourado para vender por $29.000.",
+   "Pegue $20.000 no cofre em Watson Bay.",
+   "Adquira o caminhão militar Black Moth Camacho avaliado em $17.000."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 81000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; o conteúdo do vídeo é especulativo ou falso.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0N0dBwmHlEU",
+    "autor": "Gh0$tGaming",
+    "titulo": "GTA 6: 3 Legendary Silenced Weapons🔫👀+ $81,000 Loot (Locations)",
+    "video_id": "0N0dBwmHlEU",
+    "imagem": "https://i.ytimg.com/vi/0N0dBwmHlEU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T21:06:21+00:00",
+  "atualizado": "2026-12-14T21:06:21+00:00",
+  "status": "retido"
+ },
+ {
   "id": "col-hamlet-correctional-facility",
   "titulo": "Hamlet Correctional Facility",
   "categoria": "col",
@@ -17674,62 +18138,6 @@
   "status": "retido"
  },
  {
-  "id": "farm-glitch-de-duplicacao-de-carros",
-  "titulo": "Glitch de Duplicação de Carros",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar veículos e realizar vendas ilimitadas para ganhar dinheiro no jogo.",
-  "resumo_original": "Money duplication glitch to duplicate any car and sell unlimited times.",
-  "passos": [
-   "Roubar o carro (Emerus).",
-   "Registrar o veículo na garagem.",
-   "Realizar o processo de duplicação.",
-   "Vender o veículo duplicado."
-  ],
-  "locais": [
-   {
-    "nome": "Garagem",
-    "onde": "",
-    "detalhe": "Local de registro e armazenamento do veículo para o glitch."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Aproximadamente 7 minutos",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo curto (Shorts) que não demonstra o método, não exibe gameplay real de GTA 6 e utiliza títulos sensacionalistas comuns em golpes de visualizações sobre jogos que ainda não foram lançados.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Ng5xWtFOgg0",
-    "autor": "XMBWesley",
-    "titulo": "*NEW* GTA 6 CAR DUPLICATION GLITCH = INFINITE MONEY 🤯 #gta6",
-    "video_id": "Ng5xWtFOgg0",
-    "imagem": "https://i.ytimg.com/vi/Ng5xWtFOgg0/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=sFq8SgqPHQc",
-    "autor": "Bubs",
-    "titulo": "DON'T MISS *NEW* CAR DUPLICATION! INFINITE MONEY GLITCH MILLIONS! GTA 6 MONEY GLITCH! GTA 6 GLITCHES",
-    "video_id": "sFq8SgqPHQc",
-    "imagem": "https://i.ytimg.com/vi/sFq8SgqPHQc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8RbnD1N-k8c",
-    "autor": "Cbass",
-    "titulo": "*NEW METHOD* GTA 6 MONEY GLITCH After UPDATE! (DUPLICATE ANY CAR / SELL UNLIMITED TIMES) XBOX & PS5",
-    "video_id": "8RbnD1N-k8c",
-    "imagem": "https://i.ytimg.com/vi/8RbnD1N-k8c/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T04:56:58+00:00",
-  "atualizado": "2026-12-09T05:19:32+00:00",
-  "status": "confirmado"
- },
- {
   "id": "farm-glitch-de-dinheiro-rapido-em-gta-6",
   "titulo": "Glitch de dinheiro rápido em GTA 6",
   "categoria": "farm",
@@ -18586,75 +18994,6 @@
   "criado": "2026-11-28T08:43:24+00:00",
   "atualizado": "2026-12-09T00:57:53+00:00",
   "status": "aguardando"
- },
- {
-  "id": "gun-la-polilla-negra-vf-g1",
-  "titulo": "La Polilla Negra VF-G1",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Variante exclusiva da pistola VF-G1.",
-  "resumo_original": "La Polilla Negra VF-G1",
-  "passos": [
-   "Vá até o ponto de coleta detalhado pelo criador no minuto 11:40."
-  ],
-  "locais": [
-   {
-    "nome": "Localização VF-G1",
-    "onde": "Consultar vídeo no minuto 11:40",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
-    "autor": "TheGigaDad",
-    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
-    "video_id": "MeqaTaCGIHs",
-    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=lb9mRL3PuEA",
-    "autor": "Sleepy Drago",
-    "titulo": "3 SECRET Legendary Gun Locations In GTA 6  #gaming #gta6",
-    "video_id": "lb9mRL3PuEA",
-    "imagem": "https://i.ytimg.com/vi/lb9mRL3PuEA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
-    "video_id": "jUkemUjH-08",
-    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=wvcAl9ripaU",
-    "autor": "THE Patman Studios",
-    "titulo": "5 BEST Secret Suppressed Weapon Locations in GTA 6!",
-    "video_id": "wvcAl9ripaU",
-    "imagem": "https://i.ytimg.com/vi/wvcAl9ripaU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T00:47:19+00:00",
-  "atualizado": "2026-12-09T00:57:49+00:00",
-  "status": "confirmado"
  },
  {
   "id": "gun-arma-gratuita-no-porto-podreira-brazil",
@@ -35428,59 +35767,6 @@
    }
   ],
   "criado": "2026-11-25T20:44:51+00:00",
-  "atualizado": "2026-12-02T21:50:37+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-progen-royal-ruby-emerus",
-  "titulo": "Progen Royal Ruby Emerus",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Hipercarro gratuito.",
-  "resumo_original": "Progen Royal Ruby Emerus - Free Hypercar",
-  "passos": [
-   "Encontre o hipercarro no local indicado."
-  ],
-  "locais": [
-   {
-    "nome": "Progen Royal Ruby Emerus",
-    "onde": "",
-    "detalhe": "Localização no vídeo aos 6:08."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
-    "video_id": "0NIez05L0YE",
-    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
-    "video_id": "5f6c9HkezD8",
-    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
-    "autor": "Le Sparks",
-    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
-    "video_id": "oIotknMNxLc",
-    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:56:56+00:00",
   "atualizado": "2026-12-02T21:50:37+00:00",
   "status": "confirmado"
  },
