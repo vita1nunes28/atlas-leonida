@@ -1,5 +1,433 @@
 [
  {
+  "id": "col-hamlet-correctional-facility",
+  "titulo": "Hamlet Correctional Facility",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Instalação prisional onde Lucia Caminos cumpre pena.",
+  "resumo_original": "Hamlet Correctional Facility in Vice-Dale County, where Lucia Caminos is incarcerated.",
+  "passos": [
+   "Siga para Vice-Dale County para localizar a instalação."
+  ],
+  "locais": [
+   {
+    "nome": "Hamlet Correctional Facility",
+    "onde": "Vice-Dale County",
+    "detalhe": "Instalação operacional do Leonida Department of Corrections (LDC)."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Leonida_Department_of_Corrections",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Leonida Department of Corrections",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Leonida_State_Prison",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Leonida State Prison",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-08T20:49:25+00:00",
+  "atualizado": "2026-12-14T17:26:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-leonida-state-prison",
+  "titulo": "Leonida State Prison",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Complexo prisional identificado através de dados de depuração e vazamentos de desenvolvimento.",
+  "resumo_original": "Prison complex identified via debug data and leaks.",
+  "passos": [
+   "Vá para a região de Kelly County.",
+   "Siga para o leste do Gellhorn International Raceway, próximo a Port Gellhorn."
+  ],
+  "locais": [
+   {
+    "nome": "Leonida State Prison",
+    "onde": "Kelly County",
+    "detalhe": "Localizada a cerca de uma milha a leste do Gellhorn International Raceway."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "N/A",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "As informações são baseadas em dados de depuração e clipes de vazamentos de 2022, podendo não refletir o estado final do jogo.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Leonida_State_Prison",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Leonida State Prison",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-13T20:45:37+00:00",
+  "atualizado": "2026-12-14T17:26:17+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-van-da-bugstars",
+  "titulo": "Van da Bugstars",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "A famosa van de dedetização de GTA 5 está presente em Leonida.",
+  "resumo_original": "A van da Bugstars está escondida em Capri.",
+  "passos": [
+   "Vá até a localidade de Capri.",
+   "Procure por uma casa que está coberta por lonas."
+  ],
+  "locais": [
+   {
+    "nome": "Capri",
+    "onde": "Capri",
+    "detalhe": "Dentro de uma casa coberta por lona"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O autor do vídeo não apresenta gameplay própria, utilizando imagens de terceiros para ilustrar os locais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mkw5LX0HkA4",
+    "autor": "Fora do Save",
+    "titulo": "Onde achar carros raros no GTA 6? Tem até a van do Love Fist 🎸  #gta6 #gta #gta6brasil",
+    "video_id": "mkw5LX0HkA4",
+    "imagem": "https://i.ytimg.com/vi/mkw5LX0HkA4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T17:26:05+00:00",
+  "atualizado": "2026-12-14T17:26:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-cuban-hermes",
+  "titulo": "Cuban Hermes",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo clássico da cultura cubana de Vice City escondido em um contêiner.",
+  "resumo_original": "Cuban Hermes escondido em um contêiner em Draper Island.",
+  "passos": [
+   "Avance até o capítulo 3 da história para liberar a serra.",
+   "Vá até Draper Island.",
+   "Localize o contêiner amarelo e use a serra para abrir."
+  ],
+  "locais": [
+   {
+    "nome": "Draper Island",
+    "onde": "Draper Island",
+    "detalhe": "Dentro de um contêiner amarelo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O autor do vídeo não apresenta gameplay própria, utilizando imagens de terceiros para ilustrar os locais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mkw5LX0HkA4",
+    "autor": "Fora do Save",
+    "titulo": "Onde achar carros raros no GTA 6? Tem até a van do Love Fist 🎸  #gta6 #gta #gta6brasil",
+    "video_id": "mkw5LX0HkA4",
+    "imagem": "https://i.ytimg.com/vi/mkw5LX0HkA4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T17:26:05+00:00",
+  "atualizado": "2026-12-14T17:26:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-van-do-love-fist",
+  "titulo": "Van do Love Fist",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo icônico da banda escocesa do universo de GTA.",
+  "resumo_original": "Van do Love Fist guardada em um hangar.",
+  "passos": [
+   "Vá até a área do aeroporto.",
+   "Procure no hangar localizado ao norte do aeroporto, próximo ao jatinho da banda."
+  ],
+  "locais": [
+   {
+    "nome": "Aeroporto",
+    "onde": "Norte do aeroporto",
+    "detalhe": "Dentro de um hangar, ao lado do jatinho da banda"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O autor do vídeo não apresenta gameplay própria, utilizando imagens de terceiros para ilustrar os locais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mkw5LX0HkA4",
+    "autor": "Fora do Save",
+    "titulo": "Onde achar carros raros no GTA 6? Tem até a van do Love Fist 🎸  #gta6 #gta #gta6brasil",
+    "video_id": "mkw5LX0HkA4",
+    "imagem": "https://i.ytimg.com/vi/mkw5LX0HkA4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T17:26:05+00:00",
+  "atualizado": "2026-12-14T17:26:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-obtencao-de-carros-raros-sem-clonador",
+  "titulo": "Obtenção de carros raros sem clonador",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo promete ensinar como conseguir um veículo raro sem utilizar um clonador de chaves.",
+  "resumo_original": "Como pegar um carro raro sem clonador de chaves no GTA6!",
+  "passos": [
+   "Não especificado no conteúdo fornecido."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é um vídeo curto (Short) que não apresenta instruções, gameplay real ou métodos verificáveis sobre o jogo, tratando-se apenas de uma chamada sensacionalista.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=l3XTtbLM_p8",
+    "autor": "Luis Patiola",
+    "titulo": "Como pegar um carro raro sem clonador de chaves no GTA6!",
+    "video_id": "l3XTtbLM_p8",
+    "imagem": "https://i.ytimg.com/vi/l3XTtbLM_p8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T17:26:00+00:00",
+  "atualizado": "2026-12-14T17:26:00+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pfister-comet-sr",
+  "titulo": "Pfister Comet SR",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Localização do veículo de luxo Pfister Comet SR em Starfish Island.",
+  "resumo_original": "Pfister Comet SR em Starfish Island",
+  "passos": [
+   "Vá até a ilha de Starfish Island.",
+   "Procure pelo veículo na residência indicada no mapa."
+  ],
+  "locais": [
+   {
+    "nome": "Starfish Island",
+    "onde": "Vice City",
+    "detalhe": "Estacionado na garagem/residência conforme marcado no minimapa da imagem."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Não informado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de jogos anteriores ou modificações (mods) para representar o GTA VI, que ainda não foi lançado. A veracidade da localização no mapa é incerta.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ah1fEnptAWM",
+    "autor": "Lobo Branco",
+    "titulo": "carros luxuosos e suas localizações GTA VI #gta6",
+    "video_id": "ah1fEnptAWM",
+    "imagem": "https://i.ytimg.com/vi/ah1fEnptAWM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T17:25:55+00:00",
+  "atualizado": "2026-12-14T17:25:55+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-do-giorgio-zorrusso-holografico",
+  "titulo": "Carro Raro do Giorgio (Zorrusso Holográfico)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um veículo raro, o Zorrusso com pintura holográfica, localizado na oficina das Pegassi Towers após atravessar a ponte de Tequesta.",
+  "resumo_original": "O carro raro do Giorgio (Zorrusso com pintura holográfica) pode ser obtido na oficina das Pegassi Towers.",
+  "passos": [
+   "Atravesse a ponte de Tequesta em direção à ilha.",
+   "Vá até as Pegassi Towers.",
+   "Utilize um paraquedas para acessar o local.",
+   "Leve um clonador de chaves.",
+   "Mire na pista com a faixa vermelha.",
+   "Na oficina, selecione a opção 'Register' e mantenha a pintura holográfica no Zorrusso."
+  ],
+  "locais": [
+   {
+    "nome": "Pegassi Towers",
+    "onde": "Vice City",
+    "detalhe": "Acesso via ponte de Tequesta, buscar a pista com faixa vermelha na oficina."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é baseado em especulações, IA e fontes externas de procedência duvidosa sobre um jogo ainda não lançado oficialmente. As mecânicas mencionadas (clonador de chaves, pintura holográfica, Register) não possuem confirmação oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s1HykPPVONA",
+    "autor": "MuriLovesPlay",
+    "titulo": "GTA 6 | Como pegar o CARRO RARO do Giorgio",
+    "video_id": "s1HykPPVONA",
+    "imagem": "https://i.ytimg.com/vi/s1HykPPVONA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T17:25:50+00:00",
+  "atualizado": "2026-12-14T17:25:50+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-arma-com-supressor-secreta",
+  "titulo": "Arma com Supressor Secreta",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização de uma arma suprimida gratuita em GTA 6.",
+  "resumo_original": "FREE SECRET SUPRESSED WEAPON LOCATION IN GTA 6",
+  "passos": [
+   "Vá até o local indicado no vídeo.",
+   "Procure dentro do contêiner para encontrar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Local da arma",
+    "onde": "Dentro de um contêiner",
+    "detalhe": "Conforme exibido nas imagens do vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não oferece prova de que se trata de GTA 6 real; a qualidade das imagens sugere possíveis mods ou filmagens de outros jogos, e não há informações verificáveis sobre o mapa de Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NJr4abW2kwE",
+    "autor": "Cinco GTA",
+    "titulo": "FREE SECRET SUPRESSED WEAPON LOCATION IN GTA 6🔫🗺️",
+    "video_id": "NJr4abW2kwE",
+    "imagem": "https://i.ytimg.com/vi/NJr4abW2kwE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T17:25:45+00:00",
+  "atualizado": "2026-12-14T17:25:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-campo-de-tiro-secreto",
+  "titulo": "Campo de Tiro Secreto",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um local escondido contendo colecionáveis como cartas e bolsas de dinheiro para progresso de 100%.",
+  "resumo_original": "A secret shooting range filled with hidden collectibles and easy money.",
+  "passos": [
+   "Explore todos os cantos do campo de tiro para encontrar itens escondidos."
+  ],
+  "locais": [
+   {
+    "nome": "Campo de Tiro Secreto",
+    "onde": "Não especificado",
+    "detalhe": "Local secreto com itens colecionáveis e dinheiro."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui título sensacionalista e a descrição não fornece a localização geográfica ou o mapa do local, tratando-se de conteúdo clickbait sem evidências concretas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tVCxYHcS6B4",
+    "autor": "Robbin Rams",
+    "titulo": "I Found a SECRET Shooting Range in GTA 6 (Hidden Collectibles!)",
+    "video_id": "tVCxYHcS6B4",
+    "imagem": "https://i.ytimg.com/vi/tVCxYHcS6B4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T17:25:41+00:00",
+  "atualizado": "2026-12-14T17:25:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-localizacao-de-cartas-colecionaveis",
+  "titulo": "Localização de Cartas Colecionáveis",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Mapa detalhado com a localização de todas as cartas colecionáveis espalhadas pelo mundo de GTA 6.",
+  "resumo_original": "THESE are all the GTA 6 collectible card locations!",
+  "passos": [
+   "Analise o mapa apresentado no vídeo para identificar os pontos marcados com ícones de cartas",
+   "Visite cada ponto indicado na imagem do mapa para coletar os itens"
+  ],
+  "locais": [
+   {
+    "nome": "Mapa completo de Leonida",
+    "onde": "Todo o mapa",
+    "detalhe": "Os pontos estão espalhados por diversas regiões, concentrando-se em áreas urbanas e rurais"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo mostra um mapa gerado por fãs ou especulativo. Não há confirmação oficial da Rockstar Games sobre a existência de um sistema de 'cartas colecionáveis' no GTA 6, e o mapa não corresponde a vazamentos confirmados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3ertTt97b_k",
+    "autor": "Sgt Gaz",
+    "titulo": "HOW TO find ALL GTA 6 COLLECTIBLE CARDS in 60 SECONDS!",
+    "video_id": "3ertTt97b_k",
+    "imagem": "https://i.ytimg.com/vi/3ertTt97b_k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T17:25:35+00:00",
+  "atualizado": "2026-12-14T17:25:35+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-raina-s-mesa",
   "titulo": "Raina's Mesa",
   "categoria": "car",
@@ -2966,89 +3394,6 @@
   "criado": "2026-12-06T16:37:48+00:00",
   "atualizado": "2026-12-14T01:06:38+00:00",
   "status": "aguardando"
- },
- {
-  "id": "col-hamlet-correctional-facility",
-  "titulo": "Hamlet Correctional Facility",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Instalação prisional onde Lucia Caminos cumpre pena.",
-  "resumo_original": "Hamlet Correctional Facility in Vice-Dale County, where Lucia Caminos is incarcerated.",
-  "passos": [
-   "Siga para Vice-Dale County para localizar a instalação."
-  ],
-  "locais": [
-   {
-    "nome": "Hamlet Correctional Facility",
-    "onde": "Vice-Dale County",
-    "detalhe": "Instalação operacional do Leonida Department of Corrections (LDC)."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Leonida_Department_of_Corrections",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Leonida Department of Corrections",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Leonida_State_Prison",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Leonida State Prison",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-08T20:49:25+00:00",
-  "atualizado": "2026-12-13T20:45:37+00:00",
-  "status": "retido"
- },
- {
-  "id": "col-leonida-state-prison",
-  "titulo": "Leonida State Prison",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Complexo prisional identificado através de dados de depuração e vazamentos de desenvolvimento.",
-  "resumo_original": "Prison complex identified via debug data and leaks.",
-  "passos": [
-   "Vá para a região de Kelly County.",
-   "Siga para o leste do Gellhorn International Raceway, próximo a Port Gellhorn."
-  ],
-  "locais": [
-   {
-    "nome": "Leonida State Prison",
-    "onde": "Kelly County",
-    "detalhe": "Localizada a cerca de uma milha a leste do Gellhorn International Raceway."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "N/A",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "As informações são baseadas em dados de depuração e clipes de vazamentos de 2022, podendo não refletir o estado final do jogo.",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Leonida_State_Prison",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Leonida State Prison",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-13T20:45:37+00:00",
-  "atualizado": "2026-12-13T20:45:37+00:00",
-  "status": "retido"
  },
  {
   "id": "gun-armas-de-fogo-e-equipamentos-de-combate",
