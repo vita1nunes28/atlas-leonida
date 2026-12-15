@@ -1,5 +1,207 @@
 [
  {
+  "id": "col-rota-leonida-sr-27",
+  "titulo": "Rota Leonida SR 27",
+  "categoria": "col",
+  "regiao": "Ambrosia",
+  "resumo": "Uma rota estadual que circula o Lago Leonida, passando por Leonard e Kelly County.",
+  "resumo_original": "SR 27 is a route in central Leonida that circles Lake Leonida and passes through Leonard and Kelly County.",
+  "passos": [
+   "Vá até Ambrosia para acessar o início da rota na conexão com a U.S. Route 35.",
+   "Siga a estrada ao redor do Lago Leonida.",
+   "A rota termina próximo a Bunch Farms na conexão com a SR 52 e a Interstate 297."
+  ],
+  "locais": [
+   {
+    "nome": "Ambrosia",
+    "onde": "Início da rota",
+    "detalhe": "Conexão com a U.S. Route 35"
+   },
+   {
+    "nome": "Bunch Farms",
+    "onde": "Fim da rota",
+    "detalhe": "Conexão com a SR 52 e Interstate 297"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Leonida_State_Route_27",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Leonida State Route 27",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-15T01:09:15+00:00",
+  "atualizado": "2026-12-15T01:09:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-ao-delights",
+  "titulo": "Roubo ao Delights",
+  "categoria": "heist",
+  "regiao": "Port Gellhorn",
+  "resumo": "Planeje e execute o assalto ao clube de strip-tease Delights, de propriedade de Frankie Delight, com a ajuda de Vicki.",
+  "resumo_original": "Vicki proposes a plan to rob her employer, Frankie Delight.",
+  "passos": [
+   "Vá até o clube Delights.",
+   "Lúcia entra pela entrada principal e Jason encontra uma rota alternativa.",
+   "Distraia o público (opcional: participando da performance com os dançarinos) ou anuncie o roubo atirando no teto.",
+   "Roube o dinheiro do cofre no escritório.",
+   "Fuja dos seguranças e despiste os motociclistas do clube."
+  ],
+  "locais": [
+   {
+    "nome": "Delights",
+    "onde": "Port Gellhorn",
+    "detalhe": "Clube de strip-tease, local do assalto."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Vicki_(GTA_VI)",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Vicki (GTA VI)",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:38+00:00",
+  "atualizado": "2026-12-15T01:09:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-vapid-dominator-de-vicki",
+  "titulo": "Vapid Dominator de Vicki",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo utilizado por Vicki e Lúcia durante a missão Girls' Trip.",
+  "resumo_original": "Vicki takes Lucia to the trailer of Dunk, a local drug dealer... in Vicki's Vapid Dominator.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Starlet Motel",
+    "onde": "Kelly County",
+    "detalhe": "Onde Vicki reside (Quarto 10) e o carro costuma estar disponível."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Vicki_(GTA_VI)",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Vicki (GTA VI)",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-15T01:09:11+00:00",
+  "atualizado": "2026-12-15T01:09:11+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-pacotes-infinitos",
+  "titulo": "Glitch de Pacotes Infinitos",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para obter pacotes de dinheiro de forma repetida através de uma falha no jogo.",
+  "resumo_original": "Tercer Glitch (Paquetes Infinitos)",
+  "passos": [
+   "Utilize o método de spawn de pacotes conforme descrito no vídeo para coletá-los infinitamente."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait com imagens editadas (GTA 6 ainda não foi lançado para o público, logo não existem glitches funcionais).",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=CWrUpUqMY3A",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVOS TRUCOS de DINERO en GTA 6 / GLITCH como conseguir DINERO en GTA VI Aprovecha antes del parche",
+    "video_id": "CWrUpUqMY3A",
+    "imagem": "https://i.ytimg.com/vi/CWrUpUqMY3A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T01:09:05+00:00",
+  "atualizado": "2026-12-15T01:09:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-armazenamento",
+  "titulo": "Glitch de Duplicação de Armazenamento",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Falha técnica para duplicar itens de armazenamento no jogo.",
+  "resumo_original": "Cuarto Glitch (Duplicar Almacenamiento)",
+  "passos": [
+   "Siga o procedimento de interação com o inventário para duplicar os itens de armazenamento."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo sensacionalista baseado em jogo ainda não disponível ao público.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=CWrUpUqMY3A",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVOS TRUCOS de DINERO en GTA 6 / GLITCH como conseguir DINERO en GTA VI Aprovecha antes del parche",
+    "video_id": "CWrUpUqMY3A",
+    "imagem": "https://i.ytimg.com/vi/CWrUpUqMY3A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T01:09:05+00:00",
+  "atualizado": "2026-12-15T01:09:05+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-glitch-de-duplicacao-de-carros",
   "titulo": "Glitch de Duplicação de Carros",
   "categoria": "farm",
@@ -57,10 +259,349 @@
     "titulo": "O Último Glitch de Dinheiro Funcionando no GTA 6!",
     "video_id": "5UHZGo7Amks",
     "imagem": "https://i.ytimg.com/vi/5UHZGo7Amks/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=G-nSEWfAb6Q",
+    "autor": "M4nTo",
+    "titulo": "URGENTE! NOVO MONEY GLITCH no GTA 6! GANHE MILHÕES ANTES QUE SEJA CORRIGIDO!",
+    "video_id": "G-nSEWfAb6Q",
+    "imagem": "https://i.ytimg.com/vi/G-nSEWfAb6Q/hqdefault.jpg"
    }
   ],
   "criado": "2026-11-29T04:56:58+00:00",
-  "atualizado": "2026-12-14T21:06:45+00:00",
+  "atualizado": "2026-12-15T01:08:53+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-com-camionetes",
+  "titulo": "Glitch de Dinheiro Infinito com Camionetes",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O autor alega a existência de um método para obter dinheiro ilimitado utilizando caixas pretas na caçamba de camionetes.",
+  "resumo_original": "NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6 USANDO AS CAMIONETES!!",
+  "passos": [
+   "Localizar uma camionete com uma caixa preta na caçamba",
+   "Interagir com a caixa preta"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait/especulativo. Não há imagens de gameplay real que comprovem a funcionalidade do método no jogo, e o autor admite na descrição que o conteúdo é opinativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tFFQ_6wjKcU",
+    "autor": "AnderLyneGames",
+    "titulo": "NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6 USANDO AS CAMIONETES!! (FUNCIONA NA NOVA ATUALIZAÇÃO)",
+    "video_id": "tFFQ_6wjKcU",
+    "imagem": "https://i.ytimg.com/vi/tFFQ_6wjKcU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T01:08:48+00:00",
+  "atualizado": "2026-12-15T01:08:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-jetta-mk3-velozes-e-furiosos",
+  "titulo": "Jetta MK3 (Velozes e Furiosos)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo inspirado no Jetta de Jesse do primeiro filme de Velozes e Furiosos.",
+  "resumo_original": "Jetta MK3 do Jesse, do primeiro filme de Velozes e Furiosos.",
+  "passos": [
+   "Acesse o local indicado no vídeo.",
+   "Siga o esquema apresentado para obter o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Localização do Jetta",
+    "onde": "Não especificado em texto",
+    "detalhe": "O vídeo não provê nomes de locais ou coordenadas fixas em texto."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza cenas de um ambiente modificado ou jogo diferente (provavelmente GTA V com mods ou FiveM), não confirmando a existência deste veículo específico ou do método no GTA 6 oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Mp0WEUbyjvY",
+    "autor": "Renato Rosk",
+    "titulo": "O CARRO DE VELOZES E FURIOSOS NO GTA 6! Jetta do Jesse (Como Pegar) #gta6 #gtavi #gtavicecity",
+    "video_id": "Mp0WEUbyjvY",
+    "imagem": "https://i.ytimg.com/vi/Mp0WEUbyjvY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T01:08:44+00:00",
+  "atualizado": "2026-12-15T01:08:44+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-mercedes-g-wagon-dourada",
+  "titulo": "Mercedes G-Wagon Dourada",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo exclusivo e valioso disponível em Leonida.",
+  "resumo_original": "Exclusive gold Mercedes G-Wagon.",
+  "passos": [
+   "Vá até as coordenadas específicas indicadas no vídeo para localizar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Local do G-Wagon",
+    "onde": "",
+    "detalhe": "Coordenadas não reveladas explicitamente no texto da fonte."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 50000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait comum em redes sociais e não apresenta as localizações reais ou provas concretas dentro do mapa do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wI5ujKJRjvY",
+    "autor": "Schlayer",
+    "titulo": "Find These 3 HIDDEN Cars in GTA 6 Right Now! 🤫 #gta6 #gta6secrets #gaming",
+    "video_id": "wI5ujKJRjvY",
+    "imagem": "https://i.ytimg.com/vi/wI5ujKJRjvY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Z6Jco7FZjqI",
+    "autor": "Max no Controle",
+    "titulo": "Localizações de Carros Secretos no GTA 6! PARTE 4 🎮",
+    "video_id": "Z6Jco7FZjqI",
+    "imagem": "https://i.ytimg.com/vi/Z6Jco7FZjqI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-27T08:55:31+00:00",
+  "atualizado": "2026-12-15T01:08:39+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-lista-de-desejos-do-randy-16-veiculos",
+  "titulo": "Lista de Desejos do Randy - 16 Veículos",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Complete a lista de 16 carros solicitados por Randy para o troféu 'Supply & Demand'.",
+  "resumo_original": "There are 16 Randy's Wish List Car Locations. Completing Randy's Wish List is a requirement for the Supply & Demand trophy.",
+  "passos": [
+   "Inicie a missão principal 'Clonin’ Keys, Makin’ GS' no Capítulo 3.",
+   "Consulte a lista de carros em: Mapa > Roubos > Lista de Desejos do Randy.",
+   "Localize os veículos nas ruas ou nos pontos de spawn fixos.",
+   "Entregue os veículos na Garagem do Randy.",
+   "Repare os veículos no posto de gasolina a noroeste da oficina para receber um pagamento maior."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem do Randy",
+    "onde": "",
+    "detalhe": "Local de entrega dos veículos."
+   },
+   {
+    "nome": "Posto de Gasolina",
+    "onde": "",
+    "detalhe": "Localizado a noroeste da oficina do Randy, serve para reparar os carros."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
+    "autor": "PowerPyx",
+    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
+    "video_id": "69ejzwBQ070",
+    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7wy_S3tEYO0",
+    "autor": "Bosco Play",
+    "titulo": "Como Achar TODOS os Carros da Lista do Randy no GTA 6 - Guia Completo",
+    "video_id": "7wy_S3tEYO0",
+    "imagem": "https://i.ytimg.com/vi/7wy_S3tEYO0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:25+00:00",
+  "atualizado": "2026-12-15T01:08:33+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-cartel-cartel-heist",
+  "titulo": "Assalto ao Cartel (Cartel Heist)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto ao Sinfrontera National Bank onde é possível obter o pagamento máximo de $10.583.000.",
+  "resumo_original": "The full Chapter 3 bank heist in Grand Theft Auto 6 at Sinfrontera National Bank in Vice City, with a max payout of $10,583,000.",
+  "passos": [
+   "Faça um salvamento manual antes de chamar Raul, pois não há repetição de missão.",
+   "Exploda as torres de celular usando as cargas escondidas (Hidden Charges).",
+   "Domine o saguão do banco com Jason e Lucia.",
+   "Supere Lex e a sala de segurança.",
+   "Combata a equipe de segurança do cartel até o terminal no telhado.",
+   "Perfure o cofre e colete o valor máximo possível."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto do Capítulo 3"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo se apresenta como um guia de GTA 6, mas o autor é conhecido por guias de Red Dead Redemption e não há provas visuais de que este assalto específico exista no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AdriZjl3Pgw",
+    "autor": "Dirty Tyler",
+    "titulo": "GTA 6 Cartel Heist Perfect Score: How to Get ALL $10 MILLION!",
+    "video_id": "AdriZjl3Pgw",
+    "imagem": "https://i.ytimg.com/vi/AdriZjl3Pgw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tkLWcZSKzwA",
+    "autor": "Bobsta",
+    "titulo": "GTA 6 Cartel Heist MAX TAKE ($10,583,000) - Full Heist Gameplay",
+    "video_id": "tkLWcZSKzwA",
+    "imagem": "https://i.ytimg.com/vi/tkLWcZSKzwA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SVEBQMfMlDE",
+    "autor": "Lobby Hopper",
+    "titulo": "Never Start The Cartel Heist In GTA 6 Before",
+    "video_id": "SVEBQMfMlDE",
+    "imagem": "https://i.ytimg.com/vi/SVEBQMfMlDE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vLbFjvY-DMk",
+    "autor": "Legacy Gaming",
+    "titulo": "Don't Mess Up The Cartel Heist! How To Get The Perfect Run in GTA 6",
+    "video_id": "vLbFjvY-DMk",
+    "imagem": "https://i.ytimg.com/vi/vLbFjvY-DMk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eDCyHIiJxLE",
+    "autor": "NoobBlox",
+    "titulo": "GTA 6 PREFECT Cartel Heist Guide! ($10M+ & Save Everyone)",
+    "video_id": "eDCyHIiJxLE",
+    "imagem": "https://i.ytimg.com/vi/eDCyHIiJxLE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T16:58:05+00:00",
+  "atualizado": "2026-12-15T01:08:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-banco-bank-heist",
+  "titulo": "Assalto ao Banco (Bank Heist)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Vídeo de gameplay demonstrando uma estratégia de assalto a banco em GTA 6.",
+  "resumo_original": "The PERFECT Bank Heist (Full Walkthrough)",
+  "passos": [
+   "Acesse o interior do banco",
+   "Neutralize os seguranças ou NPCs presentes",
+   "Realize o assalto conforme a progressão da missão"
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo contém apenas cenas de gameplay genéricas e não especifica o banco, localidade exata em Leonida ou método passo a passo detalhado para o jogador. O título do vídeo é sensacionalista.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=g3U3xdkZvR4",
+    "autor": "Jaycerr",
+    "titulo": "The PERFECT Bank Heist (Full Walkthrough) 🤯👀 | GTA 6",
+    "video_id": "g3U3xdkZvR4",
+    "imagem": "https://i.ytimg.com/vi/g3U3xdkZvR4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T01:08:23+00:00",
+  "atualizado": "2026-12-15T01:08:23+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-ed-comics-universe",
+  "titulo": "Colecionáveis Ed Comics Universe",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização de todas as 36 cartas colecionáveis do conjunto ED Comics Universe espalhadas pelo estado de Leonida.",
+  "resumo_original": "Location of all 36 ED Comics Universe collectible cards throughout Leonida.",
+  "passos": [
+   "Explore o mapa de Leonida para encontrar as 36 cartas do conjunto ED Comics.",
+   "Guarde as cartas encontradas em seu esconderijo (safehouse).",
+   "Venda cartas individuais ou conjuntos completos em Pawn Shops para obter lucro, com preços variando de acordo com a raridade e cor da carta."
+  ],
+  "locais": [
+   {
+    "nome": "Mapa Geral",
+    "onde": "Estado de Leonida",
+    "detalhe": "As 36 cartas estão distribuídas em diversas localidades conforme detalhado no guia de vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Dependente da exploração do mapa",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8ABpn-MEU64",
+    "autor": "WarbyGaming",
+    "titulo": "GTA 6 - All 36 Ed Comics Universe Card Locations (Collectible Cards)",
+    "video_id": "8ABpn-MEU64",
+    "imagem": "https://i.ytimg.com/vi/8ABpn-MEU64/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ci3XigPinnM",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - ED Comic Universe - All Collectible Cards Locations Guide",
+    "video_id": "ci3XigPinnM",
+    "imagem": "https://i.ytimg.com/vi/ci3XigPinnM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2lZK133o_Io",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 36 ED Comics Universe Card Locations (Collectibles Guide)",
+    "video_id": "2lZK133o_Io",
+    "imagem": "https://i.ytimg.com/vi/2lZK133o_Io/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:56:25+00:00",
+  "atualizado": "2026-12-15T01:08:19+00:00",
   "status": "confirmado"
  },
  {
@@ -4230,45 +4771,6 @@
    }
   ],
   "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-13T16:56:35+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-delights",
-  "titulo": "Roubo ao Delights",
-  "categoria": "heist",
-  "regiao": "Port Gellhorn",
-  "resumo": "Roubo a um estabelecimento local realizado com a ajuda de Vicki, uma dançarina do local.",
-  "resumo_original": "They begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
-  "passos": [
-   "Conheça Vicki no Delights",
-   "Planeje o roubo",
-   "Execute o assalto ao Delights"
-  ],
-  "locais": [
-   {
-    "nome": "Delights",
-    "onde": "Port Gellhorn",
-    "detalhe": "Clube frequentado por Vicki"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:38+00:00",
   "atualizado": "2026-12-13T16:56:35+00:00",
   "status": "retido"
  },
@@ -17879,72 +18381,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-assalto-ao-cartel-cartel-heist",
-  "titulo": "Assalto ao Cartel (Cartel Heist)",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Assalto ao Sinfrontera National Bank onde é possível obter o pagamento máximo de $10.583.000.",
-  "resumo_original": "The full Chapter 3 bank heist in Grand Theft Auto 6 at Sinfrontera National Bank in Vice City, with a max payout of $10,583,000.",
-  "passos": [
-   "Faça um salvamento manual antes de chamar Raul, pois não há repetição de missão.",
-   "Exploda as torres de celular usando as cargas escondidas (Hidden Charges).",
-   "Domine o saguão do banco com Jason e Lucia.",
-   "Supere Lex e a sala de segurança.",
-   "Combata a equipe de segurança do cartel até o terminal no telhado.",
-   "Perfure o cofre e colete o valor máximo possível."
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Local do assalto do Capítulo 3"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Variável",
-  "ganho": 10000000,
-  "spoiler": true,
-  "confianca": "baixa",
-  "alerta": "O vídeo se apresenta como um guia de GTA 6, mas o autor é conhecido por guias de Red Dead Redemption e não há provas visuais de que este assalto específico exista no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=AdriZjl3Pgw",
-    "autor": "Dirty Tyler",
-    "titulo": "GTA 6 Cartel Heist Perfect Score: How to Get ALL $10 MILLION!",
-    "video_id": "AdriZjl3Pgw",
-    "imagem": "https://i.ytimg.com/vi/AdriZjl3Pgw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tkLWcZSKzwA",
-    "autor": "Bobsta",
-    "titulo": "GTA 6 Cartel Heist MAX TAKE ($10,583,000) - Full Heist Gameplay",
-    "video_id": "tkLWcZSKzwA",
-    "imagem": "https://i.ytimg.com/vi/tkLWcZSKzwA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=SVEBQMfMlDE",
-    "autor": "Lobby Hopper",
-    "titulo": "Never Start The Cartel Heist In GTA 6 Before",
-    "video_id": "SVEBQMfMlDE",
-    "imagem": "https://i.ytimg.com/vi/SVEBQMfMlDE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vLbFjvY-DMk",
-    "autor": "Legacy Gaming",
-    "titulo": "Don't Mess Up The Cartel Heist! How To Get The Perfect Run in GTA 6",
-    "video_id": "vLbFjvY-DMk",
-    "imagem": "https://i.ytimg.com/vi/vLbFjvY-DMk/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T16:58:05+00:00",
-  "atualizado": "2026-12-09T05:19:59+00:00",
-  "status": "retido"
- },
- {
   "id": "col-tesouro-escondido-de-130k",
   "titulo": "Tesouro escondido de $130k+",
   "categoria": "col",
@@ -24729,52 +25165,6 @@
   "status": "retido"
  },
  {
-  "id": "car-lista-de-desejos-do-randy-16-veiculos",
-  "titulo": "Lista de Desejos do Randy - 16 Veículos",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Complete a lista de 16 carros solicitados por Randy para o troféu 'Supply & Demand'.",
-  "resumo_original": "There are 16 Randy's Wish List Car Locations. Completing Randy's Wish List is a requirement for the Supply & Demand trophy.",
-  "passos": [
-   "Inicie a missão principal 'Clonin’ Keys, Makin’ GS' no Capítulo 3.",
-   "Consulte a lista de carros em: Mapa > Roubos > Lista de Desejos do Randy.",
-   "Localize os veículos nas ruas ou nos pontos de spawn fixos.",
-   "Entregue os veículos na Garagem do Randy.",
-   "Repare os veículos no posto de gasolina a noroeste da oficina para receber um pagamento maior."
-  ],
-  "locais": [
-   {
-    "nome": "Garagem do Randy",
-    "onde": "",
-    "detalhe": "Local de entrega dos veículos."
-   },
-   {
-    "nome": "Posto de Gasolina",
-    "onde": "",
-    "detalhe": "Localizado a noroeste da oficina do Randy, serve para reparar os carros."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=69ejzwBQ070",
-    "autor": "PowerPyx",
-    "titulo": "GTA 6 - All Randy's Wish List Car Locations",
-    "video_id": "69ejzwBQ070",
-    "imagem": "https://i.ytimg.com/vi/69ejzwBQ070/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-07T00:43:25+00:00",
-  "atualizado": "2026-12-07T00:43:25+00:00",
-  "status": "retido"
- },
- {
   "id": "car-granforma-zorrusso-lista-do-randy",
   "titulo": "Granforma Zorrusso (Lista do Randy)",
   "categoria": "car",
@@ -29931,52 +30321,6 @@
   "criado": "2026-11-26T04:57:46+00:00",
   "atualizado": "2026-12-05T08:43:19+00:00",
   "status": "aguardando"
- },
- {
-  "id": "col-colecionaveis-ed-comics-universe",
-  "titulo": "Colecionáveis Ed Comics Universe",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Existem 36 cartas da coleção 'ED Comic Universe' espalhadas pelo mapa de Grand Theft Auto 6.",
-  "resumo_original": "There are a total of 36 ED Comic Universe cards to find.",
-  "passos": [
-   "Explore o mundo aberto para encontrar as 36 cartas da coleção.",
-   "Colete as cartas: Femi-Nemesis, Right Wing, Diagnosis, Funny Bones, Ratface, Vaccerine, General Surgeon, Capsule, Dr Placebo, Fornicator, Mr.I e Side Effect em suas diversas variantes de cor (Bronze, Prata, Ouro, Laranja, Rosa, Azul)."
-  ],
-  "locais": [
-   {
-    "nome": "Localizações variadas",
-    "onde": "Mapa de GTA 6",
-    "detalhe": "As 36 cartas estão distribuídas em pontos específicos conforme o guia em vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8ABpn-MEU64",
-    "autor": "WarbyGaming",
-    "titulo": "GTA 6 - All 36 Ed Comics Universe Card Locations (Collectible Cards)",
-    "video_id": "8ABpn-MEU64",
-    "imagem": "https://i.ytimg.com/vi/8ABpn-MEU64/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ci3XigPinnM",
-    "autor": "HarryNinetyFour",
-    "titulo": "GTA 6 - ED Comic Universe - All Collectible Cards Locations Guide",
-    "video_id": "ci3XigPinnM",
-    "imagem": "https://i.ytimg.com/vi/ci3XigPinnM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T04:56:25+00:00",
-  "atualizado": "2026-12-05T08:43:15+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-aquisicao-de-veiculos-status-auto-imports",
@@ -50204,43 +50548,6 @@
   ],
   "criado": "2026-11-27T08:55:37+00:00",
   "atualizado": "2026-11-27T08:55:37+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-mercedes-g-wagon-dourada",
-  "titulo": "Mercedes G-Wagon Dourada",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo exclusivo e valioso disponível em Leonida.",
-  "resumo_original": "Exclusive gold Mercedes G-Wagon.",
-  "passos": [
-   "Vá até as coordenadas específicas indicadas no vídeo para localizar o veículo."
-  ],
-  "locais": [
-   {
-    "nome": "Local do G-Wagon",
-    "onde": "",
-    "detalhe": "Coordenadas não reveladas explicitamente no texto da fonte."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 50000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo genérico de clickbait comum em redes sociais e não apresenta as localizações reais ou provas concretas dentro do mapa do jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=wI5ujKJRjvY",
-    "autor": "Schlayer",
-    "titulo": "Find These 3 HIDDEN Cars in GTA 6 Right Now! 🤫 #gta6 #gta6secrets #gaming",
-    "video_id": "wI5ujKJRjvY",
-    "imagem": "https://i.ytimg.com/vi/wI5ujKJRjvY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-27T08:55:31+00:00",
-  "atualizado": "2026-11-27T08:55:31+00:00",
   "status": "retido"
  },
  {
