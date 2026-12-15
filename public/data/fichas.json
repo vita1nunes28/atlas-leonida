@@ -1,5 +1,1016 @@
 [
  {
+  "id": "heist-esconderijo-no-bunker-de-grassrivers",
+  "titulo": "Esconderijo no Bunker de Grassrivers",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Única forma conhecida de escapar de um Nível de Procurado de 6 estrelas, onde a fuga é impossível.",
+  "resumo_original": "Despite the information shown on the pop-up, it is possible to escape a 6-star wanted level, by going to and entering an underground bunker in Grassrivers Big Pine Coastal Forest Preservation.",
+  "passos": [
+   "Alcance 6 estrelas de procurado",
+   "Vá até a área de preservação Big Pine Coastal em Grassrivers",
+   "Procure por uma porta escondida",
+   "Entre na porta para acessar o bunker subterrâneo e aguarde a busca ser encerrada"
+  ],
+  "locais": [
+   {
+    "nome": "Bunker Subterrâneo",
+    "onde": "Big Pine Coastal Forest Preservation, Grassrivers",
+    "detalhe": "Acesso via porta escondida"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Wanted_Level_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Wanted Level in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-13T05:56:54+00:00",
+  "atualizado": "2026-12-15T17:14:41+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltrar-se na organização de Kordell Grant",
+   "Coletar informações sobre a segurança",
+   "Executar o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-15T17:14:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
+  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
+  "passos": [
+   "Ser recrutado pelo criminoso Raul Bautista",
+   "Planejar a operação com a equipe",
+   "Executar o assalto ao banco Sinfrontera"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Nicole_Park",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Nicole Park",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Missions in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-15T17:14:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-coleta-no-visitor-center",
+  "titulo": "Coleta no Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Missão de coleta de uma bolsa no centro de visitantes que culmina em confronto policial.",
+  "resumo_original": "Retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Vá até o Grassrivers Visitor Center",
+   "Recupere a bolsa",
+   "Fuja da emboscada policial"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T20:46:13+00:00",
+  "atualizado": "2026-12-15T17:14:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-monstro-monster-truck",
+  "titulo": "Carro-Monstro (Monster Truck)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo especial que conta para os registros do jogo, mas não pode ser armazenado na garagem.",
+  "resumo_original": "ENCONTREI UM CARRO-MONSTRO RARO NO GTA 6!",
+  "passos": [
+   "Explore o mapa para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "O autor não fornece coordenadas precisas ou imagem clara do local no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait e não mostra uma localização clara ou evidências concretas de que se trata de uma gameplay real de GTA 6; o conteúdo é genérico.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NqgvrRs84JY",
+    "autor": "ReiPlayer",
+    "titulo": "ACHEI UM CARRO MONSTRO RARO no GTA 6! 😱 #gta6 #shorts",
+    "video_id": "NqgvrRs84JY",
+    "imagem": "https://i.ytimg.com/vi/NqgvrRs84JY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:34+00:00",
+  "atualizado": "2026-12-15T17:14:34+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-a-banco-limpo-fleeca-e-lombank",
+  "titulo": "Roubo a Banco 'Limpo' (Fleeca e Lombank)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método furtivo para roubar bancos e obter entre $150.000 e $160.000 sem acionar a polícia.",
+  "resumo_original": "Method for robbing banks like Fleeca and Lombank stealthily to get $150K-$160K without police stars.",
+  "passos": [
+   "Avance até o Capítulo 3 e desbloqueie o 'dye pack jammer' na mesa de Kareem (após 'Credit Check').",
+   "Utilize Jason e Lucia para dobrar a capacidade das bolsas.",
+   "Rastreie caminhões da Gruppe Sechs ou use informações da Yasmani para encontrar um cofre aberto.",
+   "Neutralize os guardas silenciosamente com armas suprimidas.",
+   "Saqueie o cofre e troque as roupas em um beco para despistar a identificação.",
+   "Lave as notas marcadas na Tropic Haze Smoke Shop com Yasmani."
+  ],
+  "locais": [
+   {
+    "nome": "Tropic Haze Smoke Shop",
+    "onde": "",
+    "detalhe": "Local para lavar as notas marcadas."
+   },
+   {
+    "nome": "Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local de um dos 'fences' (receptadores) alternativos."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "60 segundos",
+  "ganho": 160000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O conteúdo descreve mecânicas específicas de GTA 6 que ainda não foram confirmadas ou lançadas, tratando-se de um vídeo especulativo ou clickbait sobre o jogo ainda não disponível.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-VLpeEY91MA",
+    "autor": "TheGamingRevolution",
+    "titulo": "GTA 6 How to Do Clean Bank Robberies Cleanest Bank Robbery $150K in minutes Guide & No Police Stars",
+    "video_id": "-VLpeEY91MA",
+    "imagem": "https://i.ytimg.com/vi/-VLpeEY91MA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:21+00:00",
+  "atualizado": "2026-12-15T17:14:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-relogio-ap-royal-oak-gloryanna",
+  "titulo": "Relógio AP Royal Oak (Gloryanna)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Obtenha um relógio de platina através do cão de Gloryanna.",
+  "resumo_original": "Gloryanna's dog digs up a platinum AP Royal Oak",
+  "passos": [
+   "Localize o cão de Gloryanna.",
+   "Espere o cão escavar o item."
+  ],
+  "locais": [
+   {
+    "nome": "Gloryanna's",
+    "onde": "",
+    "detalhe": "Local onde o cão está presente"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo que ainda não foi lançado. As informações não possuem verificação factual no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DNNtGn0HQP4",
+    "autor": "KDawgXP | Vice City",
+    "titulo": "SECRET Loot Spots You Can Get EARLY in GTA 6, No Fighting!",
+    "video_id": "DNNtGn0HQP4",
+    "imagem": "https://i.ytimg.com/vi/DNNtGn0HQP4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:10+00:00",
+  "atualizado": "2026-12-15T17:14:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-rifle-em-conteiner-de-south-vice-dale",
+  "titulo": "Rifle em contêiner de South Vice-Dale",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Localização de um rifle escondido em um contêiner.",
+  "resumo_original": "South Vice-Dale container rifle",
+  "passos": [
+   "Vá até South Vice-Dale.",
+   "Procure o rifle dentro de um contêiner."
+  ],
+  "locais": [
+   {
+    "nome": "South Vice-Dale",
+    "onde": "Vice City",
+    "detalhe": "Dentro de um contêiner"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo que ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DNNtGn0HQP4",
+    "autor": "KDawgXP | Vice City",
+    "titulo": "SECRET Loot Spots You Can Get EARLY in GTA 6, No Fighting!",
+    "video_id": "DNNtGn0HQP4",
+    "imagem": "https://i.ytimg.com/vi/DNNtGn0HQP4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:10+00:00",
+  "atualizado": "2026-12-15T17:14:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-da-cachoeira-de-kalaga",
+  "titulo": "Armas da Cachoeira de Kalaga",
+  "categoria": "gun",
+  "regiao": "Mount Kalaga",
+  "resumo": "Localização secreta de itens na cachoeira.",
+  "resumo_original": "the Kalaga waterfall",
+  "passos": [
+   "Dirija-se à cachoeira em Mount Kalaga.",
+   "Procure por itens escondidos no local."
+  ],
+  "locais": [
+   {
+    "nome": "Cachoeira de Kalaga",
+    "onde": "Mount Kalaga",
+    "detalhe": "Nas proximidades da queda d'água"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo que ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DNNtGn0HQP4",
+    "autor": "KDawgXP | Vice City",
+    "titulo": "SECRET Loot Spots You Can Get EARLY in GTA 6, No Fighting!",
+    "video_id": "DNNtGn0HQP4",
+    "imagem": "https://i.ytimg.com/vi/DNNtGn0HQP4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:10+00:00",
+  "atualizado": "2026-12-15T17:14:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-deposito-de-armas-secreto",
+  "titulo": "Depósito de armas secreto",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma porta de armazém que esconde um grande arsenal.",
+  "resumo_original": "the warehouse door that hides every gun",
+  "passos": [
+   "Encontre a porta do armazém indicada.",
+   "Acesse o interior para obter as armas."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém secreto",
+    "onde": "",
+    "detalhe": "Identificado por uma porta específica"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo que ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DNNtGn0HQP4",
+    "autor": "KDawgXP | Vice City",
+    "titulo": "SECRET Loot Spots You Can Get EARLY in GTA 6, No Fighting!",
+    "video_id": "DNNtGn0HQP4",
+    "imagem": "https://i.ytimg.com/vi/DNNtGn0HQP4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:10+00:00",
+  "atualizado": "2026-12-15T17:14:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-sistemas-de-cavernas-subterraneas",
+  "titulo": "Sistemas de cavernas subterrâneas",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Exploração de redes de cavernas subterrâneas não marcadas no mapa.",
+  "resumo_original": "Underground cave systems",
+  "passos": [
+   "Localize a entrada das cavernas.",
+   "Explore o interior para encontrar passagens subterrâneas."
+  ],
+  "locais": [
+   {
+    "nome": "Cavernas Subterrâneas",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Localização não especificada no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "0:00",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza conteúdo especulativo ou não verificado sobre o jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=m5JWMEGnq7A",
+    "autor": "GTD",
+    "titulo": "12 Unmarked Insane SECRET Locations In GTA 6",
+    "video_id": "m5JWMEGnq7A",
+    "imagem": "https://i.ytimg.com/vi/m5JWMEGnq7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:04+00:00",
+  "atualizado": "2026-12-15T17:14:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-arranha-ceu-exploravel",
+  "titulo": "Arranha-céu explorável",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Acesso a um arranha-céu que permite exploração interna.",
+  "resumo_original": "Explorable skyscraper",
+  "passos": [
+   "Vá até o arranha-céu indicado.",
+   "Busque pontos de entrada no edifício."
+  ],
+  "locais": [
+   {
+    "nome": "Arranha-céu",
+    "onde": "Vice City",
+    "detalhe": "Edifício alto com interior acessível."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1:49",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre o mapa de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=m5JWMEGnq7A",
+    "autor": "GTD",
+    "titulo": "12 Unmarked Insane SECRET Locations In GTA 6",
+    "video_id": "m5JWMEGnq7A",
+    "imagem": "https://i.ytimg.com/vi/m5JWMEGnq7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:04+00:00",
+  "atualizado": "2026-12-15T17:14:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-tunel-subaquatico-secreto",
+  "titulo": "Túnel subaquático secreto",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Passagem secreta localizada debaixo d'água.",
+  "resumo_original": "Secret underwater tunnel",
+  "passos": [
+   "Mergulhe na área indicada.",
+   "Siga o caminho do túnel submerso."
+  ],
+  "locais": [
+   {
+    "nome": "Túnel subaquático",
+    "onde": "Áreas costeiras",
+    "detalhe": "Localizado sob a superfície da água."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "4:15",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=m5JWMEGnq7A",
+    "autor": "GTD",
+    "titulo": "12 Unmarked Insane SECRET Locations In GTA 6",
+    "video_id": "m5JWMEGnq7A",
+    "imagem": "https://i.ytimg.com/vi/m5JWMEGnq7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:04+00:00",
+  "atualizado": "2026-12-15T17:14:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-ritual-na-cabana-do-lago-talo",
+  "titulo": "Ritual na cabana do Lago Talo",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização de um evento ou ritual na cabana situada no Lago Talo.",
+  "resumo_original": "Lake Talo cabin ritual",
+  "passos": [
+   "Encontre a cabana às margens do Lago Talo.",
+   "Investigue o local."
+  ],
+  "locais": [
+   {
+    "nome": "Cabana do Lago Talo",
+    "onde": "Lago Talo",
+    "detalhe": "Local de ritual."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "6:42",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=m5JWMEGnq7A",
+    "autor": "GTD",
+    "titulo": "12 Unmarked Insane SECRET Locations In GTA 6",
+    "video_id": "m5JWMEGnq7A",
+    "imagem": "https://i.ytimg.com/vi/m5JWMEGnq7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:04+00:00",
+  "atualizado": "2026-12-15T17:14:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cabana-abandonada-de-maru",
+  "titulo": "Cabana abandonada de Maru",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Exploração de uma cabana abandonada em Maru.",
+  "resumo_original": "Maru abandoned cabin",
+  "passos": [
+   "Vá até a região de Maru.",
+   "Procure pela cabana abandonada."
+  ],
+  "locais": [
+   {
+    "nome": "Cabana de Maru",
+    "onde": "Maru",
+    "detalhe": "Edifício abandonado."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "9:00",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=m5JWMEGnq7A",
+    "autor": "GTD",
+    "titulo": "12 Unmarked Insane SECRET Locations In GTA 6",
+    "video_id": "m5JWMEGnq7A",
+    "imagem": "https://i.ytimg.com/vi/m5JWMEGnq7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:04+00:00",
+  "atualizado": "2026-12-15T17:14:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-tunel-de-fuga-da-prisao",
+  "titulo": "Túnel de fuga da prisão",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Rota de fuga secreta localizada próxima à área da prisão.",
+  "resumo_original": "Prison escape tunnel",
+  "passos": [
+   "Localize a entrada oculta perto da prisão.",
+   "Percorra o túnel."
+  ],
+  "locais": [
+   {
+    "nome": "Túnel de Fuga",
+    "onde": "Prisão",
+    "detalhe": "Passagem subterrânea."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "10:26",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=m5JWMEGnq7A",
+    "autor": "GTD",
+    "titulo": "12 Unmarked Insane SECRET Locations In GTA 6",
+    "video_id": "m5JWMEGnq7A",
+    "imagem": "https://i.ytimg.com/vi/m5JWMEGnq7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:04+00:00",
+  "atualizado": "2026-12-15T17:14:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-veiculo-em-garagem-secreta",
+  "titulo": "Veículo em garagem secreta",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Encontre um veículo raro escondido em uma garagem secreta.",
+  "resumo_original": "Secret garage vehicle",
+  "passos": [
+   "Encontre a garagem secreta.",
+   "Entre para coletar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem Secreta",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Contém um veículo raro."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "15:04",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=m5JWMEGnq7A",
+    "autor": "GTD",
+    "titulo": "12 Unmarked Insane SECRET Locations In GTA 6",
+    "video_id": "m5JWMEGnq7A",
+    "imagem": "https://i.ytimg.com/vi/m5JWMEGnq7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:04+00:00",
+  "atualizado": "2026-12-15T17:14:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-misterios-da-caverna-ferroviaria",
+  "titulo": "Mistérios da caverna ferroviária",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Exploração de mistérios dentro de uma caverna ferroviária.",
+  "resumo_original": "Railway cave mysteries",
+  "passos": [
+   "Siga os trilhos até a entrada da caverna.",
+   "Explore os mistérios no local."
+  ],
+  "locais": [
+   {
+    "nome": "Caverna Ferroviária",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Próximo aos trilhos de trem."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "16:23",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=m5JWMEGnq7A",
+    "autor": "GTD",
+    "titulo": "12 Unmarked Insane SECRET Locations In GTA 6",
+    "video_id": "m5JWMEGnq7A",
+    "imagem": "https://i.ytimg.com/vi/m5JWMEGnq7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:04+00:00",
+  "atualizado": "2026-12-15T17:14:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-chale-de-hotel-subaquatico",
+  "titulo": "Chalé de hotel subaquático",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização de um chalé de hotel submerso.",
+  "resumo_original": "Underwater hotel chalet",
+  "passos": [
+   "Mergulhe na área indicada.",
+   "Explore o chalé submerso."
+  ],
+  "locais": [
+   {
+    "nome": "Chalé de hotel",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Submerso."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "18:55",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=m5JWMEGnq7A",
+    "autor": "GTD",
+    "titulo": "12 Unmarked Insane SECRET Locations In GTA 6",
+    "video_id": "m5JWMEGnq7A",
+    "imagem": "https://i.ytimg.com/vi/m5JWMEGnq7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:04+00:00",
+  "atualizado": "2026-12-15T17:14:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-vagoes-de-trem-afundados",
+  "titulo": "Vagões de trem afundados",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Encontre vagões de trem que estão afundados.",
+  "resumo_original": "Sunken train cars",
+  "passos": [
+   "Localize a área de água com os destroços.",
+   "Investigue os vagões."
+  ],
+  "locais": [
+   {
+    "nome": "Vagões Afundados",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Debaixo d'água."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "20:38",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=m5JWMEGnq7A",
+    "autor": "GTD",
+    "titulo": "12 Unmarked Insane SECRET Locations In GTA 6",
+    "video_id": "m5JWMEGnq7A",
+    "imagem": "https://i.ytimg.com/vi/m5JWMEGnq7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:04+00:00",
+  "atualizado": "2026-12-15T17:14:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-saque-na-caverna-da-cachoeira",
+  "titulo": "Saque na caverna da cachoeira",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Encontre itens de valor escondidos dentro de uma caverna com cachoeira.",
+  "resumo_original": "Waterfall cave loot",
+  "passos": [
+   "Encontre a cachoeira.",
+   "Entre na caverna atrás ou abaixo da queda d'água."
+  ],
+  "locais": [
+   {
+    "nome": "Caverna da Cachoeira",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Contém loot."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "23:08",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=m5JWMEGnq7A",
+    "autor": "GTD",
+    "titulo": "12 Unmarked Insane SECRET Locations In GTA 6",
+    "video_id": "m5JWMEGnq7A",
+    "imagem": "https://i.ytimg.com/vi/m5JWMEGnq7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:14:04+00:00",
+  "atualizado": "2026-12-15T17:14:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-copperheads-w-14",
+  "titulo": "Copperheads W-14",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma lendária silenciada de raridade amarela.",
+  "resumo_original": "Legendary silenced yellow rarity weapon.",
+  "passos": [
+   "Vá até o local indicado no vídeo em 2:30."
+  ],
+  "locais": [
+   {
+    "nome": "Copperheads W-14",
+    "onde": "Mundo aberto",
+    "detalhe": "Localização detalhada aos 2:30 do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se trata de um conteúdo sobre um jogo ainda não lançado (GTA 6). As informações são especulativas ou baseadas em mods/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
+    "video_id": "jUkemUjH-08",
+    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gh8Y069Cpbg",
+    "autor": "DogManX",
+    "titulo": "GTA 6: How to Unlock the Rare Copperheads W-14! (Secret Weapon Location)",
+    "video_id": "gh8Y069Cpbg",
+    "imagem": "https://i.ytimg.com/vi/gh8Y069Cpbg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T00:42:50+00:00",
+  "atualizado": "2026-12-15T17:13:55+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-money-glitch",
+  "titulo": "Glitch de dinheiro infinito (Money Glitch)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Exploração de bug para coletar malas de dinheiro repetidamente e acumular milhões rapidamente.",
+  "resumo_original": "Unlimited money method to earn millions in minutes by farming money bags.",
+  "passos": [
+   "Inicie o setup conforme descrito no vídeo.",
+   "Localize as malas de dinheiro (stash bags) no mapa.",
+   "Interaja com as malas para coletar o valor de $250.000 por unidade.",
+   "Repita o processo de coleta utilizando o método do glitch."
+  ],
+  "locais": [
+   {
+    "nome": "Local de spawn das malas",
+    "onde": "Leonida",
+    "detalhe": "Localização não especificada no vídeo, apenas visualização de malas no chão."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Minutos",
+  "ganho": 250000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se apresenta como um guia de 'glitch', um método frequentemente instável ou corrigido por desenvolvedores. A fonte é sensacionalista e não apresenta provas concretas de que o método realmente funcione no jogo, sendo provável tratar-se de 'clickbait'.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Wth5h9QfwvI",
+    "autor": "OiAvogadro",
+    "titulo": "EASY GTA 6 Unlimited Money Glitch - AFTER PATCH🤑 #GTA6",
+    "video_id": "Wth5h9QfwvI",
+    "imagem": "https://i.ytimg.com/vi/Wth5h9QfwvI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dr6p-hSjej8",
+    "autor": "Gaming with Griff Griffin",
+    "titulo": "*NEW* GTA 6 MONEY GLITCH - Easy Method, BETTER Than Bag Dupe",
+    "video_id": "dr6p-hSjej8",
+    "imagem": "https://i.ytimg.com/vi/dr6p-hSjej8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T01:06:57+00:00",
+  "atualizado": "2026-12-15T17:13:48+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-giorgio-s-rainbow-granforma-zorrusso",
+  "titulo": "Giorgio's Rainbow Granforma Zorrusso",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Supercarro raro com pintura arco-íris exclusiva, aceleração superior e nitro embutido, obtido através de um glitch na garagem de Giorgio.",
+  "resumo_original": "Giorgio's unique Rainbow Granforma Zorrusso supercar with exclusive rainbow wrap, high acceleration and built-in nitrous via glitch.",
+  "passos": [
+   "Vá até o heliponto e obtenha um paraquedas.",
+   "Voe até a torre de Giorgio.",
+   "Salte de paraquedas para o local indicado no vídeo.",
+   "Entre na garagem privada de Giorgio.",
+   "Localize e roube o Rainbow Zorrusso.",
+   "Registre o veículo permanentemente e faça upgrades de performance."
+  ],
+  "locais": [
+   {
+    "nome": "Torre de Giorgio",
+    "onde": "",
+    "detalhe": "Acesso via heliponto e paraquedas"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "5-10 minutos",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo sugere um 'glitch' em um jogo que ainda não foi lançado comercialmente. O conteúdo parece ser especulativo, baseado em mods ou clickbait, dado que GTA 6 não possui as mecânicas descritas ou o capítulo mencionado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iTZysKi8I_c",
+    "autor": "Jay Dunna ",
+    "titulo": "How to Steal the RAREST CAR GLITCH in GTA 6 (Chapter 5)",
+    "video_id": "iTZysKi8I_c",
+    "imagem": "https://i.ytimg.com/vi/iTZysKi8I_c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:13:41+00:00",
+  "atualizado": "2026-12-15T17:13:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionavel-cartazes-de-playlist-the-vault-radio-e-the-sniper-of-la-perle",
+  "titulo": "Colecionável: Cartazes de Playlist (The Vault Radio e The Sniper of La Perle)",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Colete e escaneie 5 cartazes espalhados pela cidade para desbloquear duas playlists exclusivas de rádio: The Vault Radio e The Sniper of La Perle.",
+  "resumo_original": "Find all 5 Unique Playlist locations in GTA 6 to unlock secret playlists: The Sniper of La Perle and The Vault Radio.",
+  "passos": [
+   "Use o aplicativo WAiNK no seu celular do jogo para escanear cada cartaz encontrado.",
+   "Localize o cartaz de The Vault Radio em Downtown.",
+   "Localize os 4 cartazes de The Sniper of La Perle nos locais indicados."
+  ],
+  "locais": [
+   {
+    "nome": "Downtown",
+    "onde": "Vice City",
+    "detalhe": "Local do cartaz de The Vault Radio."
+   },
+   {
+    "nome": "La Perle",
+    "onde": "Vice City",
+    "detalhe": "Locais de cartazes de The Sniper of La Perle em Aunt Zola's Soul Food, Drip Drops e TWA Ponya Tattoo."
+   },
+   {
+    "nome": "Crosstown",
+    "onde": "Vice City",
+    "detalhe": "Local do cartaz de The Sniper of La Perle no estúdio de gravação Jack of Hearts."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "15-20 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GoLQp8nBITk",
+    "autor": "Gaming With Josie",
+    "titulo": "GTA 6 All 5 Unique Playlist Locations | 100% Complete Collectible Guide",
+    "video_id": "GoLQp8nBITk",
+    "imagem": "https://i.ytimg.com/vi/GoLQp8nBITk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T17:13:34+00:00",
+  "atualizado": "2026-12-15T17:13:34+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "col-traje-e-moto-inspirados-em-tommy-vercetti",
   "titulo": "Traje e Moto inspirados em Tommy Vercetti",
   "categoria": "col",
@@ -590,46 +1601,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-esconderijo-no-bunker-de-grassrivers",
-  "titulo": "Esconderijo no Bunker de Grassrivers",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Única forma conhecida de escapar de um Nível de Procurado de 6 estrelas, onde a fuga é impossível.",
-  "resumo_original": "Despite the information shown on the pop-up, it is possible to escape a 6-star wanted level, by going to and entering an underground bunker in Grassrivers Big Pine Coastal Forest Preservation.",
-  "passos": [
-   "Alcance 6 estrelas de procurado",
-   "Vá até a área de preservação Big Pine Coastal em Grassrivers",
-   "Procure por uma porta escondida",
-   "Entre na porta para acessar o bunker subterrâneo e aguarde a busca ser encerrada"
-  ],
-  "locais": [
-   {
-    "nome": "Bunker Subterrâneo",
-    "onde": "Big Pine Coastal Forest Preservation, Grassrivers",
-    "detalhe": "Acesso via porta escondida"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Indeterminado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Wanted_Level_in_Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Wanted Level in Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-13T05:56:54+00:00",
-  "atualizado": "2026-12-15T09:50:38+00:00",
-  "status": "confirmado"
- },
- {
   "id": "heist-coleta-no-grassrivers-visitor-center",
   "titulo": "Coleta no Grassrivers Visitor Center",
   "categoria": "heist",
@@ -712,45 +1683,6 @@
    }
   ],
   "criado": "2026-11-27T04:58:38+00:00",
-  "atualizado": "2026-12-15T09:50:34+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltrar-se na organização de Kordell Grant",
-   "Coletar informações sobre a segurança",
-   "Executar o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
   "atualizado": "2026-12-15T09:50:34+00:00",
   "status": "retido"
  },
@@ -6169,46 +7101,6 @@
   ],
   "criado": "2026-12-14T01:07:01+00:00",
   "atualizado": "2026-12-14T01:07:01+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-money-glitch",
-  "titulo": "Glitch de dinheiro infinito (Money Glitch)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Exploração de bug para coletar malas de dinheiro repetidamente e acumular milhões rapidamente.",
-  "resumo_original": "Unlimited money method to earn millions in minutes by farming money bags.",
-  "passos": [
-   "Inicie o setup conforme descrito no vídeo.",
-   "Localize as malas de dinheiro (stash bags) no mapa.",
-   "Interaja com as malas para coletar o valor de $250.000 por unidade.",
-   "Repita o processo de coleta utilizando o método do glitch."
-  ],
-  "locais": [
-   {
-    "nome": "Local de spawn das malas",
-    "onde": "Leonida",
-    "detalhe": "Localização não especificada no vídeo, apenas visualização de malas no chão."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Minutos",
-  "ganho": 250000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo se apresenta como um guia de 'glitch', um método frequentemente instável ou corrigido por desenvolvedores. A fonte é sensacionalista e não apresenta provas concretas de que o método realmente funcione no jogo, sendo provável tratar-se de 'clickbait'.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Wth5h9QfwvI",
-    "autor": "OiAvogadro",
-    "titulo": "EASY GTA 6 Unlimited Money Glitch - AFTER PATCH🤑 #GTA6",
-    "video_id": "Wth5h9QfwvI",
-    "imagem": "https://i.ytimg.com/vi/Wth5h9QfwvI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-14T01:06:57+00:00",
-  "atualizado": "2026-12-14T01:06:57+00:00",
   "status": "retido"
  },
  {
@@ -12981,61 +13873,6 @@
   "criado": "2026-11-23T05:05:10+00:00",
   "atualizado": "2026-12-12T05:10:40+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
-  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
-  "passos": [
-   "Ser recrutado pelo criminoso Raul Bautista",
-   "Planejar a operação com a equipe",
-   "Executar o assalto ao banco Sinfrontera"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 3",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Nicole_Park",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Nicole Park",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Missions in Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-12T01:07:25+00:00",
-  "status": "retido"
  },
  {
   "id": "farm-aplicativo-buckme",
@@ -27998,45 +28835,6 @@
   "status": "confirmado"
  },
  {
-  "id": "heist-coleta-no-visitor-center",
-  "titulo": "Coleta no Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Missão de coleta de uma bolsa no centro de visitantes que culmina em confronto policial.",
-  "resumo_original": "Retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Vá até o Grassrivers Visitor Center",
-   "Recupere a bolsa",
-   "Fuja da emboscada policial"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T20:46:13+00:00",
-  "atualizado": "2026-12-06T12:47:12+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-missao-do-mural-1010",
   "titulo": "Missão do Mural 1010",
   "categoria": "heist",
@@ -30092,43 +30890,6 @@
   "criado": "2026-11-23T05:04:54+00:00",
   "atualizado": "2026-12-06T00:42:50+00:00",
   "status": "confirmado"
- },
- {
-  "id": "gun-copperheads-w-14",
-  "titulo": "Copperheads W-14",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Arma lendária silenciada de raridade amarela.",
-  "resumo_original": "Legendary silenced yellow rarity weapon.",
-  "passos": [
-   "Vá até o local indicado no vídeo em 2:30."
-  ],
-  "locais": [
-   {
-    "nome": "Copperheads W-14",
-    "onde": "Mundo aberto",
-    "detalhe": "Localização detalhada aos 2:30 do vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo se trata de um conteúdo sobre um jogo ainda não lançado (GTA 6). As informações são especulativas ou baseadas em mods/clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
-    "video_id": "jUkemUjH-08",
-    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-06T00:42:50+00:00",
-  "atualizado": "2026-12-06T00:42:50+00:00",
-  "status": "retido"
  },
  {
   "id": "car-vapid-cultivator-sandking",
