@@ -1,5 +1,653 @@
 [
  {
+  "id": "heist-finais-da-historia-multiplos",
+  "titulo": "Finais da História (Múltiplos)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "O final do jogo depende das escolhas feitas, do status do relacionamento entre Jason e Lucia, do perfil criminal e da economia familiar.",
+  "resumo_original": "Grand Theft Auto VI features multiple endings, determined by the player's decisions throughout the story and during the final missions.",
+  "passos": [
+   "Mantenha um perfil criminal baixo ou alto dependendo do resultado desejado.",
+   "Gerencie o relacionamento entre Jason e Lucia através de atividades e escolhas de diálogo.",
+   "Decida aceitar ou recusar o acordo de Méndez nas missões finais.",
+   "Escolha como agir no bloqueio policial próximo a Fleming Key (render-se, fugir ou lutar)."
+  ],
+  "locais": [
+   {
+    "nome": "Fleming Key",
+    "onde": "Leonida",
+    "detalhe": "Local do bloqueio policial final."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Final do jogo",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Endings in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-15T05:30:36+00:00",
+  "atualizado": "2026-12-15T05:30:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-economia-familiar-buckme-family-savings",
+  "titulo": "Economia Familiar (BuckMe Family Savings)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Acumular $2.000.000 na conta poupança da família antes das missões finais desbloqueia epílogos alternativos mais positivos.",
+  "resumo_original": "BuckMe Family Savings ($2,000,000 goal): Money deposited into the family savings account for Tomás affects the epilogue.",
+  "passos": [
+   "Acumule dinheiro através de atividades criminosas e roubos.",
+   "Deposite o valor total de $2.000.000 na conta BuckMe Family Savings antes de iniciar as missões finais."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "Durante a campanha",
+  "ganho": 2000000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Endings in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-15T05:30:36+00:00",
+  "atualizado": "2026-12-15T05:30:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-bug-de-joalheria",
+  "titulo": "Bug de Joalheria",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Mecânica que utiliza veículos pesados para esvaziar joalherias e coletar itens.",
+  "resumo_original": "Maneira inusitada de esvaziar joalherias e coletar joias.",
+  "passos": [
+   "Utilize um trator ou veículo similar para causar impacto ou forçar o comportamento da IA."
+  ],
+  "locais": [
+   {
+    "nome": "Viceroy Jewelers",
+    "onde": "Não especificado",
+    "detalhe": "Joalheria ilustrada na thumb"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não apresenta gameplays reais de GTA 6 (que ainda não foi lançado), utilizando apenas montagens com clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zxuHnv1YGjI",
+    "autor": "Guedes Games",
+    "titulo": "NOVO BUG !!! INSANO, DINHEIRO NO GTA 6",
+    "video_id": "zxuHnv1YGjI",
+    "imagem": "https://i.ytimg.com/vi/zxuHnv1YGjI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:30:32+00:00",
+  "atualizado": "2026-12-15T05:30:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-esportivo-modificado-tipo-viper",
+  "titulo": "Carro esportivo modificado (tipo Viper)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo equipado com pneus off-road encontrado em área de terreno arenoso/lama.",
+  "resumo_original": "localização de um super carro raro em GTA 6",
+  "passos": [
+   "Localize o veículo estacionado em uma área de terreno lamacento/arenoso com estruturas industriais ao fundo."
+  ],
+  "locais": [
+   {
+    "nome": "Local de terreno lamacento",
+    "onde": "",
+    "detalhe": "Área com estrutura metálica e cercas ao fundo, próximo a um terreno de terra batida."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é apenas um curto trecho de gameplay sem informações precisas de mapa, coordenadas ou nome do modelo do carro.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=XY0N4Mh6Dnk",
+    "autor": " canal de games",
+    "titulo": "localização de um super carro raro em GTA 6",
+    "video_id": "XY0N4Mh6Dnk",
+    "imagem": "https://i.ytimg.com/vi/XY0N4Mh6Dnk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:30:27+00:00",
+  "atualizado": "2026-12-15T05:30:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-super-carro-de-peacock-state",
+  "titulo": "Super Carro de Peacock State",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo exclusivo localizado em uma mansão na região de Peacock State.",
+  "resumo_original": "Mostro como chegar até a mansão em Peacock State para conseguir esse veículo exclusivo.",
+  "passos": [
+   "Vá até a mansão em Peacock State",
+   "Utilize o clonador de chaves no veículo"
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Peacock State",
+    "onde": "Peacock State, Vice City",
+    "detalhe": "Local de spawn do super carro"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma montagem com cenas de gameplay e o autor não mostra o mapa ou o processo real de obtenção no jogo. A existência deste veículo específico nestas condições não é comprovada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DrorkBT501c",
+    "autor": "Gecii Plays",
+    "titulo": "super CARROS GTA 6 - localização #gta6 #gta6clips #gta6brasil",
+    "video_id": "DrorkBT501c",
+    "imagem": "https://i.ytimg.com/vi/DrorkBT501c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:30:21+00:00",
+  "atualizado": "2026-12-15T05:30:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-gold-rush-tempesta",
+  "titulo": "Pegassi Gold Rush Tempesta",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Uma versão dourada e rara do veículo Pegassi Tempesta estacionada em um condomínio.",
+  "resumo_original": "Gold Rush Tempesta",
+  "passos": [
+   "Vá até o condomínio Crimson Palms, em Vice Beach.",
+   "Procure as vagas cobertas, entre as colunas brancas.",
+   "Para dirigir, leve o clonador de chaves do Capítulo 3."
+  ],
+  "locais": [
+   {
+    "nome": "Crimson Palms",
+    "onde": "Vice Beach",
+    "detalhe": "Estacionamento coberto, entre colunas brancas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Fonte não descreve a localização.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
+    "autor": "Survitt Studios",
+    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
+    "video_id": "2bOGKT18nxw",
+    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ng1Qoi4M6Cs",
+    "autor": "Boozineh",
+    "titulo": "GTA 6: How to Get the RARE Pegassi Tempesta! (All Secret Locations)",
+    "video_id": "ng1Qoi4M6Cs",
+    "imagem": "https://i.ytimg.com/vi/ng1Qoi4M6Cs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9h66ByqrifU",
+    "autor": "Vice Six Games",
+    "titulo": "GTA 6: LOCALIZAÇÃO DE 14 CARROS RAROS #gta #gta6",
+    "video_id": "9h66ByqrifU",
+    "imagem": "https://i.ytimg.com/vi/9h66ByqrifU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T01:07:38+00:00",
+  "atualizado": "2026-12-15T05:30:15+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-veiculos-secretos-parte-2",
+  "titulo": "Veículos Secretos (Parte 2)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de 11 veículos raros, incluindo superesportivos, viaturas e monster trucks.",
+  "resumo_original": "Confira a Parte 2 com mais 11 localizações exatas de carros secretos, raros e personalizados espalhados pelo mapa de GTA 6!",
+  "passos": [
+   "Acesse o mapa do jogo para verificar as marcações indicadas no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Mapa de Leonida",
+    "onde": "Vice City, Leonard County, Ambrosia",
+    "detalhe": "Pontos espalhados pelo mapa conforme indicado no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo, pois o GTA 6 ainda não foi lançado. O conteúdo utiliza imagens conceituais ou mods de outros jogos (como GTA V) para simular o mapa e veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=g9yB9sBdTXE",
+    "autor": "Max no Controle",
+    "titulo": "Localizações de Carros Secretos no GTA 6! Parte 2 🎮",
+    "video_id": "g9yB9sBdTXE",
+    "imagem": "https://i.ytimg.com/vi/g9yB9sBdTXE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:30:11+00:00",
+  "atualizado": "2026-12-15T05:30:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-secretos-em-starfish-island",
+  "titulo": "Carros Secretos em Starfish Island",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo especulativo sobre a localização de veículos secretos na ilha de Starfish Island em GTA 6.",
+  "resumo_original": "Essa Ilha Esconde TODOS CARROS SECRETOS do GTA 6!",
+  "passos": [
+   "Vá até Starfish Island."
+  ],
+  "locais": [
+   {
+    "nome": "Starfish Island",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Localização geral da ilha mencionada."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação sensacionalista e não apresenta provas visuais, gameplays ou métodos reais que confirmem a existência de carros secretos na localização citada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wUzvtlG7S3Q",
+    "autor": "Artioli Garage",
+    "titulo": "Essa Ilha Esconde TODOS CARROS SECRETOS do GTA 6!",
+    "video_id": "wUzvtlG7S3Q",
+    "imagem": "https://i.ytimg.com/vi/wUzvtlG7S3Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:30:07+00:00",
+  "atualizado": "2026-12-15T05:30:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-mais-rapido-de-gta-6",
+  "titulo": "Carro mais rápido de GTA 6",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "O vídeo promete mostrar a localização exata do carro com a maior velocidade máxima no jogo.",
+  "resumo_original": "O CARRO MAIS RÁPIDO DO GTA 6! (Localização Exata)",
+  "passos": [
+   "Assista ao vídeo para identificar a localização visualizada em Vice City."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Vice City",
+    "detalhe": "Localização exata não revelada no texto, apenas no conteúdo visual do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de rede social tipo 'clickbait'. Não há detalhes textuais sobre o modelo do veículo ou coordenadas, e como o GTA 6 ainda não foi lançado, o vídeo trata-se de especulação ou material de divulgação não confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IhsDlV8fwbM",
+    "autor": "Yami Bruno",
+    "titulo": "O CARRO MAIS RÁPIDO DO GTA 6! (Localização Exata)",
+    "video_id": "IhsDlV8fwbM",
+    "imagem": "https://i.ytimg.com/vi/IhsDlV8fwbM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:30:04+00:00",
+  "atualizado": "2026-12-15T05:30:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-lombank-downtown",
+  "titulo": "Assalto ao Lombank Downtown",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Planeje a rota de fuga, entre no banco, colete o dinheiro marcado e saia.",
+  "resumo_original": "Plan the escape route, enter Lombank Downtown, collect the marked cash, and get out.",
+  "passos": [
+   "Planeje a rota de fuga",
+   "Entre no Lombank Downtown",
+   "Colete o dinheiro marcado",
+   "Saia do local"
+  ],
+  "locais": [
+   {
+    "nome": "Lombank Downtown",
+    "onde": "Downtown",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 200000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo consiste em uma montagem genérica sem imagens de gameplay real de GTA 6, utilizando assets que não confirmam a existência dessa mecânica no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AkfoNYv1WK4",
+    "autor": "Monopoly Ace",
+    "titulo": "GTA 6 Lombank Downtown Heist Guide #shorts",
+    "video_id": "AkfoNYv1WK4",
+    "imagem": "https://i.ytimg.com/vi/AkfoNYv1WK4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:29:54+00:00",
+  "atualizado": "2026-12-15T05:29:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-missao-dos-1010-murais",
+  "titulo": "Missão dos 1010 Murais",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Complete a coleção de 1010 murais espalhados pelo mapa para desbloquear um supercarro gratuito e uma garagem para múltiplos veículos.",
+  "resumo_original": "1010 Murals Secret Mission Guide (Free Supercar and Multi Car Garage)",
+  "passos": [
+   "Avance na história principal até completar o Capítulo 3.",
+   "Localize e complete os 1010 murais espalhados pelo estado."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não apresenta gameplay, locais específicos ou provas concretas da existência dessa missão no jogo, tratando-se de conteúdo especulativo ou clickbait típico de thumbnails genéricas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=107d7rvBO_Q",
+    "autor": "Incredilags",
+    "titulo": "GTA 6 - 1010 Murals Secret Mission Guide (Free Supercar and Multi Car Garage)",
+    "video_id": "107d7rvBO_Q",
+    "imagem": "https://i.ytimg.com/vi/107d7rvBO_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:29:50+00:00",
+  "atualizado": "2026-12-15T05:29:50+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-em-gta-6",
+  "titulo": "Glitch de Dinheiro Infinito em GTA 6",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Método para acumular dinheiro rapidamente através de um glitch que envolve invencibilidade na Euroform Automotive e esvaziamento de cofres.",
+  "resumo_original": "Fast unlimited money glitch involving Euroform Automotive invincibility and bank vault looting.",
+  "passos": [
+   "Execute o setup de invencibilidade na Euroform Automotive.",
+   "Proceda para esvaziar cofres e cofres bancários sem sofrer dano.",
+   "Utilize o método de van e receptador para liquidar os itens obtidos."
+  ],
+  "locais": [
+   {
+    "nome": "Euroform Automotive",
+    "onde": "Vice City",
+    "detalhe": "Local do setup de invencibilidade."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Rápido",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo clássico de clickbait sensacionalista comum no YouTube. Não há evidências reais no conteúdo de que o jogo GTA 6 tenha sido lançado ou que possua tais mecânicas funcionais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NfSwbx7dMSU",
+    "autor": "LaazrGaming",
+    "titulo": "GTA 6 Money Glitch! INSANE Unlimited Money Method in GTA 6 (Working Solo Fast Cash)",
+    "video_id": "NfSwbx7dMSU",
+    "imagem": "https://i.ytimg.com/vi/NfSwbx7dMSU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:29:46+00:00",
+  "atualizado": "2026-12-15T05:29:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-dragon-gate-furia",
+  "titulo": "Dragon Gate Furia",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro personalizado com estampa temática de dragão e flores, exibido no vídeo.",
+  "resumo_original": "Rare car with a custom dragon and flower livery featured in the video.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Localização do veículo",
+    "onde": "Leonida",
+    "detalhe": "O vídeo não especifica o local exato ou método de obtenção, apresentando apenas o visual do carro."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico ou clickbait que não fornece instruções reais, localização ou método de obtenção do veículo, apesar do título prometer um guia.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WjmyqMbT39s",
+    "autor": "LaazrGaming",
+    "titulo": "How To Get The Dragon Gate Furia in GTA 6 (Rare Car Location)",
+    "video_id": "WjmyqMbT39s",
+    "imagem": "https://i.ytimg.com/vi/WjmyqMbT39s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:29:38+00:00",
+  "atualizado": "2026-12-15T05:29:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-garagem-da-estacao-de-port-gellhorn",
+  "titulo": "Garagem da Estação de Port Gellhorn",
+  "categoria": "col",
+  "regiao": "Port Gellhorn",
+  "resumo": "Garagem gratuita que libera registro de veículos.",
+  "resumo_original": "Port Gellhorn Station Garage and free vehicle registration",
+  "passos": [
+   "Vá até a estação em Port Gellhorn",
+   "Desbloqueie para ganhar registro gratuito de veículos"
+  ],
+  "locais": [
+   {
+    "nome": "Estação de Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo, pois GTA 6 ainda não foi lançado para jogadores; trata-se de conteúdo de clickbait comum em canais de gaming sobre rumores do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1c51hy82Ubk",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 - Free Garage Locations & How To Unlock Them (Missable Garages)",
+    "video_id": "1c51hy82Ubk",
+    "imagem": "https://i.ytimg.com/vi/1c51hy82Ubk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:29:27+00:00",
+  "atualizado": "2026-12-15T05:29:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-garagem-diablo-roofing",
+  "titulo": "Garagem Diablo Roofing",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Garagem que exige completar arte de rua AHOL para desbloqueio.",
+  "resumo_original": "Diablo Roofing garage and AHOL street art requirements",
+  "passos": [
+   "Encontre a arte de rua AHOL",
+   "Complete os requisitos da arte para desbloquear a garagem"
+  ],
+  "locais": [
+   {
+    "nome": "Diablo Roofing",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1c51hy82Ubk",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 - Free Garage Locations & How To Unlock Them (Missable Garages)",
+    "video_id": "1c51hy82Ubk",
+    "imagem": "https://i.ytimg.com/vi/1c51hy82Ubk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:29:27+00:00",
+  "atualizado": "2026-12-15T05:29:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-garagem-de-vanessa-del-rio-boulevard",
+  "titulo": "Garagem de Vanessa (Del Rio Boulevard)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Garagem trancada que requer uma senha ou código específico.",
+  "resumo_original": "Vanessa's Del Rio Boulevard Garage password and code",
+  "passos": [
+   "Obtenha a senha ou código de Vanessa",
+   "Use o código na entrada da garagem"
+  ],
+  "locais": [
+   {
+    "nome": "Del Rio Boulevard",
+    "onde": "",
+    "detalhe": "Garagem da Vanessa"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1c51hy82Ubk",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 - Free Garage Locations & How To Unlock Them (Missable Garages)",
+    "video_id": "1c51hy82Ubk",
+    "imagem": "https://i.ytimg.com/vi/1c51hy82Ubk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:29:27+00:00",
+  "atualizado": "2026-12-15T05:29:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-garagem-southside-storage",
+  "titulo": "Garagem Southside Storage",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Requer a conclusão do mural 1010 para acesso.",
+  "resumo_original": "Southside Storage garage and the 1010 mural unlock requirement",
+  "passos": [
+   "Encontre e complete o mural 1010",
+   "Acesse a garagem após cumprir o requisito"
+  ],
+  "locais": [
+   {
+    "nome": "Southside Storage",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1c51hy82Ubk",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 - Free Garage Locations & How To Unlock Them (Missable Garages)",
+    "video_id": "1c51hy82Ubk",
+    "imagem": "https://i.ytimg.com/vi/1c51hy82Ubk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:29:27+00:00",
+  "atualizado": "2026-12-15T05:29:27+00:00",
+  "status": "retido"
+ },
+ {
   "id": "col-rota-leonida-sr-27",
   "titulo": "Rota Leonida SR 27",
   "categoria": "col",
@@ -8373,45 +9021,6 @@
   "spoiler": false,
   "confianca": "baixa",
   "alerta": "O vídeo menciona ser uma lista de veículos secretos, mas não fornece os locais ou métodos específicos, apenas cita os nomes dos modelos.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2bOGKT18nxw",
-    "autor": "Survitt Studios",
-    "titulo": "8 SECRET Cars You MUST Get In GTA 6",
-    "video_id": "2bOGKT18nxw",
-    "imagem": "https://i.ytimg.com/vi/2bOGKT18nxw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ng1Qoi4M6Cs",
-    "autor": "Boozineh",
-    "titulo": "GTA 6: How to Get the RARE Pegassi Tempesta! (All Secret Locations)",
-    "video_id": "ng1Qoi4M6Cs",
-    "imagem": "https://i.ytimg.com/vi/ng1Qoi4M6Cs/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T01:07:38+00:00",
-  "atualizado": "2026-12-13T01:17:08+00:00",
-  "status": "aguardando"
- },
- {
-  "id": "car-pegassi-gold-rush-tempesta",
-  "titulo": "Pegassi Gold Rush Tempesta",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Versão dourada do Tempesta.",
-  "resumo_original": "The Gold One",
-  "passos": [
-   "Localize o veículo no mundo do jogo."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Fonte não descreve a localização.",
   "fontes": [
    {
     "tipo": "YouTube",
