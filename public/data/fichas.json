@@ -1,5 +1,595 @@
 [
  {
+  "id": "col-traje-e-moto-inspirados-em-tommy-vercetti",
+  "titulo": "Traje e Moto inspirados em Tommy Vercetti",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Desbloqueie roupas icônicas e uma moto completando um quebra-cabeça de subestações e visitando a Usina Turtle Head.",
+  "resumo_original": "Solving a 12-substation switch puzzle across Leonida and visiting Reactor 2 at the Turtle Head Power Station at night to open a portal to a PS2-style Malibu Club.",
+  "passos": [
+   "Resolva o quebra-cabeça dos 12 interruptores das subestações espalhadas por Leonida.",
+   "Visite o Reator 2 da Usina Turtle Head durante a noite.",
+   "Entre no portal para o clube estilo PS2."
+  ],
+  "locais": [
+   {
+    "nome": "Turtle Head Power Station",
+    "onde": "Leonida",
+    "detalhe": "Reator 2"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-15T13:19:11+00:00",
+  "atualizado": "2026-12-15T13:19:11+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-bones-mario-e-luigi",
+  "titulo": "Bonés Mario e Luigi",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Obtenha bonés inspirados em Mario e Luigi em um moinho de papel abandonado.",
+  "resumo_original": "The Mario and Luigi hats are unlockable baseball caps... by visiting a ruined paper mill in Lummox County, smoking a bong inside to reveal an invisible floating block.",
+  "passos": [
+   "Vá até o moinho de papel arruinado em Lummox County.",
+   "Use o bong dentro do local para revelar um bloco flutuante invisível.",
+   "Quebre ou atire no bloco para derrubar os chapéus."
+  ],
+  "locais": [
+   {
+    "nome": "Moinho de papel arruinado",
+    "onde": "Lummox County",
+    "detalhe": "Dentro do moinho"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-15T13:19:11+00:00",
+  "atualizado": "2026-12-15T13:19:11+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-sultan-black",
+  "titulo": "Sultan (Black)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro preto desbloqueável como recompensa pela coleção de carros de Moses.",
+  "resumo_original": "After completing Moses’ car collection, he gifts you a black Sultan.",
+  "passos": [
+   "Complete a coleção de carros de Moses."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-15T13:19:11+00:00",
+  "atualizado": "2026-12-15T13:19:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-cartel-heist-salvar-nicole",
+  "titulo": "Cartel Heist - Salvar Nicole",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia para realizar o final positivo da missão 'Cartel Heist' no Capítulo 3, garantindo a sobrevivência da personagem Nicole.",
+  "resumo_original": "How to Save Nicole in the Cartel Heist (Chapter 3).",
+  "passos": [
+   "Faça um salvamento manual antes de iniciar o roubo.",
+   "Na missão 'Company Property', recupere todas as 3 caixas para carregar as torres de celular.",
+   "Instale os dispositivos nas 3 torres de celular antes do roubo.",
+   "Conclua o interrogatório de Monty e pratique a abertura do cofre com Nicole.",
+   "Dentro do banco, não nocauteie o guarda do cofre até que ele tenha desativado o alarme.",
+   "Dentro do cofre, colete primeiro todas as 10 pilhas grandes de dinheiro e ignore os carrinhos laterais."
+  ],
+  "locais": [
+   {
+    "nome": "Banco do roubo",
+    "onde": "Cartel Heist",
+    "detalhe": "Interior do cofre principal durante o Capítulo 3."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "O vídeo se baseia em fontes externas e gameplays de referência citadas na descrição para confirmar a sequência de eventos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eTkyOx1l9Nk",
+    "autor": "Spawn Szn",
+    "titulo": "GTA 6 Cartel Heist Bad Ending? How to Save Nicole (Checklist, Chapter 3)",
+    "video_id": "eTkyOx1l9Nk",
+    "imagem": "https://i.ytimg.com/vi/eTkyOx1l9Nk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T13:19:04+00:00",
+  "atualizado": "2026-12-15T13:19:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-cartel-cartel-heist",
+  "titulo": "Roubo ao Cartel (Cartel Heist)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Escolha entre o final perfeito para maior lucro ou o final ruim para desbloquear uma missão secreta.",
+  "resumo_original": "Good vs Bad Ending explained: perfect run vs SWAT ambush for secret quest.",
+  "passos": [
+   "No final da invasão ao cofre Sin Frontera, decida entre completar com perfeição ou falhar para desbloquear a missão Bad Driver.",
+   "Para o Final Perfeito: mantenha Nicole viva, complete o timer do cofre em 0:55, espere 3 segundos por Felipe e vá para Ocean Beach.",
+   "Para o Final Ruim: falhe no timer ou nos gatilhos de preparação para causar uma emboscada da SWAT e fuga em ônibus sequestrado."
+  ],
+  "locais": [
+   {
+    "nome": "Cofre Sin Frontera",
+    "onde": "Vice City",
+    "detalhe": "Local da invasão principal."
+   },
+   {
+    "nome": "Ocean Beach",
+    "onde": "Vice City",
+    "detalhe": "Local de entrega do Final Perfeito."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 150000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ODjLadL3sWY",
+    "autor": "FunnyFoz | GTA 6 Guides",
+    "titulo": "GTA 6 Cartel Heist: Good vs Bad Ending + Secret Bad Driver Mission",
+    "video_id": "ODjLadL3sWY",
+    "imagem": "https://i.ytimg.com/vi/ODjLadL3sWY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T13:18:57+00:00",
+  "atualizado": "2026-12-15T13:18:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-missao-bad-driver",
+  "titulo": "Missão Bad Driver",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Missão secundária secreta e perdível do Capítulo 4.",
+  "resumo_original": "Secret missable Chapter 4 mission called Bad Driver.",
+  "passos": [
+   "Durante o Roubo ao Cartel (Sin Frontera), não reinicie se Raul disser que você está sem motorista.",
+   "Falhe na missão do cofre propositalmente para acionar a emboscada da SWAT.",
+   "Conclua a fuga no ônibus para desbloquear a missão no Capítulo 4."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Capítulo 4",
+  "ganho": 100000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "Esta missão é inteiramente perdível se você optar pelo 'Final Perfeito' do roubo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ODjLadL3sWY",
+    "autor": "FunnyFoz | GTA 6 Guides",
+    "titulo": "GTA 6 Cartel Heist: Good vs Bad Ending + Secret Bad Driver Mission",
+    "video_id": "ODjLadL3sWY",
+    "imagem": "https://i.ytimg.com/vi/ODjLadL3sWY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T13:18:57+00:00",
+  "atualizado": "2026-12-15T13:18:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-dourada-1922",
+  "titulo": "Pistola Dourada 1922",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma rara que pode ser obtida através de missões de preparação do Roubo ao Cartel.",
+  "resumo_original": "Missable Gold 1922 Pistol.",
+  "passos": [
+   "Complete as missões de preparação do Roubo ao Cartel conforme indicado no guia passo a passo vinculado."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "A fonte menciona a arma, mas não detalha a localização exata, apenas que está atrelada às missões de preparação.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ODjLadL3sWY",
+    "autor": "FunnyFoz | GTA 6 Guides",
+    "titulo": "GTA 6 Cartel Heist: Good vs Bad Ending + Secret Bad Driver Mission",
+    "video_id": "ODjLadL3sWY",
+    "imagem": "https://i.ytimg.com/vi/ODjLadL3sWY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T13:18:57+00:00",
+  "atualizado": "2026-12-15T13:18:57+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "heist-golpe-do-cartel-sinfrontera-national-bank",
+  "titulo": "Golpe do Cartel (Sinfrontera National Bank)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto ao Banco Nacional Sinfrontera com o objetivo de salvar Nicole e obter o pagamento máximo de $150.000.",
+  "resumo_original": "Cartel Heist at Sinfrontera National Bank to save Nicole and get the $150k payout.",
+  "passos": [
+   "Lobby: Elimine o guarda rapidamente, impeça a fuga de civis sem matá-los e nocauteie o assassino do cartel atrás do vidro fosco.",
+   "Subsolo: Mantenha Lex no PC até desativar o alarme e pegue a adrenalina.",
+   "Telhado: Use adrenalina, siga pelo cano à esquerda até a escada amarela e limpe os membros do cartel para a segunda parte do alarme.",
+   "Cofre: Ative 'Simplified Mini Games' nas configurações. Se o cronômetro marcar menos de 0:55, reinicie. Pegue as 10 bolsas e as notas marcadas na porta.",
+   "Final: Ignore a distração de Raul sobre o motorista, espere 3 segundos por Felipe e pegue as 3 bolsas como Jason."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Local onde ocorre o assalto principal."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Não especificado",
+  "ganho": 150000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo se trata de uma peça especulativa/clickbait sobre um jogo ainda não lançado. As informações de jogabilidade e valores não são verificáveis.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ol3eljdQa7o",
+    "autor": "FunnyFoz | GTA 6 Guides",
+    "titulo": "90% Fail the GTA 6 Cartel Heist $10.5M Perfect Ending 😱",
+    "video_id": "Ol3eljdQa7o",
+    "imagem": "https://i.ytimg.com/vi/Ol3eljdQa7o/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T13:18:51+00:00",
+  "atualizado": "2026-12-15T13:18:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-1922-do-monty",
+  "titulo": "Pistola 1922 do Monty",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma colecionável permanentemente perdível ligada às missões preparatórias.",
+  "resumo_original": "Permanently missable gold 1922 Pistol.",
+  "passos": [
+   "Complete as três missões preparatórias: 'Company Property', 'The Missing Link' e 'Hidden Charges'."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Informação não verificável; conteúdo baseado em especulação sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ol3eljdQa7o",
+    "autor": "FunnyFoz | GTA 6 Guides",
+    "titulo": "90% Fail the GTA 6 Cartel Heist $10.5M Perfect Ending 😱",
+    "video_id": "Ol3eljdQa7o",
+    "imagem": "https://i.ytimg.com/vi/Ol3eljdQa7o/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T13:18:51+00:00",
+  "atualizado": "2026-12-15T13:18:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-cartel-cartel-heist",
+  "titulo": "Assalto ao Cartel (Cartel Heist)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto ao Sinfrontera National Bank onde é possível obter o pagamento máximo de $10.583.000.",
+  "resumo_original": "The full Chapter 3 bank heist in Grand Theft Auto 6 at Sinfrontera National Bank in Vice City, with a max payout of $10,583,000.",
+  "passos": [
+   "Faça um salvamento manual antes de chamar Raul, pois não há repetição de missão.",
+   "Exploda as torres de celular usando as cargas escondidas (Hidden Charges).",
+   "Domine o saguão do banco com Jason e Lucia.",
+   "Supere Lex e a sala de segurança.",
+   "Combata a equipe de segurança do cartel até o terminal no telhado.",
+   "Perfure o cofre e colete o valor máximo possível."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto do Capítulo 3"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo se apresenta como um guia de GTA 6, mas o autor é conhecido por guias de Red Dead Redemption e não há provas visuais de que este assalto específico exista no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AdriZjl3Pgw",
+    "autor": "Dirty Tyler",
+    "titulo": "GTA 6 Cartel Heist Perfect Score: How to Get ALL $10 MILLION!",
+    "video_id": "AdriZjl3Pgw",
+    "imagem": "https://i.ytimg.com/vi/AdriZjl3Pgw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tkLWcZSKzwA",
+    "autor": "Bobsta",
+    "titulo": "GTA 6 Cartel Heist MAX TAKE ($10,583,000) - Full Heist Gameplay",
+    "video_id": "tkLWcZSKzwA",
+    "imagem": "https://i.ytimg.com/vi/tkLWcZSKzwA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SVEBQMfMlDE",
+    "autor": "Lobby Hopper",
+    "titulo": "Never Start The Cartel Heist In GTA 6 Before",
+    "video_id": "SVEBQMfMlDE",
+    "imagem": "https://i.ytimg.com/vi/SVEBQMfMlDE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vLbFjvY-DMk",
+    "autor": "Legacy Gaming",
+    "titulo": "Don't Mess Up The Cartel Heist! How To Get The Perfect Run in GTA 6",
+    "video_id": "vLbFjvY-DMk",
+    "imagem": "https://i.ytimg.com/vi/vLbFjvY-DMk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eDCyHIiJxLE",
+    "autor": "NoobBlox",
+    "titulo": "GTA 6 PREFECT Cartel Heist Guide! ($10M+ & Save Everyone)",
+    "video_id": "eDCyHIiJxLE",
+    "imagem": "https://i.ytimg.com/vi/eDCyHIiJxLE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=XHS0YX2-bmA",
+    "autor": "GameDrop Media",
+    "titulo": "GTA 6 Perfect Cartel Heist: Get $10 Million & Save Nicole",
+    "video_id": "XHS0YX2-bmA",
+    "imagem": "https://i.ytimg.com/vi/XHS0YX2-bmA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T16:58:05+00:00",
+  "atualizado": "2026-12-15T13:18:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-paredao-de-armas-modificadas",
+  "titulo": "Paredão de Armas Modificadas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma parede contendo diversas armas modificadas dentro de um ambiente de arsenal.",
+  "resumo_original": "An insane wall of modified weapons in GTA 6.",
+  "passos": [
+   "Acesse o local exibido no vídeo para visualizar a parede de armamentos."
+  ],
+  "locais": [
+   {
+    "nome": "Arsenal/Loja de Armas",
+    "onde": "",
+    "detalhe": "Ambiente interno com armas expostas na parede"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não fornece coordenadas, nome do estabelecimento ou métodos de obtenção. O conteúdo parece ser promocional ou especulativo, sem provas concretas de que se trata de uma funcionalidade real de GTA 6, dado que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KeN67WRZS58",
+    "autor": "Ultimate Survival",
+    "titulo": "Where to Find an INSANE Wall of Modified Weapons in GTA 6",
+    "video_id": "KeN67WRZS58",
+    "imagem": "https://i.ytimg.com/vi/KeN67WRZS58/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T13:18:29+00:00",
+  "atualizado": "2026-12-15T13:18:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-7-supercarros-ocultos-em-gta-6",
+  "titulo": "7 Supercarros Ocultos em GTA 6",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo alega listar a localização de 7 supercarros escondidos pelo mapa de Leonida, embora o conteúdo seja genérico e não forneça os nomes ou coordenadas específicas dos veículos.",
+  "resumo_original": "7 HIDDEN SUPERCARS IN GTA 6 YOU NEED TO FIND!",
+  "passos": [
+   "O vídeo não fornece passos específicos para a localização de cada veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Mapa de Leonida",
+    "onde": "Vários pontos do mapa",
+    "detalhe": "O vídeo utiliza imagens de um mapa de Vice City com pontos marcados, mas não detalha quais carros estão em cada local."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e não apresenta informações concretas, nomes de modelos ou guias de localização reais. Trata-se de conteúdo especulativo ou clickbait para engajamento antes do lançamento oficial do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yibOVbIYBAA",
+    "autor": "ViceSpotGTA",
+    "titulo": "7 HIDDEN SUPERCARS IN GTA 6 YOU NEED TO FIND! 🏎️🔥 (Locations Revealed)",
+    "video_id": "yibOVbIYBAA",
+    "imagem": "https://i.ytimg.com/vi/yibOVbIYBAA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T13:18:23+00:00",
+  "atualizado": "2026-12-15T13:18:23+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-garagem-scuttlebutt-drive",
+  "titulo": "Garagem Scuttlebutt Drive",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Garagem gratuita desbloqueada após concluir a série de missões de pesca de Cal.",
+  "resumo_original": "FREE garage unlocked after completing Cal's Fishing Challenges.",
+  "passos": [
+   "Conclua todos os cinco desafios de pesca de Cal.",
+   "Após completar o quinto desafio, vá até o local da recompensa para resgatar a garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem Scuttlebutt Drive",
+    "onde": "",
+    "detalhe": "Local de recompensa após os desafios de pesca."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se refere ao jogo GTA 6, que ainda não foi lançado. O conteúdo trata-se de especulação ou material fictício/modificado, visto que não há missões de pesca oficiais de 'Cal' confirmadas no jogo real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rMJ6aTdOUuE",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - The FREE Garage & Rare Car You Probably Missed!",
+    "video_id": "rMJ6aTdOUuE",
+    "imagem": "https://i.ytimg.com/vi/rMJ6aTdOUuE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T13:18:19+00:00",
+  "atualizado": "2026-12-15T13:18:19+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-imponte-blazin-phoenix",
+  "titulo": "Imponte Blazin' Phoenix",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro muscle raro inspirado no Pontiac Firebird, obtido como recompensa por completar os desafios de pesca de Cal.",
+  "resumo_original": "Rare muscle car inspired by the Pontiac Firebird, obtained as a reward for completing Cal's fishing challenges.",
+  "passos": [
+   "Conclua os cinco desafios de pesca de Cal.",
+   "Resgate o veículo após finalizar a última etapa da missão."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo fictício relacionado ao GTA 6 (jogo não lançado). Não há registros oficiais desse veículo ou missão.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rMJ6aTdOUuE",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - The FREE Garage & Rare Car You Probably Missed!",
+    "video_id": "rMJ6aTdOUuE",
+    "imagem": "https://i.ytimg.com/vi/rMJ6aTdOUuE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T13:18:19+00:00",
+  "atualizado": "2026-12-15T13:18:19+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-desafios-de-pesca-de-cal",
+  "titulo": "Desafios de Pesca de Cal",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Série de cinco desafios de pesca que recompensam o jogador com uma garagem e um carro raro.",
+  "resumo_original": "Series of five fishing challenges that reward the player with a garage and a rare car.",
+  "passos": [
+   "Inicie os desafios com Cal.",
+   "Capture os peixes solicitados: Stoplight Parrotfish, Atlantic Spadefish, Channel Catfish, Permit e Cobia.",
+   "Utilize as iscas corretas e encontre barcos conforme necessário para os locais de pesca."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo referente a um jogo não lançado. Informações provavelmente baseadas em mods ou criatividade de fãs.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rMJ6aTdOUuE",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - The FREE Garage & Rare Car You Probably Missed!",
+    "video_id": "rMJ6aTdOUuE",
+    "imagem": "https://i.ytimg.com/vi/rMJ6aTdOUuE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T13:18:19+00:00",
+  "atualizado": "2026-12-15T13:18:19+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-esconderijo-no-bunker-de-grassrivers",
   "titulo": "Esconderijo no Bunker de Grassrivers",
   "categoria": "heist",
@@ -1896,80 +2486,6 @@
   ],
   "criado": "2026-12-07T00:43:25+00:00",
   "atualizado": "2026-12-15T01:08:33+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-cartel-cartel-heist",
-  "titulo": "Assalto ao Cartel (Cartel Heist)",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Assalto ao Sinfrontera National Bank onde é possível obter o pagamento máximo de $10.583.000.",
-  "resumo_original": "The full Chapter 3 bank heist in Grand Theft Auto 6 at Sinfrontera National Bank in Vice City, with a max payout of $10,583,000.",
-  "passos": [
-   "Faça um salvamento manual antes de chamar Raul, pois não há repetição de missão.",
-   "Exploda as torres de celular usando as cargas escondidas (Hidden Charges).",
-   "Domine o saguão do banco com Jason e Lucia.",
-   "Supere Lex e a sala de segurança.",
-   "Combata a equipe de segurança do cartel até o terminal no telhado.",
-   "Perfure o cofre e colete o valor máximo possível."
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Local do assalto do Capítulo 3"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Variável",
-  "ganho": 10000000,
-  "spoiler": true,
-  "confianca": "baixa",
-  "alerta": "O vídeo se apresenta como um guia de GTA 6, mas o autor é conhecido por guias de Red Dead Redemption e não há provas visuais de que este assalto específico exista no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=AdriZjl3Pgw",
-    "autor": "Dirty Tyler",
-    "titulo": "GTA 6 Cartel Heist Perfect Score: How to Get ALL $10 MILLION!",
-    "video_id": "AdriZjl3Pgw",
-    "imagem": "https://i.ytimg.com/vi/AdriZjl3Pgw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tkLWcZSKzwA",
-    "autor": "Bobsta",
-    "titulo": "GTA 6 Cartel Heist MAX TAKE ($10,583,000) - Full Heist Gameplay",
-    "video_id": "tkLWcZSKzwA",
-    "imagem": "https://i.ytimg.com/vi/tkLWcZSKzwA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=SVEBQMfMlDE",
-    "autor": "Lobby Hopper",
-    "titulo": "Never Start The Cartel Heist In GTA 6 Before",
-    "video_id": "SVEBQMfMlDE",
-    "imagem": "https://i.ytimg.com/vi/SVEBQMfMlDE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vLbFjvY-DMk",
-    "autor": "Legacy Gaming",
-    "titulo": "Don't Mess Up The Cartel Heist! How To Get The Perfect Run in GTA 6",
-    "video_id": "vLbFjvY-DMk",
-    "imagem": "https://i.ytimg.com/vi/vLbFjvY-DMk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=eDCyHIiJxLE",
-    "autor": "NoobBlox",
-    "titulo": "GTA 6 PREFECT Cartel Heist Guide! ($10M+ & Save Everyone)",
-    "video_id": "eDCyHIiJxLE",
-    "imagem": "https://i.ytimg.com/vi/eDCyHIiJxLE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T16:58:05+00:00",
-  "atualizado": "2026-12-15T01:08:29+00:00",
   "status": "retido"
  },
  {
