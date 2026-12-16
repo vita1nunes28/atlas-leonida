@@ -1,5 +1,422 @@
 [
  {
+  "id": "car-willard-transient",
+  "titulo": "Willard Transient",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um sedã de quatro portas da fabricante Willard, com design inspirado em modelos como o Buick Regal.",
+  "resumo_original": "The Willard Transient is a premium sedan that appears in Grand Theft Auto VI.",
+  "passos": [
+   "Procure pelo veículo circulando na estrada Vice-Dale County Road 561, em La Perle.",
+   "Também é possível avistá-lo em uma ponte que conecta ilhas artificiais próximas a Vice City."
+  ],
+  "locais": [
+   {
+    "nome": "Vice-Dale County Road 561",
+    "onde": "La Perle",
+    "detalhe": "Visto circulando nesta via em capturas de tela oficiais."
+   },
+   {
+    "nome": "Ponte das ilhas artificiais",
+    "onde": "Próximo a Vice City",
+    "detalhe": "Aparece atravessando esta ponte no segundo trailer do jogo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Willard_sedan",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Unnamed GTA VI Willard sedan",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-16T08:46:05+00:00",
+  "atualizado": "2026-12-16T08:46:05+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-esportivo-roxo-e-azul-cheetah-ou-similar",
+  "titulo": "Carro esportivo roxo e azul (Cheetah ou similar)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um carro esportivo com pintura personalizada bicolor encontrado estacionado em uma área urbana.",
+  "resumo_original": "Um carro esportivo com pintura personalizada bicolor encontrado estacionado em uma área urbana.",
+  "passos": [
+   "Localize o estacionamento em frente ao estabelecimento comercial"
+  ],
+  "locais": [
+   {
+    "nome": "Estacionamento comercial",
+    "onde": "Leonida",
+    "detalhe": "Em frente a um estabelecimento de fachada clara com toldo verde."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "N/A",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma montagem que utiliza visual genérico de GTA. Não é possível confirmar se o local retratado faz parte do mapa real de GTA 6 ou se é um mod/recriação.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hqludRFZi50",
+    "autor": "Auberis",
+    "titulo": "😮🔥 Localizações de carros RAROS no GTA 6! (parte 3)  #gta #gta6 #gtavi",
+    "video_id": "hqludRFZi50",
+    "imagem": "https://i.ytimg.com/vi/hqludRFZi50/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T08:46:00+00:00",
+  "atualizado": "2026-12-16T08:46:00+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-vila-dos-gnomos-gnome-village",
+  "titulo": "Vila dos Gnomos (Gnome Village)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um local secreto escondido na floresta contendo uma vila em miniatura de gnomos.",
+  "resumo_original": "A hidden gnome village location found in the forest.",
+  "passos": [
+   "Explore a área arborizada conforme mostrado no vídeo para encontrar a estrutura escondida entre as árvores."
+  ],
+  "locais": [
+   {
+    "nome": "Vila dos Gnomos",
+    "onde": "Floresta",
+    "detalhe": "Uma pequena vila ornamental escondida na vegetação."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo mostra imagens que aparentam ser de uma modificação (mod) ou montagem, não confirmando a existência deste local no mapa oficial do GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=YYDXYgcHvsA",
+    "autor": "Next Level Games",
+    "titulo": "The HIDDEN Gnome Village in GTA 6 - Secret Location #gta6 #shorts",
+    "video_id": "YYDXYgcHvsA",
+    "imagem": "https://i.ytimg.com/vi/YYDXYgcHvsA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T08:45:31+00:00",
+  "atualizado": "2026-12-16T08:45:31+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armaria-de-loja-de-armas",
+  "titulo": "Armaria de Loja de Armas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização contendo diversas armas de fogo exibidas em prateleiras e sobre mesas, incluindo pistolas e fuzis.",
+  "resumo_original": "16 Legendary Weapons in ONE PLACE in GTA 6",
+  "passos": [
+   "Entre na loja de armas.",
+   "Aproxime-se das mesas ou das paredes onde as armas estão expostas.",
+   "Utilize o comando de interação para visualizar ou adquirir a arma desejada, como a 'Schlammurx Pistol'."
+  ],
+  "locais": [
+   {
+    "nome": "Loja de Armas",
+    "onde": "Leonida",
+    "detalhe": "Interior com prateleiras de armas nas paredes e mesas de atendimento."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O título do vídeo menciona 'Armas Lendárias', porém o conteúdo visual mostra apenas uma loja comum de armas e a nomenclatura 'Schlammurx Pistol' parece genérica ou de um mod, carecendo de confirmação oficial no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7I3SK7b3hnw",
+    "autor": "YTLukeyy",
+    "titulo": "16 Legendary Weapons in ONE PLACE in GTA 6",
+    "video_id": "7I3SK7b3hnw",
+    "imagem": "https://i.ytimg.com/vi/7I3SK7b3hnw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T08:45:28+00:00",
+  "atualizado": "2026-12-16T08:45:28+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-stash-bag",
+  "titulo": "Glitch de Dinheiro Infinito (Stash Bag)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar bolsas de dinheiro saqueadas e lucrar rapidamente.",
+  "resumo_original": "Unlimited money glitch involving looting and duplicating cash bags.",
+  "passos": [
+   "Vá até o armazém Apollo Aggregates e saqueie as bolsas de dinheiro.",
+   "Coloque as bolsas no seu veículo.",
+   "Salve o jogo e recarregue o save para que o loot reapareça.",
+   "Venda os itens no Brian's Lockup e colete o dinheiro na caixa de correio do Jason."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém Apollo Aggregates",
+    "onde": "Mapa Geral",
+    "detalhe": "Local de coleta das bolsas de dinheiro"
+   },
+   {
+    "nome": "Brian's Lockup",
+    "onde": "Mapa Geral",
+    "detalhe": "Local de venda dos itens saquados"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Minutos",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um material sensacionalista que utiliza imagens de um jogo que ainda não foi lançado (GTA 6), tratando-se de conteúdo especulativo ou fake.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kryAseu3Rgk",
+    "autor": "Bosco Play",
+    "titulo": "NOVO GLITCH DA BOLSA de DINHEIRO INFINITO no GTA 6",
+    "video_id": "kryAseu3Rgk",
+    "imagem": "https://i.ytimg.com/vi/kryAseu3Rgk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pelgJuJSknM",
+    "autor": "Bubs",
+    "titulo": "UNSEEN *NEW* 600K/MIN! BETTER INFINITE GTA 6 MONEY GLITCH TO USE! 100% SUCCESS RATE! GTA 6 GLITCHES!",
+    "video_id": "pelgJuJSknM",
+    "imagem": "https://i.ytimg.com/vi/pelgJuJSknM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=t8boPyWOkoI",
+    "autor": "Fateh2r Gaming",
+    "titulo": "NEW GTA 6 Money Glitch After Update 1.003.001 #gta6 #grandtheftauto6 #shorts",
+    "video_id": "t8boPyWOkoI",
+    "imagem": "https://i.ytimg.com/vi/t8boPyWOkoI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lJoWoBqBWmg",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY BAG GLITCH: INFINITE FARM $1,000,000 IN MINUTES!!",
+    "video_id": "lJoWoBqBWmg",
+    "imagem": "https://i.ytimg.com/vi/lJoWoBqBWmg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T05:33:41+00:00",
+  "atualizado": "2026-12-16T08:45:20+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-veiculos-exclusivos-em-vice-city-downtown",
+  "titulo": "Veículos exclusivos em Vice City Downtown",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Localização de veículos raros, incluindo o SUV Albany Narcos Cavalcade, o esportivo Invetero Coquette D10 e o helicóptero Buckingham Dragonfly Volatus.",
+  "resumo_original": "VIP Garage: Albany Narcos Cavalcade & Invetero Coquette D10; Alley Rim Artwork & Buckingham Dragonfly Volatus Helicopter",
+  "passos": [
+   "Vá até a garagem VIP para encontrar o Albany Narcos Cavalcade e o Invetero Coquette D10.",
+   "Explore a área de becos para localizar o helicóptero Buckingham Dragonfly Volatus."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem VIP",
+    "onde": "Vice City Downtown",
+    "detalhe": "Contém Albany Narcos Cavalcade e Invetero Coquette D10"
+   },
+   {
+    "nome": "Beco em Downtown",
+    "onde": "Vice City Downtown",
+    "detalhe": "Onde o helicóptero Buckingham Dragonfly Volatus está localizado"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=r7lcpv9LsiY",
+    "autor": "Mature Minded Gamers",
+    "titulo": "GTA 6 - Vice City Downtown All Collectibles Locations (100% Guide)",
+    "video_id": "r7lcpv9LsiY",
+    "imagem": "https://i.ytimg.com/vi/r7lcpv9LsiY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T08:45:16+00:00",
+  "atualizado": "2026-12-16T08:45:16+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-pistola-tatica-rogue-alpha-drx",
+  "titulo": "Pistola Tática Rogue Alpha DRX",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Localização da pistola tática Rogue Alpha DRX disponível para compra na loja Quickscope.",
+  "resumo_original": "Quickscope Gun Store: Rogue Alpha DRX Tactical Pistol",
+  "passos": [
+   "Dirija-se à loja de armas Quickscope em Vice City Downtown.",
+   "Adquira a pistola no inventário da loja."
+  ],
+  "locais": [
+   {
+    "nome": "Quickscope",
+    "onde": "Vice City Downtown",
+    "detalhe": "Loja de armas"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=r7lcpv9LsiY",
+    "autor": "Mature Minded Gamers",
+    "titulo": "GTA 6 - Vice City Downtown All Collectibles Locations (100% Guide)",
+    "video_id": "r7lcpv9LsiY",
+    "imagem": "https://i.ytimg.com/vi/r7lcpv9LsiY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T08:45:16+00:00",
+  "atualizado": "2026-12-16T08:45:16+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-de-vice-city-downtown",
+  "titulo": "Colecionáveis de Vice City Downtown",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Conjunto de itens colecionáveis espalhados por Downtown, incluindo artes de rua, cartas de baralho, fotos de marcos e o Cocaine Flamingo.",
+  "resumo_original": "Tracks down every secret, collectible... including street artwork, cards, and Cocaine Flamingo",
+  "passos": [
+   "Explore o Vault para encontrar artes de rua.",
+   "Busque por cartas de colecionador na estação de trem e na arena.",
+   "Capture fotos em marcos como o Sahara Arena e telhados do Ten-Ten.",
+   "Localize o Flamingo de Cocaína próximo ao píer."
+  ],
+  "locais": [
+   {
+    "nome": "Vários pontos em Downtown",
+    "onde": "Vice City Downtown",
+    "detalhe": "Estação de trem, Arena, Píer e telhados"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "longo",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=r7lcpv9LsiY",
+    "autor": "Mature Minded Gamers",
+    "titulo": "GTA 6 - Vice City Downtown All Collectibles Locations (100% Guide)",
+    "video_id": "r7lcpv9LsiY",
+    "imagem": "https://i.ytimg.com/vi/r7lcpv9LsiY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T08:45:16+00:00",
+  "atualizado": "2026-12-16T08:45:16+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-cartas-los-santos-corkers",
+  "titulo": "Colecionáveis: Cartas Los Santos Corkers",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Conjunto de 24 cartões colecionáveis do time Los Santos Corkers espalhados por Leonida para completar o set.",
+  "resumo_original": "Find all 24 Los Santos Corkers Collectible Cards in Grand Theft Auto VI and complete the set.",
+  "passos": [
+   "Explore o estado de Leonida para encontrar os 24 cartões específicos do conjunto Los Santos Corkers.",
+   "Guarde os cartões encontrados em seu esconderijo ou venda-os individualmente em Casas de Penhores (Pawn Shops).",
+   "Venda conjuntos completos em Casas de Penhores para obter melhores valores baseados na raridade."
+  ],
+  "locais": [
+   {
+    "nome": "Estado de Leonida",
+    "onde": "Espalhados pelo mapa",
+    "detalhe": "Consulte o mapa interativo em https://gta-maps.com para as localizações exatas."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Varia",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo afirma ser um guia de GTA 6, porém, o conteúdo e os locais citados (como 'Los Santos Corkers') são referências fictícias ou não confirmadas oficialmente para o mapa de Leonida no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7WzyWz8N1Fs",
+    "autor": "GRILLAZ",
+    "titulo": "GTA 6: ALL Los Santos Corkers Collectible Card Locations (100% Completion Guide)",
+    "video_id": "7WzyWz8N1Fs",
+    "imagem": "https://i.ytimg.com/vi/7WzyWz8N1Fs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7n2TwP9HJPA",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Los Santos Corkers - All Collectible Cards Locations Guide",
+    "video_id": "7n2TwP9HJPA",
+    "imagem": "https://i.ytimg.com/vi/7n2TwP9HJPA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7aQW8fl900A",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 24 Los Santos Corkers Card Locations (Collectibles Guide)",
+    "video_id": "7aQW8fl900A",
+    "imagem": "https://i.ytimg.com/vi/7aQW8fl900A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nD0tE9uaEf8",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Los Santos Pounders - All Collectible Cards Locations Guide",
+    "video_id": "nD0tE9uaEf8",
+    "imagem": "https://i.ytimg.com/vi/nD0tE9uaEf8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NPPD3EmbijY",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 24 Los Santos Pounders Card Locations (Collectibles Guide)",
+    "video_id": "NPPD3EmbijY",
+    "imagem": "https://i.ytimg.com/vi/NPPD3EmbijY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T04:58:02+00:00",
+  "atualizado": "2026-12-16T08:45:05+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "farm-glitch-de-farm-de-dinheiro",
   "titulo": "Glitch de Farm de Dinheiro",
   "categoria": "farm",
@@ -7130,55 +7547,6 @@
   ],
   "criado": "2026-12-02T10:25:10+00:00",
   "atualizado": "2026-12-14T05:37:24+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-stash-bag",
-  "titulo": "Glitch de Dinheiro Infinito (Stash Bag)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método de duplicação de dinheiro através de transferência de bolsa entre parceiros.",
-  "resumo_original": "Money glitch using stash bag transfer method to increase money.",
-  "passos": [
-   "Transfira a bolsa (stash bag) para seu parceiro usando o D-pad e o botão Círculo.",
-   "Imediatamente ao iniciar a transferência, pressione R1 para correr em direção a uma cobertura.",
-   "No momento exato da corrida, use o D-pad novamente para acionar a opção de transferência e pressione Círculo novamente."
-  ],
-  "locais": [],
-  "dificuldade": 3,
-  "tempo": "Rápido",
-  "ganho": 999999,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um material sensacionalista que utiliza imagens de um jogo que ainda não foi lançado (GTA 6), tratando-se de conteúdo especulativo ou fake.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kryAseu3Rgk",
-    "autor": "Bosco Play",
-    "titulo": "NOVO GLITCH DA BOLSA de DINHEIRO INFINITO no GTA 6",
-    "video_id": "kryAseu3Rgk",
-    "imagem": "https://i.ytimg.com/vi/kryAseu3Rgk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pelgJuJSknM",
-    "autor": "Bubs",
-    "titulo": "UNSEEN *NEW* 600K/MIN! BETTER INFINITE GTA 6 MONEY GLITCH TO USE! 100% SUCCESS RATE! GTA 6 GLITCHES!",
-    "video_id": "pelgJuJSknM",
-    "imagem": "https://i.ytimg.com/vi/pelgJuJSknM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=t8boPyWOkoI",
-    "autor": "Fateh2r Gaming",
-    "titulo": "NEW GTA 6 Money Glitch After Update 1.003.001 #gta6 #grandtheftauto6 #shorts",
-    "video_id": "t8boPyWOkoI",
-    "imagem": "https://i.ytimg.com/vi/t8boPyWOkoI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-10T05:33:41+00:00",
-  "atualizado": "2026-12-14T05:37:15+00:00",
   "status": "confirmado"
  },
  {
@@ -31945,69 +32313,6 @@
   "criado": "2026-12-06T00:42:39+00:00",
   "atualizado": "2026-12-06T00:42:39+00:00",
   "status": "retido"
- },
- {
-  "id": "col-colecionaveis-cartas-los-santos-corkers",
-  "titulo": "Colecionáveis: Cartas Los Santos Corkers",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Conjunto de 24 cartões colecionáveis do time Los Santos Corkers espalhados por Leonida para completar o set.",
-  "resumo_original": "Find all 24 Los Santos Corkers Collectible Cards in Grand Theft Auto VI and complete the set.",
-  "passos": [
-   "Explore o estado de Leonida para encontrar os 24 cartões específicos do conjunto Los Santos Corkers.",
-   "Guarde os cartões encontrados em seu esconderijo ou venda-os individualmente em Casas de Penhores (Pawn Shops).",
-   "Venda conjuntos completos em Casas de Penhores para obter melhores valores baseados na raridade."
-  ],
-  "locais": [
-   {
-    "nome": "Estado de Leonida",
-    "onde": "Espalhados pelo mapa",
-    "detalhe": "Consulte o mapa interativo em https://gta-maps.com para as localizações exatas."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Varia",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo afirma ser um guia de GTA 6, porém, o conteúdo e os locais citados (como 'Los Santos Corkers') são referências fictícias ou não confirmadas oficialmente para o mapa de Leonida no GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=7WzyWz8N1Fs",
-    "autor": "GRILLAZ",
-    "titulo": "GTA 6: ALL Los Santos Corkers Collectible Card Locations (100% Completion Guide)",
-    "video_id": "7WzyWz8N1Fs",
-    "imagem": "https://i.ytimg.com/vi/7WzyWz8N1Fs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=7n2TwP9HJPA",
-    "autor": "HarryNinetyFour",
-    "titulo": "GTA 6 - Los Santos Corkers - All Collectible Cards Locations Guide",
-    "video_id": "7n2TwP9HJPA",
-    "imagem": "https://i.ytimg.com/vi/7n2TwP9HJPA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=7aQW8fl900A",
-    "autor": "GTA Series Videos",
-    "titulo": "GTA 6 - All 24 Los Santos Corkers Card Locations (Collectibles Guide)",
-    "video_id": "7aQW8fl900A",
-    "imagem": "https://i.ytimg.com/vi/7aQW8fl900A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=nD0tE9uaEf8",
-    "autor": "HarryNinetyFour",
-    "titulo": "GTA 6 - Los Santos Pounders - All Collectible Cards Locations Guide",
-    "video_id": "nD0tE9uaEf8",
-    "imagem": "https://i.ytimg.com/vi/nD0tE9uaEf8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T04:58:02+00:00",
-  "atualizado": "2026-12-06T00:42:33+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-carros-classicos-do-wyman-ultimate-edition",
