@@ -1,5 +1,358 @@
 [
  {
+  "id": "car-carro-raro-dinka-ahol-blista",
+  "titulo": "Carro raro Dinka Ahol Blista",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um suposto veículo raro no mapa do GTA 6.",
+  "resumo_original": "como pegar o carro mais raro de GTA 6 - Dinka Ahol Blista!!",
+  "passos": [
+   "O vídeo exibe um mapa com vários pontos marcados, sugerindo que o jogador deve investigar essas localizações."
+  ],
+  "locais": [
+   {
+    "nome": "Dinka Ahol Blista",
+    "onde": "Mapa de Leonida",
+    "detalhe": "O vídeo mostra dezenas de marcadores rosa no mapa, mas não especifica exatamente qual deles contém o veículo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait. Não há gameplay demonstrando a localização exata ou a obtenção do carro, apenas uma imagem estática de um mapa repleto de marcadores sem contexto.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qW1cUpv21Ys",
+    "autor": "Hochmann",
+    "titulo": "como pegar o carro mais raro de GTA 6 - Dinka Ahol Blista!!",
+    "video_id": "qW1cUpv21Ys",
+    "imagem": "https://i.ytimg.com/vi/qW1cUpv21Ys/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T16:26:01+00:00",
+  "atualizado": "2026-12-16T16:26:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-a-estabelecimento-com-caiaque",
+  "titulo": "Roubo a estabelecimento com caiaque",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Método inusitado de assalto utilizando um caiaque dentro de um estabelecimento para intimidar funcionários e roubar dinheiro.",
+  "resumo_original": "Unconventional heist method using a kayak to intimidate staff and steal money.",
+  "passos": [
+   "Entre no estabelecimento com um caiaque.",
+   "Aproxime-se do balcão para intimidar os atendentes.",
+   "Colete o montante de dinheiro disponível."
+  ],
+  "locais": [
+   {
+    "nome": "Estabelecimento comercial não especificado",
+    "onde": "Vice City",
+    "detalhe": "Interior de uma loja/banco onde o jogador entra com um caiaque vermelho."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "variável",
+  "ganho": 90102,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza conteúdo de GTA Online ou modificações, apresentando-os falsamente como gameplay de GTA 6, o que é um comportamento comum de clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=45Qdm_SijZk",
+    "autor": "HunterTV",
+    "titulo": "GTA 6 Heists need to be Studied",
+    "video_id": "45Qdm_SijZk",
+    "imagem": "https://i.ytimg.com/vi/45Qdm_SijZk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T16:25:57+00:00",
+  "atualizado": "2026-12-16T16:25:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-missao-de-segredo-capri-cops-by-invitation-only",
+  "titulo": "Missão de Segredo: Capri Cops (By Invitation Only)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Uma missão onde policiais de Capri levam o jogador até uma casa com jaulas caso ele entre na 'lista' deles.",
+  "resumo_original": "Capri cops keep a list. Get on it, and they don't take you to the station: they drive you out of Capri, over the green bridge, to a house in the middle of nowhere full of cages.",
+  "passos": [
+   "Entre na lista dos policiais de Capri.",
+   "Aguarde ser abordado pelos policiais.",
+   "Seja transportado até a casa das jaulas.",
+   "Escolha entre os dois finais: destruir a estátua ou salvá-la."
+  ],
+  "locais": [
+   {
+    "nome": "Casa das jaulas",
+    "onde": "Fora de Capri",
+    "detalhe": "Após a ponte verde"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza narração por IA e os locais citados não correspondem ao mapa oficial conhecido de Leonida, indicando conteúdo possivelmente fictício ou modificado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=aunroNEiLWo",
+    "autor": "Secret Locations Hub",
+    "titulo": "ALL SECRETS of Capri in GTA 6 (What Really Happens Here?)",
+    "video_id": "aunroNEiLWo",
+    "imagem": "https://i.ytimg.com/vi/aunroNEiLWo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T16:25:51+00:00",
+  "atualizado": "2026-12-16T16:25:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-pixel-elegy",
+  "titulo": "Pixel Elegy",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um veículo ou item raro encontrado dentro de um contêiner utilizando uma ferramenta específica.",
+  "resumo_original": "The Pixel Elegy in the SCOOP container (you need the Cut-off Tool)",
+  "passos": [
+   "Obtenha a ferramenta Cut-off Tool.",
+   "Vá até o contêiner de carga (SCOOP).",
+   "Utilize a ferramenta para abrir o contêiner e coletar o item."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner SCOOP",
+    "onde": "Capri",
+    "detalhe": "Necessário ferramenta de corte"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A localização e o conteúdo descrito não possuem confirmação oficial em materiais de divulgação do GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=aunroNEiLWo",
+    "autor": "Secret Locations Hub",
+    "titulo": "ALL SECRETS of Capri in GTA 6 (What Really Happens Here?)",
+    "video_id": "aunroNEiLWo",
+    "imagem": "https://i.ytimg.com/vi/aunroNEiLWo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T16:25:51+00:00",
+  "atualizado": "2026-12-16T16:25:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-respawn-de-sacos-de-dinheiro",
+  "titulo": "Glitch de Respawn de Sacos de Dinheiro",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para fazer sacos de itens valiosos (dinheiro/drogas) reaparecerem no modo história, permitindo coleta repetida.",
+  "resumo_original": "Method to repeatedly respawn loot at Cottonmouth Lake and fill your stash bags.",
+  "passos": [
+   "Vá até a localização em Cottonmouth Lake.",
+   "Colete os 3 pacotes de cocaína (stash bags).",
+   "Utilize o método de respawn para fazer os itens reaparecerem.",
+   "Combine com o glitch de duplicação de sacos para maximizar lucros."
+  ],
+  "locais": [
+   {
+    "nome": "Cottonmouth Lake",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Local exato mostrado no vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo trata de um glitch (erro de programação). Como o jogo GTA 6 ainda não foi lançado oficialmente (o vídeo é especulativo/baseado em conteúdo de fãs ou versões de teste), a veracidade do método é incerta.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5g6UKbQfA_s",
+    "autor": "maddox",
+    "titulo": "GTA 6 Money Glitch After Patch! NEW Stash Bag Respawn Method",
+    "video_id": "5g6UKbQfA_s",
+    "imagem": "https://i.ytimg.com/vi/5g6UKbQfA_s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T16:25:47+00:00",
+  "atualizado": "2026-12-16T16:25:47+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-exploit-de-dinheiro-infinito",
+  "titulo": "Exploit de Dinheiro Infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método de duplicação de dinheiro e farm utilizando um veículo de carga para acumular valores rapidamente.",
+  "resumo_original": "New infinite money glitch and money farming methods.",
+  "passos": [
+   "Siga as instruções de localização de farm fornecidas no vídeo.",
+   "Execute os passos de duplicação conforme demonstrado no tutorial de glitch.",
+   "Utilize a carga no veículo para realizar o farm de valores."
+  ],
+  "locais": [
+   {
+    "nome": "Local de Farm de Dinheiro",
+    "onde": "Não especificado no texto",
+    "detalhe": "Referenciado nos timestamps 00:34 e 04:31 do vídeo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Rápido",
+  "ganho": 970999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de 'clickbait' sobre glitches de dinheiro. O GTA 6 ainda não foi lançado, tornando impossível a existência de tais métodos ou localizações no momento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nTVYbZxz0XU",
+    "autor": "DPJ",
+    "titulo": "GTA 6 *NEW* BEST INFINITE MONEY GLITCHES! (Best Money Methods After Latest Patch)",
+    "video_id": "nTVYbZxz0XU",
+    "imagem": "https://i.ytimg.com/vi/nTVYbZxz0XU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T16:25:40+00:00",
+  "atualizado": "2026-12-16T16:25:40+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-exploit-de-dinheiro-cocaina-no-pantano-de-mariana-county",
+  "titulo": "Exploit de Dinheiro: Cocaína no Pântano de Mariana County",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método de farm repetitivo de pacotes de cocaína usando um carro quebrado como ponto de respawn e alternância entre Jason e Lucia.",
+  "resumo_original": "Collect packed cocaine from a hidden location in the Mariana County swamp area and repeatedly farm the loot.",
+  "passos": [
+   "Vá até o local do carro quebrado no pântano de Mariana County.",
+   "Colete os pacotes de cocaína.",
+   "Utilize o método de respawn para fazer os itens aparecerem novamente.",
+   "Use Jason e Lucia para carregar até 14 sacos (10 no furgão e 4 com os personagens)."
+  ],
+  "locais": [
+   {
+    "nome": "Carro quebrado no pântano",
+    "onde": "Mariana County",
+    "detalhe": "Local de respawn de pacotes de cocaína."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 15000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de 'clickbait' sensacionalista sobre um jogo que, no momento da publicação, não possui tais mecânicas confirmadas de forma oficial; a existência do jogo GTA VI como produto final acessível para este tipo de glitch é questionável.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UkKciuiBKlw",
+    "autor": "Anubis_RD",
+    "titulo": "NEW MONEY GLITCH *AFTER PATCH* in GTA 6   #gta6 #viralshrotvideo #shortsvideo",
+    "video_id": "UkKciuiBKlw",
+    "imagem": "https://i.ytimg.com/vi/UkKciuiBKlw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T16:25:24+00:00",
+  "atualizado": "2026-12-16T16:25:24+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-duplicacao-de-sacos-de-deposito-stash-bag-duplication",
+  "titulo": "Duplicação de Sacos de Depósito (Stash Bag Duplication)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Glitch que duplica sacos de cocaína para aumentar o lucro de 15 mil para 150 mil por saco.",
+  "resumo_original": "Combine this method with the Stash Bag Duplication Glitch to duplicate cocaine packets worth around $150,000 per bag.",
+  "passos": [
+   "Realize o farm de cocaína no pântano.",
+   "Aplique o método de duplicação (detalhado no link externo do autor) nos pacotes coletados."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo altamente especulativo e provável 'clickbait'. Não há evidências verificáveis de que este método funcione no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UkKciuiBKlw",
+    "autor": "Anubis_RD",
+    "titulo": "NEW MONEY GLITCH *AFTER PATCH* in GTA 6   #gta6 #viralshrotvideo #shortsvideo",
+    "video_id": "UkKciuiBKlw",
+    "imagem": "https://i.ytimg.com/vi/UkKciuiBKlw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T16:25:24+00:00",
+  "atualizado": "2026-12-16T16:25:24+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-cartas",
+  "titulo": "Colecionáveis: Cartas",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização de cartas colecionáveis espalhadas pela região de Kelly County.",
+  "resumo_original": "All collectibles Cards LOCATIONS in GTA6!",
+  "passos": [
+   "Navegue até Kelly County no mapa.",
+   "Identifique os ícones de cartas no mapa do jogo.",
+   "Desloque-se até os pontos marcados para coletar as cartas."
+  ],
+  "locais": [
+   {
+    "nome": "Kelly County",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Vários pontos marcados com ícones de cartas espalhados pela área urbana e arredores."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que mostra apenas um mapa genérico com ícones, sem demonstrar a coleta real ou confirmar a veracidade do conteúdo como sendo do GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=o1RlZU5cGhk",
+    "autor": "GTA6_.Clipsz",
+    "titulo": "All collectibles Cards LOCATIONS in GTA6!",
+    "video_id": "o1RlZU5cGhk",
+    "imagem": "https://i.ytimg.com/vi/o1RlZU5cGhk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yjNwOcjCXoQ",
+    "autor": "RAWR",
+    "titulo": "HOW TO GET ALL COLLECTIBLE CARDS in GTA 6 FASTEST GLITCH!",
+    "video_id": "yjNwOcjCXoQ",
+    "imagem": "https://i.ytimg.com/vi/yjNwOcjCXoQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:54:44+00:00",
+  "atualizado": "2026-12-16T16:25:19+00:00",
+  "status": "aguardando"
+ },
+ {
   "id": "car-mclaren-nitrous",
   "titulo": "McLaren Nitrous",
   "categoria": "car",
@@ -12367,45 +12720,6 @@
   "criado": "2026-12-13T05:54:47+00:00",
   "atualizado": "2026-12-13T05:54:47+00:00",
   "status": "retido"
- },
- {
-  "id": "col-colecionaveis-cartas",
-  "titulo": "Colecionáveis: Cartas",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Localização de cartas colecionáveis espalhadas pela região de Kelly County.",
-  "resumo_original": "All collectibles Cards LOCATIONS in GTA6!",
-  "passos": [
-   "Navegue até Kelly County no mapa.",
-   "Identifique os ícones de cartas no mapa do jogo.",
-   "Desloque-se até os pontos marcados para coletar as cartas."
-  ],
-  "locais": [
-   {
-    "nome": "Kelly County",
-    "onde": "Mapa de Leonida",
-    "detalhe": "Vários pontos marcados com ícones de cartas espalhados pela área urbana e arredores."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "media",
-  "alerta": "O vídeo é um conteúdo curto (Shorts) que mostra apenas um mapa genérico com ícones, sem demonstrar a coleta real ou confirmar a veracidade do conteúdo como sendo do GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=o1RlZU5cGhk",
-    "autor": "GTA6_.Clipsz",
-    "titulo": "All collectibles Cards LOCATIONS in GTA6!",
-    "video_id": "o1RlZU5cGhk",
-    "imagem": "https://i.ytimg.com/vi/o1RlZU5cGhk/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-13T05:54:44+00:00",
-  "atualizado": "2026-12-13T05:54:44+00:00",
-  "status": "aguardando"
  },
  {
   "id": "col-esconderijo-anti-nivel-6",
