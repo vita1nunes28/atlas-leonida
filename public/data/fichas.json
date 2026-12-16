@@ -1,5 +1,329 @@
 [
  {
+  "id": "car-mclaren-nitrous",
+  "titulo": "McLaren Nitrous",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo de luxo supostamente localizado próximo à Starfish Island.",
+  "resumo_original": "McLaren Nitrous",
+  "passos": [
+   "Vá até a região mapeada próxima a Starfish Island e Waxman Island.",
+   "Procure pelo veículo na localização indicada pelo círculo vermelho no mapa."
+  ],
+  "locais": [
+   {
+    "nome": "Starfish Island",
+    "onde": "Vice City",
+    "detalhe": "Próximo à área de Starfish Island e Waxman Island, conforme mapa no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O GTA VI ainda não foi lançado. O vídeo utiliza conteúdo especulativo ou modificado, tratando-se provavelmente de um mapa falso ou conceito não oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QTM_cuP2jjI",
+    "autor": "Lobo Branco",
+    "titulo": "carros super luxuosos e suas localizações GTA VI #gta6",
+    "video_id": "QTM_cuP2jjI",
+    "imagem": "https://i.ytimg.com/vi/QTM_cuP2jjI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T12:38:37+00:00",
+  "atualizado": "2026-12-16T12:38:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-glitch-de-duplicacao-de-bolsas",
+  "titulo": "Glitch de Duplicação de Bolsas",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para realizar a duplicação de bolsas no jogo, conforme prometido pelo autor.",
+  "resumo_original": "O famoso glitch de duplicar bolsas no GTA 6 está funcionando novamente!",
+  "passos": [
+   "Assista ao vídeo para seguir o passo a passo demonstrado pelo autor."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista (clickbait) comum em canais de gaming, utilizando uma imagem de capa que não corresponde ao jogo GTA 6 (que ainda não foi lançado). Não há provas reais de um glitch funcional.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DzDJBSrl5Gw",
+    "autor": "Guedes Games",
+    "titulo": "GTA 6 - O GLITCH QUE TODO MUNDO GOSTA VOLTOU!",
+    "video_id": "DzDJBSrl5Gw",
+    "imagem": "https://i.ytimg.com/vi/DzDJBSrl5Gw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T12:38:28+00:00",
+  "atualizado": "2026-12-16T12:38:28+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-a-bancos-vault-banks",
+  "titulo": "Roubo a Bancos (Vault Banks)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Execução de roubos a bancos de grande porte focando na abertura de cofres.",
+  "resumo_original": "Big bank jobs including vault opening.",
+  "passos": [
+   "Faça o reconhecimento como cliente",
+   "Neutralize guardas e acesse a sala de segurança para códigos",
+   "Abra o cofre principal por último",
+   "Use o 'truque da bolsa' para carregar mais itens",
+   "Fuja e perca a perseguição policial"
+  ],
+  "locais": [
+   {
+    "nome": "Bancos com cofre",
+    "onde": "Leonida",
+    "detalhe": "Locais de grande porte identificados no guia"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 146600,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PE4T3fkriT8",
+    "autor": "BennyCentral",
+    "titulo": "60 Advanced Bank Robbery Tips GTA 6 Never Tells You",
+    "video_id": "PE4T3fkriT8",
+    "imagem": "https://i.ytimg.com/vi/PE4T3fkriT8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T12:38:09+00:00",
+  "atualizado": "2026-12-16T12:38:09+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-a-pequenos-bancos",
+  "titulo": "Roubo a Pequenos Bancos",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Assaltos a instituições financeiras menores com uso de dicas de segurança.",
+  "resumo_original": "Small bank robberies.",
+  "passos": [
+   "Pague a dica de segurança de US$ 5.000",
+   "Execute o assalto conforme o layout do banco"
+  ],
+  "locais": [
+   {
+    "nome": "Pequenos bancos",
+    "onde": "Leonida",
+    "detalhe": "Bancos menores"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 48600,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PE4T3fkriT8",
+    "autor": "BennyCentral",
+    "titulo": "60 Advanced Bank Robbery Tips GTA 6 Never Tells You",
+    "video_id": "PE4T3fkriT8",
+    "imagem": "https://i.ytimg.com/vi/PE4T3fkriT8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T12:38:09+00:00",
+  "atualizado": "2026-12-16T12:38:09+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-a-lojas-de-emprestimo",
+  "titulo": "Roubo a Lojas de Empréstimo",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Assaltos rápidos a lojas de empréstimo.",
+  "resumo_original": "Loan stores robberies.",
+  "passos": [
+   "Entre no estabelecimento",
+   "Subtraia o dinheiro disponível"
+  ],
+  "locais": [
+   {
+    "nome": "Lojas de empréstimo",
+    "onde": "Leonida",
+    "detalhe": "Lojas de crédito"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 15400,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PE4T3fkriT8",
+    "autor": "BennyCentral",
+    "titulo": "60 Advanced Bank Robbery Tips GTA 6 Never Tells You",
+    "video_id": "PE4T3fkriT8",
+    "imagem": "https://i.ytimg.com/vi/PE4T3fkriT8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T12:38:09+00:00",
+  "atualizado": "2026-12-16T12:38:09+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-dica-de-seguranca-van-de-valores",
+  "titulo": "Dica de Segurança: Van de Valores",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Dica paga para localizar vans de segurança que facilitam o roubo.",
+  "resumo_original": "Security van tip.",
+  "passos": [
+   "Pague US$ 10.000 pela informação da localização da van"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PE4T3fkriT8",
+    "autor": "BennyCentral",
+    "titulo": "60 Advanced Bank Robbery Tips GTA 6 Never Tells You",
+    "video_id": "PE4T3fkriT8",
+    "imagem": "https://i.ytimg.com/vi/PE4T3fkriT8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T12:38:09+00:00",
+  "atualizado": "2026-12-16T12:38:09+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-venda-de-notas-marcadas",
+  "titulo": "Venda de Notas Marcadas",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Localização de receptadores que aceitam dinheiro roubado pelo valor total.",
+  "resumo_original": "Fence that pays full value for marked bills.",
+  "passos": [
+   "Encontre o receptador (fence) específico",
+   "Venda as notas marcadas para obter o valor integral"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PE4T3fkriT8",
+    "autor": "BennyCentral",
+    "titulo": "60 Advanced Bank Robbery Tips GTA 6 Never Tells You",
+    "video_id": "PE4T3fkriT8",
+    "imagem": "https://i.ytimg.com/vi/PE4T3fkriT8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T12:38:09+00:00",
+  "atualizado": "2026-12-16T12:38:09+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-modificacao-de-armas",
+  "titulo": "Modificação de Armas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Otimize suas armas ajustando os atributos de dano, precisão, manuseio e alcance através das modificações disponíveis em lojas.",
+  "resumo_original": "How to mod weapons and understand stats (damage, accuracy, handling, range).",
+  "passos": [
+   "Acesse as lojas de armas no jogo",
+   "Escolha modificações como silenciadores, miras, canos e pentes",
+   "Observe como as barras de atributos reagem às alterações",
+   "Evite focar em variantes lendárias douradas se seus atributos base forem inferiores"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oEZpvNgoqnc",
+    "autor": "Arktix",
+    "titulo": "Best Weapons, EXACTLY How to Mod Them + How Weapon Stats REALLY Work - GTA 6",
+    "video_id": "oEZpvNgoqnc",
+    "imagem": "https://i.ytimg.com/vi/oEZpvNgoqnc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T12:38:03+00:00",
+  "atualizado": "2026-12-16T12:38:03+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-armamento-recomendado",
+  "titulo": "Armamento Recomendado",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Utilize o arsenal recomendado para Jason e Lucia, focando em rifles, escopetas e metralhadoras específicas listadas.",
+  "resumo_original": "Best weapons in every class including Duke 1922, Girardi ES9, Wortham W-10, Zhang Wu Type 9, etc.",
+  "passos": [
+   "Adquira a Duke 1922",
+   "Adquira a Girardi ES9",
+   "Adquira a Wortham W-10",
+   "Adquira a Zhang Wu Type 9",
+   "Adquira as Vom Feuer VF5 e VF5C",
+   "Adquira a escopeta Girardi AZ1200",
+   "Adquira o rifle de assalto Duke 556",
+   "Adquira o rifle tático Wortham W-14",
+   "Adquira os snipers Fairview FF-SR e FF-50",
+   "Adquira a metralhadora ADB M350",
+   "Adquira o lançador Hillinger Boomer"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oEZpvNgoqnc",
+    "autor": "Arktix",
+    "titulo": "Best Weapons, EXACTLY How to Mod Them + How Weapon Stats REALLY Work - GTA 6",
+    "video_id": "oEZpvNgoqnc",
+    "imagem": "https://i.ytimg.com/vi/oEZpvNgoqnc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T12:38:03+00:00",
+  "atualizado": "2026-12-16T12:38:03+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "car-willard-transient",
   "titulo": "Willard Transient",
   "categoria": "car",
