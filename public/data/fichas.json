@@ -1,5 +1,570 @@
 [
  {
+  "id": "heist-suposto-glitch-de-dinheiro-infinito",
+  "titulo": "Suposto Glitch de Dinheiro Infinito",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Vídeo sensacionalista que promete um método para dinheiro infinito no GTA 6, utilizando imagens de bolsas de dinheiro e um caminhão-forte.",
+  "resumo_original": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / El TRUCO mas FACIL para conseguir DINERO en GTA VI",
+  "passos": [
+   "Nenhum passo é fornecido no conteúdo do vídeo ou na descrição."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 987654321098,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de clickbait que utiliza imagens genéricas e montagens para atrair visualizações. Não há instruções reais, prova de jogo ou método aplicável, tratando-se de desinformação.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-eVLkt7hYgc",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / El TRUCO mas FACIL para conseguir DINERO en GTA VI",
+    "video_id": "-eVLkt7hYgc",
+    "imagem": "https://i.ytimg.com/vi/-eVLkt7hYgc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=h_Bd67oYLwI",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / $2,400,00 MILLONES en POCOS MINUTOS/ Dinero FACIL GTA VI",
+    "video_id": "h_Bd67oYLwI",
+    "imagem": "https://i.ytimg.com/vi/h_Bd67oYLwI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T01:17:39+00:00",
+  "atualizado": "2026-12-16T00:54:58+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-carros-secretos-hot-wheels",
+  "titulo": "Carros secretos Hot Wheels",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo alega a existência de 7 carros inspirados na marca Hot Wheels escondidos no jogo.",
+  "resumo_original": "Os 7 carros secretos da HOT WHEELS no GTA 6",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de clickbait/especulação. Não apresenta provas reais, localizações ou métodos para encontrar qualquer veículo, utilizando apenas imagens genéricas ou modificadas para atrair cliques.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=M0_gaJwxJ1I",
+    "autor": "Jaquix Games",
+    "titulo": "Os 7 carros secretos da HOT WHEELS no GTA 6 #shorts",
+    "video_id": "M0_gaJwxJ1I",
+    "imagem": "https://i.ytimg.com/vi/M0_gaJwxJ1I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T00:54:43+00:00",
+  "atualizado": "2026-12-16T00:54:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-tsunami-zorrusso-blindado",
+  "titulo": "Tsunami Zorrusso (Blindado)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo blindado raro encontrado em uma mansão privada.",
+  "resumo_original": "O Tsunami Zorrusso é um dos três carros à prova de bala do GTA 6.",
+  "passos": [
+   "Obtenha o item Key Cloner (disponível a partir do capítulo 3).",
+   "Vá até a mansão em Peacock Estates (Palladia Lane).",
+   "Utilize o Key Cloner para acessar a garagem.",
+   "Realize o registro na Pay 'n' Spray pelo custo de US$ 87.400."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Peacock Estates",
+    "onde": "Palladia Lane",
+    "detalhe": "Dentro da garagem da propriedade."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Depende do progresso na história (recomendado pós-capítulo 4)",
+  "ganho": 87400,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo cita fontes externas e utiliza narração por IA e imagens de terceiros; a confirmação da mecânica de blindagem no jogo final é incerta e baseada em boatos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AuYUUaSPuII",
+    "autor": "YouVCityGaming",
+    "titulo": "GTA 6: onde achar o carro BLINDADO Tsunami Zorrusso",
+    "video_id": "AuYUUaSPuII",
+    "imagem": "https://i.ytimg.com/vi/AuYUUaSPuII/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T00:54:36+00:00",
+  "atualizado": "2026-12-16T00:54:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-harley-davidson-estilo-bobber",
+  "titulo": "Harley-Davidson (Estilo Bobber)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Uma moto rara e exclusiva no estilo Bobber, com alta velocidade e ótima dirigibilidade.",
+  "resumo_original": "Essa Harley-Davidson é uma das motos mais raras de GTA 6",
+  "passos": [
+   "Vá até o local indicado ao lado de uma pequena cabana.",
+   "Conclua o capítulo 4 da campanha para conseguir clonar a chave e registrar o veículo no seu nome, devido ao rastreador avançado."
+  ],
+  "locais": [
+   {
+    "nome": "Cabana escondida",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Ao lado de uma pequena cabana (localização exata não especificada no vídeo)."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo que ainda não foi lançado. Não há evidências concretas de que este veículo ou mecânica de 'clonar chave após capítulo 4' existam no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5W5-p_wrQU8",
+    "autor": "Top Mods BR",
+    "titulo": "A MOTO MAIS RARA do GTA 6 está AQUI! #gta6 #gta #shorts",
+    "video_id": "5W5-p_wrQU8",
+    "imagem": "https://i.ytimg.com/vi/5W5-p_wrQU8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T00:54:32+00:00",
+  "atualizado": "2026-12-16T00:54:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-zorrusso-tsunami",
+  "titulo": "Zorrusso Tsunami",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Supercarro blindado com nitro, capaz de resistir a disparos policiais.",
+  "resumo_original": "o Zorrusso Tsunami, que a polícia descarrega a arma e a vida nem se mexe, e ainda tem NITRO.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo apresenta conteúdo sensacionalista típico de clickbait sobre GTA 6, não oferecendo provas concretas da existência ou localização deste veículo no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MDtDrqe5anQ",
+    "autor": "Azor - Getearia",
+    "titulo": "Como PEGAR o SUPERCARRO BLINDADO mais RÁPIDO do GTA 6 SEM CLONADOR",
+    "video_id": "MDtDrqe5anQ",
+    "imagem": "https://i.ytimg.com/vi/MDtDrqe5anQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T00:54:27+00:00",
+  "atualizado": "2026-12-16T00:54:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-cofre-com-dinheiro",
+  "titulo": "Cofre com dinheiro",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Cofre contendo mais de $10.000, acessível com a senha 9256.",
+  "resumo_original": "um cofre com a senha 9256, mais de $10 mil",
+  "passos": [
+   "Utilize a senha 9256 para abrir o cofre."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 10000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação não verificável; conteúdo sensacionalista sem demonstração de localização no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MDtDrqe5anQ",
+    "autor": "Azor - Getearia",
+    "titulo": "Como PEGAR o SUPERCARRO BLINDADO mais RÁPIDO do GTA 6 SEM CLONADOR",
+    "video_id": "MDtDrqe5anQ",
+    "imagem": "https://i.ytimg.com/vi/MDtDrqe5anQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T00:54:27+00:00",
+  "atualizado": "2026-12-16T00:54:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-camionete-com-guincho",
+  "titulo": "Camionete com Guincho",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo utilitário com guincho disponível para venda ou entrega pelo valor de $17.105.",
+  "resumo_original": "uma camionete com guincho que vale $17.105.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 17105,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação não verificável; conteúdo sensacionalista sem demonstração de localização no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MDtDrqe5anQ",
+    "autor": "Azor - Getearia",
+    "titulo": "Como PEGAR o SUPERCARRO BLINDADO mais RÁPIDO do GTA 6 SEM CLONADOR",
+    "video_id": "MDtDrqe5anQ",
+    "imagem": "https://i.ytimg.com/vi/MDtDrqe5anQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T00:54:27+00:00",
+  "atualizado": "2026-12-16T00:54:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-carta-de-ouro",
+  "titulo": "Carta de Ouro",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Item colecionável localizado no mesmo bairro do carro Zorrusso Tsunami.",
+  "resumo_original": "no bairro dele, uma carta de OURO.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação não verificável; conteúdo sensacionalista sem demonstração de localização no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MDtDrqe5anQ",
+    "autor": "Azor - Getearia",
+    "titulo": "Como PEGAR o SUPERCARRO BLINDADO mais RÁPIDO do GTA 6 SEM CLONADOR",
+    "video_id": "MDtDrqe5anQ",
+    "imagem": "https://i.ytimg.com/vi/MDtDrqe5anQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T00:54:27+00:00",
+  "atualizado": "2026-12-16T00:54:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-porsche-911-gt3",
+  "titulo": "Porsche 911 GT3",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Supercarro raro que pode ser desbloqueado gratuitamente através de competições em um autódromo.",
+  "resumo_original": "Porsche 911 GT3, supercarro raro que pode ser desbloqueado gratuitamente ao vencer corridas.",
+  "passos": [
+   "Vá até o autódromo presente no jogo.",
+   "Avance nas competições até desbloquear as corridas de supercarros.",
+   "Encontre o veículo, registre-o em seu nome e leve-o para tunar."
+  ],
+  "locais": [
+   {
+    "nome": "Autódromo",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Local onde ocorrem as competições necessárias para desbloquear o carro."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se trata de um conteúdo de 'modding' ou clickbait, dado que o Porsche 911 GT3 não é um veículo oficial da franquia GTA devido a direitos autorais e o GTA 6 ainda não foi lançado para jogadores explorarem esse tipo de conteúdo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PCubCnnex2k",
+    "autor": "Top Mods BR",
+    "titulo": "O MELHOR CARRO RARO que Já Encontrei em GTA 6!",
+    "video_id": "PCubCnnex2k",
+    "imagem": "https://i.ytimg.com/vi/PCubCnnex2k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T00:54:21+00:00",
+  "atualizado": "2026-12-16T00:54:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-desert-eagle-lendaria",
+  "titulo": "Desert Eagle Lendária",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização de uma suposta arma rara Desert Eagle.",
+  "resumo_original": "Legendary Deagle location.",
+  "passos": [
+   "Vá até o local indicado no mapa no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Local desconhecido",
+    "onde": "Sul de Kelly County",
+    "detalhe": "Ponto marcado no mapa exibido no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens genéricas de mapa que não confirmam a existência de armas ou carros raros no GTA 6, tratando-se de conteúdo especulativo ou clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TBoI4fT6kIA",
+    "autor": "Tsamm",
+    "titulo": "RARE Desert Eagle and Car locations in GTA 6 #gta6 #gtavi #gta #grandtheftauto6 #grandtheftautovi",
+    "video_id": "TBoI4fT6kIA",
+    "imagem": "https://i.ytimg.com/vi/TBoI4fT6kIA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=i2MwkRyu2VE",
+    "autor": "vitucabra",
+    "titulo": "GARAGEM SECRETA com CARRO RARO e DESERT EAGLE no GTA 6! 🔥",
+    "video_id": "i2MwkRyu2VE",
+    "imagem": "https://i.ytimg.com/vi/i2MwkRyu2VE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T01:33:58+00:00",
+  "atualizado": "2026-12-16T00:54:15+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-garagem-secreta-e-carro-raro",
+  "titulo": "Garagem Secreta e Carro Raro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Garagem escondida contendo um carro raro com nitro e sem rastreador, acessível via código.",
+  "resumo_original": "garagem escondida que esconde um carro raro, equipado com nitro e sem rastreador",
+  "passos": [
+   "Utilize o código 120113 no painel da garagem localizada próxima à prisão."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem Secreta",
+    "onde": "Próximo à prisão estadual de Leonida",
+    "detalhe": "Acesso via código 120113"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de rede social que utiliza clickbait comum para GTA 6, jogo que ainda não foi lançado. Não há provas concretas no vídeo de que este local exista no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=i2MwkRyu2VE",
+    "autor": "vitucabra",
+    "titulo": "GARAGEM SECRETA com CARRO RARO e DESERT EAGLE no GTA 6! 🔥",
+    "video_id": "i2MwkRyu2VE",
+    "imagem": "https://i.ytimg.com/vi/i2MwkRyu2VE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T00:54:15+00:00",
+  "atualizado": "2026-12-16T00:54:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-dinheiro-escondido",
+  "titulo": "Dinheiro Escondido",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Quantidade de dinheiro escondida na mesma localização da garagem secreta.",
+  "resumo_original": "dinheiro escondido nessa localização",
+  "passos": [
+   "Explore a área da garagem secreta próxima à prisão estadual para encontrar o dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Local da Garagem Secreta",
+    "onde": "Próximo à prisão estadual de Leonida",
+    "detalhe": "Dinheiro escondido no local"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de rede social que utiliza clickbait comum para GTA 6, jogo que ainda não foi lançado. Não há provas concretas no vídeo de que este local exista no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=i2MwkRyu2VE",
+    "autor": "vitucabra",
+    "titulo": "GARAGEM SECRETA com CARRO RARO e DESERT EAGLE no GTA 6! 🔥",
+    "video_id": "i2MwkRyu2VE",
+    "imagem": "https://i.ytimg.com/vi/i2MwkRyu2VE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T00:54:15+00:00",
+  "atualizado": "2026-12-16T00:54:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-exploit-de-fuga-policial-pos-roubo",
+  "titulo": "Exploit de Fuga Policial pós-roubo",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para evadir a polícia instantaneamente após completar um roubo.",
+  "resumo_original": "Easily escape the cops right away after a heist without getting chased.",
+  "passos": [
+   "Complete o roubo",
+   "Utilize o método do vídeo para evitar perseguição"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista (clickbait) que não apresenta demonstração real de gameplay do GTA 6, apenas usa imagens promocionais estáticas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_fziaJintas",
+    "autor": "Dombucha Gaming",
+    "titulo": "How to INSTANTLY Escape the Police After a Heist - GTA 6",
+    "video_id": "_fziaJintas",
+    "imagem": "https://i.ytimg.com/vi/_fziaJintas/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T00:54:11+00:00",
+  "atualizado": "2026-12-16T00:54:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-localizacao-de-armas-lendarias",
+  "titulo": "Localização de Armas Lendárias",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Vídeo alega mostrar a localização de uma arma lendária secreta no jogo.",
+  "resumo_original": "GTA 6- Secret Weapon Location",
+  "passos": [
+   "Vá até o local indicado no vídeo, que aparenta ser uma estrutura metálica submersa ou um naufrágio próximo à costa."
+  ],
+  "locais": [
+   {
+    "nome": "Estrutura metálica naufragada",
+    "onde": "Litoral",
+    "detalhe": "Estrutura enferrujada parcialmente submersa na água."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de estilo 'clickbait' que utiliza o título e a miniatura para atrair cliques. Não há informações geográficas, nomes de cidades ou métodos reais para encontrar essas armas no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HFZI0Ft4a2s",
+    "autor": "warren",
+    "titulo": "SECRET Legendary Gun Locations in GTA 6 ✅",
+    "video_id": "HFZI0Ft4a2s",
+    "imagem": "https://i.ytimg.com/vi/HFZI0Ft4a2s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=E4UoyWQkbes",
+    "autor": "Hydro Foam",
+    "titulo": "GTA 6- Secret Weapon Location #gta6 #shorts",
+    "video_id": "E4UoyWQkbes",
+    "imagem": "https://i.ytimg.com/vi/E4UoyWQkbes/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T20:49:05+00:00",
+  "atualizado": "2026-12-16T00:54:05+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-bloodbath-phoenix",
+  "titulo": "Bloodbath Phoenix",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um muscle car customizado raro e temático, presente no estado de Leonida.",
+  "resumo_original": "Rare custom muscle car hidden across Leonida.",
+  "passos": [
+   "Procure pelo veículo em áreas de Leonida."
+  ],
+  "locais": [
+   {
+    "nome": "Euroform Automotive",
+    "onde": "",
+    "detalhe": "O veículo é visto estacionado em frente a este local na imagem."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo menciona a existência de 5 carros secretos, mas apenas o Bloodbath Phoenix é claramente identificado e localizado na imagem da oficina Euroform.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pafCguyToqc",
+    "autor": "TheGTALobby",
+    "titulo": "How to Find 5 SECRET Muscle Cars in GTA 6",
+    "video_id": "pafCguyToqc",
+    "imagem": "https://i.ytimg.com/vi/pafCguyToqc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T00:54:01+00:00",
+  "atualizado": "2026-12-16T00:54:01+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-glitch-de-cartas-colecionaveis",
+  "titulo": "Glitch de Cartas Colecionáveis",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "O vídeo promete um método de glitch para conseguir cartas colecionáveis de forma rápida e ilimitada no GTA 6.",
+  "resumo_original": "The Fastest Way to Get ALL COLLECTIBLE CARDS in GTA 6 (GLITCH)",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; não há conteúdo, explicação de método ou demonstração de gameplay real de GTA 6. Trata-se de um canal de notícias e especulações sem prova visual.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mf4i9X_3y-Q",
+    "autor": "AIMSKE",
+    "titulo": "The Fastest Way to Get ALL COLLECTIBLE CARDS in GTA 6 (GLITCH)",
+    "video_id": "mf4i9X_3y-Q",
+    "imagem": "https://i.ytimg.com/vi/mf4i9X_3y-Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T00:53:55+00:00",
+  "atualizado": "2026-12-16T00:53:55+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-bug-do-cofre-infinito-no-banco-lombank",
   "titulo": "Bug do Cofre Infinito no Banco Lombank",
   "categoria": "heist",
@@ -11000,37 +11565,6 @@
   "criado": "2026-12-13T01:17:45+00:00",
   "atualizado": "2026-12-13T01:17:45+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-suposto-glitch-de-dinheiro-infinito",
-  "titulo": "Suposto Glitch de Dinheiro Infinito",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Vídeo sensacionalista que promete um método para dinheiro infinito no GTA 6, utilizando imagens de bolsas de dinheiro e um caminhão-forte.",
-  "resumo_original": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / El TRUCO mas FACIL para conseguir DINERO en GTA VI",
-  "passos": [
-   "Nenhum passo é fornecido no conteúdo do vídeo ou na descrição."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 987654321098,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo de clickbait que utiliza imagens genéricas e montagens para atrair visualizações. Não há instruções reais, prova de jogo ou método aplicável, tratando-se de desinformação.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-eVLkt7hYgc",
-    "autor": "VEENDETTA",
-    "titulo": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / El TRUCO mas FACIL para conseguir DINERO en GTA VI",
-    "video_id": "-eVLkt7hYgc",
-    "imagem": "https://i.ytimg.com/vi/-eVLkt7hYgc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-13T01:17:39+00:00",
-  "atualizado": "2026-12-13T01:17:39+00:00",
-  "status": "retido"
  },
  {
   "id": "car-carro-raro-poder-rosa",
@@ -25585,41 +26119,6 @@
   "criado": "2026-12-07T20:49:12+00:00",
   "atualizado": "2026-12-07T20:49:12+00:00",
   "status": "confirmado"
- },
- {
-  "id": "gun-localizacao-de-armas-lendarias",
-  "titulo": "Localização de Armas Lendárias",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "O vídeo alega mostrar localizações de armas raras em um container, mas não fornece detalhes geográficos específicos no mapa de Leonida.",
-  "resumo_original": "SECRET Legendary Gun Locations in GTA 6",
-  "passos": [],
-  "locais": [
-   {
-    "nome": "Container de Armas",
-    "onde": "Não especificado",
-    "detalhe": "Um container aberto contendo prateleiras com armas exibidas."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo genérico de estilo 'clickbait' que utiliza o título e a miniatura para atrair cliques. Não há informações geográficas, nomes de cidades ou métodos reais para encontrar essas armas no jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=HFZI0Ft4a2s",
-    "autor": "warren",
-    "titulo": "SECRET Legendary Gun Locations in GTA 6 ✅",
-    "video_id": "HFZI0Ft4a2s",
-    "imagem": "https://i.ytimg.com/vi/HFZI0Ft4a2s/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-07T20:49:05+00:00",
-  "atualizado": "2026-12-07T20:49:05+00:00",
-  "status": "retido"
  },
  {
   "id": "heist-roubo-de-joias-no-cofre",
@@ -40349,43 +40848,6 @@
   ],
   "criado": "2026-12-02T01:34:09+00:00",
   "atualizado": "2026-12-02T01:34:09+00:00",
-  "status": "retido"
- },
- {
-  "id": "gun-desert-eagle-lendaria",
-  "titulo": "Desert Eagle Lendária",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Localização de uma suposta arma rara Desert Eagle.",
-  "resumo_original": "Legendary Deagle location.",
-  "passos": [
-   "Vá até o local indicado no mapa no vídeo."
-  ],
-  "locais": [
-   {
-    "nome": "Local desconhecido",
-    "onde": "Sul de Kelly County",
-    "detalhe": "Ponto marcado no mapa exibido no vídeo"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo utiliza imagens genéricas de mapa que não confirmam a existência de armas ou carros raros no GTA 6, tratando-se de conteúdo especulativo ou clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=TBoI4fT6kIA",
-    "autor": "Tsamm",
-    "titulo": "RARE Desert Eagle and Car locations in GTA 6 #gta6 #gtavi #gta #grandtheftauto6 #grandtheftautovi",
-    "video_id": "TBoI4fT6kIA",
-    "imagem": "https://i.ytimg.com/vi/TBoI4fT6kIA/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-02T01:33:58+00:00",
-  "atualizado": "2026-12-02T01:33:58+00:00",
   "status": "retido"
  },
  {
