@@ -1,5 +1,1068 @@
 [
  {
+  "id": "col-loteria-de-leonida-leonida-lottery",
+  "titulo": "Loteria de Leonida (Leonida Lottery)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Kiosques da loteria estadual de Leonida encontrados em estabelecimentos comerciais.",
+  "resumo_original": "Leonida Lottery is the lottery of the State of Leonida due to appear in Grand Theft Auto VI.",
+  "passos": [
+   "Procure pelos quiosques da loteria dentro de postos de gasolina ou lojas de conveniência."
+  ],
+  "locais": [
+   {
+    "nome": "Posto de Gasolina",
+    "onde": "Estado de Leonida",
+    "detalhe": "Quiosque de bilhetes visto no primeiro trailer (0:47)."
+   },
+   {
+    "nome": "Loja de conveniência/Mercado",
+    "onde": "Estado de Leonida",
+    "detalhe": "Quiosque de bilhetes visto no segundo trailer (0:42)."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Leonida_Lottery",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Leonida Lottery",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-17T08:41:40+00:00",
+  "atualizado": "2026-12-17T08:41:40+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-galpao-abandonado-em-la-perle",
+  "titulo": "Galpão Abandonado em La Perle",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um armazém abandonado que serve como instalação artística, mencionado como local de interesse em GTA VI.",
+  "resumo_original": "Another abandoned warehouse used as an art installation, due to appear in Grand Theft Auto VI.",
+  "passos": [
+   "Explore a área de La Perle para encontrar o armazém."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém Abandonado de La Perle",
+    "onde": "La Perle",
+    "detalhe": "Local descrito como instalação de arte abandonada."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "A fonte menciona o local como um paralelo a um prédio de GTA IV; a confirmação depende da exploração in-game.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Paint_One_Building",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Paint One Building",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-17T08:41:36+00:00",
+  "atualizado": "2026-12-17T08:41:36+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-carro-mais-rapido-de-gta-6",
+  "titulo": "Carro mais rápido de GTA 6",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "O vídeo promete mostrar a localização exata do carro com a maior velocidade máxima no jogo.",
+  "resumo_original": "O CARRO MAIS RÁPIDO DO GTA 6! (Localização Exata)",
+  "passos": [
+   "Assista ao vídeo para identificar a localização visualizada em Vice City."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Vice City",
+    "detalhe": "Localização exata não revelada no texto, apenas no conteúdo visual do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de rede social tipo 'clickbait'. Não há detalhes textuais sobre o modelo do veículo ou coordenadas, e como o GTA 6 ainda não foi lançado, o vídeo trata-se de especulação ou material de divulgação não confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IhsDlV8fwbM",
+    "autor": "Yami Bruno",
+    "titulo": "O CARRO MAIS RÁPIDO DO GTA 6! (Localização Exata)",
+    "video_id": "IhsDlV8fwbM",
+    "imagem": "https://i.ytimg.com/vi/IhsDlV8fwbM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Lfhhr-DeuxI",
+    "autor": "oLouva",
+    "titulo": "Como pegar o CARRO mais RÁPIDO de GTA VI… #gtavi #trending #rockstargames",
+    "video_id": "Lfhhr-DeuxI",
+    "imagem": "https://i.ytimg.com/vi/Lfhhr-DeuxI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:30:04+00:00",
+  "atualizado": "2026-12-17T08:41:22+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-carro-do-brian-referencia-velozes-e-furiosos",
+  "titulo": "Carro do Brian (referência Velozes e Furiosos)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo inspirado no carro de Brian O'Conner de Velozes e Furiosos, disponível no GTA 6.",
+  "resumo_original": "Veículo inspirado no carro de Brian O'Conner de Velozes e Furiosos, disponível no GTA 6.",
+  "passos": [
+   "Assista ao vídeo completo no canal Guardião ST Games para ver a localização e o passo a passo de como conseguir o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Não informado",
+    "onde": "",
+    "detalhe": "A localização exata não foi revelada no vídeo curto."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo promocional que redireciona para um canal externo; não apresenta a localização real nem prova concreta da existência do veículo no jogo base, podendo ser um mod ou clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ipjzyhZ1qnE",
+    "autor": "Guardião ST Games ",
+    "titulo": "🚗🔥 GTA 6: ENCONTRE O CARRO DO BRIAN! LOCALIZAÇÃO E COMO PEGAR! 😱",
+    "video_id": "ipjzyhZ1qnE",
+    "imagem": "https://i.ytimg.com/vi/ipjzyhZ1qnE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:41:17+00:00",
+  "atualizado": "2026-12-17T08:41:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-gauntlet-blindado",
+  "titulo": "Gauntlet Blindado",
+  "categoria": "car",
+  "regiao": "Ambrosia",
+  "resumo": "Versão blindada do Gauntlet encontrada na Hog Stars.",
+  "resumo_original": "O Gauntlet blindado fica na Hog Stars, em Ambrosia.",
+  "passos": [
+   "Dirija até a localidade de Ambrosia.",
+   "Encontre o veículo dentro da Hog Stars."
+  ],
+  "locais": [
+   {
+    "nome": "Hog Stars",
+    "onde": "Ambrosia",
+    "detalhe": "Localização do Gauntlet blindado."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Sem detalhes sobre localização ou método de obtenção fornecidos pela fonte.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3qrYWjBXkPY",
+    "autor": "Galoni Joga",
+    "titulo": "VOCÊ NÃO TERÁ OUTRA CHANCE para pegar esses CARROS RAROS em GTA 6",
+    "video_id": "3qrYWjBXkPY",
+    "imagem": "https://i.ytimg.com/vi/3qrYWjBXkPY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TWzx1Y4mW6I",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: os 5 melhores carros e onde achar (Thrax sem rastreador)",
+    "video_id": "TWzx1Y4mW6I",
+    "imagem": "https://i.ytimg.com/vi/TWzx1Y4mW6I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T16:56:29+00:00",
+  "atualizado": "2026-12-17T08:41:13+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-emancipator-stallion",
+  "titulo": "Emancipator Stallion",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo guardado em uma garagem secreta acessível por código.",
+  "resumo_original": "E na garagem secreta, com o código 120113, está o Emancipator Stallion.",
+  "passos": [
+   "Localize a garagem secreta.",
+   "Insira o código 120113 no painel de acesso."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem secreta",
+    "onde": "",
+    "detalhe": "Requer o código 120113 para abrir."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo sobre GTA 6 sem evidências concretas ou gameplay verificável.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WH6vDjo-wpc",
+    "autor": "Digital Car Addict",
+    "titulo": "GTA 6 - All BULLETPROOF Cars & Locations!",
+    "video_id": "WH6vDjo-wpc",
+    "imagem": "https://i.ytimg.com/vi/WH6vDjo-wpc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TWzx1Y4mW6I",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: os 5 melhores carros e onde achar (Thrax sem rastreador)",
+    "video_id": "TWzx1Y4mW6I",
+    "imagem": "https://i.ytimg.com/vi/TWzx1Y4mW6I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T16:56:11+00:00",
+  "atualizado": "2026-12-17T08:41:13+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-thrax-de-andrew-node",
+  "titulo": "Thrax de Andrew Node",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Carro Thrax sem rastreador localizado em Starfish Island.",
+  "resumo_original": "O Thrax do Andrew Node fica em Starfish Island, sem rastreador; registrar custa US$ 70 mil.",
+  "passos": [
+   "Vá até Starfish Island.",
+   "Localize o carro e prepare-se para o custo de registro."
+  ],
+  "locais": [
+   {
+    "nome": "Starfish Island",
+    "onde": "Vice City",
+    "detalhe": "Local onde o Thrax está estacionado sem rastreador."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TWzx1Y4mW6I",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: os 5 melhores carros e onde achar (Thrax sem rastreador)",
+    "video_id": "TWzx1Y4mW6I",
+    "imagem": "https://i.ytimg.com/vi/TWzx1Y4mW6I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:41:13+00:00",
+  "atualizado": "2026-12-17T08:41:13+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-tempesta",
+  "titulo": "Tempesta",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro obtido como recompensa ao concluir a lista do Randy.",
+  "resumo_original": "A Tempesta é o prêmio final da lista do Randy.",
+  "passos": [
+   "Complete a lista de solicitações do personagem Randy."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TWzx1Y4mW6I",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: os 5 melhores carros e onde achar (Thrax sem rastreador)",
+    "video_id": "TWzx1Y4mW6I",
+    "imagem": "https://i.ytimg.com/vi/TWzx1Y4mW6I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:41:13+00:00",
+  "atualizado": "2026-12-17T08:41:13+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-itali-rsx",
+  "titulo": "Itali RSX",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro esportivo localizado dentro de uma garagem na zona norte de Vespucci.",
+  "resumo_original": "O Itali RSX aparece numa garagem no norte de Vespucci.",
+  "passos": [
+   "Vá até a região norte de Vespucci.",
+   "Procure pela garagem especificada."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem no norte de Vespucci",
+    "onde": "Norte de Vespucci",
+    "detalhe": "Local onde o veículo está guardado."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TWzx1Y4mW6I",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: os 5 melhores carros e onde achar (Thrax sem rastreador)",
+    "video_id": "TWzx1Y4mW6I",
+    "imagem": "https://i.ytimg.com/vi/TWzx1Y4mW6I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:41:13+00:00",
+  "atualizado": "2026-12-17T08:41:13+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-delorean-bttf",
+  "titulo": "Delorean (BTTF)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo estilo De Volta para o Futuro, listado como um carro raro e secreto.",
+  "resumo_original": "Back to the Future-style car, listed as a rare and secret vehicle.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Não especificado",
+    "detalhe": "O vídeo não fornece localização ou método de obtenção."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; apesar de listar nomes de carros na capa, não há provas reais de jogabilidade ou localizações de GTA 6 confirmadas para esses veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pQmpRWjRJhE",
+    "autor": "KingAlexHD",
+    "titulo": "How to Get ALL RARE & SECRET Cars in GTA 6! (Back to the Future Car Location)",
+    "video_id": "pQmpRWjRJhE",
+    "imagem": "https://i.ytimg.com/vi/pQmpRWjRJhE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:41:06+00:00",
+  "atualizado": "2026-12-17T08:41:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-diamond-jubilee",
+  "titulo": "Diamond Jubilee",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de luxo listado como raro.",
+  "resumo_original": "Luxury vehicle listed as rare.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Não especificado",
+    "detalhe": "O vídeo não fornece localização ou método de obtenção."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; apesar de listar nomes de carros na capa, não há provas reais de jogabilidade ou localizações de GTA 6 confirmadas para esses veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pQmpRWjRJhE",
+    "autor": "KingAlexHD",
+    "titulo": "How to Get ALL RARE & SECRET Cars in GTA 6! (Back to the Future Car Location)",
+    "video_id": "pQmpRWjRJhE",
+    "imagem": "https://i.ytimg.com/vi/pQmpRWjRJhE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:41:06+00:00",
+  "atualizado": "2026-12-17T08:41:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-comet-s2-cabrio",
+  "titulo": "Comet S2 Cabrio",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro esportivo listado como raro.",
+  "resumo_original": "Sports car listed as rare.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Não especificado",
+    "detalhe": "O vídeo não fornece localização ou método de obtenção."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; apesar de listar nomes de carros na capa, não há provas reais de jogabilidade ou localizações de GTA 6 confirmadas para esses veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pQmpRWjRJhE",
+    "autor": "KingAlexHD",
+    "titulo": "How to Get ALL RARE & SECRET Cars in GTA 6! (Back to the Future Car Location)",
+    "video_id": "pQmpRWjRJhE",
+    "imagem": "https://i.ytimg.com/vi/pQmpRWjRJhE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:41:06+00:00",
+  "atualizado": "2026-12-17T08:41:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-canis-mesa",
+  "titulo": "Canis Mesa",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "SUV customizado listado como raro.",
+  "resumo_original": "Custom SUV listed as rare.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Não especificado",
+    "detalhe": "O vídeo não fornece localização ou método de obtenção."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; apesar de listar nomes de carros na capa, não há provas reais de jogabilidade ou localizações de GTA 6 confirmadas para esses veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pQmpRWjRJhE",
+    "autor": "KingAlexHD",
+    "titulo": "How to Get ALL RARE & SECRET Cars in GTA 6! (Back to the Future Car Location)",
+    "video_id": "pQmpRWjRJhE",
+    "imagem": "https://i.ytimg.com/vi/pQmpRWjRJhE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:41:06+00:00",
+  "atualizado": "2026-12-17T08:41:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-69-gauntlet-custom",
+  "titulo": "'69 Gauntlet Custom",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro estilo muscle car de Velozes e Furiosos.",
+  "resumo_original": "Muscle car featured as Fast and Furious style.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Não especificado",
+    "detalhe": "O vídeo não fornece localização ou método de obtenção."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; apesar de listar nomes de carros na capa, não há provas reais de jogabilidade ou localizações de GTA 6 confirmadas para esses veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pQmpRWjRJhE",
+    "autor": "KingAlexHD",
+    "titulo": "How to Get ALL RARE & SECRET Cars in GTA 6! (Back to the Future Car Location)",
+    "video_id": "pQmpRWjRJhE",
+    "imagem": "https://i.ytimg.com/vi/pQmpRWjRJhE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:41:06+00:00",
+  "atualizado": "2026-12-17T08:41:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-red-queen-dubsta",
+  "titulo": "Red Queen Dubsta",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo SUV listado como raro.",
+  "resumo_original": "SUV listed as rare.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Não especificado",
+    "detalhe": "O vídeo não fornece localização ou método de obtenção."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; apesar de listar nomes de carros na capa, não há provas reais de jogabilidade ou localizações de GTA 6 confirmadas para esses veículos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pQmpRWjRJhE",
+    "autor": "KingAlexHD",
+    "titulo": "How to Get ALL RARE & SECRET Cars in GTA 6! (Back to the Future Car Location)",
+    "video_id": "pQmpRWjRJhE",
+    "imagem": "https://i.ytimg.com/vi/pQmpRWjRJhE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:41:06+00:00",
+  "atualizado": "2026-12-17T08:41:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-banco-do-cartel",
+  "titulo": "Assalto ao Banco do Cartel",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Roubo de alto valor no Banco do Cartel visando um lucro de $10 milhões e a sobrevivência de toda a equipe.",
+  "resumo_original": "Perfect Cartel Heist for $10 million and crew survival.",
+  "passos": [
+   "Realizar missões de preparação essenciais",
+   "Completar os objetivos das 3 torres de celular",
+   "Praticar a abertura do cofre",
+   "Coletar o valor máximo no cofre",
+   "Garantir a sobrevivência de toda a equipe"
+  ],
+  "locais": [
+   {
+    "nome": "Cartel Bank",
+    "onde": "",
+    "detalhe": "Banco do Cartel"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um jogo ainda não lançado (GTA VI), portanto, as informações são baseadas em especulações ou vazamentos não confirmados pela Rockstar Games.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yLtdhLPMR5I",
+    "autor": "UncDubs Gaming",
+    "titulo": "GTA 6: How to Pull Off the PERFECT Cartel Heist! ($10 MILLION & NO DEATHS!)",
+    "video_id": "yLtdhLPMR5I",
+    "imagem": "https://i.ytimg.com/vi/yLtdhLPMR5I/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:41:01+00:00",
+  "atualizado": "2026-12-17T08:41:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubos-a-bancos-fleeca-e-lombank",
+  "titulo": "Roubos a Bancos (Fleeca e Lombank)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Guia de assaltos a diversos bancos Fleeca e Lombank em Vice City, focando em métodos, estratégias de fuga e abertura de cofres.",
+  "resumo_original": "Guide on how to rob every bank in Leonida, including methods and strategies for Fleeca and Lombank branches.",
+  "passos": [
+   "Prepare os itens necessários para o assalto.",
+   "Siga até a localização do banco (Fleeca ou Lombank).",
+   "Utilize o método de abertura rápida dos cofres.",
+   "Execute a fuga após o roubo."
+  ],
+  "locais": [
+   {
+    "nome": "Bancos Fleeca",
+    "onde": "Vice City",
+    "detalhe": "Localizações em Ocean Beach, Downtown, VCIA e Tequesta."
+   },
+   {
+    "nome": "Bancos Lombank",
+    "onde": "Vice City",
+    "detalhe": "Localizações em Downtown e Ocean Beach."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo ainda não lançado com mecânicas de roubo detalhadas dessa forma; a existência desses assaltos específicos e locais listados como factuais não foi confirmada pela Rockstar Games.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=CnSEBgS2PNU",
+    "autor": "Gaming with Griff Griffin",
+    "titulo": "GTA 6: The Best Way to Rob EVERY Bank",
+    "video_id": "CnSEBgS2PNU",
+    "imagem": "https://i.ytimg.com/vi/CnSEBgS2PNU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:40:57+00:00",
+  "atualizado": "2026-12-17T08:40:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-silenciada-e-purple-drank-emerus",
+  "titulo": "Pistola Silenciada e Purple Drank Emerus",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Local para obter uma pistola com silenciador e o item Purple Drank Emerus.",
+  "resumo_original": "Purple Drank Emerus + Best Silenced Pistol",
+  "passos": [
+   "Localize o item e a arma no ponto indicado."
+  ],
+  "locais": [
+   {
+    "nome": "Local do loot",
+    "onde": "",
+    "detalhe": "Mencionado no minuto 08:02"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yLs8zXXl8EQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots Players Keep IGNORING in GTA 6",
+    "video_id": "yLs8zXXl8EQ",
+    "imagem": "https://i.ytimg.com/vi/yLs8zXXl8EQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:40:51+00:00",
+  "atualizado": "2026-12-17T08:40:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-casa-spiderman-coquette",
+  "titulo": "Casa 'Spiderman' Coquette",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Local de exploração com loot escondido.",
+  "resumo_original": "Spiderman Coquette House",
+  "passos": [
+   "Procure pelo loot na residência citada."
+  ],
+  "locais": [
+   {
+    "nome": "Spiderman Coquette House",
+    "onde": "",
+    "detalhe": "Mencionado no minuto 11:59"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yLs8zXXl8EQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots Players Keep IGNORING in GTA 6",
+    "video_id": "yLs8zXXl8EQ",
+    "imagem": "https://i.ytimg.com/vi/yLs8zXXl8EQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:40:51+00:00",
+  "atualizado": "2026-12-17T08:40:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-escopeta-comshot-12",
+  "titulo": "Escopeta Comshot-12",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização da escopeta secreta Comshot-12.",
+  "resumo_original": "Secret Comshot-12 Shotgun",
+  "passos": [
+   "Vá até o local indicado para encontrar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Local da escopeta",
+    "onde": "",
+    "detalhe": "Mencionado no minuto 14:33"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yLs8zXXl8EQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots Players Keep IGNORING in GTA 6",
+    "video_id": "yLs8zXXl8EQ",
+    "imagem": "https://i.ytimg.com/vi/yLs8zXXl8EQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:40:51+00:00",
+  "atualizado": "2026-12-17T08:40:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-rifle-silenciado-black-eagle-import-tmr",
+  "titulo": "Rifle Silenciado Black Eagle Import TMR",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Obtenha o rifle silenciado de alta performance.",
+  "resumo_original": "Black Eagle Import TMR (Best Silenced Rifle)",
+  "passos": [
+   "Siga para a localização indicada no mapa."
+  ],
+  "locais": [
+   {
+    "nome": "Local do rifle",
+    "onde": "",
+    "detalhe": "Mencionado no minuto 15:51"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yLs8zXXl8EQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots Players Keep IGNORING in GTA 6",
+    "video_id": "yLs8zXXl8EQ",
+    "imagem": "https://i.ytimg.com/vi/yLs8zXXl8EQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:40:51+00:00",
+  "atualizado": "2026-12-17T08:40:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-casa-abandonada-deserted-home",
+  "titulo": "Casa Abandonada (Deserted Home)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Exploração de residência abandonada em busca de tesouros.",
+  "resumo_original": "Deserted Home",
+  "passos": [
+   "Investigue a casa para encontrar itens de valor."
+  ],
+  "locais": [
+   {
+    "nome": "Deserted Home",
+    "onde": "",
+    "detalhe": "Mencionado no minuto 18:40"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yLs8zXXl8EQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots Players Keep IGNORING in GTA 6",
+    "video_id": "yLs8zXXl8EQ",
+    "imagem": "https://i.ytimg.com/vi/yLs8zXXl8EQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:40:51+00:00",
+  "atualizado": "2026-12-17T08:40:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-ranche-flower-power",
+  "titulo": "Ranche Flower Power",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Local para encontrar o veículo Rancher e coletáveis diversos.",
+  "resumo_original": "Flower Power Rancher & Collectables",
+  "passos": [
+   "Explore o rancho para coletar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Flower Power Rancher",
+    "onde": "",
+    "detalhe": "Mencionado no minuto 20:26"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yLs8zXXl8EQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots Players Keep IGNORING in GTA 6",
+    "video_id": "yLs8zXXl8EQ",
+    "imagem": "https://i.ytimg.com/vi/yLs8zXXl8EQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:40:51+00:00",
+  "atualizado": "2026-12-17T08:40:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-serraria-sawmill-secreta",
+  "titulo": "Serraria (Sawmill) Secreta",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Ponto de coleta de loot escondido em uma serraria.",
+  "resumo_original": "Secret Sawmill Loot Spot",
+  "passos": [
+   "Procure nos arredores da serraria pelo loot."
+  ],
+  "locais": [
+   {
+    "nome": "Sawmill",
+    "onde": "",
+    "detalhe": "Mencionado no minuto 21:27"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yLs8zXXl8EQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots Players Keep IGNORING in GTA 6",
+    "video_id": "yLs8zXXl8EQ",
+    "imagem": "https://i.ytimg.com/vi/yLs8zXXl8EQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:40:51+00:00",
+  "atualizado": "2026-12-17T08:40:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-caverna-da-cachoeira-escondida",
+  "titulo": "Caverna da Cachoeira Escondida",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Exploração de caverna oculta atrás de uma cachoeira.",
+  "resumo_original": "Hidden Waterfall Cave",
+  "passos": [
+   "Encontre a entrada da caverna atrás da água."
+  ],
+  "locais": [
+   {
+    "nome": "Hidden Waterfall Cave",
+    "onde": "",
+    "detalhe": "Mencionado no minuto 25:57"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yLs8zXXl8EQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots Players Keep IGNORING in GTA 6",
+    "video_id": "yLs8zXXl8EQ",
+    "imagem": "https://i.ytimg.com/vi/yLs8zXXl8EQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:40:51+00:00",
+  "atualizado": "2026-12-17T08:40:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-esconderijo-da-gangue-bonanza",
+  "titulo": "Esconderijo da Gangue Bonanza",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Localização de um esconderijo de gangue com recursos.",
+  "resumo_original": "Hidden Bonanza Gang Hideout",
+  "passos": [
+   "Localize o esconderijo para acessar os recursos."
+  ],
+  "locais": [
+   {
+    "nome": "Bonanza Gang Hideout",
+    "onde": "",
+    "detalhe": "Mencionado no minuto 30:20"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yLs8zXXl8EQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots Players Keep IGNORING in GTA 6",
+    "video_id": "yLs8zXXl8EQ",
+    "imagem": "https://i.ytimg.com/vi/yLs8zXXl8EQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:40:51+00:00",
+  "atualizado": "2026-12-17T08:40:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-arsenal-de-armas-secreto",
+  "titulo": "Arsenal de Armas Secreto",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Local secreto contendo armas raras para equipar seu arsenal.",
+  "resumo_original": "Secret Weapon Armoury",
+  "passos": [
+   "Localize o arsenal secreto seguindo as instruções do vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Arsenal Secreto",
+    "onde": "",
+    "detalhe": "Mencionado no minuto 00:24"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo, pois o GTA 6 ainda não foi lançado. O conteúdo parece ser clickbait ou baseado em mods/versões anteriores.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yLs8zXXl8EQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots Players Keep IGNORING in GTA 6",
+    "video_id": "yLs8zXXl8EQ",
+    "imagem": "https://i.ytimg.com/vi/yLs8zXXl8EQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:40:50+00:00",
+  "atualizado": "2026-12-17T08:40:50+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-mount-hailes-country-club",
+  "titulo": "Mount Hailes Country Club",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Área de exploração para coletáveis e itens valiosos.",
+  "resumo_original": "Mount Hailes Country Club",
+  "passos": [
+   "Explore o clube de campo para encontrar o loot escondido."
+  ],
+  "locais": [
+   {
+    "nome": "Mount Hailes Country Club",
+    "onde": "",
+    "detalhe": "Mencionado no minuto 04:14"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yLs8zXXl8EQ",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots Players Keep IGNORING in GTA 6",
+    "video_id": "yLs8zXXl8EQ",
+    "imagem": "https://i.ytimg.com/vi/yLs8zXXl8EQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:40:50+00:00",
+  "atualizado": "2026-12-17T08:40:50+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-exploit-de-dinheiro-infinito",
   "titulo": "Exploit de Dinheiro Infinito",
   "categoria": "farm",
@@ -6575,43 +7638,6 @@
   "status": "retido"
  },
  {
-  "id": "car-carro-mais-rapido-de-gta-6",
-  "titulo": "Carro mais rápido de GTA 6",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "O vídeo promete mostrar a localização exata do carro com a maior velocidade máxima no jogo.",
-  "resumo_original": "O CARRO MAIS RÁPIDO DO GTA 6! (Localização Exata)",
-  "passos": [
-   "Assista ao vídeo para identificar a localização visualizada em Vice City."
-  ],
-  "locais": [
-   {
-    "nome": "Vice City",
-    "onde": "Vice City",
-    "detalhe": "Localização exata não revelada no texto, apenas no conteúdo visual do vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo de rede social tipo 'clickbait'. Não há detalhes textuais sobre o modelo do veículo ou coordenadas, e como o GTA 6 ainda não foi lançado, o vídeo trata-se de especulação ou material de divulgação não confirmada.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=IhsDlV8fwbM",
-    "autor": "Yami Bruno",
-    "titulo": "O CARRO MAIS RÁPIDO DO GTA 6! (Localização Exata)",
-    "video_id": "IhsDlV8fwbM",
-    "imagem": "https://i.ytimg.com/vi/IhsDlV8fwbM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-15T05:30:04+00:00",
-  "atualizado": "2026-12-15T05:30:04+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-assalto-ao-lombank-downtown",
   "titulo": "Assalto ao Lombank Downtown",
   "categoria": "heist",
@@ -11034,35 +12060,6 @@
   "regiao": "",
   "resumo": "Versão blindada do Windsor Bourbon.",
   "resumo_original": "Windsor Bourbon Blindado.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Sem detalhes sobre localização ou método de obtenção fornecidos pela fonte.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=3qrYWjBXkPY",
-    "autor": "Galoni Joga",
-    "titulo": "VOCÊ NÃO TERÁ OUTRA CHANCE para pegar esses CARROS RAROS em GTA 6",
-    "video_id": "3qrYWjBXkPY",
-    "imagem": "https://i.ytimg.com/vi/3qrYWjBXkPY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-13T16:56:29+00:00",
-  "atualizado": "2026-12-13T16:56:29+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-gauntlet-blindado",
-  "titulo": "Gauntlet Blindado",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo com blindagem especial.",
-  "resumo_original": "Gauntlet Blindado.",
   "passos": [],
   "locais": [],
   "dificuldade": 2,
@@ -15614,35 +16611,6 @@
   "regiao": "",
   "resumo": "Veículo à prova de balas mencionado na lista de carros do jogo.",
   "resumo_original": "These include ... the Bourbon Windsor.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre GTA 6 sem evidências concretas ou gameplay verificável.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=WH6vDjo-wpc",
-    "autor": "Digital Car Addict",
-    "titulo": "GTA 6 - All BULLETPROOF Cars & Locations!",
-    "video_id": "WH6vDjo-wpc",
-    "imagem": "https://i.ytimg.com/vi/WH6vDjo-wpc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-12T16:56:11+00:00",
-  "atualizado": "2026-12-12T16:56:11+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-emancipator-stallion",
-  "titulo": "Emancipator Stallion",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo à prova de balas listado como disponível no jogo.",
-  "resumo_original": "These include ... the Emancipator Stallion.",
   "passos": [],
   "locais": [],
   "dificuldade": 1,
