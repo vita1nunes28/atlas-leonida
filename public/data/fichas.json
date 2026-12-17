@@ -1,5 +1,487 @@
 [
  {
+  "id": "car-veiculos-de-status-auto-imports",
+  "titulo": "Veículos de Status Auto Imports",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Valentina providencia novos veículos para a dupla, que devem ser buscados na Status Auto Imports.",
+  "resumo_original": "She also arranges for them to obtain new vehicles from Status Auto Imports, which the pair collect.",
+  "passos": [
+   "Aguarde o contato de Valentina",
+   "Vá até a Status Auto Imports"
+  ],
+  "locais": [
+   {
+    "nome": "Status Auto Imports",
+    "onde": "Vice City",
+    "detalhe": "Local de retirada de veículos"
+   },
+   {
+    "nome": "Y Hotel",
+    "onde": "Ocean Beach",
+    "detalhe": "Ponto de encontro com Valentina"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Pós-missão",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Valentina",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Valentina",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-06T04:55:57+00:00",
+  "atualizado": "2026-12-17T16:32:31+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-hospedagem-no-y-hotel",
+  "titulo": "Hospedagem no Y Hotel",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Alojamento seguro providenciado por Valentina após o Golpe do Cartel.",
+  "resumo_original": "Valentina arranges for Jason and Lucia to stay in room 701 at the Y Hotel in Ocean Beach.",
+  "passos": [
+   "Conclua o Golpe do Cartel (Cartel Heist)",
+   "Vá até a recepção do Y Hotel em Ocean Beach"
+  ],
+  "locais": [
+   {
+    "nome": "Y Hotel",
+    "onde": "Ocean Beach",
+    "detalhe": "Quarto 701"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Pós-missão",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Valentina",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Valentina",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-04T20:42:54+00:00",
+  "atualizado": "2026-12-17T16:32:31+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de grande escala planejado pela equipe de Kordell Grant no aeroporto.",
+  "resumo_original": "VCIA Takedown",
+  "passos": [
+   "Investigar a equipe de Kordell no Ajax Gym",
+   "Infiltrar-se na organização através de treinamento",
+   "Realizar o roubo de carro-forte para ganhar confiança",
+   "Executar a invasão ao aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Aeroporto Internacional de Vice City",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto final da missão VCIA Takedown."
+   },
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Base de operações e treinamento da equipe."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-17T16:32:26+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-luta-de-gaiola-de-arlo",
+  "titulo": "Luta de Gaiola de Arlo",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Prova de habilidade exigida por Kordell Grant para integrar Lucia oficialmente ao seu círculo de confiança.",
+  "resumo_original": "Kordell meets Lucia at Ajax Gym and takes her to an underground fighting venue associated with Arlo. Lucia is forced to participate in a cage fight to prove herself.",
+  "passos": [
+   "Vá até o Ajax Gym para se encontrar com Kordell",
+   "Siga até o local de luta clandestina",
+   "Derrote o oponente na gaiola"
+  ],
+  "locais": [
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Ponto de encontro inicial"
+   },
+   {
+    "nome": "Local de luta de Arlo",
+    "onde": "Vice City",
+    "detalhe": "Arena subterrânea"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-08T20:49:19+00:00",
+  "atualizado": "2026-12-17T16:32:26+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-black-gauntlet-hellfire",
+  "titulo": "Black Gauntlet Hellfire",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo utilizado por Kordell Grant.",
+  "resumo_original": "Property Vehicles Black Gauntlet Hellfire",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-09T00:58:48+00:00",
+  "atualizado": "2026-12-17T16:32:26+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-localizacao-de-carros-raros",
+  "titulo": "Localização de Carros Raros",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Encontre um veículo raro escondido em uma área florestal/pântano no mapa de Leonida.",
+  "resumo_original": "Localização de carro raro em área de pântano/floresta.",
+  "passos": [
+   "Siga pelas estradas de terra na região de mata",
+   "Procure pelo veículo estacionado em meio à vegetação densa"
+  ],
+  "locais": [
+   {
+    "nome": "Área florestal/pântano",
+    "onde": "Leonida",
+    "detalhe": "Local arborizado com solo de terra, fora das vias principais"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "5 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de um mapa não oficial ou editado, e GTA VI ainda não foi lançado. O conteúdo é especulativo ou baseado em mods/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pPQWH2ELkgc",
+    "autor": "KingAlexHD",
+    "titulo": "How to Find & Get ALL SECRET RARE CARS in GTA 6! (Rare Vehicle Locations)",
+    "video_id": "pPQWH2ELkgc",
+    "imagem": "https://i.ytimg.com/vi/pPQWH2ELkgc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8Ost1vByu3s",
+    "autor": "Nerpah",
+    "titulo": "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)",
+    "video_id": "8Ost1vByu3s",
+    "imagem": "https://i.ytimg.com/vi/8Ost1vByu3s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=F3Ugdyj288I",
+    "autor": "Amassa Frangos",
+    "titulo": "Localização dos Carros Raros no GTA 6 !",
+    "video_id": "F3Ugdyj288I",
+    "imagem": "https://i.ytimg.com/vi/F3Ugdyj288I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mwodu-cOA4s",
+    "autor": "MIYAMOTO 7",
+    "titulo": "localização de carro raro GTA 6 !📩 #gta6 #gtavi #gta6clips #shorts #viral #rockstargames",
+    "video_id": "mwodu-cOA4s",
+    "imagem": "https://i.ytimg.com/vi/mwodu-cOA4s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=g3MwO7-vCFg",
+    "autor": "RAFA GAMEPLAY",
+    "titulo": "LOCALIZAÇÃO SECRETA DE CARRO RARO + PISTOLA GTA6 #gta6 #localizacao",
+    "video_id": "g3MwO7-vCFg",
+    "imagem": "https://i.ytimg.com/vi/g3MwO7-vCFg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=51ZoePGN1qg",
+    "autor": "TG Games ",
+    "titulo": "DIA 1 MOSTRANDO A LOCALIZAÇÃO DE CARROS RAROS NO GTA 6",
+    "video_id": "51ZoePGN1qg",
+    "imagem": "https://i.ytimg.com/vi/51ZoePGN1qg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T02:38:31+00:00",
+  "atualizado": "2026-12-17T16:32:21+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-lamborghini-dourada",
+  "titulo": "Lamborghini Dourada",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo raro de cor dourada que pode ser encontrado gratuitamente no mapa de Vice City.",
+  "resumo_original": "Lamborghini dourada secreta escondida no mapa do GTA 6.",
+  "passos": [
+   "Vá até o local indicado no vídeo para encontrar o carro."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Vice City",
+    "detalhe": "Localização exata omitida na fonte."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait. Não há imagens do jogo real ou demonstração de como chegar ao local; o autor utiliza apenas vídeos conceituais de editores ou mods de outros jogos para enganar o espectador sobre a existência do veículo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AnK2O9Mk3fM",
+    "autor": "Yami Bruno",
+    "titulo": "COMO CONSEGUIR A LAMBORGUINI DOURADA GTA 6!",
+    "video_id": "AnK2O9Mk3fM",
+    "imagem": "https://i.ytimg.com/vi/AnK2O9Mk3fM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T16:32:11+00:00",
+  "atualizado": "2026-12-17T16:32:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-roubo-de-carros-em-oficinas",
+  "titulo": "Roubo de carros em oficinas",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Método para acessar e roubar veículos personalizados que estão estacionados em oficinas.",
+  "resumo_original": "Como roubar os carros exclusivos das oficinas.",
+  "passos": [
+   "Localize uma oficina com veículos estacionados no interior.",
+   "Utilize o método de bug/glitch demonstrado no vídeo para acessar o interior e entrar no veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Oficinas",
+    "onde": "Mapa geral",
+    "detalhe": "Locais de modificação veicular com carros estacionados."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de Clickbait. Não há prova concreta do método no texto, sendo uma promessa de bug em um jogo que ainda não foi lançado oficialmente na data da criação do conteúdo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SupGbuQod04",
+    "autor": "Guedes Games",
+    "titulo": "BUG!! PEGUE OS CARROS EXCLUSIVOS DAS OFICINAS NO GTA 6!",
+    "video_id": "SupGbuQod04",
+    "imagem": "https://i.ytimg.com/vi/SupGbuQod04/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T16:32:06+00:00",
+  "atualizado": "2026-12-17T16:32:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-em-port-gellhorn",
+  "titulo": "Glitch de Dinheiro Infinito em Port Gellhorn",
+  "categoria": "farm",
+  "regiao": "Port Gellhorn",
+  "resumo": "Utilize um método envolvendo o celular para fazer com que caminhões com espólios reapareçam infinitamente em Port Gellhorn.",
+  "resumo_original": "Infinite money glitch using a phone trick to respawn loot trucks in Port Gellhorn.",
+  "passos": [
+   "Vá até o local indicado em Port Gellhorn.",
+   "Utilize o truque do celular para fazer os caminhões reaparecerem.",
+   "Colete os itens de valor e dinheiro dos caminhões.",
+   "Utilize uma van para armazenar mais sacos de espólio e maximizar o ganho."
+  ],
+  "locais": [
+   {
+    "nome": "Zona de caminhões",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local exato mostrado no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Vídeo sensacionalista de glitch que não apresenta gameplay real do jogo (GTA 6 ainda não foi lançado), utilizando imagens possivelmente manipuladas ou de outros jogos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3PVtMx820_Q",
+    "autor": "Jay Dunna ",
+    "titulo": "NEW EASIEST MONEY GLITCH in GTA 6",
+    "video_id": "3PVtMx820_Q",
+    "imagem": "https://i.ytimg.com/vi/3PVtMx820_Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T16:31:15+00:00",
+  "atualizado": "2026-12-17T16:31:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-declasse-bobcat-500-1955",
+  "titulo": "DeClasse Bobcat 500 (1955)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo raro modelo 1955 encontrado na região de Little Cuba.",
+  "resumo_original": "RARE '55 DeClasse Bobcat 500 LOCATION",
+  "passos": [
+   "Vá até a região de Little Cuba em Vice City para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Little Cuba",
+    "onde": "Vice City",
+    "detalhe": "Localização geral do veículo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo foca no visual do carro, mas não mostra o mapa detalhado ou o método preciso de captura, apenas menciona a região de Little Cuba.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JD5_4Yf-vqE",
+    "autor": "God Godus Gaming",
+    "titulo": "RARE '55 DeClasse Bobcat 500 LOCATION #gta #gta6",
+    "video_id": "JD5_4Yf-vqE",
+    "imagem": "https://i.ytimg.com/vi/JD5_4Yf-vqE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T16:31:08+00:00",
+  "atualizado": "2026-12-17T16:31:08+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-colecionaveis-cartoes-de-wrestling-backyard-wrestling",
+  "titulo": "Colecionáveis: Cartões de Wrestling (Backyard Wrestling)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Conjunto de 12 cartões colecionáveis temáticos de wrestling espalhados por Leonida para completar um set.",
+  "resumo_original": "Set of 12 Backyard Wrestling collectible cards scattered throughout Leonida to complete the set.",
+  "passos": [
+   "Explore o mapa para encontrar os 12 cartões específicos do conjunto Backyard Wrestling.",
+   "Armazene os cartões encontrados em seu esconderijo (safehouse).",
+   "Venda cartões individuais ou conjuntos completos em casas de penhores (Pawn Shops)."
+  ],
+  "locais": [
+   {
+    "nome": "12 Locações de Cartões",
+    "onde": "Leonida",
+    "detalhe": "J.D. Wild, Chico Bonez, Danny McLean, L.Heavy, Cherry O'Glade, Shovel, Blood Smith, Luke X, Chrissy Deangelo, Axel Hughes, Katie K, Judas Sterling."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=x_4L9Fp7TWE",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 12 Backyard Wrestling Card Locations (Collectibles Guide)",
+    "video_id": "x_4L9Fp7TWE",
+    "imagem": "https://i.ytimg.com/vi/x_4L9Fp7TWE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T16:31:05+00:00",
+  "atualizado": "2026-12-17T16:31:05+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "car-ferrari-rosa-exclusiva",
   "titulo": "Ferrari Rosa Exclusiva",
   "categoria": "car",
@@ -5638,45 +6120,6 @@
   "criado": "2026-12-13T05:56:54+00:00",
   "atualizado": "2026-12-15T17:14:41+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo planejado contra a organização criminosa de Kordell Grant, infiltrando-se nas operações do aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltrar-se na organização de Kordell Grant",
-   "Coletar informações sobre a segurança",
-   "Executar o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-15T17:14:37+00:00",
-  "status": "retido"
  },
  {
   "id": "heist-roubo-ao-sinfrontera-national-bank",
@@ -14317,76 +14760,6 @@
   "criado": "2026-12-13T05:56:36+00:00",
   "atualizado": "2026-12-13T05:56:36+00:00",
   "status": "retido"
- },
- {
-  "id": "car-localizacao-de-carros-raros",
-  "titulo": "Localização de Carros Raros",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Encontre um veículo raro escondido em uma área florestal/pântano no mapa de Leonida.",
-  "resumo_original": "Localização de carro raro em área de pântano/floresta.",
-  "passos": [
-   "Siga pelas estradas de terra na região de mata",
-   "Procure pelo veículo estacionado em meio à vegetação densa"
-  ],
-  "locais": [
-   {
-    "nome": "Área florestal/pântano",
-    "onde": "Leonida",
-    "detalhe": "Local arborizado com solo de terra, fora das vias principais"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "5 minutos",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo utiliza imagens de um mapa não oficial ou editado, e GTA VI ainda não foi lançado. O conteúdo é especulativo ou baseado em mods/clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pPQWH2ELkgc",
-    "autor": "KingAlexHD",
-    "titulo": "How to Find & Get ALL SECRET RARE CARS in GTA 6! (Rare Vehicle Locations)",
-    "video_id": "pPQWH2ELkgc",
-    "imagem": "https://i.ytimg.com/vi/pPQWH2ELkgc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8Ost1vByu3s",
-    "autor": "Nerpah",
-    "titulo": "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)",
-    "video_id": "8Ost1vByu3s",
-    "imagem": "https://i.ytimg.com/vi/8Ost1vByu3s/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=F3Ugdyj288I",
-    "autor": "Amassa Frangos",
-    "titulo": "Localização dos Carros Raros no GTA 6 !",
-    "video_id": "F3Ugdyj288I",
-    "imagem": "https://i.ytimg.com/vi/F3Ugdyj288I/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=mwodu-cOA4s",
-    "autor": "MIYAMOTO 7",
-    "titulo": "localização de carro raro GTA 6 !📩 #gta6 #gtavi #gta6clips #shorts #viral #rockstargames",
-    "video_id": "mwodu-cOA4s",
-    "imagem": "https://i.ytimg.com/vi/mwodu-cOA4s/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=g3MwO7-vCFg",
-    "autor": "RAFA GAMEPLAY",
-    "titulo": "LOCALIZAÇÃO SECRETA DE CARRO RARO + PISTOLA GTA6 #gta6 #localizacao",
-    "video_id": "g3MwO7-vCFg",
-    "imagem": "https://i.ytimg.com/vi/g3MwO7-vCFg/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T02:38:31+00:00",
-  "atualizado": "2026-12-13T05:56:32+00:00",
-  "status": "confirmado"
  },
  {
   "id": "gun-localizacao-de-pistola",
@@ -24939,50 +25312,6 @@
   "status": "confirmado"
  },
  {
-  "id": "heist-luta-de-gaiola-de-arlo",
-  "titulo": "Luta de Gaiola de Arlo",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Prova de habilidade exigida por Kordell Grant para integrar Lucia oficialmente ao seu círculo de confiança.",
-  "resumo_original": "Kordell meets Lucia at Ajax Gym and takes her to an underground fighting venue associated with Arlo. Lucia is forced to participate in a cage fight to prove herself.",
-  "passos": [
-   "Vá até o Ajax Gym para se encontrar com Kordell",
-   "Siga até o local de luta clandestina",
-   "Derrote o oponente na gaiola"
-  ],
-  "locais": [
-   {
-    "nome": "Ajax Gym",
-    "onde": "Vice City",
-    "detalhe": "Ponto de encontro inicial"
-   },
-   {
-    "nome": "Local de luta de Arlo",
-    "onde": "Vice City",
-    "detalhe": "Arena subterrânea"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-08T20:49:19+00:00",
-  "atualizado": "2026-12-09T05:20:37+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-assalto-a-carro-forte",
   "titulo": "Assalto a Carro-Forte",
   "categoria": "heist",
@@ -25934,41 +26263,6 @@
   "criado": "2026-12-08T20:49:19+00:00",
   "atualizado": "2026-12-09T00:58:48+00:00",
   "status": "retido"
- },
- {
-  "id": "car-black-gauntlet-hellfire",
-  "titulo": "Black Gauntlet Hellfire",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo utilizado por Kordell Grant.",
-  "resumo_original": "Property Vehicles Black Gauntlet Hellfire",
-  "passos": [],
-  "locais": [
-   {
-    "nome": "Ajax Gym",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-09T00:58:48+00:00",
-  "atualizado": "2026-12-09T00:58:48+00:00",
-  "status": "confirmado"
  },
  {
   "id": "farm-luta-de-jaula-de-arlo",
@@ -31171,49 +31465,6 @@
    }
   ],
   "criado": "2026-12-04T13:05:11+00:00",
-  "atualizado": "2026-12-07T00:44:25+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-veiculos-de-status-auto-imports",
-  "titulo": "Veículos de Status Auto Imports",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Valentina providencia novos veículos para a dupla, que devem ser buscados na Status Auto Imports.",
-  "resumo_original": "She also arranges for them to obtain new vehicles from Status Auto Imports, which the pair collect.",
-  "passos": [
-   "Aguarde o contato de Valentina",
-   "Vá até a Status Auto Imports"
-  ],
-  "locais": [
-   {
-    "nome": "Status Auto Imports",
-    "onde": "Vice City",
-    "detalhe": "Local de retirada de veículos"
-   },
-   {
-    "nome": "Y Hotel",
-    "onde": "Ocean Beach",
-    "detalhe": "Ponto de encontro com Valentina"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Pós-missão",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Valentina",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Valentina",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-06T04:55:57+00:00",
   "atualizado": "2026-12-07T00:44:25+00:00",
   "status": "retido"
  },
@@ -38484,44 +38735,6 @@
   "criado": "2026-11-25T00:49:41+00:00",
   "atualizado": "2026-12-05T00:57:52+00:00",
   "status": "confirmado"
- },
- {
-  "id": "col-hospedagem-no-y-hotel",
-  "titulo": "Hospedagem no Y Hotel",
-  "categoria": "col",
-  "regiao": "Vice City",
-  "resumo": "Alojamento seguro providenciado por Valentina após o Golpe do Cartel.",
-  "resumo_original": "Valentina arranges for Jason and Lucia to stay in room 701 at the Y Hotel in Ocean Beach.",
-  "passos": [
-   "Conclua o Golpe do Cartel (Cartel Heist)",
-   "Vá até a recepção do Y Hotel em Ocean Beach"
-  ],
-  "locais": [
-   {
-    "nome": "Y Hotel",
-    "onde": "Ocean Beach",
-    "detalhe": "Quarto 701"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Pós-missão",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Valentina",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Valentina",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-04T20:42:54+00:00",
-  "atualizado": "2026-12-04T20:42:54+00:00",
-  "status": "retido"
  },
  {
   "id": "col-assistencia-juridica-abe-gonzalez",
