@@ -1,5 +1,532 @@
 [
  {
+  "id": "car-burgerfahrzeug-greta",
+  "titulo": "Bürgerfahrzeug Greta",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um sedan de quatro portas com design alemão, comportando até 4 passageiros.",
+  "resumo_original": "The Bürgerfahrzeug Greta, is a four-door sedan appearing in Grand Theft Auto VI.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Greta",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Greta",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-17T20:27:14+00:00",
+  "atualizado": "2026-12-17T20:27:14+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-galpao-secreto-de-armas-lendarias",
+  "titulo": "Galpão Secreto de Armas Lendárias",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Um local secreto contendo várias armas classificadas como lendárias que requer um método especial para ser acessado.",
+  "resumo_original": "PORTA SECRETA COM TODAS AS ARMAS LENDARIAS DO GTA 6!",
+  "passos": [
+   "Localize o galpão secreto indicado no vídeo.",
+   "Utilize o método especial (não detalhado) para abrir a porta que não abre de forma convencional."
+  ],
+  "locais": [
+   {
+    "nome": "Galpão Secreto",
+    "onde": "Vice City",
+    "detalhe": "Interior com diversas armas expostas na parede."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra a localização exata no mapa nem explica o método para abrir a porta, tratando-se de conteúdo vago e possivelmente clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=umkxNN-fzzU",
+    "autor": "Yami Bruno",
+    "titulo": "PORTA SECRETA COM TODAS AS ARMAS LENDARIAS DO GTA 6!",
+    "video_id": "umkxNN-fzzU",
+    "imagem": "https://i.ytimg.com/vi/umkxNN-fzzU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T20:27:11+00:00",
+  "atualizado": "2026-12-17T20:27:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-spawn-infinito-de-carros",
+  "titulo": "Spawn Infinito de Carros",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo promete ensinar um método para farmar e encontrar carros exclusivos no jogo através de um suposto spawn infinito.",
+  "resumo_original": "DESCOBRIMOS UM SPAWN INFINITO DE CARROS INCRÍVEIS NO GTA 6!",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, não apresenta localização, método real ou prova visual funcional do spawn dentro do mapa de Leonida; o conteúdo foca na venda de serviços de edição de savegames.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=W8MfDXDiJb0",
+    "autor": "Guedes Games",
+    "titulo": "SPAWN INFINITO!! GARANTA OS CARROS MAIS EXCLUSIVOS DO GTA 6!",
+    "video_id": "W8MfDXDiJb0",
+    "imagem": "https://i.ytimg.com/vi/W8MfDXDiJb0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T20:27:07+00:00",
+  "atualizado": "2026-12-17T20:27:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-espalhador-de-estrume-manure-sprayer",
+  "titulo": "Espalhador de Estrume (Manure Sprayer)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Utilize o trator com espalhador de estrume para afastar clientes e testemunhas de estabelecimentos comerciais.",
+  "resumo_original": "Use a manure sprayer to scare away customers and reduce witnesses.",
+  "passos": [
+   "Localize um trator equipado com espalhador de estrume.",
+   "Aproxime-se do estabelecimento desejado.",
+   "Ative o equipamento para dispersar o conteúdo e limpar a área de pessoas."
+  ],
+  "locais": [
+   {
+    "nome": "Estabelecimentos comerciais",
+    "onde": "Mapa geral de Leonida",
+    "detalhe": "Funciona melhor em lojas selecionadas para reduzir a presença de testemunhas."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DnfuELIPOB0",
+    "autor": "IGN",
+    "titulo": "GTA 6: Try These No-Kill, Totally Gross Robberies",
+    "video_id": "DnfuELIPOB0",
+    "imagem": "https://i.ytimg.com/vi/DnfuELIPOB0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T20:27:02+00:00",
+  "atualizado": "2026-12-17T20:27:02+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-limpeza-de-lojas-com-carcacas-de-animais",
+  "titulo": "Limpeza de lojas com carcaças de animais",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Utilize carcaças de animais mortos para assustar clientes e facilitar roubos em lojas.",
+  "resumo_original": "Use animal carcasses to clear out stores to make robbing easier.",
+  "passos": [
+   "Obtenha carcaças de animais mortos.",
+   "Arremesse ou coloque as carcaças dentro da loja alvo.",
+   "Observe os clientes e funcionários se dispersarem, facilitando o roubo."
+  ],
+  "locais": [
+   {
+    "nome": "Lojas diversas",
+    "onde": "Mapa geral de Leonida",
+    "detalhe": "Eficaz para reduzir testemunhas antes de realizar um assalto."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DnfuELIPOB0",
+    "autor": "IGN",
+    "titulo": "GTA 6: Try These No-Kill, Totally Gross Robberies",
+    "video_id": "DnfuELIPOB0",
+    "imagem": "https://i.ytimg.com/vi/DnfuELIPOB0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T20:27:02+00:00",
+  "atualizado": "2026-12-17T20:27:02+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-armaria-de-armas-de-vice-city",
+  "titulo": "Armaria de Armas de Vice City",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Localização de um arsenal de armas escondido que pode ser explorado em Vice City.",
+  "resumo_original": "This hidden weapons armory is gold in GTA 6.",
+  "passos": [
+   "Explore a região de Vice City para localizar o arsenal."
+  ],
+  "locais": [
+   {
+    "nome": "Armaria de armas",
+    "onde": "Vice City",
+    "detalhe": "Local interno com uma parede cheia de armas exibidas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de clickbait genérico que não apresenta o mapa, coordenadas precisas ou gameplay real do local. Não há evidências confirmando se este local é uma mecânica funcional ou apenas um cenário ilustrativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yxyUj7xPX68",
+    "autor": "GriMzvX",
+    "titulo": "You NEED to Hit This Weapon Armory ASAP in GTA 6! 🔥 (Must-Visit Location)",
+    "video_id": "yxyUj7xPX68",
+    "imagem": "https://i.ytimg.com/vi/yxyUj7xPX68/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T20:26:57+00:00",
+  "atualizado": "2026-12-17T20:26:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-sistema-de-caca-e-target-decks",
+  "titulo": "Sistema de Caça e Target Decks",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Participe do sistema de caça para abater animais, completar os 15 Target Decks e vender peles por recompensas.",
+  "resumo_original": "GTA 6 has an entire hunting system with rare and legendary animals, exclusive weapons, unique rewards and nearly $100,000 to be made!",
+  "passos": [
+   "Desbloqueie o sistema de caça",
+   "Abata animais para conseguir peles",
+   "Venda as peles",
+   "Complete os 15 Target Decks"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 100000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo de 'clickbait' comum sobre GTA 6; não há confirmação oficial de um sistema de caça ou mecânicas citadas no jogo atual.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=15lcgvfOFWY",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 ULTIMATE Hunting Guide - 20+ Tips & Tricks You NEED To Know!",
+    "video_id": "15lcgvfOFWY",
+    "imagem": "https://i.ytimg.com/vi/15lcgvfOFWY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T20:26:53+00:00",
+  "atualizado": "2026-12-17T20:26:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-loop-de-dinheiro-endgame",
+  "titulo": "Loop de Dinheiro Endgame",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método de exploração livre disponível no Capítulo 5 que permite gerar aproximadamente $500.000 por hora.",
+  "resumo_original": "Endgame loop that clears around $500,000 an hour.",
+  "passos": [
+   "Avance no jogo até o Capítulo 5 (modo free-roam).",
+   "Execute as atividades financeiras descritas pelo autor para otimizar o ganho por hora."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "1 hora",
+  "ganho": 500000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait típico de canais de GTA. Não há provas visuais de gameplay real, apenas montagens. O autor não detalha métodos específicos, apenas menciona que existem formas de ganhar dinheiro entre os capítulos 2 e 5.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=45LQ24Mtsk8",
+    "autor": "Hazard",
+    "titulo": "How To Get $2,000,000 in the Fastest Way Possible in GTA 6",
+    "video_id": "45LQ24Mtsk8",
+    "imagem": "https://i.ytimg.com/vi/45LQ24Mtsk8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T20:26:50+00:00",
+  "atualizado": "2026-12-17T20:26:50+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-truffade-thrax",
+  "titulo": "Truffade Thrax",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo avaliado em 1 milhão de dólares que pode ser registrado mediante pagamento.",
+  "resumo_original": "Truffade Thrax worth $1,000,000.",
+  "passos": [
+   "Vá até a garagem da mansão em Starfish Island.",
+   "Assoe para o guarda e bloqueie o portão.",
+   "Estacione seu veículo dando ré até a garagem e esprema-se pela fresta.",
+   "Abra o celular e registre o veículo por $70.000."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão",
+    "onde": "Starfish Island",
+    "detalhe": "Garagem da mansão."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo não foi lançado; a existência deste veículo ou desta localização específica no mapa final é especulativa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DWthkQpail8",
+    "autor": "Japeta",
+    "titulo": "Como Remover os Rastreadores Avançados e Registrar qualquer Carro do GTA 6",
+    "video_id": "DWthkQpail8",
+    "imagem": "https://i.ytimg.com/vi/DWthkQpail8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sVwbSHMi3io",
+    "autor": "Loredonia",
+    "titulo": "The 5 Rarest Cars In GTA 6... And How To Get Them FREE",
+    "video_id": "sVwbSHMi3io",
+    "imagem": "https://i.ytimg.com/vi/sVwbSHMi3io/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RVUpk5FcxCA",
+    "autor": "VI no GTA",
+    "titulo": "Os 5 carros MAIS RAROS do GTA 6 (e onde achar) 🏎️ #shorts",
+    "video_id": "RVUpk5FcxCA",
+    "imagem": "https://i.ytimg.com/vi/RVUpk5FcxCA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oUI57l9rURk",
+    "autor": "ManishortsBR",
+    "titulo": "Onde pegar o carro mais rápido do GTA 6 (e a moto mais rápida)",
+    "video_id": "oUI57l9rURk",
+    "imagem": "https://i.ytimg.com/vi/oUI57l9rURk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=68iQw5qnxHI",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 – How to Get the FASTEST Car: Truffade Thrax (All 10 No Flush Tag Locations)",
+    "video_id": "68iQw5qnxHI",
+    "imagem": "https://i.ytimg.com/vi/68iQw5qnxHI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BNxeH95JGn4",
+    "autor": "NB MOTIONS",
+    "titulo": "4 Free Rare Cars in 1 Secret Location! GTA 6 Bugatti & Supercar Spawn 🤯 #gta6 #shorts",
+    "video_id": "BNxeH95JGn4",
+    "imagem": "https://i.ytimg.com/vi/BNxeH95JGn4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:05:10+00:00",
+  "atualizado": "2026-12-17T20:26:45+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-bravado-gauntlet-hellfire",
+  "titulo": "Bravado Gauntlet Hellfire",
+  "categoria": "car",
+  "regiao": "Ambrosia",
+  "resumo": "Bravado Gauntlet Hellfire localizado na margem sudoeste do Lago Leonida.",
+  "resumo_original": "Bravado Gauntlet Hellfire located at the southwest shore of Lake Leonida.",
+  "passos": [
+   "Vá para o leste de Ambrosia.",
+   "Procure na margem sudoeste do Lago Leonida."
+  ],
+  "locais": [
+   {
+    "nome": "Lago Leonida",
+    "onde": "Leste de Ambrosia",
+    "detalhe": "Margem sudoeste"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
+    "autor": "case.zero4 ",
+    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
+    "video_id": "bTae7sfsnGg",
+    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BNxeH95JGn4",
+    "autor": "NB MOTIONS",
+    "titulo": "4 Free Rare Cars in 1 Secret Location! GTA 6 Bugatti & Supercar Spawn 🤯 #gta6 #shorts",
+    "video_id": "BNxeH95JGn4",
+    "imagem": "https://i.ytimg.com/vi/BNxeH95JGn4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:03:57+00:00",
+  "atualizado": "2026-12-17T20:26:45+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-pegassi-tempesta-gold",
+  "titulo": "Pegassi Tempesta Gold",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Superesportivo Pegassi Tempesta dourado estacionado na faixa litorânea da Ocean Drive.",
+  "resumo_original": "Pegassi Tempesta Gold located on the Ocean Drive beachfront strip in Vice Beach.",
+  "passos": [
+   "Vá para Vice Beach.",
+   "Procure na faixa litorânea de Ocean Drive."
+  ],
+  "locais": [
+   {
+    "nome": "Ocean Drive",
+    "onde": "Vice Beach",
+    "detalhe": "Faixa litorânea"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
+    "autor": "case.zero4 ",
+    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
+    "video_id": "bTae7sfsnGg",
+    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BNxeH95JGn4",
+    "autor": "NB MOTIONS",
+    "titulo": "4 Free Rare Cars in 1 Secret Location! GTA 6 Bugatti & Supercar Spawn 🤯 #gta6 #shorts",
+    "video_id": "BNxeH95JGn4",
+    "imagem": "https://i.ytimg.com/vi/BNxeH95JGn4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:03:57+00:00",
+  "atualizado": "2026-12-17T20:26:45+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-albany-50-hermes",
+  "titulo": "Albany '50 Hermes",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro clássico disponível no spawn rotativo de Hamlet.",
+  "resumo_original": "Classic car available at the Hamlet rotating spawn point.",
+  "passos": [
+   "Vá até o local indicado em Hamlet.",
+   "Utilize o truque de salvar e recarregar o jogo para forçar o surgimento do veículo no reboque."
+  ],
+  "locais": [
+   {
+    "nome": "Hamlet",
+    "onde": "Perto de Boone Speedway & US-82",
+    "detalhe": "Localização secreta com spawn rotativo de carros em reboques."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo usa imagens de GTA V/Online para promover um conteúdo falso sobre GTA 6. A informação não é confiável.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BNxeH95JGn4",
+    "autor": "NB MOTIONS",
+    "titulo": "4 Free Rare Cars in 1 Secret Location! GTA 6 Bugatti & Supercar Spawn 🤯 #gta6 #shorts",
+    "video_id": "BNxeH95JGn4",
+    "imagem": "https://i.ytimg.com/vi/BNxeH95JGn4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T20:26:45+00:00",
+  "atualizado": "2026-12-17T20:26:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-estilos-descobertos-estilos-tatuagens-e-relogios",
+  "titulo": "Colecionáveis: Estilos Descobertos (Estilos, Tatuagens e Relógios)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 79 itens colecionáveis chamados 'Estilos Descobertos' espalhados por Leonida, incluindo revistas de estilo, desenhos de tatuagens e 34 relógios de luxo. É necessário encontrar pelo menos 70 deles para atingir 100% de progresso no jogo.",
+  "resumo_original": "Find all 79 Discovered Styles in GTA 6 with this complete locations guide! This video covers every Jason and Lucia style magazine, all tattoo designs and all 34 luxury watches hidden throughout Leonida.",
+  "passos": [
+   "Explore o mapa de Leonida para localizar os itens escondidos.",
+   "Escanear revistas de estilo para desbloquear novos visuais.",
+   "Coletar os 34 relógios de luxo escondidos.",
+   "Obter tatuagens através de desenhos colecionáveis."
+  ],
+  "locais": [
+   {
+    "nome": "Todo o estado de Leonida",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Itens espalhados por diversos pontos de interesse conforme detalhado no guia de vídeo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZMV-VnEkDxs",
+    "autor": "Gaming With Josie",
+    "titulo": "GTA 6 All 79 Discovered Styles Locations | All Hairstyles, Tattoos & Watches For 100%",
+    "video_id": "ZMV-VnEkDxs",
+    "imagem": "https://i.ytimg.com/vi/ZMV-VnEkDxs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T20:26:40+00:00",
+  "atualizado": "2026-12-17T20:26:40+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "car-veiculos-de-status-auto-imports",
   "titulo": "Veículos de Status Auto Imports",
   "categoria": "car",
@@ -18961,78 +19488,6 @@
   ],
   "criado": "2026-11-28T20:38:07+00:00",
   "atualizado": "2026-12-12T05:10:48+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-truffade-thrax",
-  "titulo": "Truffade Thrax",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo avaliado em 1 milhão de dólares que pode ser registrado mediante pagamento.",
-  "resumo_original": "Truffade Thrax worth $1,000,000.",
-  "passos": [
-   "Vá até a garagem da mansão em Starfish Island.",
-   "Assoe para o guarda e bloqueie o portão.",
-   "Estacione seu veículo dando ré até a garagem e esprema-se pela fresta.",
-   "Abra o celular e registre o veículo por $70.000."
-  ],
-  "locais": [
-   {
-    "nome": "Mansão",
-    "onde": "Starfish Island",
-    "detalhe": "Garagem da mansão."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O jogo não foi lançado; a existência deste veículo ou desta localização específica no mapa final é especulativa.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=DWthkQpail8",
-    "autor": "Japeta",
-    "titulo": "Como Remover os Rastreadores Avançados e Registrar qualquer Carro do GTA 6",
-    "video_id": "DWthkQpail8",
-    "imagem": "https://i.ytimg.com/vi/DWthkQpail8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=sVwbSHMi3io",
-    "autor": "Loredonia",
-    "titulo": "The 5 Rarest Cars In GTA 6... And How To Get Them FREE",
-    "video_id": "sVwbSHMi3io",
-    "imagem": "https://i.ytimg.com/vi/sVwbSHMi3io/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RVUpk5FcxCA",
-    "autor": "VI no GTA",
-    "titulo": "Os 5 carros MAIS RAROS do GTA 6 (e onde achar) 🏎️ #shorts",
-    "video_id": "RVUpk5FcxCA",
-    "imagem": "https://i.ytimg.com/vi/RVUpk5FcxCA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oUI57l9rURk",
-    "autor": "ManishortsBR",
-    "titulo": "Onde pegar o carro mais rápido do GTA 6 (e a moto mais rápida)",
-    "video_id": "oUI57l9rURk",
-    "imagem": "https://i.ytimg.com/vi/oUI57l9rURk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=68iQw5qnxHI",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6 – How to Get the FASTEST Car: Truffade Thrax (All 10 No Flush Tag Locations)",
-    "video_id": "68iQw5qnxHI",
-    "imagem": "https://i.ytimg.com/vi/68iQw5qnxHI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:05:10+00:00",
-  "atualizado": "2026-12-12T05:10:40+00:00",
   "status": "confirmado"
  },
  {
@@ -50208,44 +50663,6 @@
   "status": "retido"
  },
  {
-  "id": "car-bravado-gauntlet-hellfire",
-  "titulo": "Bravado Gauntlet Hellfire",
-  "categoria": "car",
-  "regiao": "Ambrosia",
-  "resumo": "Bravado Gauntlet Hellfire localizado na margem sudoeste do Lago Leonida.",
-  "resumo_original": "Bravado Gauntlet Hellfire located at the southwest shore of Lake Leonida.",
-  "passos": [
-   "Vá para o leste de Ambrosia.",
-   "Procure na margem sudoeste do Lago Leonida."
-  ],
-  "locais": [
-   {
-    "nome": "Lago Leonida",
-    "onde": "Leste de Ambrosia",
-    "detalhe": "Margem sudoeste"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
-    "autor": "case.zero4 ",
-    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
-    "video_id": "bTae7sfsnGg",
-    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-30T05:03:57+00:00",
-  "atualizado": "2026-11-30T05:03:57+00:00",
-  "status": "retido"
- },
- {
   "id": "car-grotti-itali-rsx-27",
   "titulo": "Grotti Itali RSX (#27)",
   "categoria": "car",
@@ -50375,44 +50792,6 @@
     "nome": "Cruzamento das rodovias",
     "onde": "Norte dos pântanos de Grassrivers",
     "detalhe": "Entroncamento rodoviário"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
-    "autor": "case.zero4 ",
-    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
-    "video_id": "bTae7sfsnGg",
-    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-30T05:03:57+00:00",
-  "atualizado": "2026-11-30T05:03:57+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-pegassi-tempesta-gold",
-  "titulo": "Pegassi Tempesta Gold",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Superesportivo Pegassi Tempesta dourado estacionado na faixa litorânea da Ocean Drive.",
-  "resumo_original": "Pegassi Tempesta Gold located on the Ocean Drive beachfront strip in Vice Beach.",
-  "passos": [
-   "Vá para Vice Beach.",
-   "Procure na faixa litorânea de Ocean Drive."
-  ],
-  "locais": [
-   {
-    "nome": "Ocean Drive",
-    "onde": "Vice Beach",
-    "detalhe": "Faixa litorânea"
    }
   ],
   "dificuldade": 1,
