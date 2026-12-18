@@ -1,5 +1,583 @@
 [
  {
+  "id": "heist-fuga-de-nivel-6-no-bunker",
+  "titulo": "Fuga de Nível 6 no Bunker",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Método único para escapar do nível máximo de procurado (6 estrelas) utilizando um bunker subterrâneo.",
+  "resumo_original": "Despite the information shown on the pop-up, it is possible to escape a 6-star wanted level, by going to and entering an underground bunker in Grassrivers Big Pine Coastal Forest Preservation.",
+  "passos": [
+   "Alcance o nível 6 de procurado.",
+   "Dirija até a reserva Big Pine Coastal Forest Preservation em Grassrivers.",
+   "Localize a porta escondida do bunker.",
+   "Entre no bunker para se esconder até que as estrelas pisquem e a busca seja cancelada."
+  ],
+  "locais": [
+   {
+    "nome": "Bunker Subterrâneo",
+    "onde": "Big Pine Coastal Forest Preservation",
+    "detalhe": "Possui uma porta escondida que permite perder o nível de procurado 6."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Wanted_Level_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Wanted Level in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-18T04:37:27+00:00",
+  "atualizado": "2026-12-18T04:37:27+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-bones-mario-e-luigi",
+  "titulo": "Bonés Mario e Luigi",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Obtenha bonés inspirados em Mario e Luigi em um moinho de papel abandonado.",
+  "resumo_original": "The Mario and Luigi hats are unlockable baseball caps... by visiting a ruined paper mill in Lummox County, smoking a bong inside to reveal an invisible floating block.",
+  "passos": [
+   "Vá até o moinho de papel arruinado em Lummox County.",
+   "Use o bong dentro do local para revelar um bloco flutuante invisível.",
+   "Quebre ou atire no bloco para derrubar os chapéus."
+  ],
+  "locais": [
+   {
+    "nome": "Moinho de papel arruinado",
+    "onde": "Lummox County",
+    "detalhe": "Dentro do moinho"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-15T13:19:11+00:00",
+  "atualizado": "2026-12-18T04:37:23+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-investigacao-dos-faroleiros-de-little-hardin-island",
+  "titulo": "Investigação dos Faroleiros de Little Hardin Island",
+  "categoria": "col",
+  "regiao": "Leonida Keys",
+  "resumo": "Desvende o mistério dos faroleiros Godfrey Asher e Frank Pudney para desbloquear uma cena fantasmagórica no farol e avistar um navio fantasma.",
+  "resumo_original": "Investigative chain-quest regarding the two lighthouse keepers on Little Hardin Island.",
+  "passos": [
+   "Vá até as escadas do Farol de St. Lucia.",
+   "Encontre a foto antiga de Godfrey Asher e Frank Pudney datada de 1909.",
+   "Siga as pistas da investigação.",
+   "Assista à cena fantasmagórica no topo do farol.",
+   "Após concluir, observe o navio fantasma do século XVII ao longe."
+  ],
+  "locais": [
+   {
+    "nome": "Farol de St. Lucia",
+    "onde": "Little Hardin Island",
+    "detalhe": "No topo das escadas"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-18T04:37:23+00:00",
+  "atualizado": "2026-12-18T04:37:23+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-portal-malibu-club-estilo-ps2",
+  "titulo": "Portal Malibu Club (Estilo PS2)",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Resolva o puzzle das subestações e visite a usina à noite para acessar um portal com trajes de Tommy Vercetti.",
+  "resumo_original": "Solving a 12-substation switch puzzle and visiting Reactor 2 at the Turtle Head Power Station at night.",
+  "passos": [
+   "Resolva o puzzle dos 12 interruptores das subestações em Leonida.",
+   "Vá até o Reator 2 da Turtle Head Power Station durante a noite.",
+   "Entre no portal que se abre para acessar a versão estilo PS2 do Malibu Club."
+  ],
+  "locais": [
+   {
+    "nome": "Turtle Head Power Station",
+    "onde": "Vice City",
+    "detalhe": "Reator 2"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Noturno",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-18T04:37:23+00:00",
+  "atualizado": "2026-12-18T04:37:23+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-segredo-do-domestobot",
+  "titulo": "Segredo do Domestobot",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Interaja com o Domestobot em um armazém para receber itens de luxo e dinheiro.",
+  "resumo_original": "Interact with the Domestobot in a warehouse for a cash reward and loot.",
+  "passos": [
+   "Vá até o armazém na NW 17th St em Vice City.",
+   "Encontre o Domestobot.",
+   "Interaja com ele para abrir o compartimento secreto."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém na NW 17th St",
+    "onde": "Vice City",
+    "detalhe": "Dentro do armazém"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Não especificado",
+  "ganho": 3000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-18T04:37:23+00:00",
+  "atualizado": "2026-12-18T04:37:23+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-sultan-referencia-a-baby-driver",
+  "titulo": "Carro Sultan (Referência a Baby Driver)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Complete a coleção de carros de Moses para ganhar um Sultan preto customizado.",
+  "resumo_original": "After completing Moses’ car collection, he gifts you a black Sultan.",
+  "passos": [
+   "Complete a missão de coleta de carros de Moses."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Longo",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-18T04:37:23+00:00",
+  "atualizado": "2026-12-18T04:37:23+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-18T04:37:19+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-sinfrontera-national-bank",
+  "titulo": "Assalto ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
+  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
+  "passos": [
+   "Conectar-se com Raul Bautista em Vice City",
+   "Executar o planejamento da equipe",
+   "Realizar o assalto ao Sinfrontera National Bank"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Nicole_Park",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Nicole Park",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:38+00:00",
+  "atualizado": "2026-12-18T04:37:19+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional",
+  "titulo": "Assalto ao Aeroporto Internacional",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Roubo a uma organização criminosa liderada por Kordell Grant operando no aeroporto.",
+  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
+  "passos": [
+   "Infiltre-se na organização de Kordell Grant",
+   "Reúna informações sobre a operação",
+   "Execute o assalto no aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T04:59:08+00:00",
+  "atualizado": "2026-12-18T04:37:19+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-esportivo-raro",
+  "titulo": "Carro Esportivo Raro",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um veículo esportivo de luxo, semelhante a uma Ferrari, pode ser encontrado estacionado em uma residência de alto padrão.",
+  "resumo_original": "LOCALIZAÇÃO DE CARRO RARO NO GTA VI",
+  "passos": [
+   "Vá até a residência de luxo indicada no vídeo.",
+   "O carro estará estacionado na área da garagem/entrada da casa."
+  ],
+  "locais": [
+   {
+    "nome": "Residência de alto padrão",
+    "onde": "Vice City",
+    "detalhe": "Estacionado na entrada da propriedade, próximo a palmeiras."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo mostra um cenário do GTA VI, mas não especifica exatamente o nome do veículo nem a localização exata no mapa, apenas visualmente através da gameplay.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=l2CQBsnxYs4",
+    "autor": "Pixel Raiz",
+    "titulo": "LOCALIZAÇÃO DE CARRO RARO NO GTA VI",
+    "video_id": "l2CQBsnxYs4",
+    "imagem": "https://i.ytimg.com/vi/l2CQBsnxYs4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T04:37:15+00:00",
+  "atualizado": "2026-12-18T04:37:15+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "heist-roubo-ao-banco-shorefront",
+  "titulo": "Roubo ao Banco Shorefront",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Guia para realizar o roubo ao banco Shorefront de forma perfeita e fácil.",
+  "resumo_original": "Step-by-step guide to clearing Shorefront Bank in GTA 6.",
+  "passos": [
+   "Vá até o banco Shorefront.",
+   "Realize a invasão seguindo os procedimentos padrão de roubo a banco."
+  ],
+  "locais": [
+   {
+    "nome": "Banco Shorefront",
+    "onde": "Ocean Beach",
+    "detalhe": "Localização do assalto indicada no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que não mostra os passos detalhados, apenas afirma ser o banco mais fácil de roubar sem fornecer evidências visuais do método ou do resultado final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KMl_cUkqF-M",
+    "autor": "1-UP Gaming",
+    "titulo": "How to Rob Shorefront Bank Perfectly  #gta6 #gtavi #grandtheftauto6",
+    "video_id": "KMl_cUkqF-M",
+    "imagem": "https://i.ytimg.com/vi/KMl_cUkqF-M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T04:37:11+00:00",
+  "atualizado": "2026-12-18T04:37:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-arma-lendaria-no-armazem-dos-marabunta-grande",
+  "titulo": "Arma Lendária no Armazém dos Marabunta Grande",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Localização de uma arma lendária escondida dentro de um armazém da gangue Marabunta Grande.",
+  "resumo_original": "Legendary weapon spot inside a Marabunta Grande warehouse.",
+  "passos": [
+   "Entre no armazém da gangue Marabunta Grande.",
+   "Localize a maleta aberta sobre uma mesa para coletar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém da Marabunta Grande",
+    "onde": "Vice City",
+    "detalhe": "Dentro de um ambiente fechado com grafites da gangue e móveis espalhados."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "2 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não oferece contexto suficiente ou localização precisa no mapa, apenas uma imagem interna do local.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=drCsrYjwbPA",
+    "autor": "Hudak2",
+    "titulo": "3 Secret Legendary Weapon Spots You Missed In GTA 6!",
+    "video_id": "drCsrYjwbPA",
+    "imagem": "https://i.ytimg.com/vi/drCsrYjwbPA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T04:37:08+00:00",
+  "atualizado": "2026-12-18T04:37:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-silenciadas-lendarias",
+  "titulo": "Armas Silenciadas Lendárias",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma coleção de 12 armas silenciadas (pistolas, submetralhadoras, fuzis de assalto e snipers) espalhadas pelo mapa.",
+  "resumo_original": "12 Legendary Suppressed Weapons and Where to Find Them",
+  "passos": [
+   "Explore locais escondidos",
+   "Invada complexos de gangues",
+   "Complete desafios especiais"
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e não apresenta provas visuais ou localizações específicas dentro do texto fornecido, utilizando clickbait comum em vídeos de especulação de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cAxcAgGd8Uw",
+    "autor": "Hazard",
+    "titulo": "12 Legendary Silenced Weapons You’ll REGRET Not Using in GTA 6",
+    "video_id": "cAxcAgGd8Uw",
+    "imagem": "https://i.ytimg.com/vi/cAxcAgGd8Uw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T04:37:04+00:00",
+  "atualizado": "2026-12-18T04:37:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-metodos-rapidos-de-dinheiro-inicial",
+  "titulo": "Métodos rápidos de dinheiro inicial",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo promete dois métodos legítimos de dinheiro rápido no início do jogo, alegando ganhos acima de $20.000 em poucos minutos.",
+  "resumo_original": "2 legit, super easy early-game money methods that can make you $20,000+ in just a few minutes.",
+  "passos": [
+   "Assista ao vídeo para verificar os métodos descritos pelo autor."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "poucos minutos",
+  "ganho": 20000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um 'clickbait'. A miniatura exibe ícones de moedas com valores, mas o conteúdo do vídeo não demonstra nenhum método, localização ou passo a passo, sendo apenas um vídeo genérico pedindo inscrições.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wprl0Bql_wc",
+    "autor": "Musty Sky",
+    "titulo": "*SIMPLE* GTA 6 MONEY Method To make cash! (Insane)",
+    "video_id": "wprl0Bql_wc",
+    "imagem": "https://i.ytimg.com/vi/wprl0Bql_wc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_nzMFye8WEc",
+    "autor": "Musty Sky",
+    "titulo": "*NEW* GTA 6 FAST MONEY GLITCH - Simple & EASY! (Make Money Quick)",
+    "video_id": "_nzMFye8WEc",
+    "imagem": "https://i.ytimg.com/vi/_nzMFye8WEc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T06:00:33+00:00",
+  "atualizado": "2026-12-18T04:37:01+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-zorrusso-1-de-1-do-giorgio",
+  "titulo": "Zorrusso 1 de 1 do Giorgio",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Método via glitch para obter o carro mais raro do jogo, o Zorrusso exclusivo do Giorgio.",
+  "resumo_original": "How to steal the rarest car in GTA 6, Giorgio's 1 of 1 Zorrusso, using a glitch",
+  "passos": [
+   "Siga os passos do glitch apresentados no vídeo para forçar a aparição do veículo",
+   "Realize o procedimento para salvar o carro na sua garagem ou inventário para não perdê-lo"
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo ou sensacionalista sobre um suposto glitch, visto que GTA VI ainda não foi lançado. Não há evidências concretas de que este veículo ou este glitch existam no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=XzatZgYPbJY",
+    "autor": "LinkedIn Felon",
+    "titulo": "How to Steal the Rarest Car in GTA 6: Giorgio's 1 of 1 Zorrusso Glitch",
+    "video_id": "XzatZgYPbJY",
+    "imagem": "https://i.ytimg.com/vi/XzatZgYPbJY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T04:36:57+00:00",
+  "atualizado": "2026-12-18T04:36:57+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-greta-burgerfahrzeug",
   "titulo": "Greta (Bürgerfahrzeug)",
   "categoria": "car",
@@ -8911,45 +9489,6 @@
   "status": "confirmado"
  },
  {
-  "id": "col-bones-mario-e-luigi",
-  "titulo": "Bonés Mario e Luigi",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Obtenha bonés inspirados em Mario e Luigi em um moinho de papel abandonado.",
-  "resumo_original": "The Mario and Luigi hats are unlockable baseball caps... by visiting a ruined paper mill in Lummox County, smoking a bong inside to reveal an invisible floating block.",
-  "passos": [
-   "Vá até o moinho de papel arruinado em Lummox County.",
-   "Use o bong dentro do local para revelar um bloco flutuante invisível.",
-   "Quebre ou atire no bloco para derrubar os chapéus."
-  ],
-  "locais": [
-   {
-    "nome": "Moinho de papel arruinado",
-    "onde": "Lummox County",
-    "detalhe": "Dentro do moinho"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Secrets and Easter Eggs in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-15T13:19:11+00:00",
-  "atualizado": "2026-12-15T13:19:11+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-sultan-black",
   "titulo": "Sultan (Black)",
   "categoria": "car",
@@ -9428,92 +9967,6 @@
   ],
   "criado": "2026-12-15T13:18:19+00:00",
   "atualizado": "2026-12-15T13:18:19+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-15T09:50:34+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-sinfrontera-national-bank",
-  "titulo": "Assalto ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
-  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
-  "passos": [
-   "Conectar-se com Raul Bautista em Vice City",
-   "Executar o planejamento da equipe",
-   "Realizar o assalto ao Sinfrontera National Bank"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Nicole_Park",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Nicole Park",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:38+00:00",
-  "atualizado": "2026-12-15T09:50:34+00:00",
   "status": "retido"
  },
  {
@@ -19880,45 +20333,6 @@
    }
   ],
   "criado": "2026-11-25T13:05:13+00:00",
-  "atualizado": "2026-12-12T12:56:13+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional",
-  "titulo": "Assalto ao Aeroporto Internacional",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Roubo a uma organização criminosa liderada por Kordell Grant operando no aeroporto.",
-  "resumo_original": "Raul develops a plan to rob a rival criminal organisation led by Kordell Grant, whose operations involve Vice City International Airport.",
-  "passos": [
-   "Infiltre-se na organização de Kordell Grant",
-   "Reúna informações sobre a operação",
-   "Execute o assalto no aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Vice City International Airport",
-    "onde": "Vice City",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-25T04:59:08+00:00",
   "atualizado": "2026-12-12T12:56:13+00:00",
   "status": "retido"
  },
@@ -48326,35 +48740,6 @@
   ],
   "criado": "2026-12-01T06:00:38+00:00",
   "atualizado": "2026-12-01T06:00:38+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-metodos-rapidos-de-dinheiro-inicial",
-  "titulo": "Métodos rápidos de dinheiro inicial",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "O vídeo promete dois métodos legítimos para ganhar mais de $20.000 rapidamente no início do jogo, mas não apresenta o conteúdo prometido no vídeo.",
-  "resumo_original": "2 legit, super easy early-game money methods that can make you $20,000+ in just a few minutes.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "poucos minutos",
-  "ganho": 20000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um 'clickbait'. A miniatura exibe ícones de moedas com valores, mas o conteúdo do vídeo não demonstra nenhum método, localização ou passo a passo, sendo apenas um vídeo genérico pedindo inscrições.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=wprl0Bql_wc",
-    "autor": "Musty Sky",
-    "titulo": "*SIMPLE* GTA 6 MONEY Method To make cash! (Insane)",
-    "video_id": "wprl0Bql_wc",
-    "imagem": "https://i.ytimg.com/vi/wprl0Bql_wc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T06:00:33+00:00",
-  "atualizado": "2026-12-01T06:00:33+00:00",
   "status": "retido"
  },
  {
