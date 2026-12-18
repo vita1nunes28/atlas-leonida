@@ -1,5 +1,383 @@
 [
  {
+  "id": "car-carro-raro-modelo-conversivel",
+  "titulo": "Carro Raro (Modelo Conversível)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um veículo raro e conversível para roubar.",
+  "resumo_original": "encontrei um carro raro no GTA 6 e vou mostrar exatamente onde você pode encontrá-lo e roubar!",
+  "passos": [
+   "Assista ao vídeo para seguir o caminho indicado até o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Localização desconhecida",
+    "onde": "Mapa de Leonida",
+    "detalhe": "A localização exata não é descrita no texto, apenas indicada visualmente no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de rede social sem prova concreta da raridade ou localização precisa do veículo. O carro em questão aparenta ser uma edição ou especulação sobre modelos presentes no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=L6_HRZ_YVmE",
+    "autor": "gohannfps",
+    "titulo": "ACHEI O CARRO MAIS RARO DO GTA 6 #gta6 #gtavi #gta",
+    "video_id": "L6_HRZ_YVmE",
+    "imagem": "https://i.ytimg.com/vi/L6_HRZ_YVmE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Xt8zXnrGRF8",
+    "autor": "Jota GTA",
+    "titulo": "🔥 GTA 6 – LOCALIZAÇÃO EXATA DO CARRO RARO PARA ROUBAR! 🚗💰😱",
+    "video_id": "Xt8zXnrGRF8",
+    "imagem": "https://i.ytimg.com/vi/Xt8zXnrGRF8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T05:33:37+00:00",
+  "atualizado": "2026-12-18T12:34:57+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-tsunami",
+  "titulo": "Tsunami",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo blindado listado como raro ou secreto no vídeo.",
+  "resumo_original": "Armoured vehicle listed as a rare or secret car.",
+  "passos": [
+   "Vá até o local indicado no minuto 5:46."
+  ],
+  "locais": [
+   {
+    "nome": "Tsunami",
+    "onde": "Desconhecido (visual apenas)",
+    "detalhe": "Localização mencionada no capítulo 5:46 do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "5:46",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo usa imagens de clickbait e não demonstra gameplay real de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DdgXqa1vxMk",
+    "autor": "Gaming with Griff Griffin",
+    "titulo": "GTA 6 – All Bulletproof Cars & Their Locations!",
+    "video_id": "DdgXqa1vxMk",
+    "imagem": "https://i.ytimg.com/vi/DdgXqa1vxMk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d9-DLXYtS60",
+    "autor": "Fader Gamer",
+    "titulo": "GTA 6: 6 CARROS RAROS e ONDE ENCONTRAR cada um (LOCALIZAÇÃO NO MAPA)",
+    "video_id": "d9-DLXYtS60",
+    "imagem": "https://i.ytimg.com/vi/d9-DLXYtS60/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T10:16:44+00:00",
+  "atualizado": "2026-12-18T12:34:52+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-ocelot-jugular",
+  "titulo": "Ocelot Jugular",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Considerado o melhor veículo versátil do jogo.",
+  "resumo_original": "Ocelot Jugular - Best All-Rounder",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VPav9d5LhZY",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6  - The BEST Cars That Are Actually Worth Owning! (Location, Upgrades & Heist Tips)",
+    "video_id": "VPav9d5LhZY",
+    "imagem": "https://i.ytimg.com/vi/VPav9d5LhZY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d9-DLXYtS60",
+    "autor": "Fader Gamer",
+    "titulo": "GTA 6: 6 CARROS RAROS e ONDE ENCONTRAR cada um (LOCALIZAÇÃO NO MAPA)",
+    "video_id": "d9-DLXYtS60",
+    "imagem": "https://i.ytimg.com/vi/d9-DLXYtS60/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-04T08:59:00+00:00",
+  "atualizado": "2026-12-18T12:34:52+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-grotti-itali-rsx-27",
+  "titulo": "Grotti Itali RSX (#27)",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Modelo Grotti Itali RSX escondido nas colinas sinuosas a leste do Gellhorn International Raceway.",
+  "resumo_original": "Grotti Itali RSX (#27) found in the winding hills east of Gellhorn International Raceway.",
+  "passos": [
+   "Siga para leste do Gellhorn International Raceway.",
+   "Explore as colinas sinuosas da área."
+  ],
+  "locais": [
+   {
+    "nome": "Colinas próximas ao Gellhorn International Raceway",
+    "onde": "Leste do autódromo",
+    "detalhe": "Área de colinas sinuosas"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
+    "autor": "case.zero4 ",
+    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
+    "video_id": "bTae7sfsnGg",
+    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d9-DLXYtS60",
+    "autor": "Fader Gamer",
+    "titulo": "GTA 6: 6 CARROS RAROS e ONDE ENCONTRAR cada um (LOCALIZAÇÃO NO MAPA)",
+    "video_id": "d9-DLXYtS60",
+    "imagem": "https://i.ytimg.com/vi/d9-DLXYtS60/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T05:03:57+00:00",
+  "atualizado": "2026-12-18T12:34:52+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-benefactor-dubsta",
+  "titulo": "Benefactor Dubsta",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro identificado no vídeo.",
+  "resumo_original": "Benefactor Dubsta",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de jogos anteriores ou mods, não há prova concreta no vídeo de que estes veículos estejam em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d9-DLXYtS60",
+    "autor": "Fader Gamer",
+    "titulo": "GTA 6: 6 CARROS RAROS e ONDE ENCONTRAR cada um (LOCALIZAÇÃO NO MAPA)",
+    "video_id": "d9-DLXYtS60",
+    "imagem": "https://i.ytimg.com/vi/d9-DLXYtS60/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T12:34:52+00:00",
+  "atualizado": "2026-12-18T12:34:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-furia-pintura-de-oncinha",
+  "titulo": "Furia (Pintura de oncinha)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro identificado no vídeo com pintura temática.",
+  "resumo_original": "Furia (oncinha)",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de jogos anteriores ou mods, não há prova concreta no vídeo de que estes veículos estejam em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d9-DLXYtS60",
+    "autor": "Fader Gamer",
+    "titulo": "GTA 6: 6 CARROS RAROS e ONDE ENCONTRAR cada um (LOCALIZAÇÃO NO MAPA)",
+    "video_id": "d9-DLXYtS60",
+    "imagem": "https://i.ytimg.com/vi/d9-DLXYtS60/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T12:34:52+00:00",
+  "atualizado": "2026-12-18T12:34:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-penumbra-estilo-paul-walker",
+  "titulo": "Penumbra (Estilo Paul Walker)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro inspirado no veículo de Velozes e Furiosos.",
+  "resumo_original": "Penumbra (Paul Walker)",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de jogos anteriores ou mods, não há prova concreta no vídeo de que estes veículos estejam em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d9-DLXYtS60",
+    "autor": "Fader Gamer",
+    "titulo": "GTA 6: 6 CARROS RAROS e ONDE ENCONTRAR cada um (LOCALIZAÇÃO NO MAPA)",
+    "video_id": "d9-DLXYtS60",
+    "imagem": "https://i.ytimg.com/vi/d9-DLXYtS60/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T12:34:52+00:00",
+  "atualizado": "2026-12-18T12:34:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-bag-duplication-glitch",
+  "titulo": "Bag Duplication Glitch",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método de duplicação de itens (bolsas) para obter dinheiro rapidamente no modo história.",
+  "resumo_original": "Bag Duplication Glitch to get money fast in story mode.",
+  "passos": [
+   "Acesse o link fornecido para aprender o método de duplicação."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de especulação/clickbait sobre um jogo ainda não lançado; não há provas reais de jogabilidade ou do funcionamento do método em GTA VI.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LWEXwNAXrU4",
+    "autor": "Obese Giraffe",
+    "titulo": "Another NEW GTA 6 MONEY GLITCH (Easy)",
+    "video_id": "LWEXwNAXrU4",
+    "imagem": "https://i.ytimg.com/vi/LWEXwNAXrU4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T12:34:42+00:00",
+  "atualizado": "2026-12-18T12:34:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-caca-ao-tesouro-naufragios-de-kenton",
+  "titulo": "Caça ao Tesouro: Naufrágios de Kenton",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma série de buscas submarinas por artefatos valiosos em vários locais de mergulho, iniciadas pela missão 'Island Dreams' com Kenton.",
+  "resumo_original": "Multiple underwater shipwreck treasure hunts and a long questline.",
+  "passos": [
+   "Inicie a missão 'Island Dreams' com Kenton para obter o equipamento de mergulho.",
+   "Visite os locais de naufrágio submersos para coletar itens valiosos.",
+   "Avance na história através de telefonemas e encontros com Kenton conforme indicado."
+  ],
+  "locais": [
+   {
+    "nome": "Nuestra Señora de la Noche",
+    "onde": "Submerso",
+    "detalhe": "Contém: Gema Roxa, Castiçal, Estátua Serpentina, Cachimbo de Dragão, Santo de Marfim, Manopla, Dobrão."
+   },
+   {
+    "nome": "Nuestra Señora de la Ética Laxa",
+    "onde": "Submerso",
+    "detalhe": "Contém: Cálice de Ouro, Pingente de Ouro, Dobrão, Colher Cerimonial, Caixa de Rapé."
+   },
+   {
+    "nome": "Urca De Cinco Torres",
+    "onde": "Submerso",
+    "detalhe": "Contém: Dobrão, Máscara Cerimonial, Luva de Ouro, Prato Cerimonial, Copo de Jade, Colar Sagrado."
+   },
+   {
+    "nome": "Nuestra Señora Lujuriosa",
+    "onde": "Submerso",
+    "detalhe": "Contém: Faca Cerimonial, Caneca de Jade, Lhama de Ouro, Tigela Cerimonial, Dobrão."
+   },
+   {
+    "nome": "Urca de Santa Sierra",
+    "onde": "Submerso",
+    "detalhe": "Contém: Luneta, Bússola, Sino, Dobrão, Relógio de Bolso, Cantil de Prata."
+   },
+   {
+    "nome": "Belpoint Strait",
+    "onde": "Submerso",
+    "detalhe": "Contém: Lingote Antigo, Peixe de Ouro, Prato Aviário, Cálice do Amor, Bracelete."
+   },
+   {
+    "nome": "Bobcat Dive Site",
+    "onde": "Submerso",
+    "detalhe": "Contém: Fivela de Pirata, Apito de Capitão, Relógio de Sol, Ampulheta Naval, Prato de Cerâmica, Astrolábio."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Aprox. 30 minutos de gameplay",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UGUvQMJ4u7k",
+    "autor": "IGN",
+    "titulo": "GTA 6 - All Kenton Quests and Treasure Locations",
+    "video_id": "UGUvQMJ4u7k",
+    "imagem": "https://i.ytimg.com/vi/UGUvQMJ4u7k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T12:34:33+00:00",
+  "atualizado": "2026-12-18T12:34:33+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-rota-de-pedagio-sr-1a",
   "titulo": "Rota de pedágio SR-1A",
   "categoria": "farm",
@@ -14393,43 +14771,6 @@
   "status": "retido"
  },
  {
-  "id": "car-tsunami",
-  "titulo": "Tsunami",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo blindado listado como raro ou secreto no vídeo.",
-  "resumo_original": "Armoured vehicle listed as a rare or secret car.",
-  "passos": [
-   "Vá até o local indicado no minuto 5:46."
-  ],
-  "locais": [
-   {
-    "nome": "Tsunami",
-    "onde": "Desconhecido (visual apenas)",
-    "detalhe": "Localização mencionada no capítulo 5:46 do vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "5:46",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo usa imagens de clickbait e não demonstra gameplay real de GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=DdgXqa1vxMk",
-    "autor": "Gaming with Griff Griffin",
-    "titulo": "GTA 6 – All Bulletproof Cars & Their Locations!",
-    "video_id": "DdgXqa1vxMk",
-    "imagem": "https://i.ytimg.com/vi/DdgXqa1vxMk/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-14T10:16:44+00:00",
-  "atualizado": "2026-12-14T10:16:44+00:00",
-  "status": "retido"
- },
- {
   "id": "col-colecionavel-meteorito-local-1",
   "titulo": "Colecionável: Meteorito (Local 1)",
   "categoria": "col",
@@ -25895,41 +26236,6 @@
   ],
   "criado": "2026-12-10T21:01:01+00:00",
   "atualizado": "2026-12-10T21:01:01+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-carro-raro-modelo-conversivel",
-  "titulo": "Carro Raro (Modelo Conversível)",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo conversível de luxo com design esportivo que o criador de conteúdo alega ser o mais raro do jogo.",
-  "resumo_original": "ACHEI O CARRO MAIS RARO DO GTA 6",
-  "passos": [],
-  "locais": [
-   {
-    "nome": "Vice City (estimado)",
-    "onde": "",
-    "detalhe": "O veículo aparece em uma área urbana que remete a Vice City."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo de rede social sem prova concreta da raridade ou localização precisa do veículo. O carro em questão aparenta ser uma edição ou especulação sobre modelos presentes no jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=L6_HRZ_YVmE",
-    "autor": "gohannfps",
-    "titulo": "ACHEI O CARRO MAIS RARO DO GTA 6 #gta6 #gtavi #gta",
-    "video_id": "L6_HRZ_YVmE",
-    "imagem": "https://i.ytimg.com/vi/L6_HRZ_YVmE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-10T05:33:37+00:00",
-  "atualizado": "2026-12-10T05:33:37+00:00",
   "status": "retido"
  },
  {
@@ -42750,35 +43056,6 @@
   "status": "retido"
  },
  {
-  "id": "car-ocelot-jugular",
-  "titulo": "Ocelot Jugular",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Considerado o melhor veículo versátil do jogo.",
-  "resumo_original": "Ocelot Jugular - Best All-Rounder",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre um jogo ainda não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=VPav9d5LhZY",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6  - The BEST Cars That Are Actually Worth Owning! (Location, Upgrades & Heist Tips)",
-    "video_id": "VPav9d5LhZY",
-    "imagem": "https://i.ytimg.com/vi/VPav9d5LhZY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-04T08:59:00+00:00",
-  "atualizado": "2026-12-04T08:59:00+00:00",
-  "status": "retido"
- },
- {
   "id": "car-bravado-driveshaft-youga",
   "titulo": "Bravado Driveshaft Youga",
   "categoria": "car",
@@ -52486,44 +52763,6 @@
     "nome": "Entroncamento de Hamlet",
     "onde": "Mariana County",
     "detalhe": "Entroncamento da rodovia"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O jogo GTA 6 ainda não foi lançado; as informações são especulativas ou baseadas em boatos de internet.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=bTae7sfsnGg",
-    "autor": "case.zero4 ",
-    "titulo": "9 Rare Secret Cars in GTA 6 & Where to Find Them! 🏎️🗺️",
-    "video_id": "bTae7sfsnGg",
-    "imagem": "https://i.ytimg.com/vi/bTae7sfsnGg/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-30T05:03:57+00:00",
-  "atualizado": "2026-11-30T05:03:57+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-grotti-itali-rsx-27",
-  "titulo": "Grotti Itali RSX (#27)",
-  "categoria": "car",
-  "regiao": "Port Gellhorn",
-  "resumo": "Modelo Grotti Itali RSX escondido nas colinas sinuosas a leste do Gellhorn International Raceway.",
-  "resumo_original": "Grotti Itali RSX (#27) found in the winding hills east of Gellhorn International Raceway.",
-  "passos": [
-   "Siga para leste do Gellhorn International Raceway.",
-   "Explore as colinas sinuosas da área."
-  ],
-  "locais": [
-   {
-    "nome": "Colinas próximas ao Gellhorn International Raceway",
-    "onde": "Leste do autódromo",
-    "detalhe": "Área de colinas sinuosas"
    }
   ],
   "dificuldade": 1,
