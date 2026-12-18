@@ -1,5 +1,88 @@
 [
  {
+  "id": "car-black-gauntlet-hellfire",
+  "titulo": "Black Gauntlet Hellfire",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo utilizado por Kordell Grant.",
+  "resumo_original": "Property Vehicles Black Gauntlet Hellfire",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-09T00:58:48+00:00",
+  "atualizado": "2026-12-18T20:26:52+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-ao-aeroporto-internacional-de-vice-city-vcia",
+  "titulo": "Roubo ao Aeroporto Internacional de Vice City (VCIA)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Grande golpe orquestrado por Kordell Grant e sua equipe, que termina em um confronto aéreo.",
+  "resumo_original": "VCIA Takedown",
+  "passos": [
+   "Infiltrar-se na equipe de Kordell na Ajax Gym",
+   "Realizar treinos no 'Trauma Floor'",
+   "Executar o assalto a carro-forte como teste",
+   "Executar o roubo ao aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City International Airport",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto final"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Raina_Koleva",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Raina Koleva",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-12T16:56:50+00:00",
+  "atualizado": "2026-12-18T20:26:52+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
   "titulo": "Assalto ao Aeroporto Internacional de Vice City",
   "categoria": "heist",
@@ -49,7 +132,793 @@
    }
   ],
   "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-18T16:27:36+00:00",
+  "atualizado": "2026-12-18T20:26:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-sinfrontera-national-bank",
+  "titulo": "Assalto ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
+  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
+  "passos": [
+   "Conectar-se com Raul Bautista em Vice City",
+   "Executar o planejamento da equipe",
+   "Realizar o assalto ao Sinfrontera National Bank"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Nicole_Park",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Nicole Park",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:38+00:00",
+  "atualizado": "2026-12-18T20:26:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-18T20:26:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-delights",
+  "titulo": "Assalto ao Delights",
+  "categoria": "heist",
+  "regiao": "Port Gellhorn",
+  "resumo": "Roubo realizado pela dupla com a ajuda de Vicki, uma dançarina do local.",
+  "resumo_original": "Jason and Lucia begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
+  "passos": [
+   "Conheça Vicki em Delights",
+   "Planeje o roubo",
+   "Execute a ação"
+  ],
+  "locais": [
+   {
+    "nome": "Delights",
+    "onde": "Port Gellhorn",
+    "detalhe": "Clube onde Vicki trabalha"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 2",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T13:05:13+00:00",
+  "atualizado": "2026-12-18T20:26:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-progen-emerus-vermelho",
+  "titulo": "Progen Emerus (Vermelho)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um exemplar do supercarro Progen Emerus na cor vermelha encontrado em uma mansão.",
+  "resumo_original": "um Progen Emerus vermelho na mansão de Vespucci",
+  "passos": [
+   "Vá até a região de Vespucci.",
+   "Procure o veículo dentro da mansão local."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Vespucci",
+    "onde": "Vespucci, Vice City",
+    "detalhe": "Dentro da propriedade."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não apresenta prova visual ou gameplay real do GTA 6, tratando-se de conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e0cy37wrUDU",
+    "autor": "CutLoose BR",
+    "titulo": "3 carros raros do GTA 6 que você deixa passar",
+    "video_id": "e0cy37wrUDU",
+    "imagem": "https://i.ytimg.com/vi/e0cy37wrUDU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T20:26:39+00:00",
+  "atualizado": "2026-12-18T20:26:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-supercarro-dourado",
+  "titulo": "Supercarro Dourado",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um supercarro de cor dourada localizado em Vice Beach, que pode ser obtido com o auxílio do clonador de chaves.",
+  "resumo_original": "um supercarro dourado em Vice Beach, onde o clonador de chaves ajuda",
+  "passos": [
+   "Vá até Vice Beach.",
+   "Utilize o clonador de chaves para acessar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Vice Beach",
+    "onde": "Vice City",
+    "detalhe": "Localização geral na praia."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo sem evidência visual do jogo. A mecânica de clonador de chaves é mencionada sem detalhes de execução.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e0cy37wrUDU",
+    "autor": "CutLoose BR",
+    "titulo": "3 carros raros do GTA 6 que você deixa passar",
+    "video_id": "e0cy37wrUDU",
+    "imagem": "https://i.ytimg.com/vi/e0cy37wrUDU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T20:26:39+00:00",
+  "atualizado": "2026-12-18T20:26:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-tunado-verde",
+  "titulo": "Carro Tunado Verde",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um veículo tunado de cor verde, com aparência temática de filme, encontrado em uma garagem sem rastreador.",
+  "resumo_original": "um tunado verde de filme numa garagem em Vespucci Island, sem rastreador",
+  "passos": [
+   "Vá até a região de Vespucci Island.",
+   "Procure por uma garagem onde o veículo está guardado."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem em Vespucci Island",
+    "onde": "Vespucci Island, Vice City",
+    "detalhe": "Dentro de uma garagem."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte apresenta uma imagem estática que não condiz com a jogabilidade real do GTA 6; a existência desses veículos é tratada como boato.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e0cy37wrUDU",
+    "autor": "CutLoose BR",
+    "titulo": "3 carros raros do GTA 6 que você deixa passar",
+    "video_id": "e0cy37wrUDU",
+    "imagem": "https://i.ytimg.com/vi/e0cy37wrUDU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T20:26:39+00:00",
+  "atualizado": "2026-12-18T20:26:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-raros-no-gta-6",
+  "titulo": "Carros Raros no GTA 6",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo promete revelar a localização de 5 carros raros e o carro do Brian (Velozes e Furiosos), mas não fornece os dados no conteúdo.",
+  "resumo_original": "5 carros raros do GTA 6 e onde encontrar cada um + a localização do carro do Brian de Velozes e Furiosos no final!",
+  "passos": [
+   "Acesse o link externo indicado pelo autor na descrição para tentar encontrar as localizações."
+  ],
+  "locais": [
+   {
+    "nome": "Canal How to Everything",
+    "onde": "https://www.youtube.com/@HowtoEverything01",
+    "detalhe": "O autor direciona os espectadores para outro canal externo para obter as informações."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de mods ou recriações externas, não representando gameplay oficial ou verificado do GTA 6. A localização dos veículos não é fornecida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Fsg6kYrJYfo",
+    "autor": "YuriLoti",
+    "titulo": "EU ENCONTREI 3 CARROS RAROS NO GTA 6 (INSANOS)",
+    "video_id": "Fsg6kYrJYfo",
+    "imagem": "https://i.ytimg.com/vi/Fsg6kYrJYfo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GqtZN_aRYug",
+    "autor": "Mistoca GTA 6",
+    "titulo": "O CARRO DO BRIAN tá no GTA 6! + 5 carros raros 🚗 #velozesefuriosos #gta6 #carrosgta  #davyjones",
+    "video_id": "GqtZN_aRYug",
+    "imagem": "https://i.ytimg.com/vi/GqtZN_aRYug/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rRRPghkHdW8",
+    "autor": "Canal do Nego - Julhão",
+    "titulo": "A MELHOR LOCALIZAÇÃO com 10 CARROS LENDÁRIOS do GTA 6! (CARROS GRATUITOS)",
+    "video_id": "rRRPghkHdW8",
+    "imagem": "https://i.ytimg.com/vi/rRRPghkHdW8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=aNGZJTCP1Es",
+    "autor": "Hakiii",
+    "titulo": "How To Get ALL Rare Cars in GTA 6! (New Rare Car Locations Guide)",
+    "video_id": "aNGZJTCP1Es",
+    "imagem": "https://i.ytimg.com/vi/aNGZJTCP1Es/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GAYKStPkWlQ",
+    "autor": "No Cap Space",
+    "titulo": "5 RAREST GTA6 Cars & Where to Get Them🏎️💨#gta6 #fyp #rockstargames",
+    "video_id": "GAYKStPkWlQ",
+    "imagem": "https://i.ytimg.com/vi/GAYKStPkWlQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IH8W9ge4aA4",
+    "autor": "Logiczin",
+    "titulo": "GTA 6 - TOP 3 CARROS RAROS",
+    "video_id": "IH8W9ge4aA4",
+    "imagem": "https://i.ytimg.com/vi/IH8W9ge4aA4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3cKo_vX4EvQ",
+    "autor": "Jota",
+    "titulo": "🚗 12 CARROS RAROS QUE VOCÊ NÃO ENCONTROU NO GTA 6! 🔥 #shorts #gta6 #rockstar #gta6brasil",
+    "video_id": "3cKo_vX4EvQ",
+    "imagem": "https://i.ytimg.com/vi/3cKo_vX4EvQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T16:58:13+00:00",
+  "atualizado": "2026-12-18T20:26:34+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-localizacao-de-super-carro",
+  "titulo": "Localização de Super Carro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Dica de localização de um super carro no mapa de GTA VI.",
+  "resumo_original": "Um super carro e sua localização GTA VI.",
+  "passos": [
+   "Vá até o local indicado no mapa, próximo ao Boone Speedway em Hamlet."
+  ],
+  "locais": [
+   {
+    "nome": "Boone Speedway",
+    "onde": "Hamlet",
+    "detalhe": "Perto da pista de corrida."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; o conteúdo não mostra nenhuma localização de carro, apenas o apresentador falando sem fornecer informações úteis.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7lZamkKAU84",
+    "autor": "Chuck",
+    "titulo": "*NEW* SECRET SUPER CAR LOCATIONS in GTA 6!",
+    "video_id": "7lZamkKAU84",
+    "imagem": "https://i.ytimg.com/vi/7lZamkKAU84/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6Ilp-7h8deQ",
+    "autor": "Lobo Branco",
+    "titulo": "um super carro e sua localização GTA VI #gta6",
+    "video_id": "6Ilp-7h8deQ",
+    "imagem": "https://i.ytimg.com/vi/6Ilp-7h8deQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T06:06:59+00:00",
+  "atualizado": "2026-12-18T20:26:28+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-carros-raros-sem-rastreador",
+  "titulo": "Carros raros sem rastreador",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo menciona a existência de três modelos de carros que não possuem rastreador no GTA 6, exibindo imagens dos veículos, porém não especifica nomes, modelos ou localizações exatas no mapa de Leonida.",
+  "resumo_original": "O vídeo menciona a existência de três modelos de carros que não possuem rastreador no GTA 6, exibindo imagens dos veículos, porém não especifica nomes, modelos ou localizações exatas no mapa de Leonida.",
+  "passos": [
+   "Assista ao vídeo para identificar visualmente os veículos exibidos."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo e utiliza imagens de outros jogos ou edições para ilustrar o suposto conteúdo de GTA 6, sem apresentar evidências concretas ou tutoriais de localização.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0l__8vQpDZI",
+    "autor": "Renato Rosk",
+    "titulo": "3 carros raros SEM RASTREADOR no GTA 6  #gta6 #gtavi #gtavicecity",
+    "video_id": "0l__8vQpDZI",
+    "imagem": "https://i.ytimg.com/vi/0l__8vQpDZI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HpB34z4NA-Q",
+    "autor": "Garcia Gamer ",
+    "titulo": "GTA 6 - OS 3 MELHORES CARROS SEM RASTREADOR",
+    "video_id": "HpB34z4NA-Q",
+    "imagem": "https://i.ytimg.com/vi/HpB34z4NA-Q/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=w4T1AqfYLOQ",
+    "autor": "Jotinhaxt",
+    "titulo": "3 CARROS SECRETOS SEM RASTREADOR AVANÇADO! GTA 6 #gta6 #gtavi #shorts",
+    "video_id": "w4T1AqfYLOQ",
+    "imagem": "https://i.ytimg.com/vi/w4T1AqfYLOQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-27T16:58:15+00:00",
+  "atualizado": "2026-12-18T20:26:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-fathom-velocidade-9-9",
+  "titulo": "Carro Fathom (Velocidade 9.9)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo apresentado como o mais rápido do GTA 6, superando o modelo Thrax em velocidade máxima.",
+  "resumo_original": "Este é o ÚNICO carro com velocidade 9.9 no GTA 6!",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto sensacionalista que não apresenta provas concretas da localização ou da mecânica do veículo no jogo, tratando-se de especulação ou clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wDnJgEVdVHY",
+    "autor": "Garcia Gamer ",
+    "titulo": "GTA 6 - Este é o ÚNICO carro com velocidade 9.9",
+    "video_id": "wDnJgEVdVHY",
+    "imagem": "https://i.ytimg.com/vi/wDnJgEVdVHY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T20:26:20+00:00",
+  "atualizado": "2026-12-18T20:26:20+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-infiniti-g35-hot-rod-elite",
+  "titulo": "Infiniti G35 (Hot Rod Elite)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de alta performance, superior à Bugatti em velocidade, obtido no autódromo.",
+  "resumo_original": "O Infiniti G35 do GTA 6 vira o carro com velocidade 9,9 com a montagem Hot Rod Elite, mais rápido que a Bugatti.",
+  "passos": [
+   "Vá até a fila da arrancada no autódromo.",
+   "Obtenha o veículo (não possui rastreador).",
+   "Realize o registro do veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Autódromo",
+    "onde": "Fila da arrancada",
+    "detalhe": "Local onde o veículo pode ser encontrado."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 3650,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza clickbait comum em conteúdos de GTA, prometendo velocidades superiores a veículos de elite de forma pouco convencional. Não há confirmação oficial ou gameplay sólida que valide o Infiniti G35 como o carro mais rápido do jogo com nota 9.9.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MCcoOCA5JvE",
+    "autor": "Azor - Getearia",
+    "titulo": "Como PEGAR o CARRO MAIS RÁPIDO do GTA 6 (e ele PASSA a BUGATTI)",
+    "video_id": "MCcoOCA5JvE",
+    "imagem": "https://i.ytimg.com/vi/MCcoOCA5JvE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T20:26:16+00:00",
+  "atualizado": "2026-12-18T20:26:16+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-galpao-secreto-de-armas-lendarias",
+  "titulo": "Galpão Secreto de Armas Lendárias",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Um local secreto contendo várias armas classificadas como lendárias que requer um método especial para ser acessado.",
+  "resumo_original": "PORTA SECRETA COM TODAS AS ARMAS LENDARIAS DO GTA 6!",
+  "passos": [
+   "Localize o galpão secreto indicado no vídeo.",
+   "Utilize o método especial (não detalhado) para abrir a porta que não abre de forma convencional."
+  ],
+  "locais": [
+   {
+    "nome": "Galpão Secreto",
+    "onde": "Vice City",
+    "detalhe": "Interior com diversas armas expostas na parede."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra a localização exata no mapa nem explica o método para abrir a porta, tratando-se de conteúdo vago e possivelmente clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=umkxNN-fzzU",
+    "autor": "Yami Bruno",
+    "titulo": "PORTA SECRETA COM TODAS AS ARMAS LENDARIAS DO GTA 6!",
+    "video_id": "umkxNN-fzzU",
+    "imagem": "https://i.ytimg.com/vi/umkxNN-fzzU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uaRPw46qjyA",
+    "autor": "Lontizzle",
+    "titulo": "This Secret Room Has Every Legendary Weapon GTA 6 #shorts #gta #gta6 #grandtheftauto6 #rockstargames",
+    "video_id": "uaRPw46qjyA",
+    "imagem": "https://i.ytimg.com/vi/uaRPw46qjyA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T20:27:11+00:00",
+  "atualizado": "2026-12-18T20:26:12+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-localizacao-de-carros-raros",
+  "titulo": "Localização de Carros Raros",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Encontre um veículo raro escondido em uma área florestal/pântano no mapa de Leonida.",
+  "resumo_original": "Localização de carro raro em área de pântano/floresta.",
+  "passos": [
+   "Siga pelas estradas de terra na região de mata",
+   "Procure pelo veículo estacionado em meio à vegetação densa"
+  ],
+  "locais": [
+   {
+    "nome": "Área florestal/pântano",
+    "onde": "Leonida",
+    "detalhe": "Local arborizado com solo de terra, fora das vias principais"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "5 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de um mapa não oficial ou editado, e GTA VI ainda não foi lançado. O conteúdo é especulativo ou baseado em mods/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pPQWH2ELkgc",
+    "autor": "KingAlexHD",
+    "titulo": "How to Find & Get ALL SECRET RARE CARS in GTA 6! (Rare Vehicle Locations)",
+    "video_id": "pPQWH2ELkgc",
+    "imagem": "https://i.ytimg.com/vi/pPQWH2ELkgc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8Ost1vByu3s",
+    "autor": "Nerpah",
+    "titulo": "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)",
+    "video_id": "8Ost1vByu3s",
+    "imagem": "https://i.ytimg.com/vi/8Ost1vByu3s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=F3Ugdyj288I",
+    "autor": "Amassa Frangos",
+    "titulo": "Localização dos Carros Raros no GTA 6 !",
+    "video_id": "F3Ugdyj288I",
+    "imagem": "https://i.ytimg.com/vi/F3Ugdyj288I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mwodu-cOA4s",
+    "autor": "MIYAMOTO 7",
+    "titulo": "localização de carro raro GTA 6 !📩 #gta6 #gtavi #gta6clips #shorts #viral #rockstargames",
+    "video_id": "mwodu-cOA4s",
+    "imagem": "https://i.ytimg.com/vi/mwodu-cOA4s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=g3MwO7-vCFg",
+    "autor": "RAFA GAMEPLAY",
+    "titulo": "LOCALIZAÇÃO SECRETA DE CARRO RARO + PISTOLA GTA6 #gta6 #localizacao",
+    "video_id": "g3MwO7-vCFg",
+    "imagem": "https://i.ytimg.com/vi/g3MwO7-vCFg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=51ZoePGN1qg",
+    "autor": "TG Games ",
+    "titulo": "DIA 1 MOSTRANDO A LOCALIZAÇÃO DE CARROS RAROS NO GTA 6",
+    "video_id": "51ZoePGN1qg",
+    "imagem": "https://i.ytimg.com/vi/51ZoePGN1qg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tO3P2sx0deA",
+    "autor": "Ontario Life",
+    "titulo": "16 More Rare Car Locations 🚗🥷 #gta6",
+    "video_id": "tO3P2sx0deA",
+    "imagem": "https://i.ytimg.com/vi/tO3P2sx0deA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T02:38:31+00:00",
+  "atualizado": "2026-12-18T20:26:08+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-granforma-tsunami-zorrusso",
+  "titulo": "Granforma Tsunami Zorrusso",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Supercarro raro e secreto, inspirado no Italdesign Zerouno, com pneus à prova de bala e carroceria reforçada.",
+  "resumo_original": "One of the rarest secret supercars in GTA 6, featuring bulletproof tires and a reinforced body.",
+  "passos": [
+   "Vá até a localização indicada no mapa",
+   "Entre na garagem da mansão",
+   "Realize o registro e a remoção do rastreador avançado"
+  ],
+  "locais": [
+   {
+    "nome": "Mansão (Garage)",
+    "onde": "Vice City",
+    "detalhe": "O veículo está guardado dentro da garagem da mansão."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo/clickbait. O GTA 6 ainda não foi lançado e não existem informações confirmadas sobre 'carros secretos para pegar de graça' no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KPo0kyYp3kY",
+    "autor": "LaazrGaming",
+    "titulo": "How to Get the RAREST Supercar in GTA 6 for FREE – Tsunami Zorrusso Location!",
+    "video_id": "KPo0kyYp3kY",
+    "imagem": "https://i.ytimg.com/vi/KPo0kyYp3kY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tkQPBXqLnMQ",
+    "autor": "GTA 6 Clips",
+    "titulo": "3 RARE SECRET CARS! ALL HIDDEN LOCATIONS in GTA 6! #gta6",
+    "video_id": "tkQPBXqLnMQ",
+    "imagem": "https://i.ytimg.com/vi/tkQPBXqLnMQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T01:07:18+00:00",
+  "atualizado": "2026-12-18T20:26:03+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-pegassi-lustrous-toros-ouro",
+  "titulo": "Pegassi Lustrous Toros (Ouro)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Carro com sistema de segurança avançado guardado em uma garagem. Requer item específico da história.",
+  "resumo_original": "Toros de ouro (Pegassi Lustrous Toros) numa garagem da Casanova Island, que só sai com o clonador de chave.",
+  "passos": [
+   "Avance na história até obter a ferramenta clonador de chave.",
+   "Vá até a garagem na Casanova Island.",
+   "Utilize o clonador para desativar o alarme e o rastreador antes de levar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem em Casanova Island",
+    "onde": "Casanova Island",
+    "detalhe": "Local fechado com segurança avançada."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "médio",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O conteúdo menciona locais e mecânicas específicas em um jogo ainda não lançado (GTA 6), baseando-se em rumores e especulações de outros canais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qYsTxHdCRP0",
+    "autor": "CavalcantiPlay",
+    "titulo": "GTA 6 carros secretos: 3 carros raros e onde achar",
+    "video_id": "qYsTxHdCRP0",
+    "imagem": "https://i.ytimg.com/vi/qYsTxHdCRP0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tkQPBXqLnMQ",
+    "autor": "GTA 6 Clips",
+    "titulo": "3 RARE SECRET CARS! ALL HIDDEN LOCATIONS in GTA 6! #gta6",
+    "video_id": "tkQPBXqLnMQ",
+    "imagem": "https://i.ytimg.com/vi/tkQPBXqLnMQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T17:45:31+00:00",
+  "atualizado": "2026-12-18T20:26:03+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-benefactor-schutzen",
+  "titulo": "Benefactor Schutzen",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro e secreto disponível para adicionar à sua coleção.",
+  "resumo_original": "Rare secret car available for your collection.",
+  "passos": [
+   "Localize o veículo no mapa conforme as informações de GTA 6."
+  ],
+  "locais": [
+   {
+    "nome": "Local desconhecido",
+    "onde": "Leonida",
+    "detalhe": "A localização exata não é especificada no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de clickbait genérico. Não mostra gameplays reais do GTA 6, apenas imagens estáticas, e não fornece as localizações reais dos veículos mencionados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tkQPBXqLnMQ",
+    "autor": "GTA 6 Clips",
+    "titulo": "3 RARE SECRET CARS! ALL HIDDEN LOCATIONS in GTA 6! #gta6",
+    "video_id": "tkQPBXqLnMQ",
+    "imagem": "https://i.ytimg.com/vi/tkQPBXqLnMQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T20:26:03+00:00",
+  "atualizado": "2026-12-18T20:26:03+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-grotti-cheetah-carro-raro",
+  "titulo": "Grotti Cheetah (Carro Raro)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Método para forçar o surgimento do raro Grotti Cheetah, alternativo à missão do Mural 1010.",
+  "resumo_original": "How to spawn the Grotti Cheetah in GTA 6 every single time.",
+  "passos": [
+   "Ignore a necessidade do post de Snapmatic do Mural 1010 no Capítulo 3.",
+   "Siga o método específico apresentado no vídeo para forçar o spawn do veículo.",
+   "Salve o veículo em sua garagem após o surgimento."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo/clickbait sobre um jogo que ainda não foi lançado (GTA 6). Não há como verificar a existência deste carro ou método no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yEKfV1csnpg",
+    "autor": "Caspahz",
+    "titulo": "How to Spawn the RAREST Car in GTA 6 Every Single Time (Grotti Cheetah)",
+    "video_id": "yEKfV1csnpg",
+    "imagem": "https://i.ytimg.com/vi/yEKfV1csnpg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T20:25:58+00:00",
+  "atualizado": "2026-12-18T20:25:58+00:00",
   "status": "retido"
  },
  {
@@ -170,53 +1039,6 @@
   ],
   "criado": "2026-12-18T16:27:36+00:00",
   "atualizado": "2026-12-18T16:27:36+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-sinfrontera-national-bank",
-  "titulo": "Assalto ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
-  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
-  "passos": [
-   "Conectar-se com Raul Bautista em Vice City",
-   "Executar o planejamento da equipe",
-   "Realizar o assalto ao Sinfrontera National Bank"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Nicole_Park",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Nicole Park",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:38+00:00",
-  "atualizado": "2026-12-18T16:27:31+00:00",
   "status": "retido"
  },
  {
@@ -417,51 +1239,6 @@
   "criado": "2026-12-18T16:27:22+00:00",
   "atualizado": "2026-12-18T16:27:22+00:00",
   "status": "retido"
- },
- {
-  "id": "car-carros-raros-sem-rastreador",
-  "titulo": "Carros raros sem rastreador",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "O vídeo menciona a existência de três modelos de carros que não possuem rastreador no GTA 6, exibindo imagens dos veículos, porém não especifica nomes, modelos ou localizações exatas no mapa de Leonida.",
-  "resumo_original": "O vídeo menciona a existência de três modelos de carros que não possuem rastreador no GTA 6, exibindo imagens dos veículos, porém não especifica nomes, modelos ou localizações exatas no mapa de Leonida.",
-  "passos": [
-   "Assista ao vídeo para identificar visualmente os veículos exibidos."
-  ],
-  "locais": [
-   {
-    "nome": "",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é especulativo e utiliza imagens de outros jogos ou edições para ilustrar o suposto conteúdo de GTA 6, sem apresentar evidências concretas ou tutoriais de localização.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0l__8vQpDZI",
-    "autor": "Renato Rosk",
-    "titulo": "3 carros raros SEM RASTREADOR no GTA 6  #gta6 #gtavi #gtavicecity",
-    "video_id": "0l__8vQpDZI",
-    "imagem": "https://i.ytimg.com/vi/0l__8vQpDZI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=HpB34z4NA-Q",
-    "autor": "Garcia Gamer ",
-    "titulo": "GTA 6 - OS 3 MELHORES CARROS SEM RASTREADOR",
-    "video_id": "HpB34z4NA-Q",
-    "imagem": "https://i.ytimg.com/vi/HpB34z4NA-Q/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-27T16:58:15+00:00",
-  "atualizado": "2026-12-18T16:27:18+00:00",
-  "status": "aguardando"
  },
  {
   "id": "car-carro-raro-nao-identificado",
@@ -2233,45 +3010,6 @@
   "status": "confirmado"
  },
  {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-18T04:37:19+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-assalto-ao-aeroporto-internacional",
   "titulo": "Assalto ao Aeroporto Internacional",
   "categoria": "heist",
@@ -3876,44 +4614,6 @@
   "status": "confirmado"
  },
  {
-  "id": "gun-galpao-secreto-de-armas-lendarias",
-  "titulo": "Galpão Secreto de Armas Lendárias",
-  "categoria": "gun",
-  "regiao": "Vice City",
-  "resumo": "Um local secreto contendo várias armas classificadas como lendárias que requer um método especial para ser acessado.",
-  "resumo_original": "PORTA SECRETA COM TODAS AS ARMAS LENDARIAS DO GTA 6!",
-  "passos": [
-   "Localize o galpão secreto indicado no vídeo.",
-   "Utilize o método especial (não detalhado) para abrir a porta que não abre de forma convencional."
-  ],
-  "locais": [
-   {
-    "nome": "Galpão Secreto",
-    "onde": "Vice City",
-    "detalhe": "Interior com diversas armas expostas na parede."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo não mostra a localização exata no mapa nem explica o método para abrir a porta, tratando-se de conteúdo vago e possivelmente clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=umkxNN-fzzU",
-    "autor": "Yami Bruno",
-    "titulo": "PORTA SECRETA COM TODAS AS ARMAS LENDARIAS DO GTA 6!",
-    "video_id": "umkxNN-fzzU",
-    "imagem": "https://i.ytimg.com/vi/umkxNN-fzzU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-17T20:27:11+00:00",
-  "atualizado": "2026-12-17T20:27:11+00:00",
-  "status": "retido"
- },
- {
   "id": "farm-spawn-infinito-de-carros",
   "titulo": "Spawn Infinito de Carros",
   "categoria": "farm",
@@ -4453,119 +5153,6 @@
   "criado": "2026-12-04T20:42:54+00:00",
   "atualizado": "2026-12-17T16:32:31+00:00",
   "status": "retido"
- },
- {
-  "id": "car-black-gauntlet-hellfire",
-  "titulo": "Black Gauntlet Hellfire",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo utilizado por Kordell Grant.",
-  "resumo_original": "Property Vehicles Black Gauntlet Hellfire",
-  "passos": [],
-  "locais": [
-   {
-    "nome": "Ajax Gym",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-09T00:58:48+00:00",
-  "atualizado": "2026-12-17T16:32:26+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-localizacao-de-carros-raros",
-  "titulo": "Localização de Carros Raros",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Encontre um veículo raro escondido em uma área florestal/pântano no mapa de Leonida.",
-  "resumo_original": "Localização de carro raro em área de pântano/floresta.",
-  "passos": [
-   "Siga pelas estradas de terra na região de mata",
-   "Procure pelo veículo estacionado em meio à vegetação densa"
-  ],
-  "locais": [
-   {
-    "nome": "Área florestal/pântano",
-    "onde": "Leonida",
-    "detalhe": "Local arborizado com solo de terra, fora das vias principais"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "5 minutos",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo utiliza imagens de um mapa não oficial ou editado, e GTA VI ainda não foi lançado. O conteúdo é especulativo ou baseado em mods/clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pPQWH2ELkgc",
-    "autor": "KingAlexHD",
-    "titulo": "How to Find & Get ALL SECRET RARE CARS in GTA 6! (Rare Vehicle Locations)",
-    "video_id": "pPQWH2ELkgc",
-    "imagem": "https://i.ytimg.com/vi/pPQWH2ELkgc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8Ost1vByu3s",
-    "autor": "Nerpah",
-    "titulo": "*ALL* 22 RARE CAR LOCATIONS in GTA 6 - Unlock Fastest Cars (Free Car Locations)",
-    "video_id": "8Ost1vByu3s",
-    "imagem": "https://i.ytimg.com/vi/8Ost1vByu3s/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=F3Ugdyj288I",
-    "autor": "Amassa Frangos",
-    "titulo": "Localização dos Carros Raros no GTA 6 !",
-    "video_id": "F3Ugdyj288I",
-    "imagem": "https://i.ytimg.com/vi/F3Ugdyj288I/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=mwodu-cOA4s",
-    "autor": "MIYAMOTO 7",
-    "titulo": "localização de carro raro GTA 6 !📩 #gta6 #gtavi #gta6clips #shorts #viral #rockstargames",
-    "video_id": "mwodu-cOA4s",
-    "imagem": "https://i.ytimg.com/vi/mwodu-cOA4s/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=g3MwO7-vCFg",
-    "autor": "RAFA GAMEPLAY",
-    "titulo": "LOCALIZAÇÃO SECRETA DE CARRO RARO + PISTOLA GTA6 #gta6 #localizacao",
-    "video_id": "g3MwO7-vCFg",
-    "imagem": "https://i.ytimg.com/vi/g3MwO7-vCFg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=51ZoePGN1qg",
-    "autor": "TG Games ",
-    "titulo": "DIA 1 MOSTRANDO A LOCALIZAÇÃO DE CARROS RAROS NO GTA 6",
-    "video_id": "51ZoePGN1qg",
-    "imagem": "https://i.ytimg.com/vi/51ZoePGN1qg/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T02:38:31+00:00",
-  "atualizado": "2026-12-17T16:32:21+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-lamborghini-dourada",
@@ -16370,45 +16957,6 @@
   "status": "retido"
  },
  {
-  "id": "car-granforma-tsunami-zorrusso",
-  "titulo": "Granforma Tsunami Zorrusso",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Supercarro raro e secreto, inspirado no Italdesign Zerouno, com pneus à prova de bala e carroceria reforçada.",
-  "resumo_original": "One of the rarest secret supercars in GTA 6, featuring bulletproof tires and a reinforced body.",
-  "passos": [
-   "Vá até a localização indicada no mapa",
-   "Entre na garagem da mansão",
-   "Realize o registro e a remoção do rastreador avançado"
-  ],
-  "locais": [
-   {
-    "nome": "Mansão (Garage)",
-    "onde": "Vice City",
-    "detalhe": "O veículo está guardado dentro da garagem da mansão."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Desconhecido",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo especulativo/clickbait. O GTA 6 ainda não foi lançado e não existem informações confirmadas sobre 'carros secretos para pegar de graça' no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=KPo0kyYp3kY",
-    "autor": "LaazrGaming",
-    "titulo": "How to Get the RAREST Supercar in GTA 6 for FREE – Tsunami Zorrusso Location!",
-    "video_id": "KPo0kyYp3kY",
-    "imagem": "https://i.ytimg.com/vi/KPo0kyYp3kY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-14T01:07:18+00:00",
-  "atualizado": "2026-12-14T01:07:18+00:00",
-  "status": "retido"
- },
- {
   "id": "car-carro-raro-com-seguranca-avancada",
   "titulo": "Carro Raro com Segurança Avançada",
   "categoria": "car",
@@ -20885,44 +21433,6 @@
   "status": "aguardando"
  },
  {
-  "id": "heist-roubo-ao-aeroporto-internacional-de-vice-city-vcia",
-  "titulo": "Roubo ao Aeroporto Internacional de Vice City (VCIA)",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um assalto de grande porte planejado pela gangue de Kordell Grant.",
-  "resumo_original": "A major robbery at Vice City International Airport.",
-  "passos": [
-   "Siga a progressão das missões da gangue de Kordell Grant",
-   "Participe da operação final no aeroporto durante a missão VCIA Takedown"
-  ],
-  "locais": [
-   {
-    "nome": "Aeroporto Internacional de Vice City",
-    "onde": "Vice City",
-    "detalhe": "Local principal do assalto"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Raina_Koleva",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Raina Koleva",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-12T16:56:50+00:00",
-  "atualizado": "2026-12-12T16:56:50+00:00",
-  "status": "retido"
- },
- {
   "id": "car-veiculo-yellow-mesa",
   "titulo": "Veículo: Yellow Mesa",
   "categoria": "car",
@@ -21912,45 +22422,6 @@
   ],
   "criado": "2026-12-12T12:56:17+00:00",
   "atualizado": "2026-12-12T12:56:17+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-delights",
-  "titulo": "Assalto ao Delights",
-  "categoria": "heist",
-  "regiao": "Port Gellhorn",
-  "resumo": "Roubo realizado pela dupla com a ajuda de Vicki, uma dançarina do local.",
-  "resumo_original": "Jason and Lucia begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
-  "passos": [
-   "Conheça Vicki em Delights",
-   "Planeje o roubo",
-   "Execute a ação"
-  ],
-  "locais": [
-   {
-    "nome": "Delights",
-    "onde": "Port Gellhorn",
-    "detalhe": "Clube onde Vicki trabalha"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 2",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-25T13:05:13+00:00",
-  "atualizado": "2026-12-12T12:56:13+00:00",
   "status": "retido"
  },
  {
@@ -34024,83 +34495,6 @@
   "status": "retido"
  },
  {
-  "id": "car-carros-raros-no-gta-6",
-  "titulo": "Carros Raros no GTA 6",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "O vídeo promete revelar a localização de 5 carros raros e o carro do Brian (Velozes e Furiosos), mas não fornece os dados no conteúdo.",
-  "resumo_original": "5 carros raros do GTA 6 e onde encontrar cada um + a localização do carro do Brian de Velozes e Furiosos no final!",
-  "passos": [
-   "Acesse o link externo indicado pelo autor na descrição para tentar encontrar as localizações."
-  ],
-  "locais": [
-   {
-    "nome": "Canal How to Everything",
-    "onde": "https://www.youtube.com/@HowtoEverything01",
-    "detalhe": "O autor direciona os espectadores para outro canal externo para obter as informações."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo utiliza imagens de mods ou recriações externas, não representando gameplay oficial ou verificado do GTA 6. A localização dos veículos não é fornecida.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Fsg6kYrJYfo",
-    "autor": "YuriLoti",
-    "titulo": "EU ENCONTREI 3 CARROS RAROS NO GTA 6 (INSANOS)",
-    "video_id": "Fsg6kYrJYfo",
-    "imagem": "https://i.ytimg.com/vi/Fsg6kYrJYfo/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=GqtZN_aRYug",
-    "autor": "Mistoca GTA 6",
-    "titulo": "O CARRO DO BRIAN tá no GTA 6! + 5 carros raros 🚗 #velozesefuriosos #gta6 #carrosgta  #davyjones",
-    "video_id": "GqtZN_aRYug",
-    "imagem": "https://i.ytimg.com/vi/GqtZN_aRYug/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=rRRPghkHdW8",
-    "autor": "Canal do Nego - Julhão",
-    "titulo": "A MELHOR LOCALIZAÇÃO com 10 CARROS LENDÁRIOS do GTA 6! (CARROS GRATUITOS)",
-    "video_id": "rRRPghkHdW8",
-    "imagem": "https://i.ytimg.com/vi/rRRPghkHdW8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=aNGZJTCP1Es",
-    "autor": "Hakiii",
-    "titulo": "How To Get ALL Rare Cars in GTA 6! (New Rare Car Locations Guide)",
-    "video_id": "aNGZJTCP1Es",
-    "imagem": "https://i.ytimg.com/vi/aNGZJTCP1Es/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=GAYKStPkWlQ",
-    "autor": "No Cap Space",
-    "titulo": "5 RAREST GTA6 Cars & Where to Get Them🏎️💨#gta6 #fyp #rockstargames",
-    "video_id": "GAYKStPkWlQ",
-    "imagem": "https://i.ytimg.com/vi/GAYKStPkWlQ/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=IH8W9ge4aA4",
-    "autor": "Logiczin",
-    "titulo": "GTA 6 - TOP 3 CARROS RAROS",
-    "video_id": "IH8W9ge4aA4",
-    "imagem": "https://i.ytimg.com/vi/IH8W9ge4aA4/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T16:58:13+00:00",
-  "atualizado": "2026-12-07T05:06:29+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-carro-abandonado-estilo-velozes-e-furiosos",
   "titulo": "Carro Abandonado Estilo Velozes e Furiosos",
   "categoria": "car",
@@ -45293,35 +45687,6 @@
   "status": "retido"
  },
  {
-  "id": "car-localizacao-de-super-carro",
-  "titulo": "Localização de Super Carro",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "O vídeo promete revelar localizações de super carros em GTA 6, mas não apresenta nenhuma informação específica ou prova visual.",
-  "resumo_original": "NEW SECRET SUPER CAR LOCATIONS in GTA 6!",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é clickbait; o conteúdo não mostra nenhuma localização de carro, apenas o apresentador falando sem fornecer informações úteis.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=7lZamkKAU84",
-    "autor": "Chuck",
-    "titulo": "*NEW* SECRET SUPER CAR LOCATIONS in GTA 6!",
-    "video_id": "7lZamkKAU84",
-    "imagem": "https://i.ytimg.com/vi/7lZamkKAU84/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-03T06:06:59+00:00",
-  "atualizado": "2026-12-03T06:06:59+00:00",
-  "status": "retido"
- },
- {
   "id": "car-veiculos-standout-280-modelos",
   "titulo": "Veículos Standout (280 modelos)",
   "categoria": "car",
@@ -48336,45 +48701,6 @@
   "tempo": "curto",
   "ganho": 32000,
   "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O conteúdo menciona locais e mecânicas específicas em um jogo ainda não lançado (GTA 6), baseando-se em rumores e especulações de outros canais.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=qYsTxHdCRP0",
-    "autor": "CavalcantiPlay",
-    "titulo": "GTA 6 carros secretos: 3 carros raros e onde achar",
-    "video_id": "qYsTxHdCRP0",
-    "imagem": "https://i.ytimg.com/vi/qYsTxHdCRP0/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T17:45:31+00:00",
-  "atualizado": "2026-12-01T17:45:31+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-pegassi-lustrous-toros-ouro",
-  "titulo": "Pegassi Lustrous Toros (Ouro)",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Carro com sistema de segurança avançado guardado em uma garagem. Requer item específico da história.",
-  "resumo_original": "Toros de ouro (Pegassi Lustrous Toros) numa garagem da Casanova Island, que só sai com o clonador de chave.",
-  "passos": [
-   "Avance na história até obter a ferramenta clonador de chave.",
-   "Vá até a garagem na Casanova Island.",
-   "Utilize o clonador para desativar o alarme e o rastreador antes de levar o veículo."
-  ],
-  "locais": [
-   {
-    "nome": "Garagem em Casanova Island",
-    "onde": "Casanova Island",
-    "detalhe": "Local fechado com segurança avançada."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "médio",
-  "ganho": 0,
-  "spoiler": true,
   "confianca": "baixa",
   "alerta": "O conteúdo menciona locais e mecânicas específicas em um jogo ainda não lançado (GTA 6), baseando-se em rumores e especulações de outros canais.",
   "fontes": [
