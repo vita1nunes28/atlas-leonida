@@ -1,5 +1,871 @@
 [
  {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de grande escala planejado pela equipe de Kordell Grant no aeroporto.",
+  "resumo_original": "VCIA Takedown",
+  "passos": [
+   "Investigar a equipe de Kordell no Ajax Gym",
+   "Infiltrar-se na organização através de treinamento",
+   "Realizar o roubo de carro-forte para ganhar confiança",
+   "Executar a invasão ao aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Aeroporto Internacional de Vice City",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto final da missão VCIA Takedown."
+   },
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Base de operações e treinamento da equipe."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-18T16:27:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-luta-de-gaiola-de-arlo",
+  "titulo": "Luta de Gaiola de Arlo",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Prova de habilidade exigida por Kordell Grant para integrar Lucia oficialmente ao seu círculo de confiança.",
+  "resumo_original": "Kordell meets Lucia at Ajax Gym and takes her to an underground fighting venue associated with Arlo. Lucia is forced to participate in a cage fight to prove herself.",
+  "passos": [
+   "Vá até o Ajax Gym para se encontrar com Kordell",
+   "Siga até o local de luta clandestina",
+   "Derrote o oponente na gaiola"
+  ],
+  "locais": [
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Ponto de encontro inicial"
+   },
+   {
+    "nome": "Local de luta de Arlo",
+    "onde": "Vice City",
+    "detalhe": "Arena subterrânea"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-08T20:49:19+00:00",
+  "atualizado": "2026-12-18T16:27:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-gauntlet-hellfire-de-kordell",
+  "titulo": "Gauntlet Hellfire de Kordell",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo utilizado pelo antagonista Kordell Grant.",
+  "resumo_original": "Black Gauntlet Hellfire",
+  "passos": [
+   "Não especificado na fonte."
+  ],
+  "locais": [
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-08T20:49:19+00:00",
+  "atualizado": "2026-12-18T16:27:36+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-de-carro-forte-da-gangue-de-kordell",
+  "titulo": "Roubo de Carro-Forte da Gangue de Kordell",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Lucia auxilia a equipe de fisiculturistas de Kordell Grant em um assalto a um carro-forte.",
+  "resumo_original": "Lucia continues to work her way into the group while secretly passing information to Raul. Kordell later recruits Lucia to assist his crew with an armored-car robbery.",
+  "passos": [
+   "Ganhe a confiança da equipe de Kordell no Ajax Gym.",
+   "Acompanhe a equipe durante o assalto ao carro-forte.",
+   "Fuja da polícia após a conclusão do roubo."
+  ],
+  "locais": [
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Local onde a gangue recruta Lucia."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Médio",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-18T16:27:36+00:00",
+  "atualizado": "2026-12-18T16:27:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-sinfrontera-national-bank",
+  "titulo": "Assalto ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
+  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
+  "passos": [
+   "Conectar-se com Raul Bautista em Vice City",
+   "Executar o planejamento da equipe",
+   "Realizar o assalto ao Sinfrontera National Bank"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Nicole_Park",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Nicole Park",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:38+00:00",
+  "atualizado": "2026-12-18T16:27:31+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartas-colecionaveis-raras",
+  "titulo": "Cartas Colecionáveis Raras",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colecionáveis espalhados pelo mapa de GTA 6 que podem ser vendidos por dinheiro.",
+  "resumo_original": "Rare Collectible Cards found throughout the map that can be sold for cash.",
+  "passos": [
+   "Explore o mapa para encontrar as cartas escondidas",
+   "Colete os itens",
+   "Venda a coleção completa por $6.000"
+  ],
+  "locais": [
+   {
+    "nome": "Hamlet Pahn",
+    "onde": "",
+    "detalhe": "Interface do jogo exibe a coleção 'Vice City Narcos' e o valor de venda de $6.000"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 6000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo parece usar imagens editadas ou de um conceito/mod, pois GTA 6 ainda não foi lançado. Não há evidências confirmadas de que este sistema de cartas existirá no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rhHyMTCQiAU",
+    "autor": "KingAlexHD",
+    "titulo": "How to Find RARE COLLECTIBLE CARDS in GTA 6! (EASY LOCATION GUIDE)",
+    "video_id": "rhHyMTCQiAU",
+    "imagem": "https://i.ytimg.com/vi/rhHyMTCQiAU/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Collectibles",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Collectibles",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=J41sNsEWQPo",
+    "autor": "Lootward",
+    "titulo": "GTA 6: All 480 Collectible Cards Locations – One Optimized Route",
+    "video_id": "J41sNsEWQPo",
+    "imagem": "https://i.ytimg.com/vi/J41sNsEWQPo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OIyxUaRKscE",
+    "autor": "JustGamingFella",
+    "titulo": "Gta 6 All VCIA & BALSERO & WEST VICE CITY COUNTY Collectable Card Locations #20",
+    "video_id": "OIyxUaRKscE",
+    "imagem": "https://i.ytimg.com/vi/OIyxUaRKscE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T08:54:49+00:00",
+  "atualizado": "2026-12-18T16:27:28+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-conjunto-de-cartas-nine1nine-dancers",
+  "titulo": "Conjunto de Cartas: NINE1NINE Dancers",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Este conjunto específico contém 36 cartas colecionáveis que fazem parte das 18 coleções espalhadas pelo estado.",
+  "resumo_original": "There are 36 cards of NINE1NINE Dancers spread across the state.",
+  "passos": [
+   "Procure pelas cartas específicas da coleção NINE1NINE Dancers pelo mapa de Leonida."
+  ],
+  "locais": [
+   {
+    "nome": "Estado de Leonida",
+    "onde": "Espalhadas pela região",
+    "detalhe": "36 cartas no total"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Collectibles",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Collectibles",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-30T16:53:17+00:00",
+  "atualizado": "2026-12-18T16:27:28+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-saltos-acrobaticos-stunt-jumps",
+  "titulo": "Saltos Acrobáticos (Stunt Jumps)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Desafios de manobras de alta velocidade com veículos que exigem completar um salto entre pontos específicos.",
+  "resumo_original": "Stunt Jumps are high-speed, long-distance stunts the player must perform in a ground vehicle.",
+  "passos": [
+   "Utilize um veículo terrestre.",
+   "Identifique o ponto de início e o ponto de aterrissagem do salto.",
+   "Execute o salto em alta velocidade para concluir o desafio."
+  ],
+  "locais": [
+   {
+    "nome": "Leonida",
+    "onde": "Estado de Leonida",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Collectibles",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Collectibles",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-05T16:41:25+00:00",
+  "atualizado": "2026-12-18T16:27:28+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-greta",
+  "titulo": "Greta",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um sedã de quatro portas fabricado pela Bürgerfahrzeug, com design que mistura influências de modelos Volkswagen e Skoda.",
+  "resumo_original": "The Bürgerfahrzeug Greta, is a four-door sedan appearing in Grand Theft Auto VI.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Greta",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Greta",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-18T16:27:25+00:00",
+  "atualizado": "2026-12-18T16:27:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-glitch-de-dinheiro-infinito-e-god-mode",
+  "titulo": "Glitch de Dinheiro Infinito e God Mode",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método alegado para roubar estabelecimentos sem detecção policial e ativar invencibilidade (God Mode).",
+  "resumo_original": "O MAIOR GLITCH de DINHEIRO INFINITO e GOD MODE do GTA 6!",
+  "passos": [
+   "O autor não descreve os passos no texto, apenas afirma a existência do glitch no vídeo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é um título sensacionalista típico de clickbait. Não há qualquer prova ou explicação técnica de como realizar os supostos glitches no texto fornecido, e o jogo GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WfOYf_-nL3Y",
+    "autor": "Reviews de Games",
+    "titulo": "O MAIOR GLITCH de DINHEIRO INFINITO e GOD MODE do GTA 6!",
+    "video_id": "WfOYf_-nL3Y",
+    "imagem": "https://i.ytimg.com/vi/WfOYf_-nL3Y/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T16:27:22+00:00",
+  "atualizado": "2026-12-18T16:27:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-raros-sem-rastreador",
+  "titulo": "Carros raros sem rastreador",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo menciona a existência de três modelos de carros que não possuem rastreador no GTA 6, exibindo imagens dos veículos, porém não especifica nomes, modelos ou localizações exatas no mapa de Leonida.",
+  "resumo_original": "O vídeo menciona a existência de três modelos de carros que não possuem rastreador no GTA 6, exibindo imagens dos veículos, porém não especifica nomes, modelos ou localizações exatas no mapa de Leonida.",
+  "passos": [
+   "Assista ao vídeo para identificar visualmente os veículos exibidos."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo e utiliza imagens de outros jogos ou edições para ilustrar o suposto conteúdo de GTA 6, sem apresentar evidências concretas ou tutoriais de localização.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0l__8vQpDZI",
+    "autor": "Renato Rosk",
+    "titulo": "3 carros raros SEM RASTREADOR no GTA 6  #gta6 #gtavi #gtavicecity",
+    "video_id": "0l__8vQpDZI",
+    "imagem": "https://i.ytimg.com/vi/0l__8vQpDZI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HpB34z4NA-Q",
+    "autor": "Garcia Gamer ",
+    "titulo": "GTA 6 - OS 3 MELHORES CARROS SEM RASTREADOR",
+    "video_id": "HpB34z4NA-Q",
+    "imagem": "https://i.ytimg.com/vi/HpB34z4NA-Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-27T16:58:15+00:00",
+  "atualizado": "2026-12-18T16:27:18+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-carro-raro-nao-identificado",
+  "titulo": "Carro Raro não identificado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um veículo de luxo de cor dourada, apresentado como um carro raro no jogo.",
+  "resumo_original": "DIA 5 MOSTRANDO UMA LOCALIZAÇÃO DE UM CARRO RARO NO GTA 6",
+  "passos": [
+   "Vá até o estacionamento coberto, próximo à área da praia conforme exibido no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Estacionamento de luxo",
+    "onde": "Próximo à orla/praia",
+    "detalhe": "Local com vagas demarcadas sob uma cobertura de concreto"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é genérico, não especifica o nome do modelo do carro, a região exata do mapa de Leonida e não oferece contexto suficiente para confirmar se trata-se de um veículo spawnavel ou fixo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PI7PcSIlF00",
+    "autor": "TG Games ",
+    "titulo": "DIA 5 MOSTRANDO UMA LOCALIZAÇÃO DE UM CARRO RARO NO GTA 6",
+    "video_id": "PI7PcSIlF00",
+    "imagem": "https://i.ytimg.com/vi/PI7PcSIlF00/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T16:27:14+00:00",
+  "atualizado": "2026-12-18T16:27:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-cartel-cartel-heist-recompensa-de-10-milhoes",
+  "titulo": "Assalto ao Cartel (Cartel Heist) - Recompensa de $10 milhões",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Evite erros nas missões preparatórias de Capítulo 3 para garantir a recompensa máxima do cofre.",
+  "resumo_original": "Don't let these hidden mission mistakes RUIN your Chapter 3 Cartel Heist in GTA 6.",
+  "passos": [
+   "Conclua as missões Company Property, Hidden Charges e The Missing Link sem erros.",
+   "Realize o objetivo opcional de arrombamento de cofre (Safecracking).",
+   "Evite o erro comum com o guarda de segurança na missão final."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de especulações e guias de missões de um jogo ainda não lançado. O autor não fornece provas visuais concretas das mecânicas descritas, tratando-as como vazamentos ou teorias de consequências invisíveis no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VsnxNvVEJI4",
+    "autor": "Jay Dunna ",
+    "titulo": "This Mission Can RUIN Chapter 3 in GTA 6",
+    "video_id": "VsnxNvVEJI4",
+    "imagem": "https://i.ytimg.com/vi/VsnxNvVEJI4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T16:27:06+00:00",
+  "atualizado": "2026-12-18T16:27:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-esconderijo-de-loot-1",
+  "titulo": "Esconderijo de Loot 1",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Local com itens de valor e um cofre para abrir sem combate.",
+  "resumo_original": "Secret loot spot with items and a safe with no fighting.",
+  "passos": [
+   "Vá até o local indicado",
+   "Abra o cofre",
+   "Colete o dinheiro e os itens"
+  ],
+  "locais": [
+   {
+    "nome": "Casa abandonada",
+    "onde": "",
+    "detalhe": "Ambiente interno com vegetação e móveis danificados"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 30000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo consiste apenas em uma imagem estática (thumbnail) de um personagem no que parece ser o jogo, sem mostrar o mapa, a localização exata ou a jogabilidade real. Não há evidências de que o conteúdo seja de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oo8OKhjaxDY",
+    "autor": "Millzaa",
+    "titulo": "2 SECRET LOOT SPOTS WITH NO FIGHTING IN GTA 6! Over $20,000 in Loot & $10,000+ in Cash 💰🔥 #gta6",
+    "video_id": "oo8OKhjaxDY",
+    "imagem": "https://i.ytimg.com/vi/oo8OKhjaxDY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T16:27:01+00:00",
+  "atualizado": "2026-12-18T16:27:01+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-money-stash-bag-dupe",
+  "titulo": "Glitch de Dinheiro (Money Stash Bag Dupe)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo clickbait alegando um método de duplicação de sacolas de dinheiro para ganhar 1 milhão de dólares rapidamente em GTA 6.",
+  "resumo_original": "Money Stash Bag Dupe Glitch to get $1,000,000 in 2 minutes.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "2 minutos",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo clássico de 'clickbait'. Não apresenta imagens de gameplay real, instruções ou qualquer prova do funcionamento do método. O GTA 6 ainda não foi lançado e o vídeo utiliza apenas montagens genéricas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2YkcDI94Afo",
+    "autor": "YTLukeyy",
+    "titulo": "*NEW* $1,000,000 In 2 MINUTES GLITCH in GTA 6! ( Money Stash Bag Dupe Glitch )",
+    "video_id": "2YkcDI94Afo",
+    "imagem": "https://i.ytimg.com/vi/2YkcDI94Afo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T16:26:57+00:00",
+  "atualizado": "2026-12-18T16:26:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-suposto-glitch-de-dinheiro-na-escada",
+  "titulo": "Suposto glitch de dinheiro na escada",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo alega que subir uma escada específica em um prédio renderia $1.000.000, referindo-se a um método de duplicação.",
+  "resumo_original": "Ladder gives $1,000,000. Use this solo money duplication method.",
+  "passos": [
+   "Localize a escada fixada na parede lateral de um prédio (conforme imagem).",
+   "Interaja com a escada para realizar o suposto método de duplicação."
+  ],
+  "locais": [
+   {
+    "nome": "Escada em telhado",
+    "onde": "Desconhecido",
+    "detalhe": "Escada instalada em uma parede lateral de um prédio, próximo a pichações."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é um vídeo curto (Short) sensacionalista com título de 'glitch', comum em vídeos de clickbait sobre GTA. Não há evidências reais ou gameplay confirmado de que a escada funcione como descrito.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ud95k3FJVeA",
+    "autor": "Schlayer",
+    "titulo": "The FASTEST way to get rich in GTA 6 💸 #gta6 #gtavi #moneyglitch",
+    "video_id": "Ud95k3FJVeA",
+    "imagem": "https://i.ytimg.com/vi/Ud95k3FJVeA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T16:26:54+00:00",
+  "atualizado": "2026-12-18T16:26:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-raros-em-leonida",
+  "titulo": "Carros Raros em Leonida",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Lista de 16 veículos exóticos e raros espalhados pelo mapa de Leonida.",
+  "resumo_original": "16 rare, hidden and exotic vehicles scattered throughout GTA 6.",
+  "passos": [
+   "Localize os pontos marcados no mapa fornecido.",
+   "Viaje até as áreas indicadas para encontrar os veículos específicos."
+  ],
+  "locais": [
+   {
+    "nome": "Firebug Dominator",
+    "onde": "Lunmox County",
+    "detalhe": "Localizado na parte norte do mapa."
+   },
+   {
+    "nome": "Emancipator Stallion",
+    "onde": "Lunmox County",
+    "detalhe": "Próximo à fronteira norte."
+   },
+   {
+    "nome": "Christine Devanity",
+    "onde": "Lunmox County",
+    "detalhe": "Região nordeste."
+   },
+   {
+    "nome": "Devil's Rope Gauntlet",
+    "onde": "Leonard County",
+    "detalhe": "Lado leste do mapa."
+   },
+   {
+    "nome": "Bloodless Jugular",
+    "onde": "Leonard County",
+    "detalhe": "Área de Leonard County."
+   },
+   {
+    "nome": "Bourbon Windsor",
+    "onde": "Leonard County",
+    "detalhe": "Região central de Leonard County."
+   },
+   {
+    "nome": "Royal Ruby Emerus",
+    "onde": "Vice City",
+    "detalhe": "Dentro da metrópole de Vice City."
+   },
+   {
+    "nome": "Nightlight Schafter",
+    "onde": "Vice City",
+    "detalhe": "Área urbana."
+   },
+   {
+    "nome": "Bloodbath Phoenix",
+    "onde": "Mariana County",
+    "detalhe": "Extremo sul do mapa."
+   },
+   {
+    "nome": "Cherry Bomb Chino",
+    "onde": "Mariana County",
+    "detalhe": "Região de Mariana County."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui título sensacionalista e não apresenta nenhum conteúdo real, mapa, localização ou gameplay que comprove a existência dos veículos citados ou a veracidade das alegações sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ieB8NrXYiDY",
+    "autor": "RipItRandy GTA",
+    "titulo": "Every RARE Car Location in GTA 6!",
+    "video_id": "ieB8NrXYiDY",
+    "imagem": "https://i.ytimg.com/vi/ieB8NrXYiDY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8d30mrcPp3E",
+    "autor": "DrywallDadd2.0",
+    "titulo": "GTA 6: 16 MORE RARE CARS YOU NEED TO FIND! 🚗🔥 (Hidden Locations & Secret Vehicles)  #gta6 #shorts",
+    "video_id": "8d30mrcPp3E",
+    "imagem": "https://i.ytimg.com/vi/8d30mrcPp3E/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ym5VLX5uHhU",
+    "autor": "Hakiii",
+    "titulo": "How To Get ALL Rare Cars in GTA 6! (Updated Car Locations Guide)",
+    "video_id": "Ym5VLX5uHhU",
+    "imagem": "https://i.ytimg.com/vi/Ym5VLX5uHhU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=H-rMXnfGjco",
+    "autor": "Schlayer",
+    "titulo": "How to find the SECRET Mater truck in GTA 6 🤯 #gta6 #gaming",
+    "video_id": "H-rMXnfGjco",
+    "imagem": "https://i.ytimg.com/vi/H-rMXnfGjco/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=viV6oR4CtNc",
+    "autor": "Dubby",
+    "titulo": "How to unlock a secret mechnaic and a rare car in #gta6 #gtavi #grandtheftauto6 #tips #tipsandtricks",
+    "video_id": "viV6oR4CtNc",
+    "imagem": "https://i.ytimg.com/vi/viV6oR4CtNc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:59:18+00:00",
+  "atualizado": "2026-12-18T16:26:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-raro-1-esportivo-iridescente",
+  "titulo": "Carro Raro 1 (Esportivo Iridescente)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um veículo esportivo com pintura iridescente/camaleão.",
+  "resumo_original": "Rare iridescent sports car location.",
+  "passos": [
+   "Siga até a localização indicada no vídeo para encontrar o veículo estacionado."
+  ],
+  "locais": [
+   {
+    "nome": "Local de spawn 1",
+    "onde": "",
+    "detalhe": "Área residencial com piso pavimentado, conforme exibido nas imagens."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não fornece nomes específicos das ruas ou regiões de Leonida, apenas demonstrações visuais genéricas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=An1lecDnoeI",
+    "autor": "Reuxa",
+    "titulo": "3 Rare Car Locations in GTA 6",
+    "video_id": "An1lecDnoeI",
+    "imagem": "https://i.ytimg.com/vi/An1lecDnoeI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T16:26:46+00:00",
+  "atualizado": "2026-12-18T16:26:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-2-esportivo-de-performance-com-aerofolio",
+  "titulo": "Carro Raro 2 (Esportivo de Performance com Aerofólio)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um veículo esportivo modificado com aerofólio e detalhes em verde.",
+  "resumo_original": "Rare sports car with spoiler and green accents.",
+  "passos": [
+   "Dirija-se ao local mostrado para localizar o esportivo preparado."
+  ],
+  "locais": [
+   {
+    "nome": "Local de spawn 2",
+    "onde": "",
+    "detalhe": "Piso de asfalto em área urbana."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Sem identificação clara de mapa ou coordenadas na fonte.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=An1lecDnoeI",
+    "autor": "Reuxa",
+    "titulo": "3 Rare Car Locations in GTA 6",
+    "video_id": "An1lecDnoeI",
+    "imagem": "https://i.ytimg.com/vi/An1lecDnoeI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T16:26:46+00:00",
+  "atualizado": "2026-12-18T16:26:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-3-esportivo-dourado",
+  "titulo": "Carro Raro 3 (Esportivo Dourado)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um veículo esportivo com pintura metálica dourada.",
+  "resumo_original": "Rare gold metallic sports car.",
+  "passos": [
+   "Vá até a área gramada onde o veículo está estacionado."
+  ],
+  "locais": [
+   {
+    "nome": "Local de spawn 3",
+    "onde": "",
+    "detalhe": "Área externa com vegetação."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte não fornece detalhes precisos sobre a região ou bairro de Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=An1lecDnoeI",
+    "autor": "Reuxa",
+    "titulo": "3 Rare Car Locations in GTA 6",
+    "video_id": "An1lecDnoeI",
+    "imagem": "https://i.ytimg.com/vi/An1lecDnoeI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T16:26:46+00:00",
+  "atualizado": "2026-12-18T16:26:46+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-carro-raro-modelo-conversivel",
   "titulo": "Carro Raro (Modelo Conversível)",
   "categoria": "car",
@@ -1402,53 +2268,6 @@
    }
   ],
   "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-18T04:37:19+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-sinfrontera-national-bank",
-  "titulo": "Assalto ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
-  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
-  "passos": [
-   "Conectar-se com Raul Bautista em Vice City",
-   "Executar o planejamento da equipe",
-   "Realizar o assalto ao Sinfrontera National Bank"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Nicole_Park",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Nicole Park",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:38+00:00",
   "atualizado": "2026-12-18T04:37:19+00:00",
   "status": "retido"
  },
@@ -3636,103 +4455,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de grande escala planejado pela equipe de Kordell Grant no aeroporto.",
-  "resumo_original": "VCIA Takedown",
-  "passos": [
-   "Investigar a equipe de Kordell no Ajax Gym",
-   "Infiltrar-se na organização através de treinamento",
-   "Realizar o roubo de carro-forte para ganhar confiança",
-   "Executar a invasão ao aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Aeroporto Internacional de Vice City",
-    "onde": "Vice City",
-    "detalhe": "Local do assalto final da missão VCIA Takedown."
-   },
-   {
-    "nome": "Ajax Gym",
-    "onde": "Vice City",
-    "detalhe": "Base de operações e treinamento da equipe."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-17T16:32:26+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-luta-de-gaiola-de-arlo",
-  "titulo": "Luta de Gaiola de Arlo",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Prova de habilidade exigida por Kordell Grant para integrar Lucia oficialmente ao seu círculo de confiança.",
-  "resumo_original": "Kordell meets Lucia at Ajax Gym and takes her to an underground fighting venue associated with Arlo. Lucia is forced to participate in a cage fight to prove herself.",
-  "passos": [
-   "Vá até o Ajax Gym para se encontrar com Kordell",
-   "Siga até o local de luta clandestina",
-   "Derrote o oponente na gaiola"
-  ],
-  "locais": [
-   {
-    "nome": "Ajax Gym",
-    "onde": "Vice City",
-    "detalhe": "Ponto de encontro inicial"
-   },
-   {
-    "nome": "Local de luta de Arlo",
-    "onde": "Vice City",
-    "detalhe": "Arena subterrânea"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-08T20:49:19+00:00",
-  "atualizado": "2026-12-17T16:32:26+00:00",
-  "status": "retido"
- },
- {
   "id": "car-black-gauntlet-hellfire",
   "titulo": "Black Gauntlet Hellfire",
   "categoria": "car",
@@ -4754,69 +5476,6 @@
   "criado": "2026-12-17T12:31:38+00:00",
   "atualizado": "2026-12-17T12:31:38+00:00",
   "status": "retido"
- },
- {
-  "id": "col-cartas-colecionaveis-raras",
-  "titulo": "Cartas Colecionáveis Raras",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Colecionáveis espalhados pelo mapa de GTA 6 que podem ser vendidos por dinheiro.",
-  "resumo_original": "Rare Collectible Cards found throughout the map that can be sold for cash.",
-  "passos": [
-   "Explore o mapa para encontrar as cartas escondidas",
-   "Colete os itens",
-   "Venda a coleção completa por $6.000"
-  ],
-  "locais": [
-   {
-    "nome": "Hamlet Pahn",
-    "onde": "",
-    "detalhe": "Interface do jogo exibe a coleção 'Vice City Narcos' e o valor de venda de $6.000"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 6000,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo parece usar imagens editadas ou de um conceito/mod, pois GTA 6 ainda não foi lançado. Não há evidências confirmadas de que este sistema de cartas existirá no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=rhHyMTCQiAU",
-    "autor": "KingAlexHD",
-    "titulo": "How to Find RARE COLLECTIBLE CARDS in GTA 6! (EASY LOCATION GUIDE)",
-    "video_id": "rhHyMTCQiAU",
-    "imagem": "https://i.ytimg.com/vi/rhHyMTCQiAU/hqdefault.jpg"
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Collectibles",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Collectibles",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=J41sNsEWQPo",
-    "autor": "Lootward",
-    "titulo": "GTA 6: All 480 Collectible Cards Locations – One Optimized Route",
-    "video_id": "J41sNsEWQPo",
-    "imagem": "https://i.ytimg.com/vi/J41sNsEWQPo/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=OIyxUaRKscE",
-    "autor": "JustGamingFella",
-    "titulo": "Gta 6 All VCIA & BALSERO & WEST VICE CITY COUNTY Collectable Card Locations #20",
-    "video_id": "OIyxUaRKscE",
-    "imagem": "https://i.ytimg.com/vi/OIyxUaRKscE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T08:54:49+00:00",
-  "atualizado": "2026-12-17T12:31:34+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-cartas-colecionaveis-balsero",
@@ -28287,43 +28946,6 @@
   "status": "retido"
  },
  {
-  "id": "car-gauntlet-hellfire-de-kordell",
-  "titulo": "Gauntlet Hellfire de Kordell",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo utilizado pelo antagonista Kordell Grant.",
-  "resumo_original": "Black Gauntlet Hellfire",
-  "passos": [
-   "Não especificado na fonte."
-  ],
-  "locais": [
-   {
-    "nome": "Ajax Gym",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-08T20:49:19+00:00",
-  "atualizado": "2026-12-09T05:20:37+00:00",
-  "status": "confirmado"
- },
- {
   "id": "heist-assalto-a-carro-forte",
   "titulo": "Assalto a Carro-Forte",
   "categoria": "heist",
@@ -29971,113 +30593,6 @@
   "criado": "2026-12-09T00:57:36+00:00",
   "atualizado": "2026-12-09T00:57:36+00:00",
   "status": "retido"
- },
- {
-  "id": "car-carros-raros-em-leonida",
-  "titulo": "Carros Raros em Leonida",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Lista de 16 veículos exóticos e raros espalhados pelo mapa de Leonida.",
-  "resumo_original": "16 rare, hidden and exotic vehicles scattered throughout GTA 6.",
-  "passos": [
-   "Localize os pontos marcados no mapa fornecido.",
-   "Viaje até as áreas indicadas para encontrar os veículos específicos."
-  ],
-  "locais": [
-   {
-    "nome": "Firebug Dominator",
-    "onde": "Lunmox County",
-    "detalhe": "Localizado na parte norte do mapa."
-   },
-   {
-    "nome": "Emancipator Stallion",
-    "onde": "Lunmox County",
-    "detalhe": "Próximo à fronteira norte."
-   },
-   {
-    "nome": "Christine Devanity",
-    "onde": "Lunmox County",
-    "detalhe": "Região nordeste."
-   },
-   {
-    "nome": "Devil's Rope Gauntlet",
-    "onde": "Leonard County",
-    "detalhe": "Lado leste do mapa."
-   },
-   {
-    "nome": "Bloodless Jugular",
-    "onde": "Leonard County",
-    "detalhe": "Área de Leonard County."
-   },
-   {
-    "nome": "Bourbon Windsor",
-    "onde": "Leonard County",
-    "detalhe": "Região central de Leonard County."
-   },
-   {
-    "nome": "Royal Ruby Emerus",
-    "onde": "Vice City",
-    "detalhe": "Dentro da metrópole de Vice City."
-   },
-   {
-    "nome": "Nightlight Schafter",
-    "onde": "Vice City",
-    "detalhe": "Área urbana."
-   },
-   {
-    "nome": "Bloodbath Phoenix",
-    "onde": "Mariana County",
-    "detalhe": "Extremo sul do mapa."
-   },
-   {
-    "nome": "Cherry Bomb Chino",
-    "onde": "Mariana County",
-    "detalhe": "Região de Mariana County."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo possui título sensacionalista e não apresenta nenhum conteúdo real, mapa, localização ou gameplay que comprove a existência dos veículos citados ou a veracidade das alegações sobre GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ieB8NrXYiDY",
-    "autor": "RipItRandy GTA",
-    "titulo": "Every RARE Car Location in GTA 6!",
-    "video_id": "ieB8NrXYiDY",
-    "imagem": "https://i.ytimg.com/vi/ieB8NrXYiDY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8d30mrcPp3E",
-    "autor": "DrywallDadd2.0",
-    "titulo": "GTA 6: 16 MORE RARE CARS YOU NEED TO FIND! 🚗🔥 (Hidden Locations & Secret Vehicles)  #gta6 #shorts",
-    "video_id": "8d30mrcPp3E",
-    "imagem": "https://i.ytimg.com/vi/8d30mrcPp3E/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Ym5VLX5uHhU",
-    "autor": "Hakiii",
-    "titulo": "How To Get ALL Rare Cars in GTA 6! (Updated Car Locations Guide)",
-    "video_id": "Ym5VLX5uHhU",
-    "imagem": "https://i.ytimg.com/vi/Ym5VLX5uHhU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=H-rMXnfGjco",
-    "autor": "Schlayer",
-    "titulo": "How to find the SECRET Mater truck in GTA 6 🤯 #gta6 #gaming",
-    "video_id": "H-rMXnfGjco",
-    "imagem": "https://i.ytimg.com/vi/H-rMXnfGjco/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:59:18+00:00",
-  "atualizado": "2026-12-09T00:57:32+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-cartoes-colecionaveis-america-s-next-top-hooker",
@@ -39035,75 +39550,6 @@
   "criado": "2026-11-23T02:37:48+00:00",
   "atualizado": "2026-12-05T16:41:30+00:00",
   "status": "retido"
- },
- {
-  "id": "col-conjunto-de-cartas-nine1nine-dancers",
-  "titulo": "Conjunto de Cartas: NINE1NINE Dancers",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Este conjunto específico contém 36 cartas colecionáveis que fazem parte das 18 coleções espalhadas pelo estado.",
-  "resumo_original": "There are 36 cards of NINE1NINE Dancers spread across the state.",
-  "passos": [
-   "Procure pelas cartas específicas da coleção NINE1NINE Dancers pelo mapa de Leonida."
-  ],
-  "locais": [
-   {
-    "nome": "Estado de Leonida",
-    "onde": "Espalhadas pela região",
-    "detalhe": "36 cartas no total"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Indeterminado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Collectibles",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Collectibles",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-30T16:53:17+00:00",
-  "atualizado": "2026-12-05T16:41:25+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "col-saltos-acrobaticos-stunt-jumps",
-  "titulo": "Saltos Acrobáticos (Stunt Jumps)",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Realize saltos de longa distância com veículos terrestres. É necessário atingir o ponto de início e o de conclusão para completar o salto.",
-  "resumo_original": "Stunt Jumps are high-speed, long-distance stunts the player must perform in a ground vehicle.",
-  "passos": [
-   "Encontre rampas ou locais de salto",
-   "Acelere o veículo e complete o salto entre o ponto de partida e o de chegada."
-  ],
-  "locais": [],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Collectibles",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Collectibles",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-05T16:41:25+00:00",
-  "atualizado": "2026-12-05T16:41:25+00:00",
-  "status": "confirmado"
  },
  {
   "id": "farm-glitch-da-bolsa-infinita",
@@ -58851,35 +59297,6 @@
   ],
   "criado": "2026-11-27T16:58:29+00:00",
   "atualizado": "2026-11-27T16:58:29+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-carros-raros-sem-rastreador",
-  "titulo": "Carros raros sem rastreador",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "O vídeo apresenta três modelos de carros que seriam raros e não possuiriam rastreador no GTA 6, contudo, não fornece localizações, métodos de obtenção ou qualquer prova real dentro do jogo.",
-  "resumo_original": "3 carros raros SEM RASTREADOR no GTA 6",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é especulativo e utiliza imagens de outros jogos ou edições para ilustrar o suposto conteúdo de GTA 6, sem apresentar evidências concretas ou tutoriais de localização.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0l__8vQpDZI",
-    "autor": "Renato Rosk",
-    "titulo": "3 carros raros SEM RASTREADOR no GTA 6  #gta6 #gtavi #gtavicecity",
-    "video_id": "0l__8vQpDZI",
-    "imagem": "https://i.ytimg.com/vi/0l__8vQpDZI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-27T16:58:15+00:00",
-  "atualizado": "2026-11-27T16:58:15+00:00",
   "status": "retido"
  },
  {
