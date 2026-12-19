@@ -1,5 +1,797 @@
 [
  {
+  "id": "heist-esconderijo-no-bunker-de-grassrivers",
+  "titulo": "Esconderijo no Bunker de Grassrivers",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Única forma conhecida de escapar de um Nível de Procurado de 6 estrelas, onde a fuga é impossível.",
+  "resumo_original": "Despite the information shown on the pop-up, it is possible to escape a 6-star wanted level, by going to and entering an underground bunker in Grassrivers Big Pine Coastal Forest Preservation.",
+  "passos": [
+   "Alcance 6 estrelas de procurado",
+   "Vá até a área de preservação Big Pine Coastal em Grassrivers",
+   "Procure por uma porta escondida",
+   "Entre na porta para acessar o bunker subterrâneo e aguarde a busca ser encerrada"
+  ],
+  "locais": [
+   {
+    "nome": "Bunker Subterrâneo",
+    "onde": "Big Pine Coastal Forest Preservation, Grassrivers",
+    "detalhe": "Acesso via porta escondida"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Wanted_Level_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Wanted Level in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-13T05:56:54+00:00",
+  "atualizado": "2026-12-19T08:30:29+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-de-carro-forte",
+  "titulo": "Roubo de Carro Forte",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Aborde caminhões blindados nas ruas para roubar o dinheiro contido no cofre interno.",
+  "resumo_original": "Armored truck robbery involves intercepting vehicles and looting cash from the safe.",
+  "passos": [
+   "Localize o caminhão blindado em movimento na via pública",
+   "Aborde o veículo para parar a marcha",
+   "Acesse a parte traseira do caminhão",
+   "Interaja com o cofre para coletar o dinheiro"
+  ],
+  "locais": [
+   {
+    "nome": "Via Pública",
+    "onde": "",
+    "detalhe": "Caminhões blindados aparecem aleatoriamente durante a exploração do mundo"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "5 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se trata de uma especulação ou montagem sobre um jogo ainda não lançado (GTA 6), utilizando o título para atrair cliques (clickbait). Não há confirmação de mecânicas reais de jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_Pk_0hjEDv4",
+    "autor": "HadesPlays",
+    "titulo": "Como ROUBAR o CARRO FORTE no GTA 6sem ativar 4 ESTRELAS e sem POLÍCIA!",
+    "video_id": "_Pk_0hjEDv4",
+    "imagem": "https://i.ytimg.com/vi/_Pk_0hjEDv4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=m-FXelSTwlQ",
+    "autor": "Hazard",
+    "titulo": "The CORRECT Way to Make Money in GTA 6",
+    "video_id": "m-FXelSTwlQ",
+    "imagem": "https://i.ytimg.com/vi/m-FXelSTwlQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T12:56:41+00:00",
+  "atualizado": "2026-12-19T08:30:25+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "heist-roubo-de-caixa-eletronico",
+  "titulo": "Roubo de Caixa Eletrônico",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para subtrair dinheiro de caixas eletrônicos utilizando veículos com guincho e explosivos.",
+  "resumo_original": "Como ganhar dinheiro roubando caixas eletrônicos.",
+  "passos": [
+   "Obtenha um Jammer de Bomba de Tinta",
+   "Adquira um veículo equipado com guincho",
+   "Consiga bombas adesivas",
+   "Utilize o guincho para arrancar o caixa eletrônico",
+   "Use bombas adesivas se necessário para abrir o terminal",
+   "Recupere a pintura do veículo após a fuga",
+   "Venda as cédulas marcadas obtidas no roubo"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "15 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo é uma compilação de especulações e clipes de fãs/mods, não confirmando se essa mecânica específica está presente no jogo final ou se é apenas uma demonstração de conceito/modificação de jogo anterior.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MXMw7g_V_E4",
+    "autor": "Gaming with Griff Griffin",
+    "titulo": "25 Hidden Mechanics You Should Know in GTA 6",
+    "video_id": "MXMw7g_V_E4",
+    "imagem": "https://i.ytimg.com/vi/MXMw7g_V_E4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gCmnaPvU070",
+    "autor": "IGN",
+    "titulo": "GTA 6: ATM Robbery Guide – Everything You Need to Know",
+    "video_id": "gCmnaPvU070",
+    "imagem": "https://i.ytimg.com/vi/gCmnaPvU070/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9o8mjN4Ar7o",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 - How To Do Yasmani's ATM ROBBERIES Like A Pro (Max Cash, Clean Getaways)",
+    "video_id": "9o8mjN4Ar7o",
+    "imagem": "https://i.ytimg.com/vi/9o8mjN4Ar7o/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WGnT837UZK0",
+    "autor": "Hydra BR",
+    "titulo": "GTA 6: COMO GANHAR DINHEIRO ROUBANDO CAIXAS ELETRÔNICOS! (Guia Completo GTA 6)",
+    "video_id": "WGnT837UZK0",
+    "imagem": "https://i.ytimg.com/vi/WGnT837UZK0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T20:45:12+00:00",
+  "atualizado": "2026-12-19T08:30:21+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-veiculos-secretos-da-scoop",
+  "titulo": "Veículos Secretos da SCOOP",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Uma coleção de 17 veículos exclusivos escondidos dentro de contêineres espalhados pelo mapa do jogo.",
+  "resumo_original": "17 veículos secretos escondidos nos contêineres da SCOOP",
+  "passos": [
+   "Procure por contêineres da marca SCOOP espalhados pelo mapa.",
+   "Aproxime-se para abrir as portas do contêiner e coletar o veículo guardado."
+  ],
+  "locais": [
+   {
+    "nome": "Contêineres SCOOP",
+    "onde": "Espalhados pelo mapa",
+    "detalhe": "Os veículos incluem: Schafter Lagoa, Emerus Viúva-Negra, Coquette 1964, Verus Donk, Bandito Lança Lama, Picador caliente, Sanchez nobre, Cliffhanger Jato de Areia, Elegy Pixel, Cypher Chamuscado, Karin Monstro Futo, Street Blazer Cromado, Carbon Nuvem de Fumaça, Hermes cubano, Sovereign Obsidiana, Enduro Reversa e Gauntlet Lingote."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo apresenta uma premissa comum de 'clickbait' para GTA 6. Como o jogo ainda não foi lançado, a existência desses veículos específicos em contêineres da 'SCOOP' não pode ser confirmada e deve ser tratada como especulação ou conteúdo de mods/edição.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DspPqwovdXI",
+    "autor": "ClickBait GamePlay",
+    "titulo": "GTA 6 Todos 17 Veículos SECRETOS Nos Contêineres Da SCOOP!",
+    "video_id": "DspPqwovdXI",
+    "imagem": "https://i.ytimg.com/vi/DspPqwovdXI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T08:30:17+00:00",
+  "atualizado": "2026-12-19T08:30:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-glitch-de-god-mode-e-dinheiro-infinito",
+  "titulo": "Glitch de God Mode e Dinheiro Infinito",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Exploração de falha de God Mode em vans de drone para roubar bancos sem ser perseguido pela polícia.",
+  "resumo_original": "God mode at a drone van, then you rob every bank with zero cops.",
+  "passos": [
+   "Encontre uma van de drone e ative o modo deus (God Mode).",
+   "Utilize a invulnerabilidade para roubar bancos sem sofrer danos ou intervenção policial."
+  ],
+  "locais": [
+   {
+    "nome": "Bancos",
+    "onde": "",
+    "detalhe": "Qualquer banco disponível no jogo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "60 segundos",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista típico de clickbait com promessas de valores irreais e métodos vagos. Não há evidências visuais de gameplay comprovando o método no GTA 6, que ainda não foi lançado na data mencionada no texto (dezembro de 2026).",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=O6NIv1HaeuI",
+    "autor": "XMBWesley",
+    "titulo": "NEW GTA 6 GOD MODE MONEY GLITCH = $1,000,000 IN 60 SECONDS.. 💸 NO COPS",
+    "video_id": "O6NIv1HaeuI",
+    "imagem": "https://i.ytimg.com/vi/O6NIv1HaeuI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T08:30:13+00:00",
+  "atualizado": "2026-12-19T08:30:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-missao-secundaria-that-s-where-the-money-is",
+  "titulo": "Missão Secundária: That's Where The Money Is...",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Uma missão de assalto a banco que envolve seguir um veículo de segurança e realizar o roubo a um cofre de forma furtiva.",
+  "resumo_original": "A bank vault heist side mission involving tailing a security van and robbing a safe stealthily.",
+  "passos": [
+   "Aguarde o desbloqueio automático ao final do Capítulo 4.",
+   "Vá até o ícone 'Wait At The Cafe' no mapa.",
+   "Espere o furgão de segurança no Cafe Orquídea.",
+   "Siga o furgão até o banco.",
+   "Siga o guarda sorrateiramente.",
+   "Arrombe o cofre dentro do banco.",
+   "Fuja e despiste a polícia."
+  ],
+  "locais": [
+   {
+    "nome": "Cafe Orquídea",
+    "onde": "",
+    "detalhe": "Local onde se inicia a missão e onde o furgão de segurança deve ser aguardado."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Aprox. 5 minutos",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Hi6K0KYaD1E",
+    "autor": "Thomas Trophy Tutorials",
+    "titulo": "GTA 6 - That's Where The Money Is... Side Mission (Fast, Easy & Stealth)",
+    "video_id": "Hi6K0KYaD1E",
+    "imagem": "https://i.ytimg.com/vi/Hi6K0KYaD1E/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T08:30:09+00:00",
+  "atualizado": "2026-12-19T08:30:09+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-em-cottonmouth-lake",
+  "titulo": "Glitch de Dinheiro Infinito em Cottonmouth Lake",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Exploração de um ponto de respawn infinito de itens de valor em uma área de pântano.",
+  "resumo_original": "Infinite money glitch using respawning bricks at Cottonmouth Lake.",
+  "passos": [
+   "Vá até a localização especificada em Cottonmouth Lake.",
+   "Localize o ponto onde os itens aparecem.",
+   "Execute o ciclo de respawn conforme demonstrado no vídeo para acumular os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Cottonmouth Lake",
+    "onde": "Leonida",
+    "detalhe": "Área de pântano onde os blocos de dinheiro aparecem."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait comum em redes sociais. Não há provas concretas de que este método funcione no GTA 6, visto que o jogo ainda não foi lançado e a imagem parece ser uma montagem (IA ou renderização). Use com cautela.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hyLRnefxQek",
+    "autor": "Schlayer",
+    "titulo": "How to get INFINITE Money in GTA 6 (NEW) #gta6 #moneyglitch",
+    "video_id": "hyLRnefxQek",
+    "imagem": "https://i.ytimg.com/vi/hyLRnefxQek/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Das9BarAKvI",
+    "autor": "Jincredible ",
+    "titulo": "GET RICH FAST: Unlimited Money Loop in GTA 6 #gta6 #gta",
+    "video_id": "Das9BarAKvI",
+    "imagem": "https://i.ytimg.com/vi/Das9BarAKvI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T20:45:22+00:00",
+  "atualizado": "2026-12-19T08:30:05+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-stash-bag",
+  "titulo": "Glitch de Dinheiro Infinito (Stash Bag)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar bolsas de dinheiro saqueadas e lucrar rapidamente.",
+  "resumo_original": "Unlimited money glitch involving looting and duplicating cash bags.",
+  "passos": [
+   "Vá até o armazém Apollo Aggregates e saqueie as bolsas de dinheiro.",
+   "Coloque as bolsas no seu veículo.",
+   "Salve o jogo e recarregue o save para que o loot reapareça.",
+   "Venda os itens no Brian's Lockup e colete o dinheiro na caixa de correio do Jason."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém Apollo Aggregates",
+    "onde": "Mapa Geral",
+    "detalhe": "Local de coleta das bolsas de dinheiro"
+   },
+   {
+    "nome": "Brian's Lockup",
+    "onde": "Mapa Geral",
+    "detalhe": "Local de venda dos itens saquados"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Minutos",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um material sensacionalista que utiliza imagens de um jogo que ainda não foi lançado (GTA 6), tratando-se de conteúdo especulativo ou fake.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kryAseu3Rgk",
+    "autor": "Bosco Play",
+    "titulo": "NOVO GLITCH DA BOLSA de DINHEIRO INFINITO no GTA 6",
+    "video_id": "kryAseu3Rgk",
+    "imagem": "https://i.ytimg.com/vi/kryAseu3Rgk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pelgJuJSknM",
+    "autor": "Bubs",
+    "titulo": "UNSEEN *NEW* 600K/MIN! BETTER INFINITE GTA 6 MONEY GLITCH TO USE! 100% SUCCESS RATE! GTA 6 GLITCHES!",
+    "video_id": "pelgJuJSknM",
+    "imagem": "https://i.ytimg.com/vi/pelgJuJSknM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=t8boPyWOkoI",
+    "autor": "Fateh2r Gaming",
+    "titulo": "NEW GTA 6 Money Glitch After Update 1.003.001 #gta6 #grandtheftauto6 #shorts",
+    "video_id": "t8boPyWOkoI",
+    "imagem": "https://i.ytimg.com/vi/t8boPyWOkoI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lJoWoBqBWmg",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY BAG GLITCH: INFINITE FARM $1,000,000 IN MINUTES!!",
+    "video_id": "lJoWoBqBWmg",
+    "imagem": "https://i.ytimg.com/vi/lJoWoBqBWmg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8umHpVod-SU",
+    "autor": "Stripess",
+    "titulo": "GTA 6 UNLIMITED MONEY GLITCH NEW STASH BAG METHOD💰 #gta6 #gta6shorts #gtavi #gta6moneyglitch #shorts",
+    "video_id": "8umHpVod-SU",
+    "imagem": "https://i.ytimg.com/vi/8umHpVod-SU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T05:33:41+00:00",
+  "atualizado": "2026-12-19T08:30:02+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-locais-de-loot-sem-combate",
+  "titulo": "Locais de Loot Sem Combate",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Quatro locais secretos espalhados pelo mapa para coletar itens valiosos e armas sem enfrentar inimigos.",
+  "resumo_original": "4 SECRET Loot Spots in GTA 6 WITHOUT Fighting ANYONE!",
+  "passos": [
+   "Vá até os locais indicados (não especificados na fonte).",
+   "Colete os itens raros e armas encontrados.",
+   "Converta os itens coletados em dinheiro no jogo."
+  ],
+  "locais": [
+   {
+    "nome": "Locais secretos de loot",
+    "onde": "",
+    "detalhe": "Quatro locais específicos para coleta rápida e segura."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico ou clickbait. A fonte não mostra imagens do jogo, não identifica as regiões, não detalha onde ficam os locais e não especifica quais são os itens ou armas. As informações são vagas e sem provas visuais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xalxR3sy5XE",
+    "autor": "SKEEBO",
+    "titulo": "4 SECRET Loot Spots in GTA 6 WITHOUT Fighting ANYONE!",
+    "video_id": "xalxR3sy5XE",
+    "imagem": "https://i.ytimg.com/vi/xalxR3sy5XE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T08:29:57+00:00",
+  "atualizado": "2026-12-19T08:29:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-glitch-de-cartas-colecionaveis-no-banco-fleeca",
+  "titulo": "Glitch de Cartas Colecionáveis no Banco Fleeca",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Exploração de um glitch em uma caixa de armazenamento dentro do banco para obter cartas colecionáveis valiosas diariamente.",
+  "resumo_original": "Gta 6 collectible cards glitch: the storage room box in the Fleeca bank at Peacock Bay respawns a new card every 24 hours, $300K+ of cards",
+  "passos": [
+   "Vá até o banco Fleeca em Peacock Bay.",
+   "Acesse a sala de armazenamento (storage room).",
+   "Encontre a caixa que contém as cartas.",
+   "Retorne a cada 24 horas para coletar uma nova carta."
+  ],
+  "locais": [
+   {
+    "nome": "Banco Fleeca",
+    "onde": "Peacock Bay",
+    "detalhe": "Sala de armazenamento (storage room)"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "24 horas (tempo do jogo)",
+  "ganho": 300000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo descreve um 'glitch' (erro de programação) para obter itens repetidamente, o que pode ser corrigido pela desenvolvedora em futuras atualizações ou resultar em penalidades.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EppNmk6IGnk",
+    "autor": "KDawgXP | Vice City",
+    "titulo": "Get EVERY Collectible Card in GTA 6 From ONE Secret Box!",
+    "video_id": "EppNmk6IGnk",
+    "imagem": "https://i.ytimg.com/vi/EppNmk6IGnk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T08:29:53+00:00",
+  "atualizado": "2026-12-19T08:29:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-loot-secreto-bayside-apartments",
+  "titulo": "Loot Secreto - Bayside Apartments",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Um baú contendo dinheiro pode ser encontrado escondido em um beco nos arredores dos apartamentos Bayside.",
+  "resumo_original": "Hidden loot right by your house in GTA 6.",
+  "passos": [
+   "Vá até a área externa dos Bayside Apartments.",
+   "Procure por um baú metálico posicionado no chão próximo a uma parede com a placa do local."
+  ],
+  "locais": [
+   {
+    "nome": "Bayside Apartments",
+    "onde": "Vice City",
+    "detalhe": "Localizado em um beco próximo às placas de identificação do complexo de apartamentos."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) com tom sensacionalista e não apresenta gameplay real ou prova visual concreta da localização dentro do jogo, tratando-se provavelmente de uma montagem especulativa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dcPd93S8DsA",
+    "autor": "Chikomoney GTA",
+    "titulo": "You Missed This Secret Loot Spot by Your House in GTA 6",
+    "video_id": "dcPd93S8DsA",
+    "imagem": "https://i.ytimg.com/vi/dcPd93S8DsA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T08:29:49+00:00",
+  "atualizado": "2026-12-19T08:29:49+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-bullhead-speargun",
+  "titulo": "Bullhead Speargun",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma arma do tipo arpão (speargun) localizada em uma bancada de ferramentas.",
+  "resumo_original": "An insane speargun found on a workbench.",
+  "passos": [
+   "Explore o local da oficina",
+   "Procure na bancada de ferramentas"
+  ],
+  "locais": [
+   {
+    "nome": "Bancada de oficina",
+    "onde": "Local interno não especificado",
+    "detalhe": "Sobre a bancada de trabalho ao lado de ferramentas"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza clickbait e a fonte não especifica a localização exata no mapa do jogo. Não há evidências de que isso seja jogabilidade real ou apenas um mod/conceito.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jkDfv_k6tsg",
+    "autor": "Ultimate Survival",
+    "titulo": "Get an INSANE Speargun & SECRET Card in GTA 6!",
+    "video_id": "jkDfv_k6tsg",
+    "imagem": "https://i.ytimg.com/vi/jkDfv_k6tsg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T08:29:45+00:00",
+  "atualizado": "2026-12-19T08:29:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-esconderijo-do-donny-donny-s-hidden-stash",
+  "titulo": "Esconderijo do Donny (Donny's Hidden Stash)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um esconderijo contendo uma bolsa de espólios localizada na parte superior de um hangar.",
+  "resumo_original": "Found Donny's hidden stash tucked away above the hangar catwalk in GTA 6!",
+  "passos": [
+   "Vá até o hangar especificado.",
+   "Suba nas caixas para alcançar o nível superior (passarela).",
+   "Localize e colete a bolsa de espólios."
+  ],
+  "locais": [
+   {
+    "nome": "Hangar",
+    "onde": "Nível superior/passarela",
+    "detalhe": "O item encontra-se sobre a estrutura elevada do hangar."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista e especulativo, comum em canais que utilizam imagens de jogos ou mods para simular o GTA 6 antes do lançamento. A existência deste local específico não é confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jlka9F8HubU",
+    "autor": "GTA6 Unscripted",
+    "titulo": "GTA 6: Donny's Hidden Stash Location 💰 #gta6 #gtavi #gta #shorts",
+    "video_id": "jlka9F8HubU",
+    "imagem": "https://i.ytimg.com/vi/jlka9F8HubU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T08:29:41+00:00",
+  "atualizado": "2026-12-19T08:29:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-conquista-de-100-no-gta-6",
+  "titulo": "Conquista de 100% no GTA 6",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Guia para obter o troféu de platina e 100% de conclusão do jogo de forma otimizada.",
+  "resumo_original": "I finally hit 100% in GTA 6 and got the platinum.",
+  "passos": [
+   "Siga o checklist de 100% disponível no jogo",
+   "Evite realizar tarefas desnecessárias",
+   "Utilize o truque de aceleração com parceiros",
+   "Combine rotas para economizar tempo"
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "280 horas",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma lista de sugestões genéricas e links para outros guias específicos; não detalha métodos práticos dentro do próprio conteúdo, servindo apenas como um hub de referências.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SoVYnYStNNo",
+    "autor": "IAMLEGEND091",
+    "titulo": "I Spent 280 Hours Getting 100% in GTA 6 - Here Is How You Can Too",
+    "video_id": "SoVYnYStNNo",
+    "imagem": "https://i.ytimg.com/vi/SoVYnYStNNo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T08:29:38+00:00",
+  "atualizado": "2026-12-19T08:29:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-relogio-de-2-milhoes-de-dolares",
+  "titulo": "Relógio de 2 milhões de dólares",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um relógio colecionável de alto valor escondido em um cofre dentro de um iate naufragado.",
+  "resumo_original": "Rare two-million-dollar collectible watch inside a locked safe.",
+  "passos": [
+   "Vá até o iate naufragado próximo a Capri.",
+   "Entre no iate e procure por um quadro próximo ao cofre.",
+   "Anote o código de seis dígitos escrito atrás do quadro.",
+   "Utilize o código para abrir o cofre e coletar o relógio."
+  ],
+  "locais": [
+   {
+    "nome": "Iate naufragado",
+    "onde": "Próximo a Capri",
+    "detalhe": "Um iate de bilionário que encalhou na costa."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Rápido",
+  "ganho": 2000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de rede social curto (Shorts) sem imagens de gameplay real que comprovem a veracidade ou a localização exata no mapa de GTA 6. O conteúdo parece ser uma fabricação ou mod.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=do4avEMb3VQ",
+    "autor": "cryotalks",
+    "titulo": "GTA 6 Hidden $2M Watch In A Crashed Yacht 👀",
+    "video_id": "do4avEMb3VQ",
+    "imagem": "https://i.ytimg.com/vi/do4avEMb3VQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T08:29:32+00:00",
+  "atualizado": "2026-12-19T08:29:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-de-capri",
+  "titulo": "Colecionáveis de Capri",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Guia visual da localização de todos os itens colecionáveis na área de Capri em GTA 6.",
+  "resumo_original": "EVERY COLLECTIBLE LOCATION in CAPRI!",
+  "passos": [
+   "Utilize o mapa apresentado no vídeo para localizar os pontos exatos dos itens colecionáveis em Capri.",
+   "Visite cada um dos marcadores de flamingo indicados no mapa para coletar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Capri",
+    "onde": "Vice City",
+    "detalhe": "Mapa detalhado com marcações de colecionáveis"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gzo8gAjTxx4",
+    "autor": "OutLawsEra",
+    "titulo": "EVERY COLLECTIBLE LOCATION in CAPRI! 📍 | GTA 6",
+    "video_id": "gzo8gAjTxx4",
+    "imagem": "https://i.ytimg.com/vi/gzo8gAjTxx4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T08:29:28+00:00",
+  "atualizado": "2026-12-19T08:29:28+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-cartas",
+  "titulo": "Colecionáveis: Cartas",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização de cartas colecionáveis espalhadas pela região de Kelly County.",
+  "resumo_original": "All collectibles Cards LOCATIONS in GTA6!",
+  "passos": [
+   "Navegue até Kelly County no mapa.",
+   "Identifique os ícones de cartas no mapa do jogo.",
+   "Desloque-se até os pontos marcados para coletar as cartas."
+  ],
+  "locais": [
+   {
+    "nome": "Kelly County",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Vários pontos marcados com ícones de cartas espalhados pela área urbana e arredores."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que mostra apenas um mapa genérico com ícones, sem demonstrar a coleta real ou confirmar a veracidade do conteúdo como sendo do GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=o1RlZU5cGhk",
+    "autor": "GTA6_.Clipsz",
+    "titulo": "All collectibles Cards LOCATIONS in GTA6!",
+    "video_id": "o1RlZU5cGhk",
+    "imagem": "https://i.ytimg.com/vi/o1RlZU5cGhk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yjNwOcjCXoQ",
+    "autor": "RAWR",
+    "titulo": "HOW TO GET ALL COLLECTIBLE CARDS in GTA 6 FASTEST GLITCH!",
+    "video_id": "yjNwOcjCXoQ",
+    "imagem": "https://i.ytimg.com/vi/yjNwOcjCXoQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0CVxoCYbU94",
+    "autor": "OllMS",
+    "titulo": "How to get EVERY SINGLE COLLECTABLE CARD from this ONE BOX in GTA 6 🤯👀",
+    "video_id": "0CVxoCYbU94",
+    "imagem": "https://i.ytimg.com/vi/0CVxoCYbU94/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:54:44+00:00",
+  "atualizado": "2026-12-19T08:29:24+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-carta-de-basquete-dourada-leroy-rook",
+  "titulo": "Carta de Basquete Dourada Leroy Rook",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um colecionável raro localizado no interior de uma casa.",
+  "resumo_original": "Gold Leroy Rook basketball collectible card located inside a house.",
+  "passos": [
+   "Vá até a localização indicada no mapa.",
+   "Entre na casa específica.",
+   "Procure pelo item raro dentro do local."
+  ],
+  "locais": [
+   {
+    "nome": "Localização da carta",
+    "onde": "Dentro de uma casa",
+    "detalhe": "Casa específica indicada no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de Clickbait/Shorts genérico. Não é possível verificar a existência real deste colecionável ou do jogo, visto que o GTA 6 ainda não foi lançado publicamente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vpqpXt_Q7tQ",
+    "autor": "wryrush",
+    "titulo": "GTA 6’ Most Expensive Collectible! Exact Location",
+    "video_id": "vpqpXt_Q7tQ",
+    "imagem": "https://i.ytimg.com/vi/vpqpXt_Q7tQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T08:29:21+00:00",
+  "atualizado": "2026-12-19T08:29:21+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-glitch-de-dinheiro-infinito-com-bolsas-de-stash",
   "titulo": "Glitch de Dinheiro Infinito com Bolsas de Stash",
   "categoria": "farm",
@@ -9863,53 +10655,6 @@
   "status": "retido"
  },
  {
-  "id": "col-colecionaveis-cartas",
-  "titulo": "Colecionáveis: Cartas",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Localização de cartas colecionáveis espalhadas pela região de Kelly County.",
-  "resumo_original": "All collectibles Cards LOCATIONS in GTA6!",
-  "passos": [
-   "Navegue até Kelly County no mapa.",
-   "Identifique os ícones de cartas no mapa do jogo.",
-   "Desloque-se até os pontos marcados para coletar as cartas."
-  ],
-  "locais": [
-   {
-    "nome": "Kelly County",
-    "onde": "Mapa de Leonida",
-    "detalhe": "Vários pontos marcados com ícones de cartas espalhados pela área urbana e arredores."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "media",
-  "alerta": "O vídeo é um conteúdo curto (Shorts) que mostra apenas um mapa genérico com ícones, sem demonstrar a coleta real ou confirmar a veracidade do conteúdo como sendo do GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=o1RlZU5cGhk",
-    "autor": "GTA6_.Clipsz",
-    "titulo": "All collectibles Cards LOCATIONS in GTA6!",
-    "video_id": "o1RlZU5cGhk",
-    "imagem": "https://i.ytimg.com/vi/o1RlZU5cGhk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=yjNwOcjCXoQ",
-    "autor": "RAWR",
-    "titulo": "HOW TO GET ALL COLLECTIBLE CARDS in GTA 6 FASTEST GLITCH!",
-    "video_id": "yjNwOcjCXoQ",
-    "imagem": "https://i.ytimg.com/vi/yjNwOcjCXoQ/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-13T05:54:44+00:00",
-  "atualizado": "2026-12-16T16:25:19+00:00",
-  "status": "aguardando"
- },
- {
   "id": "car-mclaren-nitrous",
   "titulo": "McLaren Nitrous",
   "categoria": "car",
@@ -10388,75 +11133,6 @@
   "criado": "2026-12-16T08:45:28+00:00",
   "atualizado": "2026-12-16T08:45:28+00:00",
   "status": "retido"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-stash-bag",
-  "titulo": "Glitch de Dinheiro Infinito (Stash Bag)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar bolsas de dinheiro saqueadas e lucrar rapidamente.",
-  "resumo_original": "Unlimited money glitch involving looting and duplicating cash bags.",
-  "passos": [
-   "Vá até o armazém Apollo Aggregates e saqueie as bolsas de dinheiro.",
-   "Coloque as bolsas no seu veículo.",
-   "Salve o jogo e recarregue o save para que o loot reapareça.",
-   "Venda os itens no Brian's Lockup e colete o dinheiro na caixa de correio do Jason."
-  ],
-  "locais": [
-   {
-    "nome": "Armazém Apollo Aggregates",
-    "onde": "Mapa Geral",
-    "detalhe": "Local de coleta das bolsas de dinheiro"
-   },
-   {
-    "nome": "Brian's Lockup",
-    "onde": "Mapa Geral",
-    "detalhe": "Local de venda dos itens saquados"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Minutos",
-  "ganho": 999999,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um material sensacionalista que utiliza imagens de um jogo que ainda não foi lançado (GTA 6), tratando-se de conteúdo especulativo ou fake.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kryAseu3Rgk",
-    "autor": "Bosco Play",
-    "titulo": "NOVO GLITCH DA BOLSA de DINHEIRO INFINITO no GTA 6",
-    "video_id": "kryAseu3Rgk",
-    "imagem": "https://i.ytimg.com/vi/kryAseu3Rgk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pelgJuJSknM",
-    "autor": "Bubs",
-    "titulo": "UNSEEN *NEW* 600K/MIN! BETTER INFINITE GTA 6 MONEY GLITCH TO USE! 100% SUCCESS RATE! GTA 6 GLITCHES!",
-    "video_id": "pelgJuJSknM",
-    "imagem": "https://i.ytimg.com/vi/pelgJuJSknM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=t8boPyWOkoI",
-    "autor": "Fateh2r Gaming",
-    "titulo": "NEW GTA 6 Money Glitch After Update 1.003.001 #gta6 #grandtheftauto6 #shorts",
-    "video_id": "t8boPyWOkoI",
-    "imagem": "https://i.ytimg.com/vi/t8boPyWOkoI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=lJoWoBqBWmg",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY BAG GLITCH: INFINITE FARM $1,000,000 IN MINUTES!!",
-    "video_id": "lJoWoBqBWmg",
-    "imagem": "https://i.ytimg.com/vi/lJoWoBqBWmg/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-10T05:33:41+00:00",
-  "atualizado": "2026-12-16T08:45:20+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-veiculos-exclusivos-em-vice-city-downtown",
@@ -11556,46 +12232,6 @@
   "criado": "2026-12-15T20:58:08+00:00",
   "atualizado": "2026-12-15T20:58:08+00:00",
   "status": "retido"
- },
- {
-  "id": "heist-esconderijo-no-bunker-de-grassrivers",
-  "titulo": "Esconderijo no Bunker de Grassrivers",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Única forma conhecida de escapar de um Nível de Procurado de 6 estrelas, onde a fuga é impossível.",
-  "resumo_original": "Despite the information shown on the pop-up, it is possible to escape a 6-star wanted level, by going to and entering an underground bunker in Grassrivers Big Pine Coastal Forest Preservation.",
-  "passos": [
-   "Alcance 6 estrelas de procurado",
-   "Vá até a área de preservação Big Pine Coastal em Grassrivers",
-   "Procure por uma porta escondida",
-   "Entre na porta para acessar o bunker subterrâneo e aguarde a busca ser encerrada"
-  ],
-  "locais": [
-   {
-    "nome": "Bunker Subterrâneo",
-    "onde": "Big Pine Coastal Forest Preservation, Grassrivers",
-    "detalhe": "Acesso via porta escondida"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Indeterminado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Wanted_Level_in_Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Wanted Level in Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-13T05:56:54+00:00",
-  "atualizado": "2026-12-15T17:14:41+00:00",
-  "status": "confirmado"
  },
  {
   "id": "heist-roubo-ao-sinfrontera-national-bank",
@@ -17821,45 +18457,6 @@
   ],
   "criado": "2026-12-13T20:45:27+00:00",
   "atualizado": "2026-12-13T20:45:27+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-em-cottonmouth-lake",
-  "titulo": "Glitch de Dinheiro Infinito em Cottonmouth Lake",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Exploração de um ponto de respawn infinito de itens de valor em uma área de pântano.",
-  "resumo_original": "Infinite money glitch using respawning bricks at Cottonmouth Lake.",
-  "passos": [
-   "Vá até a localização especificada em Cottonmouth Lake.",
-   "Localize o ponto onde os itens aparecem.",
-   "Execute o ciclo de respawn conforme demonstrado no vídeo para acumular os itens."
-  ],
-  "locais": [
-   {
-    "nome": "Cottonmouth Lake",
-    "onde": "Leonida",
-    "detalhe": "Área de pântano onde os blocos de dinheiro aparecem."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Indeterminado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo genérico de clickbait comum em redes sociais. Não há provas concretas de que este método funcione no GTA 6, visto que o jogo ainda não foi lançado e a imagem parece ser uma montagem (IA ou renderização). Use com cautela.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=hyLRnefxQek",
-    "autor": "Schlayer",
-    "titulo": "How to get INFINITE Money in GTA 6 (NEW) #gta6 #moneyglitch",
-    "video_id": "hyLRnefxQek",
-    "imagem": "https://i.ytimg.com/vi/hyLRnefxQek/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-13T20:45:22+00:00",
-  "atualizado": "2026-12-13T20:45:22+00:00",
   "status": "retido"
  },
  {
@@ -45553,56 +46150,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-roubo-de-caixa-eletronico",
-  "titulo": "Roubo de Caixa Eletrônico",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Método para arrancar caixas eletrônicos usando um caminhão com guincho para obter dinheiro rápido.",
-  "resumo_original": "Stealing ATMs is a great way to make money in GTA 6, with each towable ATM containing roughly $6,000 to $10,000 in marked bills.",
-  "passos": [
-   "Obtenha um caminhão equipado com guincho",
-   "Prenda o guincho ao caixa eletrônico e arraste-o",
-   "Desbloqueie o 'Dye Pack Jammer' na missão 'Credit Check' para evitar que as notas sejam marcadas",
-   "Troque as notas com Yasmani por dinheiro utilizável"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo é uma compilação de especulações e clipes de fãs/mods, não confirmando se essa mecânica específica está presente no jogo final ou se é apenas uma demonstração de conceito/modificação de jogo anterior.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MXMw7g_V_E4",
-    "autor": "Gaming with Griff Griffin",
-    "titulo": "25 Hidden Mechanics You Should Know in GTA 6",
-    "video_id": "MXMw7g_V_E4",
-    "imagem": "https://i.ytimg.com/vi/MXMw7g_V_E4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=gCmnaPvU070",
-    "autor": "IGN",
-    "titulo": "GTA 6: ATM Robbery Guide – Everything You Need to Know",
-    "video_id": "gCmnaPvU070",
-    "imagem": "https://i.ytimg.com/vi/gCmnaPvU070/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=9o8mjN4Ar7o",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6 - How To Do Yasmani's ATM ROBBERIES Like A Pro (Max Cash, Clean Getaways)",
-    "video_id": "9o8mjN4Ar7o",
-    "imagem": "https://i.ytimg.com/vi/9o8mjN4Ar7o/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T20:45:12+00:00",
-  "atualizado": "2026-12-03T21:46:01+00:00",
-  "status": "confirmado"
- },
- {
   "id": "heist-assalto-a-joalherias-e-casas-de-penhores",
   "titulo": "Assalto a Joalherias e Casas de Penhores",
   "categoria": "heist",
@@ -52642,45 +53189,6 @@
   ],
   "criado": "2026-11-30T12:56:51+00:00",
   "atualizado": "2026-11-30T12:56:51+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-de-carro-forte",
-  "titulo": "Roubo de Carro Forte",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Método para realizar o roubo de um carro forte evitando o nível de procurado de 4 estrelas.",
-  "resumo_original": "Como ROUBAR o CARRO FORTE no GTA 6sem ativar 4 ESTRELAS e sem POLÍCIA!",
-  "passos": [
-   "Localize o carro forte em trânsito pela cidade.",
-   "Aborde o veículo para iniciar o procedimento de roubo.",
-   "Execute o assalto evitando ações que disparem o alerta máximo de 4 estrelas."
-  ],
-  "locais": [
-   {
-    "nome": "Carro Forte",
-    "onde": "Mundo aberto",
-    "detalhe": "Veículo aleatório encontrado circulando nas ruas."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo se trata de uma especulação ou montagem sobre um jogo ainda não lançado (GTA 6), utilizando o título para atrair cliques (clickbait). Não há confirmação de mecânicas reais de jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=_Pk_0hjEDv4",
-    "autor": "HadesPlays",
-    "titulo": "Como ROUBAR o CARRO FORTE no GTA 6sem ativar 4 ESTRELAS e sem POLÍCIA!",
-    "video_id": "_Pk_0hjEDv4",
-    "imagem": "https://i.ytimg.com/vi/_Pk_0hjEDv4/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-30T12:56:41+00:00",
-  "atualizado": "2026-11-30T12:56:41+00:00",
   "status": "retido"
  },
  {
