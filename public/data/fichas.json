@@ -1,5 +1,398 @@
 [
  {
+  "id": "car-dinka-chavos-xs",
+  "titulo": "Dinka Chavos XS",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um sedã de quatro portas, inspirado no Honda Accord, que circula pelas ruas de Vice City.",
+  "resumo_original": "The Dinka Chavos XS is a four-door sedan that appears in Grand Theft Auto VI.",
+  "passos": [
+   "Vá até a área próxima ao Cipher Mall, em Rockridge, Vice City.",
+   "Fique atento ao tráfego local, onde o veículo aparece em tons de cinza claro e azul escuro."
+  ],
+  "locais": [
+   {
+    "nome": "Cipher Mall",
+    "onde": "Rockridge, Vice City",
+    "detalhe": "Visto circulando na rua em frente ao shopping em vídeos vazados."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Chavos_XS",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Chavos XS",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-13T05:56:48+00:00",
+  "atualizado": "2026-12-19T12:27:52+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-raro-tematico",
+  "titulo": "Carro Raro Temático",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um veículo temático raro estacionado em uma residência.",
+  "resumo_original": "LOCALIZAÇÃO DE UM CARRO RARO TEMÁTICO NO GTA 6",
+  "passos": [
+   "Vá até o local indicado na imagem (estacionamento de uma casa).",
+   "O veículo encontra-se sob a cobertura da garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem residencial",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Estacionado sob a cobertura de uma casa comum"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo parece utilizar mods ou cenas de outros jogos (possivelmente GTA V modificado), não sendo uma fonte confiável de conteúdo oficial do GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HLpU26p6H6c",
+    "autor": "Vice Six Games",
+    "titulo": "LOCALIZAÇÃO DE UM CARRO RARO TEMÁTICO NO GTA 6😱🔥 #gta",
+    "video_id": "HLpU26p6H6c",
+    "imagem": "https://i.ytimg.com/vi/HLpU26p6H6c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T12:27:48+00:00",
+  "atualizado": "2026-12-19T12:27:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-lancador-de-granadas",
+  "titulo": "Lançador de Granadas",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma pesada para causar dano em área.",
+  "resumo_original": "Heavy Grenade Launcher",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/images",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/images",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AXAXyx5nP_U",
+    "autor": "Falls",
+    "titulo": "Every Gun in GTA VI (and its purpose)",
+    "video_id": "AXAXyx5nP_U",
+    "imagem": "https://i.ytimg.com/vi/AXAXyx5nP_U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-27T04:58:33+00:00",
+  "atualizado": "2026-12-19T12:27:41+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-fuzil-de-assalto-personalizado",
+  "titulo": "Fuzil de Assalto Personalizado",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Fuzil de assalto de alto desempenho, indicado como a melhor opção da categoria.",
+  "resumo_original": "Best AR!",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza apenas imagens de gameplay sem especificar o nome do modelo da arma ou sua localização.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AXAXyx5nP_U",
+    "autor": "Falls",
+    "titulo": "Every Gun in GTA VI (and its purpose)",
+    "video_id": "AXAXyx5nP_U",
+    "imagem": "https://i.ytimg.com/vi/AXAXyx5nP_U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T12:27:41+00:00",
+  "atualizado": "2026-12-19T12:27:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-de-alta-potencia",
+  "titulo": "Pistola de Alta Potência",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola capaz de eliminar alvos com um único disparo.",
+  "resumo_original": "1 shot",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza apenas imagens de gameplay sem especificar o nome do modelo da arma ou sua localização.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AXAXyx5nP_U",
+    "autor": "Falls",
+    "titulo": "Every Gun in GTA VI (and its purpose)",
+    "video_id": "AXAXyx5nP_U",
+    "imagem": "https://i.ytimg.com/vi/AXAXyx5nP_U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T12:27:41+00:00",
+  "atualizado": "2026-12-19T12:27:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-metralhadora-leve-lmg",
+  "titulo": "Metralhadora Leve (LMG)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Metralhadora de alta cadência, questionada como sendo 'OP' (overpowered).",
+  "resumo_original": "OP?",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza apenas imagens de gameplay sem especificar o nome do modelo da arma ou sua localização.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AXAXyx5nP_U",
+    "autor": "Falls",
+    "titulo": "Every Gun in GTA VI (and its purpose)",
+    "video_id": "AXAXyx5nP_U",
+    "imagem": "https://i.ytimg.com/vi/AXAXyx5nP_U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T12:27:41+00:00",
+  "atualizado": "2026-12-19T12:27:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-vom-feuer-vf-g1-build-de-rifle-de-assalto",
+  "titulo": "Vom Feuer VF-G1 (Build de Rifle de Assalto)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Rifle de assalto com foco em melhorias de precisão, manuseio e dano.",
+  "resumo_original": "Assault Rifle: Vom Feuer VF-G1",
+  "passos": [
+   "Equipe os melhores acessórios para melhorar a performance geral, precisão e manuseio."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou conteúdo de clickbait, visto que GTA 6 ainda não foi lançado e não há confirmação de que essas armas específicas estarão no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=19B5WJ_Rruk",
+    "autor": "ColdBwoyy",
+    "titulo": "5 BEST GUN BUILDS in GTA 6! 🔥",
+    "video_id": "19B5WJ_Rruk",
+    "imagem": "https://i.ytimg.com/vi/19B5WJ_Rruk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T12:27:36+00:00",
+  "atualizado": "2026-12-19T12:27:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-vom-feuer-vf5-build-de-smg",
+  "titulo": "Vom Feuer VF5 (Build de SMG)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "SMG otimizada para combates de curta distância com foco em performance e manuseio.",
+  "resumo_original": "SMG: Vom Feuer VF5",
+  "passos": [
+   "Utilize acessórios que favoreçam a performance e o manuseio da arma."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou conteúdo de clickbait, visto que GTA 6 ainda não foi lançado e não há confirmação de que essas armas específicas estarão no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=19B5WJ_Rruk",
+    "autor": "ColdBwoyy",
+    "titulo": "5 BEST GUN BUILDS in GTA 6! 🔥",
+    "video_id": "19B5WJ_Rruk",
+    "imagem": "https://i.ytimg.com/vi/19B5WJ_Rruk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T12:27:36+00:00",
+  "atualizado": "2026-12-19T12:27:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-scorpio-nipper-38-build-de-pistola",
+  "titulo": "Scorpio Nipper .38 (Build de Pistola)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola configurada para eficácia em combate próximo.",
+  "resumo_original": "Pistola: Scorpio Nipper .38",
+  "passos": [
+   "Aplique acessórios focados em otimizar o dano e precisão da pistola."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou conteúdo de clickbait, visto que GTA 6 ainda não foi lançado e não há confirmação de que essas armas específicas estarão no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=19B5WJ_Rruk",
+    "autor": "ColdBwoyy",
+    "titulo": "5 BEST GUN BUILDS in GTA 6! 🔥",
+    "video_id": "19B5WJ_Rruk",
+    "imagem": "https://i.ytimg.com/vi/19B5WJ_Rruk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T12:27:36+00:00",
+  "atualizado": "2026-12-19T12:27:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-goodwin-comshot-12-build-de-escopeta",
+  "titulo": "Goodwin Comshot 12 (Build de Escopeta)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Escopeta montada para controle de área e dano elevado.",
+  "resumo_original": "Shotgun: Goodwin Comshot 12",
+  "passos": [
+   "Equipe acessórios que melhorem a precisão e o dano da escopeta."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou conteúdo de clickbait, visto que GTA 6 ainda não foi lançado e não há confirmação de que essas armas específicas estarão no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=19B5WJ_Rruk",
+    "autor": "ColdBwoyy",
+    "titulo": "5 BEST GUN BUILDS in GTA 6! 🔥",
+    "video_id": "19B5WJ_Rruk",
+    "imagem": "https://i.ytimg.com/vi/19B5WJ_Rruk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T12:27:36+00:00",
+  "atualizado": "2026-12-19T12:27:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-fairview-ff-sr-build-de-rifle-de-precisao",
+  "titulo": "Fairview FF-SR (Build de Rifle de Precisão)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Rifle sniper configurado para engajamentos de longa distância.",
+  "resumo_original": "Sniper Rifle: Fairview FF-SR",
+  "passos": [
+   "Utilize acessórios de mira e manuseio para maximizar a eficácia em disparos de longa distância."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou conteúdo de clickbait, visto que GTA 6 ainda não foi lançado e não há confirmação de que essas armas específicas estarão no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=19B5WJ_Rruk",
+    "autor": "ColdBwoyy",
+    "titulo": "5 BEST GUN BUILDS in GTA 6! 🔥",
+    "video_id": "19B5WJ_Rruk",
+    "imagem": "https://i.ytimg.com/vi/19B5WJ_Rruk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T12:27:36+00:00",
+  "atualizado": "2026-12-19T12:27:36+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartas-colecionaveis-lot-lizard",
+  "titulo": "Cartas Colecionáveis - Lot Lizard",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um item colecionável temático encontrado em caixas de cartas dentro do jogo.",
+  "resumo_original": "Lot Lizard collectible card found in a box.",
+  "passos": [
+   "Adquira caixas de cartas colecionáveis dentro do jogo.",
+   "Abra a caixa para revelar cartas aleatórias, como a 'Lot Lizard - Chastity'."
+  ],
+  "locais": [
+   {
+    "nome": "Caixa de Cartas Colecionáveis",
+    "onde": "Desconhecido",
+    "detalhe": "O vídeo mostra o usuário abrindo uma caixa específica que contém cartas colecionáveis."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo apresenta um item colecionável de GTA 6, porém não há confirmação oficial ou contexto do jogo, tratando-se provavelmente de conteúdo criado por fãs ou modding/conceito.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uIj_POeL4eU",
+    "autor": "Harry17P",
+    "titulo": "All Collectible Cards From ONE Box in GTA 6!",
+    "video_id": "uIj_POeL4eU",
+    "imagem": "https://i.ytimg.com/vi/uIj_POeL4eU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T12:27:28+00:00",
+  "atualizado": "2026-12-19T12:27:28+00:00",
+  "status": "retido"
+ },
+ {
   "id": "heist-esconderijo-no-bunker-de-grassrivers",
   "titulo": "Esconderijo no Bunker de Grassrivers",
   "categoria": "heist",
@@ -20284,43 +20677,6 @@
   "criado": "2026-12-13T09:34:55+00:00",
   "atualizado": "2026-12-13T09:34:55+00:00",
   "status": "retido"
- },
- {
-  "id": "car-dinka-chavos-xs",
-  "titulo": "Dinka Chavos XS",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Um sedan de quatro portas, inspirado no Honda Accord, que circula pela região de Rockridge.",
-  "resumo_original": "The Dinka Chavos XS is a four-door sedan that appears in Grand Theft Auto VI.",
-  "passos": [
-   "Vá até a região de Rockridge, em Vice City."
-  ],
-  "locais": [
-   {
-    "nome": "Cipher Mall",
-    "onde": "Rockridge",
-    "detalhe": "O veículo foi visto circulando nas ruas próximas ao shopping."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "indeterminado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Chavos_XS",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Chavos XS",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-13T05:56:48+00:00",
-  "atualizado": "2026-12-13T05:56:48+00:00",
-  "status": "confirmado"
  },
  {
   "id": "farm-glitch-da-bolsa-de-dinheiro",
@@ -62294,35 +62650,6 @@
   "regiao": "",
   "resumo": "Rifles de precisão para abates de longa distância.",
   "resumo_original": "Sniper rifles Bolt Action Sniper Duke assault sniper rifle",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/images",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI/images",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:33+00:00",
-  "atualizado": "2026-11-27T04:58:33+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-lancador-de-granadas",
-  "titulo": "Lançador de Granadas",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Arma pesada para causar dano em área.",
-  "resumo_original": "Heavy Grenade Launcher",
   "passos": [],
   "locais": [],
   "dificuldade": 1,
