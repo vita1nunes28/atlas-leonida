@@ -1,5 +1,618 @@
 [
  {
+  "id": "car-carros-raros-em-conteineres",
+  "titulo": "Carros raros em contêineres",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localize e abra contêineres espalhados pelo mapa para resgatar 17 carros raros de graça.",
+  "resumo_original": "17 carros raros trancados em contêineres pelo mapa, de graça.",
+  "passos": [
+   "Encontre um contêiner pelo mapa.",
+   "Use a esmerilhadeira para cortar o cadeado e abrir o contêiner."
+  ],
+  "locais": [
+   {
+    "nome": "Contêineres espalhados",
+    "onde": "Pelo mapa de Leonida",
+    "detalhe": "Contêm veículos como Black Widow Emerus, Pixel Elegy tunado, moto chopper customizada, Lagoon e um carro grafitado."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se trata de um conteúdo especulativo/clickbait comum sobre GTA VI. Não há provas concretas ou imagens reais confirmadas de que este sistema exista no jogo, visto que o título ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qDSSb9XfpC8",
+    "autor": "GTAMANIACOS",
+    "titulo": "Tem 17 CARROS RAROS trancados em CONTÊINERES no GTA 6 🔒🏎️",
+    "video_id": "qDSSb9XfpC8",
+    "imagem": "https://i.ytimg.com/vi/qDSSb9XfpC8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GvLcVCx1Z24",
+    "autor": "Morgan",
+    "titulo": "3 Carros Secretos e Tunados Escondidos em Contêineres no GTA 6! #gta6 #gtavi #rockstar #game",
+    "video_id": "GvLcVCx1Z24",
+    "imagem": "https://i.ytimg.com/vi/GvLcVCx1Z24/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T05:56:20+00:00",
+  "atualizado": "2026-12-19T20:20:27+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "heist-roubo-ao-cofre-do-lombank",
+  "titulo": "Roubo ao Cofre do Lombank",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia rápido para realizar o roubo ao cofre do banco Lombank sem disparar alarmes ou usar táticas furtivas complexas.",
+  "resumo_original": "How to rob Lombank vault downtown perfectly without complex tactics.",
+  "passos": [
+   "Entre no banco Lombank sem máscaras.",
+   "Limpe todos os pontos de interesse: cofre, caixas de depósito, cofre de segurança e registros de caixa.",
+   "Saia do local de forma limpa."
+  ],
+  "locais": [
+   {
+    "nome": "Lombank",
+    "onde": "Downtown",
+    "detalhe": "Banco localizado no centro da cidade."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista ou meme (indicado pelo uso de emojis e falta de gameplay real no frame), tratando sobre um jogo (GTA 6) que ainda não foi lançado, tornando as informações sobre a mecânica de roubo inexistentes ou especulativas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hNZ5CAOqPiI",
+    "autor": "1-UP Gaming",
+    "titulo": "How to Rob Lombank Vault Downtown Perfectly  #gta6 #gta #grandtheftauto6",
+    "video_id": "hNZ5CAOqPiI",
+    "imagem": "https://i.ytimg.com/vi/hNZ5CAOqPiI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:20:20+00:00",
+  "atualizado": "2026-12-19T20:20:20+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-easter-egg-porta-de-bronze-da-dalton-island",
+  "titulo": "Easter Egg: Porta de Bronze da Dalton Island",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um mistério envolvendo uma porta de bronze localizada no fundo da estrutura 'Big Entrance' na Dalton Island.",
+  "resumo_original": "The mysterious bronze door at the bottom of the Big Entrance pit on Dalton Island.",
+  "passos": [
+   "Vá até o local 'Big Entrance' na Dalton Island.",
+   "Observe a escultura de Innis B. Gray e as runas na parede."
+  ],
+  "locais": [
+   {
+    "nome": "Big Entrance",
+    "onde": "Dalton Island",
+    "detalhe": "Localizada no fundo de um poço na ilha."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo e utiliza 'noclip' (ferramenta de modificação/mod) para explorar o conteúdo, o que sugere que a porta não possui uma função interativa oficial ou recompensa real no jogo base, tratando-se apenas de um Easter Egg visual.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lSQfYvlXK0w",
+    "autor": "Pure GTA",
+    "titulo": "I Solved GTA 6's Biggest Easter Egg..",
+    "video_id": "lSQfYvlXK0w",
+    "imagem": "https://i.ytimg.com/vi/lSQfYvlXK0w/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:20:16+00:00",
+  "atualizado": "2026-12-19T20:20:16+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-supercarros-gratuitos-em-gta-6",
+  "titulo": "Supercarros gratuitos em GTA 6",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "O vídeo alega que é possível encontrar três supercarros de luxo gratuitamente em locais secretos de Vice City.",
+  "resumo_original": "Discover how to find 3 FREE supercars in GTA 6! Explore secret locations in Vice City and get your hands on some amazing luxury cars.",
+  "passos": [
+   "Explorar locais secretos em Vice City"
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "",
+    "detalhe": "Locais secretos não especificados"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e não apresenta provas reais ou localizações concretas dos veículos no jogo, tratando-se de conteúdo especulativo/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iGYkhX5VR-A",
+    "autor": "RaajUnlimited",
+    "titulo": "How To Get 3 FREE Supercars In GTA 6! (Secret Locations) #shorts #gta6",
+    "video_id": "iGYkhX5VR-A",
+    "imagem": "https://i.ytimg.com/vi/iGYkhX5VR-A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:20:12+00:00",
+  "atualizado": "2026-12-19T20:20:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-casa-de-natal-secreta",
+  "titulo": "Casa de Natal Secreta",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma casa decorada com luzes de Natal, decorações temáticas e um cachorro com roupa natalina.",
+  "resumo_original": "A Christmas house with lights, presents, and a dog in a Christmas outfit.",
+  "passos": [
+   "Vá até a casa durante o período noturno no jogo."
+  ],
+  "locais": [
+   {
+    "nome": "Casa de Natal",
+    "onde": "",
+    "detalhe": "Procure pelo telhado com o Papai Noel e renas, e o cachorro nos fundos da propriedade."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Noite",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo não mostra o mapa ou coordenadas exatas da localização, tratando-se de uma revelação visual sem contexto geográfico específico.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zCD2DGHxRhA",
+    "autor": "CtrlAltPlay",
+    "titulo": "GTA 6 Has a SECRET Christmas Location!",
+    "video_id": "zCD2DGHxRhA",
+    "imagem": "https://i.ytimg.com/vi/zCD2DGHxRhA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:20:08+00:00",
+  "atualizado": "2026-12-19T20:20:08+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-caverna-de-ouro-com-600k",
+  "titulo": "Caverna de Ouro com $600K",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Localização secreta contendo um tesouro de $600.000 escondido em uma caverna nas montanhas.",
+  "resumo_original": "Secret hidden cave containing a massive $600K worth of loot in the mountains.",
+  "passos": [
+   "Explore as regiões montanhosas do mapa para encontrar a entrada da caverna."
+  ],
+  "locais": [
+   {
+    "nome": "Caverna secreta",
+    "onde": "Montanhas de Leonida",
+    "detalhe": "Localização não especificada no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 600000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait comum em canais de curiosidades que não apresenta gameplay real ou prova concreta da localização no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6Yx-12PSpBU",
+    "autor": "Termite Gamer",
+    "titulo": "NEW $600K GOLDMINE CAVE in GTA 6! 🤯",
+    "video_id": "6Yx-12PSpBU",
+    "imagem": "https://i.ytimg.com/vi/6Yx-12PSpBU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:20:04+00:00",
+  "atualizado": "2026-12-19T20:20:04+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-tematico-dos-caca-fantasmas",
+  "titulo": "Carro temático dos Caça-Fantasmas",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um veículo com pintura personalizada temática de Halloween (estilo Caça-Fantasmas) pode ser encontrado estacionado em uma casa decorada.",
+  "resumo_original": "A hidden Ghostbusters car with a unique Halloween livery is parked at a house.",
+  "passos": [
+   "Vá até a residência decorada com tema de Halloween.",
+   "Localize o carro estacionado na entrada da garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Casa com decoração de Halloween",
+    "onde": "Leonida",
+    "detalhe": "O veículo está estacionado na entrada (driveway) da propriedade."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo não exibe o mapa ou coordenadas precisas, apenas o visual do carro e da casa. A localização exata é desconhecida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZxyWwS6mwiM",
+    "autor": "CtrlAltPlay",
+    "titulo": "Free Ghostbusters Car Hidden in GTA 6!",
+    "video_id": "ZxyWwS6mwiM",
+    "imagem": "https://i.ytimg.com/vi/ZxyWwS6mwiM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:20:01+00:00",
+  "atualizado": "2026-12-19T20:20:01+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-represa-de-mount-kalaga",
+  "titulo": "Represa de Mount Kalaga",
+  "categoria": "col",
+  "regiao": "Mount Kalaga",
+  "resumo": "Localização de uma represa situada na região de Mount Kalaga.",
+  "resumo_original": "Dam on Mount Kalaga location.",
+  "passos": [
+   "Vá até a região de Mount Kalaga",
+   "Procure pela estrutura da represa"
+  ],
+  "locais": [
+   {
+    "nome": "Represa de Mount Kalaga",
+    "onde": "Mount Kalaga",
+    "detalhe": "Estrutura vista no vídeo em uma área de montanha."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é muito curto e mostra apenas um trecho genérico de gameplay, sendo difícil confirmar a localização exata ou a importância do local além do nome citado na legenda.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZvGHMHB1IIg",
+    "autor": "Kuza's Moves",
+    "titulo": "GTA 6 Hidden Locations Are Actually Insane 😭",
+    "video_id": "ZvGHMHB1IIg",
+    "imagem": "https://i.ytimg.com/vi/ZvGHMHB1IIg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:19:57+00:00",
+  "atualizado": "2026-12-19T20:19:57+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-easter-egg-de-bonnie-clyde",
+  "titulo": "Easter Egg de Bonnie & Clyde",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma foto que referencia a famosa dupla de criminosos Bonnie e Clyde, encontrada dentro do jogo como um item de colecionável ou detalhe de cenário.",
+  "resumo_original": "SECRET Bonnie & Clyde Easter Egg in GTA 6!",
+  "passos": [
+   "Procure por uma fotografia antiga fixada com fita adesiva, exibindo um casal posando com uma arma, em referência direta à dupla real Bonnie e Clyde."
+  ],
+  "locais": [
+   {
+    "nome": "Foto de Bonnie & Clyde",
+    "onde": "Não especificado",
+    "detalhe": "Fotografia presa a uma superfície com fita adesiva."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra a localização exata no mapa de Leonida, tratando-se apenas de um vislumbre de um item visual sem contexto geográfico.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qxQ52PXcQ8s",
+    "autor": "MrDalekJD",
+    "titulo": "SECRET Bonnie & Clyde Easter Egg in GTA 6!",
+    "video_id": "qxQ52PXcQ8s",
+    "imagem": "https://i.ytimg.com/vi/qxQ52PXcQ8s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:19:53+00:00",
+  "atualizado": "2026-12-19T20:19:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-metralhadora-leve-lmg",
+  "titulo": "Metralhadora Leve (LMG)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização de uma LMG rara dentro de um contêiner de carga.",
+  "resumo_original": "Rare LMG loot spot.",
+  "passos": [
+   "Procure por contêineres de carga abertos em áreas industriais.",
+   "Verifique o interior do contêiner para encontrar a maleta com a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner de carga",
+    "onde": "Leonida",
+    "detalhe": "Dentro de um contêiner em área portuária/industrial."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza apenas imagens de gameplay sem especificar o nome do modelo da arma ou sua localização.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AXAXyx5nP_U",
+    "autor": "Falls",
+    "titulo": "Every Gun in GTA VI (and its purpose)",
+    "video_id": "AXAXyx5nP_U",
+    "imagem": "https://i.ytimg.com/vi/AXAXyx5nP_U/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uOhLzJDsLSo",
+    "autor": "Hazard",
+    "titulo": "4 Secret Loot Spots You Shouldn't Miss in GTA 6",
+    "video_id": "uOhLzJDsLSo",
+    "imagem": "https://i.ytimg.com/vi/uOhLzJDsLSo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T12:27:41+00:00",
+  "atualizado": "2026-12-19T20:19:46+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-pistola-50-cal-lendaria",
+  "titulo": "Pistola .50 cal lendária",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização de uma arma lendária de calibre .50.",
+  "resumo_original": "Legendary .50 cal pistol loot spot.",
+  "passos": [
+   "Localize o ponto de saque conforme indicado no mapa do vídeo.",
+   "Colete a arma no local."
+  ],
+  "locais": [
+   {
+    "nome": "Ponto de saque secreto",
+    "onde": "Leonida",
+    "detalhe": "Conforme indicado no mini-mapa do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e não exibe a jogabilidade real da obtenção dos itens, apenas recortes e mini-mapa genérico.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uOhLzJDsLSo",
+    "autor": "Hazard",
+    "titulo": "4 Secret Loot Spots You Shouldn't Miss in GTA 6",
+    "video_id": "uOhLzJDsLSo",
+    "imagem": "https://i.ytimg.com/vi/uOhLzJDsLSo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:19:46+00:00",
+  "atualizado": "2026-12-19T20:19:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-veiculos-blindados",
+  "titulo": "Veículos blindados",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Dois veículos com proteção à prova de balas.",
+  "resumo_original": "Two vehicles with bulletproof protection.",
+  "passos": [
+   "Localize os veículos escondidos nos pontos de interesse revelados no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Pontos de veículos secretos",
+    "onde": "Leonida",
+    "detalhe": "Não especificado no vídeo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo clickbait; nenhuma prova visual dos veículos blindados foi exibida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uOhLzJDsLSo",
+    "autor": "Hazard",
+    "titulo": "4 Secret Loot Spots You Shouldn't Miss in GTA 6",
+    "video_id": "uOhLzJDsLSo",
+    "imagem": "https://i.ytimg.com/vi/uOhLzJDsLSo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:19:46+00:00",
+  "atualizado": "2026-12-19T20:19:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-boost-permanente-de-estamina",
+  "titulo": "Boost permanente de estamina",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Item que concede aumento permanente na barra de estamina.",
+  "resumo_original": "Permanent stamina boost loot.",
+  "passos": [
+   "Explore o local indicado para coletar o item de melhoria."
+  ],
+  "locais": [
+   {
+    "nome": "Local secreto",
+    "onde": "Leonida",
+    "detalhe": "Não especificado."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Alegação altamente duvidosa, comum em vídeos de especulação sem base no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uOhLzJDsLSo",
+    "autor": "Hazard",
+    "titulo": "4 Secret Loot Spots You Shouldn't Miss in GTA 6",
+    "video_id": "uOhLzJDsLSo",
+    "imagem": "https://i.ytimg.com/vi/uOhLzJDsLSo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:19:46+00:00",
+  "atualizado": "2026-12-19T20:19:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-dimensao-alternativa",
+  "titulo": "Dimensão alternativa",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Área secreta que leva Jason para uma dimensão alternativa.",
+  "resumo_original": "Bizarre alternate dimension.",
+  "passos": [
+   "Siga o ponto indicado para acessar a área especial."
+  ],
+  "locais": [
+   {
+    "nome": "Dimensão escondida",
+    "onde": "Leonida",
+    "detalhe": "Localização não revelada claramente no vídeo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Provável conteúdo falso criado para atrair visualizações (clickbait).",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uOhLzJDsLSo",
+    "autor": "Hazard",
+    "titulo": "4 Secret Loot Spots You Shouldn't Miss in GTA 6",
+    "video_id": "uOhLzJDsLSo",
+    "imagem": "https://i.ytimg.com/vi/uOhLzJDsLSo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:19:46+00:00",
+  "atualizado": "2026-12-19T20:19:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-bolsa",
+  "titulo": "Glitch de Duplicação de Bolsa",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar bolsas de dinheiro para ganhar valores altos rapidamente no modo história.",
+  "resumo_original": "How to do the Bag Duplication Glitch",
+  "passos": [
+   "Acesse o link externo fornecido na descrição para o tutorial detalhado da técnica de duplicação."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista de clickbait sobre um jogo que ainda não foi lançado. Não há evidências reais no conteúdo sobre a existência desse glitch no GTA VI.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=46QIVMRc1yE",
+    "autor": "Obese Giraffe",
+    "titulo": "The Easiest GTA 6 MONEY GLITCH",
+    "video_id": "46QIVMRc1yE",
+    "imagem": "https://i.ytimg.com/vi/46QIVMRc1yE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:19:41+00:00",
+  "atualizado": "2026-12-19T20:19:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-de-corrida-secreto-no-conteiner",
+  "titulo": "Carro de Corrida Secreto no Contêiner",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um carro de corrida modificado, equipado com nitro, está escondido dentro de um contêiner fechado.",
+  "resumo_original": "Secret, fully modified race car hidden inside a shipping container.",
+  "passos": [
+   "Vá até o local indicado no mapa.",
+   "Dê a volta na parte de trás do prédio.",
+   "Corte o contêiner aberto.",
+   "Entre no veículo e saia dirigindo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner",
+    "onde": "Atrás de um prédio",
+    "detalhe": "Um contêiner laranja com a palavra 'SCOOP' escrita."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo afirma ser GTA 6, mas as imagens exibidas são de GTA Online (GTA 5), o que levanta dúvidas sobre a veracidade da informação para um jogo que ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tthst5IAobk",
+    "autor": "CtrlAltPlay",
+    "titulo": "Secret FREE Race Car You NEED to Find in GTA 6!",
+    "video_id": "tthst5IAobk",
+    "imagem": "https://i.ytimg.com/vi/tthst5IAobk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:19:37+00:00",
+  "atualizado": "2026-12-19T20:19:37+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-carro-raro-blindado-especulativo",
   "titulo": "Carro Raro Blindado (Especulativo)",
   "categoria": "car",
@@ -824,35 +1437,6 @@
   "regiao": "",
   "resumo": "Pistola capaz de eliminar alvos com um único disparo.",
   "resumo_original": "1 shot",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo utiliza apenas imagens de gameplay sem especificar o nome do modelo da arma ou sua localização.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=AXAXyx5nP_U",
-    "autor": "Falls",
-    "titulo": "Every Gun in GTA VI (and its purpose)",
-    "video_id": "AXAXyx5nP_U",
-    "imagem": "https://i.ytimg.com/vi/AXAXyx5nP_U/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-19T12:27:41+00:00",
-  "atualizado": "2026-12-19T12:27:41+00:00",
-  "status": "retido"
- },
- {
-  "id": "gun-metralhadora-leve-lmg",
-  "titulo": "Metralhadora Leve (LMG)",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Metralhadora de alta cadência, questionada como sendo 'OP' (overpowered).",
-  "resumo_original": "OP?",
   "passos": [],
   "locais": [],
   "dificuldade": 1,
@@ -21375,44 +21959,6 @@
   ],
   "criado": "2026-12-13T05:56:24+00:00",
   "atualizado": "2026-12-13T05:56:24+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-carros-raros-em-conteineres",
-  "titulo": "Carros raros em contêineres",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Localize e abra contêineres espalhados pelo mapa para resgatar 17 carros raros de graça.",
-  "resumo_original": "17 carros raros trancados em contêineres pelo mapa, de graça.",
-  "passos": [
-   "Encontre um contêiner pelo mapa.",
-   "Use a esmerilhadeira para cortar o cadeado e abrir o contêiner."
-  ],
-  "locais": [
-   {
-    "nome": "Contêineres espalhados",
-    "onde": "Pelo mapa de Leonida",
-    "detalhe": "Contêm veículos como Black Widow Emerus, Pixel Elegy tunado, moto chopper customizada, Lagoon e um carro grafitado."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo se trata de um conteúdo especulativo/clickbait comum sobre GTA VI. Não há provas concretas ou imagens reais confirmadas de que este sistema exista no jogo, visto que o título ainda não foi lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=qDSSb9XfpC8",
-    "autor": "GTAMANIACOS",
-    "titulo": "Tem 17 CARROS RAROS trancados em CONTÊINERES no GTA 6 🔒🏎️",
-    "video_id": "qDSSb9XfpC8",
-    "imagem": "https://i.ytimg.com/vi/qDSSb9XfpC8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-13T05:56:20+00:00",
-  "atualizado": "2026-12-13T05:56:20+00:00",
   "status": "retido"
  },
  {
