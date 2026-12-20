@@ -1,5 +1,771 @@
 [
  {
+  "id": "col-starlet-motel",
+  "titulo": "Starlet Motel",
+  "categoria": "col",
+  "regiao": "Port Gellhorn",
+  "resumo": "Local de descanso e interação dos protagonistas Jason e Lucia.",
+  "resumo_original": "Jason and Lucia lounging in a motel room at the Starlet Motel.",
+  "passos": [
+   "Vá até o Starlet Motel para encontrar os personagens."
+  ],
+  "locais": [
+   {
+    "nome": "Starlet Motel",
+    "onde": "",
+    "detalhe": "Local onde Jason e Lucia aparecem descansando."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI/Artwork",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI/Artwork",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Safehouses_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Safehouses in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-23T05:06:06+00:00",
+  "atualizado": "2026-12-20T16:45:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-key-lento-safehouse",
+  "titulo": "Key Lento Safehouse",
+  "categoria": "col",
+  "regiao": "Leonida Keys",
+  "resumo": "Casa segura localizada em Key Lento, utilizada pelos protagonistas.",
+  "resumo_original": "Safehouse located in Key Lento, used by the protagonists.",
+  "passos": [
+   "Complete a missão 'Gone Fishing' para desbloquear o acesso."
+  ],
+  "locais": [
+   {
+    "nome": "Key Lento Safehouse",
+    "onde": "Key Lento, Mariana County",
+    "detalhe": "Indisponível para uso após a missão 'Home Sweet Home', embora ainda possa ser acessada."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Safehouses_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Safehouses in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-20T16:45:30+00:00",
+  "atualizado": "2026-12-20T16:45:30+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-bayside-apartments",
+  "titulo": "Bayside Apartments",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Apartamento funcional que serve como casa segura para os protagonistas.",
+  "resumo_original": "Functional apartment serving as a safehouse for the protagonists.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Bayside Apartments",
+    "onde": "Bayside, Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Safehouses_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Safehouses in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-20T16:45:30+00:00",
+  "atualizado": "2026-12-20T16:45:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-y-hotel",
+  "titulo": "Y Hotel",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Local de descanso e interação para os protagonistas.",
+  "resumo_original": "Rest and interaction location for the protagonists.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Y Hotel",
+    "onde": "Washington Beach, Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Safehouses_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Safehouses in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-20T16:45:30+00:00",
+  "atualizado": "2026-12-20T16:45:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-pegassi-towers-residence",
+  "titulo": "Pegassi Towers Residence",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Residência de alto padrão disponível como casa segura.",
+  "resumo_original": "High-end residence available as a safehouse.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Pegassi Towers Residence",
+    "onde": "Tequesta Retreat, Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Safehouses_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Safehouses in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-20T16:45:30+00:00",
+  "atualizado": "2026-12-20T16:45:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-glitch-de-dinheiro-infinito-no-banco",
+  "titulo": "Glitch de Dinheiro Infinito no Banco",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Método para duplicar bolsas de dinheiro e acumular riquezas no modo história sem acionar a polícia.",
+  "resumo_original": "Aprenda como ganhar milhões de dólares com este glitch de dinheiro no GTA VI, invadindo o maior banco sem vir polícia.",
+  "passos": [
+   "Siga o passo a passo demonstrado no vídeo para invadir o banco sem ser detectado pela polícia.",
+   "Realize a duplicação das bolsas de dinheiro conforme o método indicado."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfontera National Bank (SNB)",
+    "onde": "Vice City",
+    "detalhe": "Banco principal onde o glitch é executado."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "não informado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e focado em clickbait. O GTA VI ainda não foi lançado, tornando impossível a existência de um 'glitch' funcional no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3czff-78BKQ",
+    "autor": "M4nTo",
+    "titulo": "URGENTE! NOVO GLITCH de DINHEIRO no GTA 6! ROUBE O MAIOR BANCO SEM POLÍCIA!",
+    "video_id": "3czff-78BKQ",
+    "imagem": "https://i.ytimg.com/vi/3czff-78BKQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T16:45:26+00:00",
+  "atualizado": "2026-12-20T16:45:26+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-a-joalheria",
+  "titulo": "Roubo a Joalheria",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Guia de 10 passos para otimizar o roubo a joalherias, abordando desde a preparação e vigilância até a fuga da polícia.",
+  "resumo_original": "10 Advanced Jewelry Store Heist Tips",
+  "passos": [
+   "Realize a preparação do roubo (Jewel Heist Prep).",
+   "Faça o reconhecimento da loja (Scout the Store).",
+   "Estacione o veículo de fuga no local recomendado.",
+   "Gerencie testemunhas e guardas.",
+   "Execute procedimentos de segurança antes de iniciar o assalto.",
+   "Identifique e acesse os cofres.",
+   "Utilize técnicas eficientes de saque.",
+   "Gerencie o nível de procurado (Police Heat).",
+   "Utilize métodos para limpar o nível de procurado.",
+   "Escolha os melhores pontos para realizar o roubo."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 17000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9OsRCr6Zgdc",
+    "autor": "WantedGator",
+    "titulo": "GTA 6 Money Methods RANKED: ATMs, Jewelry Stores & Banks",
+    "video_id": "9OsRCr6Zgdc",
+    "imagem": "https://i.ytimg.com/vi/9OsRCr6Zgdc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wXjNQeurE20",
+    "autor": "TheUntouchableWolf",
+    "titulo": "GTA 6 How To Rob A Jewelry Store Ultimate Guide!",
+    "video_id": "wXjNQeurE20",
+    "imagem": "https://i.ytimg.com/vi/wXjNQeurE20/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=10gME4kQYjY",
+    "autor": "No Fast Travel",
+    "titulo": "GTA 6 Robbery Guide: How to Make Money and Get Away Clean",
+    "video_id": "10gME4kQYjY",
+    "imagem": "https://i.ytimg.com/vi/10gME4kQYjY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pqt5g9DgLO4",
+    "autor": "Riot Clipping | GTA 6 News, Clips & Viral Moments",
+    "titulo": "How to Rob a Jewelry Store in GTA 6 (Up to $25K) 💎",
+    "video_id": "pqt5g9DgLO4",
+    "imagem": "https://i.ytimg.com/vi/pqt5g9DgLO4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iiZ2HHcmXfU",
+    "autor": "Sleepy Drago",
+    "titulo": "10 Advanced Jewelry Store Heist Tips GTA 6 Doesn't Tell You",
+    "video_id": "iiZ2HHcmXfU",
+    "imagem": "https://i.ytimg.com/vi/iiZ2HHcmXfU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9hy3t8SBWBo",
+    "autor": "SubscribeForTacos",
+    "titulo": "The PERFECT Heist in GTA 6 (No Cops, No Alarms)",
+    "video_id": "9hy3t8SBWBo",
+    "imagem": "https://i.ytimg.com/vi/9hy3t8SBWBo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=g_Imhh20B6c",
+    "autor": "Hunters CLan",
+    "titulo": "💰 GTA 6: CHUVA DE DINHEIRO! COMO FICAR RICO RÁPIDO NO GTA 6?",
+    "video_id": "g_Imhh20B6c",
+    "imagem": "https://i.ytimg.com/vi/g_Imhh20B6c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T02:58:57+00:00",
+  "atualizado": "2026-12-20T16:45:22+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-segredo-na-fazenda",
+  "titulo": "Segredo na Fazenda",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para ganhar dinheiro através de um segredo localizado em uma fazenda.",
+  "resumo_original": "O segredo escondido na fazenda",
+  "passos": [
+   "Vá até a fazenda indicada no mapa",
+   "Explore o local para encontrar a fonte de lucro"
+  ],
+  "locais": [
+   {
+    "nome": "Fazenda",
+    "onde": "Estado de Leonida",
+    "detalhe": "Localização exata não revelada"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O autor cita um segredo em uma fazenda sem fornecer evidências visuais ou coordenadas, possivelmente por especulação sobre o conteúdo do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=g_Imhh20B6c",
+    "autor": "Hunters CLan",
+    "titulo": "💰 GTA 6: CHUVA DE DINHEIRO! COMO FICAR RICO RÁPIDO NO GTA 6?",
+    "video_id": "g_Imhh20B6c",
+    "imagem": "https://i.ytimg.com/vi/g_Imhh20B6c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T16:45:22+00:00",
+  "atualizado": "2026-12-20T16:45:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-esportivo-blindado-e-raro",
+  "titulo": "Carro Esportivo Blindado e Raro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo blindado raramente encontrado no mapa do GTA 6.",
+  "resumo_original": "Carro esportivo blindado e raro do GTA 6.",
+  "passos": [
+   "Acesse a localização indicada no mapa do jogo.",
+   "Siga o passo a passo para encontrar o veículo guardado no local."
+  ],
+  "locais": [
+   {
+    "nome": "Localização secreta",
+    "onde": "Desconhecido",
+    "detalhe": "O vídeo mostra uma miniatura de um mapa e uma garagem, mas não especifica a região exata."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é sensacionalista e focado em engajamento (clickbait). Não há evidências confirmadas de que o veículo mencionado exista no jogo ou que a localização mostrada seja real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UIjRXG3dPBU",
+    "autor": "Rosolim01",
+    "titulo": "COMO ENCONTRAR O CARRO BLINDADO MAIS RARO DO GTA 6! 💙💙🔥 #gta6 #gta #gta6clips #gtavi #raro #foryou",
+    "video_id": "UIjRXG3dPBU",
+    "imagem": "https://i.ytimg.com/vi/UIjRXG3dPBU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T16:45:18+00:00",
+  "atualizado": "2026-12-20T16:45:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-golpe-ao-banco-sinfrontera-golpe-do-cartel",
+  "titulo": "Golpe ao Banco Sinfrontera (Golpe do Cártel)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Roubo a banco de alto valor com rendimento de $10.570.400.",
+  "resumo_original": "GOLPE al BANCO SINFRONTERA \"Golpe del Cártel\" ($10.5M, Todos Viven)",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 10570400,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista/clickbait. Não há informações reais sobre o jogo, mecânicas ou locais, sendo apenas um título especulativo sobre o futuro GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=65SLp-CrWaI",
+    "autor": "Weariest Barrel",
+    "titulo": "GTA 6 | Guía Definitiva del GOLPE al BANCO SINFRONTERA \"Golpe del Cártel\" ($10.5M, Todos Viven)",
+    "video_id": "65SLp-CrWaI",
+    "imagem": "https://i.ytimg.com/vi/65SLp-CrWaI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T16:45:14+00:00",
+  "atualizado": "2026-12-20T16:45:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-localizacao-de-arma-unica-gratuita",
+  "titulo": "Localização de Arma Única Gratuita",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização de uma arma exclusiva que pode ser obtida gratuitamente em um contêiner.",
+  "resumo_original": "GTA 6 Free Unique Weapon Location (No Cash)",
+  "passos": [
+   "Localize o contêiner de carga aberto na área mencionada no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner de carga",
+    "onde": "Área industrial/logística",
+    "detalhe": "Interior do contêiner contendo expositores de armas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de redes sociais ('clickbait') que não mostra o mapa, a localização específica ou o nome da arma. Não há evidências de que o conteúdo pertença ao GTA 6 real ou apenas a mods/conceitos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=M-FToMSMT0U",
+    "autor": "R S CLASHER",
+    "titulo": "GTA 6 Free Unique Weapon Location (No Cash) #shorts #gta6 #gtavi",
+    "video_id": "M-FToMSMT0U",
+    "imagem": "https://i.ytimg.com/vi/M-FToMSMT0U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T16:45:10+00:00",
+  "atualizado": "2026-12-20T16:45:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartao-colecionavel-locker-box",
+  "titulo": "Cartão Colecionável (Locker Box)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um cartão colecionável escondido dentro de uma caixa de armário.",
+  "resumo_original": "First Collectible Card (Locker Box)",
+  "passos": [
+   "Vá até a localização indicada em Shoeless Keys",
+   "Procure pela caixa de armário para coletar o cartão"
+  ],
+  "locais": [
+   {
+    "nome": "Shoeless Keys",
+    "onde": "Norte de Key Lento",
+    "detalhe": "Dentro de uma Locker Box"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "0:44",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=R8nbm1G0Aas",
+    "autor": "Mature Minded Gamers",
+    "titulo": "GTA 6 - Shoeless Keys All Collectibles Locations (100% Guide)",
+    "video_id": "R8nbm1G0Aas",
+    "imagem": "https://i.ytimg.com/vi/R8nbm1G0Aas/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T16:45:06+00:00",
+  "atualizado": "2026-12-20T16:45:06+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-cartao-colecionavel-bird-s-nest",
+  "titulo": "Cartão Colecionável (Bird's Nest)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um cartão colecionável localizado em um ninho de pássaro no telhado.",
+  "resumo_original": "Rooftop Collectible Card (Bird's Nest)",
+  "passos": [
+   "Suba até o telhado do local indicado",
+   "Localize o ninho de pássaro e colete o cartão"
+  ],
+  "locais": [
+   {
+    "nome": "Shoeless Keys",
+    "onde": "Telhado",
+    "detalhe": "Dentro de um ninho de pássaro"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1:40",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=R8nbm1G0Aas",
+    "autor": "Mature Minded Gamers",
+    "titulo": "GTA 6 - Shoeless Keys All Collectibles Locations (100% Guide)",
+    "video_id": "R8nbm1G0Aas",
+    "imagem": "https://i.ytimg.com/vi/R8nbm1G0Aas/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T16:45:06+00:00",
+  "atualizado": "2026-12-20T16:45:06+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionavel-escaneavel-de-quintal",
+  "titulo": "Colecionável Escaneável de Quintal",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um item colecionável que requer escaneamento no quintal.",
+  "resumo_original": "Yard Scannable Collectible",
+  "passos": [
+   "Vá até o quintal da propriedade indicada",
+   "Utilize a função de escaneamento para identificar o colecionável"
+  ],
+  "locais": [
+   {
+    "nome": "Shoeless Keys",
+    "onde": "Quintal",
+    "detalhe": "Item escaneável"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "6:40",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=R8nbm1G0Aas",
+    "autor": "Mature Minded Gamers",
+    "titulo": "GTA 6 - Shoeless Keys All Collectibles Locations (100% Guide)",
+    "video_id": "R8nbm1G0Aas",
+    "imagem": "https://i.ytimg.com/vi/R8nbm1G0Aas/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T16:45:06+00:00",
+  "atualizado": "2026-12-20T16:45:06+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-barco-predator",
+  "titulo": "Barco Predator",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Encontro com um barco raro na região das ilhas.",
+  "resumo_original": "Rare Predator boat encounter",
+  "passos": [
+   "Navegue até as ilhas ao norte de Key Lento",
+   "Procure pelo barco Predator na área"
+  ],
+  "locais": [
+   {
+    "nome": "Shoeless Keys (Ilhas)",
+    "onde": "Águas ao redor das ilhas",
+    "detalhe": "Barco raro"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "7:09",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=R8nbm1G0Aas",
+    "autor": "Mature Minded Gamers",
+    "titulo": "GTA 6 - Shoeless Keys All Collectibles Locations (100% Guide)",
+    "video_id": "R8nbm1G0Aas",
+    "imagem": "https://i.ytimg.com/vi/R8nbm1G0Aas/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T16:45:06+00:00",
+  "atualizado": "2026-12-20T16:45:06+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-foto-de-piano-antigo",
+  "titulo": "Foto de Piano Antigo",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um item para fotografia localizado nas ilhas.",
+  "resumo_original": "Old Piano Photo",
+  "passos": [
+   "Vá até a ilha designada",
+   "Tire uma foto do piano antigo"
+  ],
+  "locais": [
+   {
+    "nome": "Shoeless Keys (Ilhas)",
+    "onde": "Ilha",
+    "detalhe": "Piano antigo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "10:50",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=R8nbm1G0Aas",
+    "autor": "Mature Minded Gamers",
+    "titulo": "GTA 6 - Shoeless Keys All Collectibles Locations (100% Guide)",
+    "video_id": "R8nbm1G0Aas",
+    "imagem": "https://i.ytimg.com/vi/R8nbm1G0Aas/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T16:45:06+00:00",
+  "atualizado": "2026-12-20T16:45:06+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-ponto-de-pesca-spotlight-parrotfish",
+  "titulo": "Ponto de Pesca Spotlight Parrotfish",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Local de pesca específico para capturar o peixe Spotlight Parrotfish.",
+  "resumo_original": "Spotlight Parrotfish fishing hotspot",
+  "passos": [
+   "Vá até o local indicado nas ilhas",
+   "Equipe sua vara de pesca e utilize o ponto de hotspot"
+  ],
+  "locais": [
+   {
+    "nome": "Shoeless Keys (Ilhas)",
+    "onde": "Águas costeiras",
+    "detalhe": "Hotspot de pesca"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "10:50",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=R8nbm1G0Aas",
+    "autor": "Mature Minded Gamers",
+    "titulo": "GTA 6 - Shoeless Keys All Collectibles Locations (100% Guide)",
+    "video_id": "R8nbm1G0Aas",
+    "imagem": "https://i.ytimg.com/vi/R8nbm1G0Aas/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T16:45:06+00:00",
+  "atualizado": "2026-12-20T16:45:06+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecao-de-cartas-liberty-city-wrath",
+  "titulo": "Coleção de Cartas: Liberty City Wrath",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização das 24 cartas colecionáveis do conjunto 'Liberty City Wrath' espalhadas pelo mapa de GTA 6.",
+  "resumo_original": "Locations for all 24 'Liberty City Wrath' collectible cards in GTA 6.",
+  "passos": [
+   "Acesse o vídeo na fonte para visualizar o local exato de cada uma das 24 cartas.",
+   "Siga a cronologia dos timestamps fornecidos para encontrar cada carta individualmente."
+  ],
+  "locais": [
+   {
+    "nome": "Liberty City Wrath Set",
+    "onde": "Espalhadas pelo mapa de Leonida",
+    "detalhe": "Coleção composta por 24 cartas, numeradas de .1 a .24, com diferentes raridades (Standard, Gold, Deep Red, Navy Blue, Bronze, Silver)."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Aprox. 13 minutos de vídeo para guiar a busca",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=H3ZxwxxfMHg",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Liberty City Wrath - All Collectible Cards Locations Guide",
+    "video_id": "H3ZxwxxfMHg",
+    "imagem": "https://i.ytimg.com/vi/H3ZxwxxfMHg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ewjhqGj3cdQ",
+    "autor": "IFreeMz",
+    "titulo": "GTA 6 All Collectible Card Locations - Liberty City Wrath All Collectable Cards",
+    "video_id": "ewjhqGj3cdQ",
+    "imagem": "https://i.ytimg.com/vi/ewjhqGj3cdQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-05T12:48:50+00:00",
+  "atualizado": "2026-12-20T16:45:00+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-conjunto-los-santos-pounders",
+  "titulo": "Colecionáveis: Conjunto Los Santos Pounders",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Conjunto de 24 cartas colecionáveis da série Los Santos Pounders espalhadas por Vice City. É necessário completar 15 conjuntos no total para o progresso de 100% do jogo.",
+  "resumo_original": "This video shows the location of all 24 of the Los Santos Pounders Collectible Card Set in GTA 6.",
+  "passos": [
+   "Explore Vice City para localizar as 24 cartas individuais do conjunto Los Santos Pounders."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Espalhadas por toda a cidade",
+    "detalhe": "Existem 24 cartas no total, conforme listado nos timestamps do vídeo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo afirma ser sobre GTA 6, mas o conteúdo menciona 'Los Santos' (cenário de GTA V) e utiliza filmagens de cartas de futebol americano real, sugerindo que o conteúdo é clickbait ou modding e não reflete o jogo oficial GTA VI.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PyxDSYhe3-s",
+    "autor": "IFreeMz",
+    "titulo": "GTA 6 All Collectible Card Locations - Los Santos Pounders Collectable Card Set Locations",
+    "video_id": "PyxDSYhe3-s",
+    "imagem": "https://i.ytimg.com/vi/PyxDSYhe3-s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T16:44:56+00:00",
+  "atualizado": "2026-12-20T16:44:56+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-carro-de-kordell-grant",
   "titulo": "Carro de Kordell Grant",
   "categoria": "car",
@@ -33141,86 +33907,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-roubo-a-joalheria",
-  "titulo": "Roubo a Joalheria",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Guia de 10 passos para otimizar o roubo a joalherias, abordando desde a preparação e vigilância até a fuga da polícia.",
-  "resumo_original": "10 Advanced Jewelry Store Heist Tips",
-  "passos": [
-   "Realize a preparação do roubo (Jewel Heist Prep).",
-   "Faça o reconhecimento da loja (Scout the Store).",
-   "Estacione o veículo de fuga no local recomendado.",
-   "Gerencie testemunhas e guardas.",
-   "Execute procedimentos de segurança antes de iniciar o assalto.",
-   "Identifique e acesse os cofres.",
-   "Utilize técnicas eficientes de saque.",
-   "Gerencie o nível de procurado (Police Heat).",
-   "Utilize métodos para limpar o nível de procurado.",
-   "Escolha os melhores pontos para realizar o roubo."
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 17000,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=9OsRCr6Zgdc",
-    "autor": "WantedGator",
-    "titulo": "GTA 6 Money Methods RANKED: ATMs, Jewelry Stores & Banks",
-    "video_id": "9OsRCr6Zgdc",
-    "imagem": "https://i.ytimg.com/vi/9OsRCr6Zgdc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=wXjNQeurE20",
-    "autor": "TheUntouchableWolf",
-    "titulo": "GTA 6 How To Rob A Jewelry Store Ultimate Guide!",
-    "video_id": "wXjNQeurE20",
-    "imagem": "https://i.ytimg.com/vi/wXjNQeurE20/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=10gME4kQYjY",
-    "autor": "No Fast Travel",
-    "titulo": "GTA 6 Robbery Guide: How to Make Money and Get Away Clean",
-    "video_id": "10gME4kQYjY",
-    "imagem": "https://i.ytimg.com/vi/10gME4kQYjY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pqt5g9DgLO4",
-    "autor": "Riot Clipping | GTA 6 News, Clips & Viral Moments",
-    "titulo": "How to Rob a Jewelry Store in GTA 6 (Up to $25K) 💎",
-    "video_id": "pqt5g9DgLO4",
-    "imagem": "https://i.ytimg.com/vi/pqt5g9DgLO4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=iiZ2HHcmXfU",
-    "autor": "Sleepy Drago",
-    "titulo": "10 Advanced Jewelry Store Heist Tips GTA 6 Doesn't Tell You",
-    "video_id": "iiZ2HHcmXfU",
-    "imagem": "https://i.ytimg.com/vi/iiZ2HHcmXfU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=9hy3t8SBWBo",
-    "autor": "SubscribeForTacos",
-    "titulo": "The PERFECT Heist in GTA 6 (No Cops, No Alarms)",
-    "video_id": "9hy3t8SBWBo",
-    "imagem": "https://i.ytimg.com/vi/9hy3t8SBWBo/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T02:58:57+00:00",
-  "atualizado": "2026-12-10T01:12:09+00:00",
-  "status": "confirmado"
- },
- {
   "id": "heist-roubo-a-bancos-notas-marcadas",
   "titulo": "Roubo a Bancos (Notas Marcadas)",
   "categoria": "heist",
@@ -45801,43 +46487,6 @@
   "criado": "2026-12-05T12:48:54+00:00",
   "atualizado": "2026-12-05T12:48:54+00:00",
   "status": "retido"
- },
- {
-  "id": "col-colecao-de-cartas-liberty-city-wrath",
-  "titulo": "Coleção de Cartas: Liberty City Wrath",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Conjunto de 24 cartas colecionáveis temáticas \"Liberty City Wrath\" espalhadas pelo jogo.",
-  "resumo_original": "All Collectible Card Locations for the \"Liberty City Wrath\" Collectible Cards Set.",
-  "passos": [
-   "Localize as 24 cartas espalhadas pelo mapa seguindo a ordem do guia em vídeo."
-  ],
-  "locais": [
-   {
-    "nome": "Vários",
-    "onde": "Leonida",
-    "detalhe": "Consulte o registro temporal do vídeo para a localização exata de cada uma das 24 cartas."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Aproximadamente 12 minutos",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=H3ZxwxxfMHg",
-    "autor": "HarryNinetyFour",
-    "titulo": "GTA 6 - Liberty City Wrath - All Collectible Cards Locations Guide",
-    "video_id": "H3ZxwxxfMHg",
-    "imagem": "https://i.ytimg.com/vi/H3ZxwxxfMHg/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-05T12:48:50+00:00",
-  "atualizado": "2026-12-05T12:48:50+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-colecionaveis-vice-city-flamingos-cards",
@@ -79437,43 +80086,6 @@
   "criado": "2026-11-23T05:06:21+00:00",
   "atualizado": "2026-11-23T05:06:21+00:00",
   "status": "retido"
- },
- {
-  "id": "col-starlet-motel",
-  "titulo": "Starlet Motel",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Local de descanso e interação dos protagonistas Jason e Lucia.",
-  "resumo_original": "Jason and Lucia lounging in a motel room at the Starlet Motel.",
-  "passos": [
-   "Vá até o Starlet Motel para encontrar os personagens."
-  ],
-  "locais": [
-   {
-    "nome": "Starlet Motel",
-    "onde": "",
-    "detalhe": "Local onde Jason e Lucia aparecem descansando."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI/Artwork",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI/Artwork",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T05:06:06+00:00",
-  "atualizado": "2026-11-23T05:06:06+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-seahorse-hotel-e-cordelia-hotel",
