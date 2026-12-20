@@ -1,5 +1,776 @@
 [
  {
+  "id": "car-black-gauntlet-hellfire",
+  "titulo": "Black Gauntlet Hellfire",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo utilizado por Kordell Grant.",
+  "resumo_original": "Property Vehicles Black Gauntlet Hellfire",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-09T00:58:48+00:00",
+  "atualizado": "2026-12-20T08:32:59+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-de-vice-city-vcia-takedown",
+  "titulo": "Assalto ao Aeroporto de Vice City (VCIA Takedown)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Grande golpe orquestrado por Kordell Grant no aeroporto, visado por Raul Bautista.",
+  "resumo_original": "VCIA Takedown",
+  "passos": [
+   "Infiltre-se no grupo de Kordell",
+   "Prepare a operação",
+   "Execute o roubo no aeroporto",
+   "Lide com a interceptação de Raul Bautista"
+  ],
+  "locais": [
+   {
+    "nome": "Aeroporto Internacional de Vice City (VCIA)",
+    "onde": "Vice City",
+    "detalhe": "Local do roubo principal."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-08T20:49:19+00:00",
+  "atualizado": "2026-12-20T08:32:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-lista-de-armas-disponiveis",
+  "titulo": "Lista de Armas Disponíveis",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O catálogo de armas de GTA VI inclui pistolas, revólveres, submetralhadoras, escopetas, fuzis e itens corpo a corpo de diversos fabricantes.",
+  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
+  "passos": [
+   "Consulte a lista de fabricantes (Duke, Girardi, Hawk & Little, Klose, Kozlov, Schlamm, Shrewsbury, Vom Feuer, Wortham)",
+   "Identifique o modelo desejado",
+   "Verifique a disponibilidade de customização por acessórios e acabamentos"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-02T10:26:24+00:00",
+  "atualizado": "2026-12-20T08:32:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-dinheiro-infinito",
+  "titulo": "Dinheiro Infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo promete um método de dinheiro infinito no GTA 6, mostrando uma personagem fechando uma porta de garagem.",
+  "resumo_original": "CONSEGUI DINHEIRO INFINITO NO GTA 6",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza clickbait. A imagem exibida mostra uma animação genérica de uma personagem fechando uma porta de garagem, sem apresentar qualquer prova, localização real ou explicação do método para obter dinheiro infinito.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v-Ajv7DJawk",
+    "autor": "GamerCosta",
+    "titulo": "CONSEGUI DINHEIRO INFINITO NO GTA 6",
+    "video_id": "v-Ajv7DJawk",
+    "imagem": "https://i.ytimg.com/vi/v-Ajv7DJawk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T08:32:50+00:00",
+  "atualizado": "2026-12-20T08:32:50+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-bolsa-invisivel",
+  "titulo": "Glitch de dinheiro (Bolsa Invisível)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo alega a existência de um método de duplicação de dinheiro chamado 'glitch da bolsa invisível' no GTA 6.",
+  "resumo_original": "O famoso glitch da bolsa invisível infinita voltou a funcionar através de um novo método de duplicação!",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de clickbait. Não há GTA 6 lançado publicamente e o conteúdo é apenas uma promoção para venda de 'saves modificados' via links externos de WhatsApp.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1mUnUutUS48",
+    "autor": "Guedes Games",
+    "titulo": "VOLTOU!! O MELHOR GLITCH DO GTA 6! BOLSA INVISÍVEL INFINITA",
+    "video_id": "1mUnUutUS48",
+    "imagem": "https://i.ytimg.com/vi/1mUnUutUS48/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T08:32:46+00:00",
+  "atualizado": "2026-12-20T08:32:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-truffade-thrax-raro",
+  "titulo": "Truffade Thrax (Raro)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro que pode ser obtido através de um glitch em uma propriedade vigiada em Starfish Island.",
+  "resumo_original": "Discover how to get the FREE RARE Truffade Thrax in GTA 6 without completing any quest.",
+  "passos": [
+   "Vá até Starfish Island.",
+   "Contorne a propriedade por trás para evitar a segurança frontal.",
+   "Elimine os guardas silenciosamente para não disparar o alarme.",
+   "Acione o interruptor oculto para abrir a garagem.",
+   "Pegue o Truffade Thrax e leve-o a um Pay 'n' Spray para registrá-lo como veículo pessoal."
+  ],
+  "locais": [
+   {
+    "nome": "Propriedade em Starfish Island",
+    "onde": "Starfish Island",
+    "detalhe": "Garagem com acesso via interruptor oculto."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Aprox. 3 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O GTA 6 ainda não foi lançado. O conteúdo deste vídeo é falso, sensacionalista ou especulativo, utilizando imagens de jogos anteriores ou mods para enganar sobre a existência de mecânicas de 'glitch' no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HtS-s0rLHGg",
+    "autor": "Anubis_RD",
+    "titulo": "GTA 6: How to Get FREE RARE THRAX Without Any Quest(Easy Glitch) #gta6 #viralshrotvideo #shortsvideo",
+    "video_id": "HtS-s0rLHGg",
+    "imagem": "https://i.ytimg.com/vi/HtS-s0rLHGg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T08:32:43+00:00",
+  "atualizado": "2026-12-20T08:32:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-caverna-do-deserto-the-cave-explorer",
+  "titulo": "Caverna do Deserto (The Cave Explorer)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização secreta no deserto de Leonida que garante o troféu 'The Cave Explorer'.",
+  "resumo_original": "A secret desert cave location that unlocks 'The Cave Explorer' trophy.",
+  "passos": [
+   "Viaje até a área desértica de Leonida.",
+   "Localize a entrada da caverna entre as formações rochosas.",
+   "Entre na caverna para desbloquear o troféu 'The Cave Explorer'."
+  ],
+  "locais": [
+   {
+    "nome": "Caverna Secreta no Deserto",
+    "onde": "Região desértica de Leonida",
+    "detalhe": "Caverna oculta entre formações rochosas conforme mostrado no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zgAww5HjiKw",
+    "autor": "DeluxPlays",
+    "titulo": "I Found a SECRET Desert Cave in GTA 6... (Hidden Treasure)",
+    "video_id": "zgAww5HjiKw",
+    "imagem": "https://i.ytimg.com/vi/zgAww5HjiKw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T08:32:39+00:00",
+  "atualizado": "2026-12-20T08:32:39+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-copperheads-w-14",
+  "titulo": "Copperheads W-14",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma lendária silenciada de raridade amarela.",
+  "resumo_original": "Legendary silenced yellow rarity weapon.",
+  "passos": [
+   "Vá até o local indicado no vídeo em 2:30."
+  ],
+  "locais": [
+   {
+    "nome": "Copperheads W-14",
+    "onde": "Mundo aberto",
+    "detalhe": "Localização detalhada aos 2:30 do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se trata de um conteúdo sobre um jogo ainda não lançado (GTA 6). As informações são especulativas ou baseadas em mods/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
+    "video_id": "jUkemUjH-08",
+    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gh8Y069Cpbg",
+    "autor": "DogManX",
+    "titulo": "GTA 6: How to Unlock the Rare Copperheads W-14! (Secret Weapon Location)",
+    "video_id": "gh8Y069Cpbg",
+    "imagem": "https://i.ytimg.com/vi/gh8Y069Cpbg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LYL_3PxJU3M",
+    "autor": "Jay Dunna ",
+    "titulo": "How to Get 5 BEST SILENCED WEAPONS in GTA 6",
+    "video_id": "LYL_3PxJU3M",
+    "imagem": "https://i.ytimg.com/vi/LYL_3PxJU3M/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ci-h2w4qbE4",
+    "autor": "GameDrop Media",
+    "titulo": "GTA 6: Get These 3 Rare Weapons for FREE Early in the Game!",
+    "video_id": "Ci-h2w4qbE4",
+    "imagem": "https://i.ytimg.com/vi/Ci-h2w4qbE4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-06T00:42:50+00:00",
+  "atualizado": "2026-12-20T08:32:35+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-chromium-w-10",
+  "titulo": "Chromium W-10",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Submetralhadora lendária encontrada dentro de uma maleta em um quarto.",
+  "resumo_original": "Chromium W-10 SMG",
+  "passos": [
+   "Procure pela maleta aberta sobre a cama."
+  ],
+  "locais": [
+   {
+    "nome": "Quarto",
+    "onde": "",
+    "detalhe": "Sobre a cama, dentro de uma maleta rígida."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
+    "autor": "Caspahz",
+    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
+    "video_id": "-3sXgmXlubI",
+    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8T84MoOrd5c",
+    "autor": "FlayHQ",
+    "titulo": "3 SECRET Legendary Gun Locations in GTA 6!",
+    "video_id": "8T84MoOrd5c",
+    "imagem": "https://i.ytimg.com/vi/8T84MoOrd5c/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+    "autor": "KhrazeGaming",
+    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
+    "video_id": "2px8YpdTxzI",
+    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
+    "video_id": "jUkemUjH-08",
+    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LYL_3PxJU3M",
+    "autor": "Jay Dunna ",
+    "titulo": "How to Get 5 BEST SILENCED WEAPONS in GTA 6",
+    "video_id": "LYL_3PxJU3M",
+    "imagem": "https://i.ytimg.com/vi/LYL_3PxJU3M/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ci-h2w4qbE4",
+    "autor": "GameDrop Media",
+    "titulo": "GTA 6: Get These 3 Rare Weapons for FREE Early in the Game!",
+    "video_id": "Ci-h2w4qbE4",
+    "imagem": "https://i.ytimg.com/vi/Ci-h2w4qbE4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T00:47:19+00:00",
+  "atualizado": "2026-12-20T08:32:35+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-la-polilla-negra-vf-g1",
+  "titulo": "La Polilla Negra VF-G1",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Variante exclusiva da pistola VF-G1.",
+  "resumo_original": "La Polilla Negra VF-G1",
+  "passos": [
+   "Vá até o ponto de coleta detalhado pelo criador no minuto 11:40."
+  ],
+  "locais": [
+   {
+    "nome": "Localização VF-G1",
+    "onde": "Consultar vídeo no minuto 11:40",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
+    "autor": "TheGigaDad",
+    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
+    "video_id": "MeqaTaCGIHs",
+    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lb9mRL3PuEA",
+    "autor": "Sleepy Drago",
+    "titulo": "3 SECRET Legendary Gun Locations In GTA 6  #gaming #gta6",
+    "video_id": "lb9mRL3PuEA",
+    "imagem": "https://i.ytimg.com/vi/lb9mRL3PuEA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
+    "video_id": "jUkemUjH-08",
+    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wvcAl9ripaU",
+    "autor": "THE Patman Studios",
+    "titulo": "5 BEST Secret Suppressed Weapon Locations in GTA 6!",
+    "video_id": "wvcAl9ripaU",
+    "imagem": "https://i.ytimg.com/vi/wvcAl9ripaU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0N0dBwmHlEU",
+    "autor": "Gh0$tGaming",
+    "titulo": "GTA 6: 3 Legendary Silenced Weapons🔫👀+ $81,000 Loot (Locations)",
+    "video_id": "0N0dBwmHlEU",
+    "imagem": "https://i.ytimg.com/vi/0N0dBwmHlEU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ci-h2w4qbE4",
+    "autor": "GameDrop Media",
+    "titulo": "GTA 6: Get These 3 Rare Weapons for FREE Early in the Game!",
+    "video_id": "Ci-h2w4qbE4",
+    "imagem": "https://i.ytimg.com/vi/Ci-h2w4qbE4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T00:47:19+00:00",
+  "atualizado": "2026-12-20T08:32:35+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-suposto",
+  "titulo": "Glitch de Dinheiro Infinito (Suposto)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Exploit que permite acumular dinheiro rapidamente no modo história, contornando a correção feita pela Rockstar no método anterior.",
+  "resumo_original": "Unlimited money glitch in GTA 6 Story Mode following the latest update.",
+  "passos": [
+   "Prepare o método conforme explicado no vídeo (Crouch Method).",
+   "Siga o passo a passo demonstrado para replicar o erro do jogo.",
+   "Dobre a quantidade de dinheiro obtida através das bolsas descritas no vídeo.",
+   "Realize a entrega para converter o valor total de $784.080."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "",
+    "detalhe": "O vídeo não fornece localizações fixas no mapa de Leonida."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é puramente clickbait. Não apresenta nenhum método, passo a passo ou evidência visual de jogabilidade (gameplay) que comprove a existência de um glitch. Trata-se de um conteúdo genérico com tags de busca para atrair visualizações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ifiNty9C-EA",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH de DINERO INFINITO DESPUES DEL PARCHE en GTA 6 / GLITCH AFTER PATCH GTA VI",
+    "video_id": "ifiNty9C-EA",
+    "imagem": "https://i.ytimg.com/vi/ifiNty9C-EA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yFIpHxnIMNY",
+    "autor": "OiAvogadro",
+    "titulo": "New WORKING GTA 6 Money Glitch - AFTER PATCH🤑 #GTA6",
+    "video_id": "yFIpHxnIMNY",
+    "imagem": "https://i.ytimg.com/vi/yFIpHxnIMNY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NDvs9VlwUj8",
+    "autor": "Bariano Gamer",
+    "titulo": "DINHEIRO INFINITO NO GTA 6! NOVO GLITCH FUNCIONANDO (MÉTODO ATUALIZADO)",
+    "video_id": "NDvs9VlwUj8",
+    "imagem": "https://i.ytimg.com/vi/NDvs9VlwUj8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6UOQZ6cCDcQ",
+    "autor": "OiAvogadro",
+    "titulo": "BEST GTA 6 UNLIMITED MONEY GLITCH - AFTER PATCH - MILLIONS PER HOUR!",
+    "video_id": "6UOQZ6cCDcQ",
+    "imagem": "https://i.ytimg.com/vi/6UOQZ6cCDcQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UuiL26Lt56c",
+    "autor": "RatedLive",
+    "titulo": "GTA 6 UNLIMITED MONEY GLITCH After Patch! (NEW METHOD)",
+    "video_id": "UuiL26Lt56c",
+    "imagem": "https://i.ytimg.com/vi/UuiL26Lt56c/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=L4faBhaqFqY",
+    "autor": "AdamHartGaming",
+    "titulo": "GTA 6 INFINITE MONEY Glitch AFTER Patch",
+    "video_id": "L4faBhaqFqY",
+    "imagem": "https://i.ytimg.com/vi/L4faBhaqFqY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZS217omdvvE",
+    "autor": "Mizly",
+    "titulo": "New Solo Unlimited Money Glitch in GTA 6 💰",
+    "video_id": "ZS217omdvvE",
+    "imagem": "https://i.ytimg.com/vi/ZS217omdvvE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:24+00:00",
+  "atualizado": "2026-12-20T08:32:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-albany-teniente-manana",
+  "titulo": "Albany Teniente Manana",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um lowrider conversível raro escondido dentro de uma garagem em um ferro-velho.",
+  "resumo_original": "A one-of-a-kind lowrider hidden inside the garage at M7 Nova Auto Junkyard.",
+  "passos": [
+   "Vá até o ferro-velho M7 Nova Auto Junkyard em Hamlet.",
+   "Entre no complexo e elimine os guardas da garagem.",
+   "Abra a garagem e roube o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "M7 Nova Auto Junkyard",
+    "onde": "Hamlet, Vice-Dale County",
+    "detalhe": "Dentro da garagem do ferro-velho."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 3795,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "GTA 6 ainda não foi lançado; o conteúdo do vídeo apresenta informações sobre um jogo que não está disponível ao público, sendo, portanto, um conteúdo especulativo ou fake.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GdKN6WCqUqA",
+    "autor": "HNTR",
+    "titulo": "🚨 GTA 6 SECRET RARE LOWRIDER LOCATION! | Albany Teniente Manana 🔥",
+    "video_id": "GdKN6WCqUqA",
+    "imagem": "https://i.ytimg.com/vi/GdKN6WCqUqA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T08:32:27+00:00",
+  "atualizado": "2026-12-20T08:32:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-mojito-tempesta",
+  "titulo": "Mojito Tempesta",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo único encontrado na ilha Tequesta Retreat.",
+  "resumo_original": "Mojito Tempesta.",
+  "passos": [
+   "Viaje até a ilha de Tequesta Retreat.",
+   "Busque pelo veículo na área indicada no vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Tequesta Retreat",
+    "onde": "Tequesta Retreat",
+    "detalhe": "Ilha adjacente ao distrito de Tequesta."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "45:39",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=j7qmyAp86QE",
+    "autor": "Mature Minded Gamers",
+    "titulo": "GTA 6 - Tequesta & Tequesta Retreat All Collectibles Locations (100% Guide)",
+    "video_id": "j7qmyAp86QE",
+    "imagem": "https://i.ytimg.com/vi/j7qmyAp86QE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-20T08:32:24+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-fuzil-de-assalto-cockroach-xtreme-556",
+  "titulo": "Fuzil de Assalto Cockroach Xtreme 556",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Arma rara escondida dentro de um esconderijo secreto em uma garagem.",
+  "resumo_original": "Hidden gun stash with the Cockroach Xtreme 556 Assault Rifle.",
+  "passos": [
+   "Vá até a região de Tequesta em Vice City.",
+   "Localize o esconderijo secreto na garagem.",
+   "Abra o cofre para obter o fuzil."
+  ],
+  "locais": [
+   {
+    "nome": "Esconderijo da Garagem",
+    "onde": "Tequesta, Vice City",
+    "detalhe": "Dentro de uma garagem, verifique o cofre."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "11:34",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=j7qmyAp86QE",
+    "autor": "Mature Minded Gamers",
+    "titulo": "GTA 6 - Tequesta & Tequesta Retreat All Collectibles Locations (100% Guide)",
+    "video_id": "j7qmyAp86QE",
+    "imagem": "https://i.ytimg.com/vi/j7qmyAp86QE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T08:32:24+00:00",
+  "atualizado": "2026-12-20T08:32:24+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-helicoptero-avalanche",
+  "titulo": "Helicóptero Avalanche",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo único disponível no distrito de Tequesta.",
+  "resumo_original": "Unique Avalanche helicopter.",
+  "passos": [
+   "Siga para o distrito de Tequesta.",
+   "Localize o helicóptero no local indicado."
+  ],
+  "locais": [
+   {
+    "nome": "Distrito de Tequesta",
+    "onde": "Vice City",
+    "detalhe": "Localizado conforme o guia visual."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "14:28",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=j7qmyAp86QE",
+    "autor": "Mature Minded Gamers",
+    "titulo": "GTA 6 - Tequesta & Tequesta Retreat All Collectibles Locations (100% Guide)",
+    "video_id": "j7qmyAp86QE",
+    "imagem": "https://i.ytimg.com/vi/j7qmyAp86QE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T08:32:24+00:00",
+  "atualizado": "2026-12-20T08:32:24+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-iate-ocean-pearl",
+  "titulo": "Iate Ocean Pearl",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Iate luxuoso localizado próximo ao distrito de Tequesta.",
+  "resumo_original": "Ocean Pearl yacht.",
+  "passos": [
+   "Vá para a área costeira de Tequesta.",
+   "Localize o iate Ocean Pearl."
+  ],
+  "locais": [
+   {
+    "nome": "Costa de Tequesta",
+    "onde": "Vice City",
+    "detalhe": "Perto do local do salto de base."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "19:17",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=j7qmyAp86QE",
+    "autor": "Mature Minded Gamers",
+    "titulo": "GTA 6 - Tequesta & Tequesta Retreat All Collectibles Locations (100% Guide)",
+    "video_id": "j7qmyAp86QE",
+    "imagem": "https://i.ytimg.com/vi/j7qmyAp86QE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T08:32:24+00:00",
+  "atualizado": "2026-12-20T08:32:24+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
   "titulo": "Assalto ao Aeroporto Internacional de Vice City",
   "categoria": "heist",
@@ -5467,41 +6238,6 @@
   "status": "retido"
  },
  {
-  "id": "car-black-gauntlet-hellfire",
-  "titulo": "Black Gauntlet Hellfire",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo utilizado por Kordell Grant.",
-  "resumo_original": "Property Vehicles Black Gauntlet Hellfire",
-  "passos": [],
-  "locais": [
-   {
-    "nome": "Ajax Gym",
-    "onde": "Vice City",
-    "detalhe": "Base de operações de Kordell Grant"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-09T00:58:48+00:00",
-  "atualizado": "2026-12-18T20:26:52+00:00",
-  "status": "confirmado"
- },
- {
   "id": "heist-roubo-ao-aeroporto-internacional-de-vice-city-vcia",
   "titulo": "Roubo ao Aeroporto Internacional de Vice City (VCIA)",
   "categoria": "heist",
@@ -10592,59 +11328,6 @@
   "status": "confirmado"
  },
  {
-  "id": "gun-copperheads-w-14",
-  "titulo": "Copperheads W-14",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Arma lendária silenciada de raridade amarela.",
-  "resumo_original": "Legendary silenced yellow rarity weapon.",
-  "passos": [
-   "Vá até o local indicado no vídeo em 2:30."
-  ],
-  "locais": [
-   {
-    "nome": "Copperheads W-14",
-    "onde": "Mundo aberto",
-    "detalhe": "Localização detalhada aos 2:30 do vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo se trata de um conteúdo sobre um jogo ainda não lançado (GTA 6). As informações são especulativas ou baseadas em mods/clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
-    "video_id": "jUkemUjH-08",
-    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=gh8Y069Cpbg",
-    "autor": "DogManX",
-    "titulo": "GTA 6: How to Unlock the Rare Copperheads W-14! (Secret Weapon Location)",
-    "video_id": "gh8Y069Cpbg",
-    "imagem": "https://i.ytimg.com/vi/gh8Y069Cpbg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=LYL_3PxJU3M",
-    "autor": "Jay Dunna ",
-    "titulo": "How to Get 5 BEST SILENCED WEAPONS in GTA 6",
-    "video_id": "LYL_3PxJU3M",
-    "imagem": "https://i.ytimg.com/vi/LYL_3PxJU3M/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-06T00:42:50+00:00",
-  "atualizado": "2026-12-17T12:31:52+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-little-friend-w-10",
   "titulo": "Little Friend W-10",
   "categoria": "gun",
@@ -10695,83 +11378,6 @@
    }
   ],
   "criado": "2026-12-06T00:42:50+00:00",
-  "atualizado": "2026-12-17T12:31:52+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-chromium-w-10",
-  "titulo": "Chromium W-10",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Submetralhadora lendária encontrada dentro de uma maleta em um quarto.",
-  "resumo_original": "Chromium W-10 SMG",
-  "passos": [
-   "Procure pela maleta aberta sobre a cama."
-  ],
-  "locais": [
-   {
-    "nome": "Quarto",
-    "onde": "",
-    "detalhe": "Sobre a cama, dentro de uma maleta rígida."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
-    "autor": "Caspahz",
-    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
-    "video_id": "-3sXgmXlubI",
-    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8T84MoOrd5c",
-    "autor": "FlayHQ",
-    "titulo": "3 SECRET Legendary Gun Locations in GTA 6!",
-    "video_id": "8T84MoOrd5c",
-    "imagem": "https://i.ytimg.com/vi/8T84MoOrd5c/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
-    "autor": "KhrazeGaming",
-    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
-    "video_id": "2px8YpdTxzI",
-    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
-    "video_id": "jUkemUjH-08",
-    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=LYL_3PxJU3M",
-    "autor": "Jay Dunna ",
-    "titulo": "How to Get 5 BEST SILENCED WEAPONS in GTA 6",
-    "video_id": "LYL_3PxJU3M",
-    "imagem": "https://i.ytimg.com/vi/LYL_3PxJU3M/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T00:47:19+00:00",
   "atualizado": "2026-12-17T12:31:52+00:00",
   "status": "confirmado"
  },
@@ -12161,86 +12767,6 @@
   "criado": "2026-12-17T04:34:50+00:00",
   "atualizado": "2026-12-17T04:34:50+00:00",
   "status": "retido"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-suposto",
-  "titulo": "Glitch de Dinheiro Infinito (Suposto)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Exploit que permite acumular dinheiro rapidamente no modo história, contornando a correção feita pela Rockstar no método anterior.",
-  "resumo_original": "Unlimited money glitch in GTA 6 Story Mode following the latest update.",
-  "passos": [
-   "Prepare o método conforme explicado no vídeo (Crouch Method).",
-   "Siga o passo a passo demonstrado para replicar o erro do jogo.",
-   "Dobre a quantidade de dinheiro obtida através das bolsas descritas no vídeo.",
-   "Realize a entrega para converter o valor total de $784.080."
-  ],
-  "locais": [
-   {
-    "nome": "Não especificado",
-    "onde": "",
-    "detalhe": "O vídeo não fornece localizações fixas no mapa de Leonida."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Não especificado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é puramente clickbait. Não apresenta nenhum método, passo a passo ou evidência visual de jogabilidade (gameplay) que comprove a existência de um glitch. Trata-se de um conteúdo genérico com tags de busca para atrair visualizações.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ifiNty9C-EA",
-    "autor": "VEENDETTA",
-    "titulo": "NUEVO GLITCH de DINERO INFINITO DESPUES DEL PARCHE en GTA 6 / GLITCH AFTER PATCH GTA VI",
-    "video_id": "ifiNty9C-EA",
-    "imagem": "https://i.ytimg.com/vi/ifiNty9C-EA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=yFIpHxnIMNY",
-    "autor": "OiAvogadro",
-    "titulo": "New WORKING GTA 6 Money Glitch - AFTER PATCH🤑 #GTA6",
-    "video_id": "yFIpHxnIMNY",
-    "imagem": "https://i.ytimg.com/vi/yFIpHxnIMNY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=NDvs9VlwUj8",
-    "autor": "Bariano Gamer",
-    "titulo": "DINHEIRO INFINITO NO GTA 6! NOVO GLITCH FUNCIONANDO (MÉTODO ATUALIZADO)",
-    "video_id": "NDvs9VlwUj8",
-    "imagem": "https://i.ytimg.com/vi/NDvs9VlwUj8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=6UOQZ6cCDcQ",
-    "autor": "OiAvogadro",
-    "titulo": "BEST GTA 6 UNLIMITED MONEY GLITCH - AFTER PATCH - MILLIONS PER HOUR!",
-    "video_id": "6UOQZ6cCDcQ",
-    "imagem": "https://i.ytimg.com/vi/6UOQZ6cCDcQ/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=UuiL26Lt56c",
-    "autor": "RatedLive",
-    "titulo": "GTA 6 UNLIMITED MONEY GLITCH After Patch! (NEW METHOD)",
-    "video_id": "UuiL26Lt56c",
-    "imagem": "https://i.ytimg.com/vi/UuiL26Lt56c/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=L4faBhaqFqY",
-    "autor": "AdamHartGaming",
-    "titulo": "GTA 6 INFINITE MONEY Glitch AFTER Patch",
-    "video_id": "L4faBhaqFqY",
-    "imagem": "https://i.ytimg.com/vi/L4faBhaqFqY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-09T05:20:24+00:00",
-  "atualizado": "2026-12-17T04:34:22+00:00",
-  "status": "confirmado"
  },
  {
   "id": "farm-glitch-de-duplicacao-de-dinheiro-bolsas",
@@ -18625,83 +19151,6 @@
   "criado": "2026-12-14T21:06:32+00:00",
   "atualizado": "2026-12-14T21:06:32+00:00",
   "status": "retido"
- },
- {
-  "id": "gun-la-polilla-negra-vf-g1",
-  "titulo": "La Polilla Negra VF-G1",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Variante exclusiva da pistola VF-G1.",
-  "resumo_original": "La Polilla Negra VF-G1",
-  "passos": [
-   "Vá até o ponto de coleta detalhado pelo criador no minuto 11:40."
-  ],
-  "locais": [
-   {
-    "nome": "Localização VF-G1",
-    "onde": "Consultar vídeo no minuto 11:40",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
-    "autor": "TheGigaDad",
-    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
-    "video_id": "MeqaTaCGIHs",
-    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=lb9mRL3PuEA",
-    "autor": "Sleepy Drago",
-    "titulo": "3 SECRET Legendary Gun Locations In GTA 6  #gaming #gta6",
-    "video_id": "lb9mRL3PuEA",
-    "imagem": "https://i.ytimg.com/vi/lb9mRL3PuEA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
-    "video_id": "jUkemUjH-08",
-    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=wvcAl9ripaU",
-    "autor": "THE Patman Studios",
-    "titulo": "5 BEST Secret Suppressed Weapon Locations in GTA 6!",
-    "video_id": "wvcAl9ripaU",
-    "imagem": "https://i.ytimg.com/vi/wvcAl9ripaU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0N0dBwmHlEU",
-    "autor": "Gh0$tGaming",
-    "titulo": "GTA 6: 3 Legendary Silenced Weapons🔫👀+ $81,000 Loot (Locations)",
-    "video_id": "0N0dBwmHlEU",
-    "imagem": "https://i.ytimg.com/vi/0N0dBwmHlEU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T00:47:19+00:00",
-  "atualizado": "2026-12-14T21:06:21+00:00",
-  "status": "confirmado"
  },
  {
   "id": "gun-chromium-w10-smg-silenciada",
@@ -34487,46 +34936,6 @@
   "status": "aguardando"
  },
  {
-  "id": "heist-assalto-ao-aeroporto-de-vice-city-vcia-takedown",
-  "titulo": "Assalto ao Aeroporto de Vice City (VCIA Takedown)",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Grande golpe orquestrado por Kordell Grant no aeroporto, visado por Raul Bautista.",
-  "resumo_original": "VCIA Takedown",
-  "passos": [
-   "Infiltre-se no grupo de Kordell",
-   "Prepare a operação",
-   "Execute o roubo no aeroporto",
-   "Lide com a interceptação de Raul Bautista"
-  ],
-  "locais": [
-   {
-    "nome": "Aeroporto Internacional de Vice City (VCIA)",
-    "onde": "Vice City",
-    "detalhe": "Local do roubo principal."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-08T20:49:19+00:00",
-  "atualizado": "2026-12-09T00:58:48+00:00",
-  "status": "retido"
- },
- {
   "id": "farm-luta-de-jaula-de-arlo",
   "titulo": "Luta de Jaula de Arlo",
   "categoria": "farm",
@@ -40099,43 +40508,6 @@
     "nome": "Kinetic Dominator",
     "onde": "",
     "detalhe": "Localização aos 3:50 do vídeo"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
-    "autor": "BreeZe GTA",
-    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
-    "video_id": "d8OdY-z8y_Q",
-    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-07T00:43:38+00:00",
-  "atualizado": "2026-12-07T00:43:38+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-mojito-tempesta",
-  "titulo": "Mojito Tempesta",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Carro raro classificado como Street Racer.",
-  "resumo_original": "Mojito Tempesta",
-  "passos": [
-   "Localize o veículo no ponto indicado aos 4:29."
-  ],
-  "locais": [
-   {
-    "nome": "Mojito Tempesta",
-    "onde": "",
-    "detalhe": "Localização aos 4:29 do vídeo"
    }
   ],
   "dificuldade": 2,
@@ -49535,35 +49907,6 @@
   ],
   "criado": "2026-12-03T06:07:24+00:00",
   "atualizado": "2026-12-03T06:07:24+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-lista-de-armas-disponiveis",
-  "titulo": "Lista de Armas Disponíveis",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "O jogo apresenta um arsenal vasto composto por pistolas, fuzis de assalto, escopetas, armas de combate corpo a corpo e explosivos de diversos fabricantes.",
-  "resumo_original": "Grand Theft Auto VI features a variety of firearms, melee weapons and explosives.",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-02T10:26:24+00:00",
-  "atualizado": "2026-12-03T06:07:21+00:00",
   "status": "confirmado"
  },
  {
