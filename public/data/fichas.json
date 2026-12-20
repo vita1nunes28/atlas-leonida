@@ -1,5 +1,745 @@
 [
  {
+  "id": "heist-assalto-ao-aeroporto-de-vice-city-vcia-takedown",
+  "titulo": "Assalto ao Aeroporto de Vice City (VCIA Takedown)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Grande golpe orquestrado por Kordell Grant no aeroporto, visado por Raul Bautista.",
+  "resumo_original": "VCIA Takedown",
+  "passos": [
+   "Infiltre-se no grupo de Kordell",
+   "Prepare a operação",
+   "Execute o roubo no aeroporto",
+   "Lide com a interceptação de Raul Bautista"
+  ],
+  "locais": [
+   {
+    "nome": "Aeroporto Internacional de Vice City (VCIA)",
+    "onde": "Vice City",
+    "detalhe": "Local do roubo principal."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Raina_Koleva",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Raina Koleva",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-08T20:49:19+00:00",
+  "atualizado": "2026-12-20T20:34:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-com-escada",
+  "titulo": "Glitch de Dinheiro Infinito com Escada",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar bolsas e vendê-las repetidamente, gerando grandes quantias de dinheiro rapidamente.",
+  "resumo_original": "Unlimited bag glitch to generate millions by selling one bag an unlimited amount of times.",
+  "passos": [
+   "Localize a bolsa",
+   "Realize a duplicação da bolsa",
+   "Venda a bolsa repetidamente"
+  ],
+  "locais": [
+   {
+    "nome": "Melhor Local de Loot",
+    "onde": "Não especificado",
+    "detalhe": "O vídeo menciona um 'Best Loot Location' aos 0:15, mas não identifica o local geograficamente."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Segundos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de 'clickbait' sensacionalista. Não há prova visual, explicação técnica ou evidência de que GTA 6 (ainda não lançado oficialmente) possua tal glitch ou que o material seja do jogo real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ozHy_KjXXJI",
+    "autor": "El Dios de los Mancos",
+    "titulo": "NUEVO GLITCH de DINERO INFINITO usando una ESCALERA | GTA 6",
+    "video_id": "ozHy_KjXXJI",
+    "imagem": "https://i.ytimg.com/vi/ozHy_KjXXJI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zg1jmTBc1PM",
+    "autor": "OiAvogadro",
+    "titulo": "NEW GTA 6 Unlimited Money Glitch - MAKE MILLIONS FAST (Most Broken Yet)",
+    "video_id": "zg1jmTBc1PM",
+    "imagem": "https://i.ytimg.com/vi/zg1jmTBc1PM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dyGi9XH40Ac",
+    "autor": "AnderLyneGames",
+    "titulo": "FAÇA MILHÕES COM ESSE NOVO GLITCH DE DINHEIRO INFINITO COM A ESCADA! (GTA 6)",
+    "video_id": "dyGi9XH40Ac",
+    "imagem": "https://i.ytimg.com/vi/dyGi9XH40Ac/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T08:40:35+00:00",
+  "atualizado": "2026-12-20T20:34:36+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-bolsa",
+  "titulo": "Glitch de Duplicação de Bolsa",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar bolsas de dinheiro para ganhar valores altos rapidamente no modo história.",
+  "resumo_original": "How to do the Bag Duplication Glitch",
+  "passos": [
+   "Acesse o link externo fornecido na descrição para o tutorial detalhado da técnica de duplicação."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista de clickbait sobre um jogo que ainda não foi lançado. Não há evidências reais no conteúdo sobre a existência desse glitch no GTA VI.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=46QIVMRc1yE",
+    "autor": "Obese Giraffe",
+    "titulo": "The Easiest GTA 6 MONEY GLITCH",
+    "video_id": "46QIVMRc1yE",
+    "imagem": "https://i.ytimg.com/vi/46QIVMRc1yE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6SxqJEZJBNk",
+    "autor": "Guedes Games",
+    "titulo": "NÃO ERRE MAIS O GLITCH DA BOLSA!! NOVO MÉTODO GTA 6",
+    "video_id": "6SxqJEZJBNk",
+    "imagem": "https://i.ytimg.com/vi/6SxqJEZJBNk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:19:41+00:00",
+  "atualizado": "2026-12-20T20:34:32+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-comet-s2",
+  "titulo": "Comet S2",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro que pode ser obtido sem o sistema de rastreador.",
+  "resumo_original": "COMET S2",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um jogo que ainda não foi lançado. A informação é especulativa e sem comprovação visual real do gameplay de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lrNZ8xV_whE",
+    "autor": "Galoni Joga",
+    "titulo": "COMO PEGAR OS MELHORES CARROS SEM RASTREADOR em GTA 6! (SEM GLITCH)",
+    "video_id": "lrNZ8xV_whE",
+    "imagem": "https://i.ytimg.com/vi/lrNZ8xV_whE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:34:29+00:00",
+  "atualizado": "2026-12-20T20:34:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-growler-vespa-dourado",
+  "titulo": "Growler Vespa Dourado",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Variante rara do Growler que pode ser obtida sem rastreador.",
+  "resumo_original": "GROWLER VESPA DOURADO",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um jogo que ainda não foi lançado. A informação é especulativa e sem comprovação visual real do gameplay de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lrNZ8xV_whE",
+    "autor": "Galoni Joga",
+    "titulo": "COMO PEGAR OS MELHORES CARROS SEM RASTREADOR em GTA 6! (SEM GLITCH)",
+    "video_id": "lrNZ8xV_whE",
+    "imagem": "https://i.ytimg.com/vi/lrNZ8xV_whE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:34:29+00:00",
+  "atualizado": "2026-12-20T20:34:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-grotti-rsx-dolce-vita",
+  "titulo": "Grotti RSX Dolce Vita",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo de luxo da marca Grotti disponível sem rastreador.",
+  "resumo_original": "GROTTI RSX DOLCE VITA",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um jogo que ainda não foi lançado. A informação é especulativa e sem comprovação visual real do gameplay de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lrNZ8xV_whE",
+    "autor": "Galoni Joga",
+    "titulo": "COMO PEGAR OS MELHORES CARROS SEM RASTREADOR em GTA 6! (SEM GLITCH)",
+    "video_id": "lrNZ8xV_whE",
+    "imagem": "https://i.ytimg.com/vi/lrNZ8xV_whE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:34:29+00:00",
+  "atualizado": "2026-12-20T20:34:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-cypher",
+  "titulo": "Cypher",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Modelo de veículo utilizável, descrito como obtível sem rastreador.",
+  "resumo_original": "CYPHER",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um jogo que ainda não foi lançado. A informação é especulativa e sem comprovação visual real do gameplay de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lrNZ8xV_whE",
+    "autor": "Galoni Joga",
+    "titulo": "COMO PEGAR OS MELHORES CARROS SEM RASTREADOR em GTA 6! (SEM GLITCH)",
+    "video_id": "lrNZ8xV_whE",
+    "imagem": "https://i.ytimg.com/vi/lrNZ8xV_whE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:34:29+00:00",
+  "atualizado": "2026-12-20T20:34:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-1",
+  "titulo": "Carro Raro 1",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Localização de um veículo raro na região de Port Gellhorn.",
+  "resumo_original": "Localização de um veículo raro na região de Port Gellhorn.",
+  "passos": [
+   "Vá até a marcação de tempo 0:20 no vídeo para identificar o local."
+  ],
+  "locais": [
+   {
+    "nome": "Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de especulação/clickbait sobre GTA 6, utilizando imagens genéricas de outros jogos ou mods sem comprovação real de jogabilidade ou localização confirmada no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AjY94rEYk3I",
+    "autor": "Efieni",
+    "titulo": "4 Localizações de CARROS RAROS Encondidos no GTA 6!",
+    "video_id": "AjY94rEYk3I",
+    "imagem": "https://i.ytimg.com/vi/AjY94rEYk3I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hfEP0oi3ras",
+    "autor": "Lukster",
+    "titulo": "5 BEST Ways to Make Money FAST in GTA 6!",
+    "video_id": "hfEP0oi3ras",
+    "imagem": "https://i.ytimg.com/vi/hfEP0oi3ras/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_847P3PN4_M",
+    "autor": "Belotteplayers ",
+    "titulo": "GTA 6 Localização do Carro Raro Onde Achar no GTA 6 Carro Raro do GTA 6",
+    "video_id": "_847P3PN4_M",
+    "imagem": "https://i.ytimg.com/vi/_847P3PN4_M/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=A-vVB1SD40U",
+    "autor": "TG Games ",
+    "titulo": "DIA 7 MOSTRANDO UMA LOCALIZAÇÃO DE UM CARRO RARO NO GTA 6!",
+    "video_id": "A-vVB1SD40U",
+    "imagem": "https://i.ytimg.com/vi/A-vVB1SD40U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T04:59:22+00:00",
+  "atualizado": "2026-12-20T20:34:24+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-armas-com-atributos-unicos",
+  "titulo": "Armas com atributos únicos",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lista de armas lendárias ou com atributos escondidos e acessórios únicos no jogo.",
+  "resumo_original": "List of standout or legendary weapons with unique features, stat boosts, and attachments.",
+  "passos": [
+   "Localize as armas listadas durante o jogo.",
+   "Verifique os atributos únicos de cada modelo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo menciona uma lista extensa de armas (como Black Eagle Import M306 TMR, IAA SMS-01, entre outras), mas não fornece a localização específica ou o método de obtenção de cada uma, tratando-se de conteúdo especulativo ou clickbait sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=u5vckRkSsdQ",
+    "autor": "Unknown Player",
+    "titulo": "GTA 6: These Weapons Have HIDDEN Stat Boosts & Features! The Only Standouts Worth Getting",
+    "video_id": "u5vckRkSsdQ",
+    "imagem": "https://i.ytimg.com/vi/u5vckRkSsdQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:34:18+00:00",
+  "atualizado": "2026-12-20T20:34:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-lyle-s-h-l-38",
+  "titulo": "Pistola Lyle's H&L .38",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma variante exclusiva da pistola .38 da marca Hawk & Little para sua coleção de armas.",
+  "resumo_original": "Discover the Hawk & Little Lyle's H&L .38, a unique pistol variant in Grand Theft Auto VI (GTA 6)!",
+  "passos": [
+   "Assista ao vídeo para localizar o item e adicioná-lo à sua coleção."
+  ],
+  "locais": [
+   {
+    "nome": "Local desconhecido",
+    "onde": "O vídeo mostra um ambiente interno fechado e escuro",
+    "detalhe": "O vídeo não especifica o nome da região ou coordenadas precisas no mapa de Leonida"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) genérico que não mostra o mapa, coordenadas, nome da região ou marcos geográficos específicos, impedindo a localização real do item.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0O9TS3ZZf_E",
+    "autor": "CYBEREYE",
+    "titulo": "GTA 6 SECRET WEAPON! LYLE'S H&L  38 PISTOL LOCATION",
+    "video_id": "0O9TS3ZZf_E",
+    "imagem": "https://i.ytimg.com/vi/0O9TS3ZZf_E/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:34:14+00:00",
+  "atualizado": "2026-12-20T20:34:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-narcoticos-metodo-1",
+  "titulo": "Glitch de Narcóticos (Método 1)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para farmar dinheiro utilizando narcóticos.",
+  "resumo_original": "Narcotics Method 1",
+  "passos": [
+   "Siga o procedimento detalhado no vídeo para o primeiro método de narcóticos."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "3:00",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait sobre GTA 6 antes do lançamento do jogo; não há prova visual de gameplay real de GTA 6 na fonte.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=r-ipJ8FLZII",
+    "autor": "Cbass",
+    "titulo": "The GTA 6 Money Glitch Just Got WAY Easier!",
+    "video_id": "r-ipJ8FLZII",
+    "imagem": "https://i.ytimg.com/vi/r-ipJ8FLZII/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:34:11+00:00",
+  "atualizado": "2026-12-20T20:34:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-metodo-de-notas-marcadas-e-joias",
+  "titulo": "Método de Notas Marcadas e Joias",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Exploração de notas marcadas e joias para acúmulo de dinheiro.",
+  "resumo_original": "Marked Bills + Jewelry method",
+  "passos": [
+   "Siga o procedimento detalhado no vídeo para coletar notas marcadas e joias."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "3:40",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo/clickbait sem prova de gameplay real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=r-ipJ8FLZII",
+    "autor": "Cbass",
+    "titulo": "The GTA 6 Money Glitch Just Got WAY Easier!",
+    "video_id": "r-ipJ8FLZII",
+    "imagem": "https://i.ytimg.com/vi/r-ipJ8FLZII/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:34:11+00:00",
+  "atualizado": "2026-12-20T20:34:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao",
+  "titulo": "Glitch de Duplicação",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Exploração de falha para duplicar itens ou dinheiro.",
+  "resumo_original": "Duplication Glitch",
+  "passos": [
+   "Siga o procedimento detalhado no vídeo para realizar a duplicação."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "-",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo/clickbait sem prova de gameplay real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=r-ipJ8FLZII",
+    "autor": "Cbass",
+    "titulo": "The GTA 6 Money Glitch Just Got WAY Easier!",
+    "video_id": "r-ipJ8FLZII",
+    "imagem": "https://i.ytimg.com/vi/r-ipJ8FLZII/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:34:11+00:00",
+  "atualizado": "2026-12-20T20:34:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-vapid-dominator-skulls-livery",
+  "titulo": "Vapid Dominator (Skulls Livery)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um carro muscle Vapid Dominator raro, customizado com uma pintura de caveiras e sem rastreador, disponível para salvar na garagem.",
+  "resumo_original": "Rare Skulls Vapid Dominator custom muscle car without a tracker.",
+  "passos": [
+   "Encontre o local no mapa conforme o vídeo.",
+   "Capture o veículo e leve-o até sua garagem para salvá-lo."
+  ],
+  "locais": [
+   {
+    "nome": "Localização do Vapid Dominator",
+    "onde": "",
+    "detalhe": "O autor não fornece a localização específica no texto do vídeo, apenas menciona que mostra no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo clássico de 'clickbait' de GTA 6, visto que o jogo ainda não foi lançado. Não há evidências reais no conteúdo de que este veículo ou localização existam no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=y4X2eVZhk8U",
+    "autor": "LaazrGaming",
+    "titulo": "How to Get The SECRET SKULLS CAR in GTA 6! (Rare Vapid Dominator w/ NO TRACKER)",
+    "video_id": "y4X2eVZhk8U",
+    "imagem": "https://i.ytimg.com/vi/y4X2eVZhk8U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:34:07+00:00",
+  "atualizado": "2026-12-20T20:34:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-a-prova-de-balas",
+  "titulo": "Carro Raro à Prova de Balas",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo raro na cor laranja com rodas douradas, notável por ser à prova de balas.",
+  "resumo_original": "Carro raro laranja com rodas douradas, completamente à prova de balas.",
+  "passos": [
+   "Vá até o norte de Vice City para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Norte de Vice City",
+    "onde": "Vice City",
+    "detalhe": "Localização geral fornecida pelo vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que não mostra gameplay real ou prova concreta da funcionalidade descrita, tratando-se provavelmente de sensacionalismo para engajamento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4l8MUzOPso8",
+    "autor": "Yami Bruno",
+    "titulo": "NUNCA VENDA ESSE CARRO NO GTA 6!",
+    "video_id": "4l8MUzOPso8",
+    "imagem": "https://i.ytimg.com/vi/4l8MUzOPso8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_Zoi2gZXJSU",
+    "autor": "No Cap Space",
+    "titulo": "Bulletproof Car Locations in GTA6! #gta6 #fyp",
+    "video_id": "_Zoi2gZXJSU",
+    "imagem": "https://i.ytimg.com/vi/_Zoi2gZXJSU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vHvj8VkaR_w",
+    "autor": "MrRoflWaffles",
+    "titulo": "WHERE TO FIND ALL BULLETPROOF CARS IN GTA 6",
+    "video_id": "vHvj8VkaR_w",
+    "imagem": "https://i.ytimg.com/vi/vHvj8VkaR_w/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:39+00:00",
+  "atualizado": "2026-12-20T20:34:03+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-scarab-windsor-dourado",
+  "titulo": "Scarab Windsor Dourado",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Localização de um raro veículo conversível de luxo, o Scarab Windsor na cor dourada, disponível como um carro secreto no mapa.",
+  "resumo_original": "RARE Gold Rolls Royce Convertible in GTA 6 - the GOLD Scarab Windsor.",
+  "passos": [
+   "Vá até o local indicado no vídeo.",
+   "Localize o veículo estacionado em uma garagem ou área coberta.",
+   "Suba no veículo para obtê-lo."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem/Local Secreto",
+    "onde": "Vice City",
+    "detalhe": "O vídeo mostra o carro dentro de uma garagem fechada com iluminação neon nas paredes."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto que não demonstra o mapa de forma clara ou o processo de obtenção in-game, sendo um formato comum de clickbait em redes sociais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PF_YWBvDHEA",
+    "autor": "ImMonteri",
+    "titulo": "How To Get GOLD Scarab Windsor in GTA 6 - Rare Car Location",
+    "video_id": "PF_YWBvDHEA",
+    "imagem": "https://i.ytimg.com/vi/PF_YWBvDHEA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:34:00+00:00",
+  "atualizado": "2026-12-20T20:34:00+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-missao-turistas-desaparecidos",
+  "titulo": "Missão: Turistas Desaparecidos",
+  "categoria": "col",
+  "regiao": "Port Gellhorn",
+  "resumo": "Investigue o desaparecimento de turistas e o rastro de um serial killer em Port Gellhorn.",
+  "resumo_original": "Find all three missing persons in GTA 6 and uncover the identity of the Port Gellhorn serial killer.",
+  "passos": [
+   "Inicie a missão dos turistas desaparecidos",
+   "Investigue as fotos assustadoras",
+   "Localize os três corpos (ferro-velho, trailer e pântano)",
+   "Decida entre retornar ao armazém sozinho ou com seu parceiro"
+  ],
+  "locais": [
+   {
+    "nome": "Ferro-velho",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local de um dos corpos"
+   },
+   {
+    "nome": "Trailer",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local de um dos corpos"
+   },
+   {
+    "nome": "Pântano",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local de um dos corpos"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "14 minutos",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZLSw_pRlxbA",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 - All Missing Persons Locations & Serial Killer Mission Guide",
+    "video_id": "ZLSw_pRlxbA",
+    "imagem": "https://i.ytimg.com/vi/ZLSw_pRlxbA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:33:56+00:00",
+  "atualizado": "2026-12-20T20:33:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-confronto-com-alvan-west-serial-killer",
+  "titulo": "Confronto com Alvan West (Serial Killer)",
+  "categoria": "col",
+  "regiao": "Port Gellhorn",
+  "resumo": "Rastreie e confronte o assassino em série Alvan West, responsável pelos sequestros.",
+  "resumo_original": "Serial killer Alvan West's location and mission path.",
+  "passos": [
+   "Investigue as fotos para revelar a identidade do assassino",
+   "Se for sequestrado, escape da mina abandonada",
+   "Resgate Lucia (se aplicável)",
+   "Confronte ou mate Alvin na conclusão da missão"
+  ],
+  "locais": [
+   {
+    "nome": "Mina abandonada",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local do cativeiro e confronto final"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "14 minutos",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZLSw_pRlxbA",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 - All Missing Persons Locations & Serial Killer Mission Guide",
+    "video_id": "ZLSw_pRlxbA",
+    "imagem": "https://i.ytimg.com/vi/ZLSw_pRlxbA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:33:56+00:00",
+  "atualizado": "2026-12-20T20:33:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionavel-revistas-de-tatuagem-jason",
+  "titulo": "Colecionável: Revistas de Tatuagem (Jason)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colecione revistas de tatuagem espalhadas pelo mapa para desbloquear designs exclusivos para o personagem Jason.",
+  "resumo_original": "Collect tattoo magazines scattered across the map to unlock exclusive tattoo designs for Jason.",
+  "passos": [
+   "Explore o mapa para encontrar as revistas em prédios, torres, acampamentos e propriedades abandonadas.",
+   "Use o seu celular para escanear as revistas encontradas.",
+   "Após o escaneamento, o design correspondente será desbloqueado para aplicação."
+  ],
+  "locais": [
+   {
+    "nome": "Vários",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Inclui locais como Seductive Mermaid, Vice City Monster Sculpture, Wandering Cowboy, Beached Cargo, Graffiti Point, Home Street Home, The Tower Tarot, Circles of Hell Skull, Backyard Wrestler Belt, Men From Mars, Even Death Can't Part Us, The Bridge to Enlightenment, The Freedom Raft, Fairyland Forest Gnome e Glide or Die Hovercraft."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação/clickbait sobre um jogo que ainda não foi lançado, não apresentando evidências reais de jogabilidade de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=helfUelY6F8",
+    "autor": "Anubis_RD",
+    "titulo": "GTA 6: ALL JASON TATTOO LOCATIONS – Unlock Every Hidden Tattoo",
+    "video_id": "helfUelY6F8",
+    "imagem": "https://i.ytimg.com/vi/helfUelY6F8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:33:52+00:00",
+  "atualizado": "2026-12-20T20:33:52+00:00",
+  "status": "retido"
+ },
+ {
   "id": "col-starlet-motel",
   "titulo": "Starlet Motel",
   "categoria": "col",
@@ -1589,46 +2329,6 @@
   "criado": "2026-12-09T00:58:48+00:00",
   "atualizado": "2026-12-20T08:32:59+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-de-vice-city-vcia-takedown",
-  "titulo": "Assalto ao Aeroporto de Vice City (VCIA Takedown)",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Grande golpe orquestrado por Kordell Grant no aeroporto, visado por Raul Bautista.",
-  "resumo_original": "VCIA Takedown",
-  "passos": [
-   "Infiltre-se no grupo de Kordell",
-   "Prepare a operação",
-   "Execute o roubo no aeroporto",
-   "Lide com a interceptação de Raul Bautista"
-  ],
-  "locais": [
-   {
-    "nome": "Aeroporto Internacional de Vice City (VCIA)",
-    "onde": "Vice City",
-    "detalhe": "Local do roubo principal."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-08T20:49:19+00:00",
-  "atualizado": "2026-12-20T08:32:59+00:00",
-  "status": "retido"
  },
  {
   "id": "gun-lista-de-armas-disponiveis",
@@ -5027,37 +5727,6 @@
   "status": "retido"
  },
  {
-  "id": "farm-glitch-de-duplicacao-de-bolsa",
-  "titulo": "Glitch de Duplicação de Bolsa",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar bolsas de dinheiro para ganhar valores altos rapidamente no modo história.",
-  "resumo_original": "How to do the Bag Duplication Glitch",
-  "passos": [
-   "Acesse o link externo fornecido na descrição para o tutorial detalhado da técnica de duplicação."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "rápido",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata-se de um conteúdo sensacionalista de clickbait sobre um jogo que ainda não foi lançado. Não há evidências reais no conteúdo sobre a existência desse glitch no GTA VI.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=46QIVMRc1yE",
-    "autor": "Obese Giraffe",
-    "titulo": "The Easiest GTA 6 MONEY GLITCH",
-    "video_id": "46QIVMRc1yE",
-    "imagem": "https://i.ytimg.com/vi/46QIVMRc1yE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-19T20:19:41+00:00",
-  "atualizado": "2026-12-19T20:19:41+00:00",
-  "status": "retido"
- },
- {
   "id": "car-carro-de-corrida-secreto-no-conteiner",
   "titulo": "Carro de Corrida Secreto no Contêiner",
   "categoria": "car",
@@ -7189,53 +7858,6 @@
   ],
   "criado": "2026-12-19T04:29:47+00:00",
   "atualizado": "2026-12-19T04:29:47+00:00",
-  "status": "aguardando"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-com-escada",
-  "titulo": "Glitch de Dinheiro Infinito com Escada",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar bolsas e vendê-las repetidamente, gerando grandes quantias de dinheiro rapidamente.",
-  "resumo_original": "Unlimited bag glitch to generate millions by selling one bag an unlimited amount of times.",
-  "passos": [
-   "Localize a bolsa",
-   "Realize a duplicação da bolsa",
-   "Venda a bolsa repetidamente"
-  ],
-  "locais": [
-   {
-    "nome": "Melhor Local de Loot",
-    "onde": "Não especificado",
-    "detalhe": "O vídeo menciona um 'Best Loot Location' aos 0:15, mas não identifica o local geograficamente."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Segundos",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo de 'clickbait' sensacionalista. Não há prova visual, explicação técnica ou evidência de que GTA 6 (ainda não lançado oficialmente) possua tal glitch ou que o material seja do jogo real.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ozHy_KjXXJI",
-    "autor": "El Dios de los Mancos",
-    "titulo": "NUEVO GLITCH de DINERO INFINITO usando una ESCALERA | GTA 6",
-    "video_id": "ozHy_KjXXJI",
-    "imagem": "https://i.ytimg.com/vi/ozHy_KjXXJI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=zg1jmTBc1PM",
-    "autor": "OiAvogadro",
-    "titulo": "NEW GTA 6 Unlimited Money Glitch - MAKE MILLIONS FAST (Most Broken Yet)",
-    "video_id": "zg1jmTBc1PM",
-    "imagem": "https://i.ytimg.com/vi/zg1jmTBc1PM/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-18T08:40:35+00:00",
-  "atualizado": "2026-12-19T04:29:43+00:00",
   "status": "aguardando"
  },
  {
@@ -27581,51 +28203,6 @@
   "status": "retido"
  },
  {
-  "id": "car-carro-raro-a-prova-de-balas",
-  "titulo": "Carro Raro à Prova de Balas",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo raro na cor laranja com rodas douradas, notável por ser à prova de balas.",
-  "resumo_original": "Carro raro laranja com rodas douradas, completamente à prova de balas.",
-  "passos": [
-   "Vá até o norte de Vice City para encontrar o veículo."
-  ],
-  "locais": [
-   {
-    "nome": "Norte de Vice City",
-    "onde": "Vice City",
-    "detalhe": "Localização geral fornecida pelo vídeo"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "indeterminado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo curto (Shorts) que não mostra gameplay real ou prova concreta da funcionalidade descrita, tratando-se provavelmente de sensacionalismo para engajamento.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=4l8MUzOPso8",
-    "autor": "Yami Bruno",
-    "titulo": "NUNCA VENDA ESSE CARRO NO GTA 6!",
-    "video_id": "4l8MUzOPso8",
-    "imagem": "https://i.ytimg.com/vi/4l8MUzOPso8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=_Zoi2gZXJSU",
-    "autor": "No Cap Space",
-    "titulo": "Bulletproof Car Locations in GTA6! #gta6 #fyp",
-    "video_id": "_Zoi2gZXJSU",
-    "imagem": "https://i.ytimg.com/vi/_Zoi2gZXJSU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-09T17:22:39+00:00",
-  "atualizado": "2026-12-12T20:54:00+00:00",
-  "status": "aguardando"
- },
- {
   "id": "car-veiculo-yellow-mesa",
   "titulo": "Veículo: Yellow Mesa",
   "categoria": "car",
@@ -30663,59 +31240,6 @@
   "criado": "2026-12-12T01:05:44+00:00",
   "atualizado": "2026-12-12T01:05:44+00:00",
   "status": "retido"
- },
- {
-  "id": "car-carro-raro-1",
-  "titulo": "Carro Raro 1",
-  "categoria": "car",
-  "regiao": "Port Gellhorn",
-  "resumo": "Localização de um veículo raro na região de Port Gellhorn.",
-  "resumo_original": "Localização de um veículo raro na região de Port Gellhorn.",
-  "passos": [
-   "Vá até a marcação de tempo 0:20 no vídeo para identificar o local."
-  ],
-  "locais": [
-   {
-    "nome": "Port Gellhorn",
-    "onde": "Port Gellhorn",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata de especulação/clickbait sobre GTA 6, utilizando imagens genéricas de outros jogos ou mods sem comprovação real de jogabilidade ou localização confirmada no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=AjY94rEYk3I",
-    "autor": "Efieni",
-    "titulo": "4 Localizações de CARROS RAROS Encondidos no GTA 6!",
-    "video_id": "AjY94rEYk3I",
-    "imagem": "https://i.ytimg.com/vi/AjY94rEYk3I/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=hfEP0oi3ras",
-    "autor": "Lukster",
-    "titulo": "5 BEST Ways to Make Money FAST in GTA 6!",
-    "video_id": "hfEP0oi3ras",
-    "imagem": "https://i.ytimg.com/vi/hfEP0oi3ras/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=_847P3PN4_M",
-    "autor": "Belotteplayers ",
-    "titulo": "GTA 6 Localização do Carro Raro Onde Achar no GTA 6 Carro Raro do GTA 6",
-    "video_id": "_847P3PN4_M",
-    "imagem": "https://i.ytimg.com/vi/_847P3PN4_M/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T04:59:22+00:00",
-  "atualizado": "2026-12-11T20:59:38+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-suv-esportivo-inspirado-na-lamborghini-urus",
