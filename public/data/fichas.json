@@ -1,5 +1,698 @@
 [
  {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de grande escala planejado pela equipe de Kordell Grant no aeroporto.",
+  "resumo_original": "VCIA Takedown",
+  "passos": [
+   "Investigar a equipe de Kordell no Ajax Gym",
+   "Infiltrar-se na organização através de treinamento",
+   "Realizar o roubo de carro-forte para ganhar confiança",
+   "Executar a invasão ao aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Aeroporto Internacional de Vice City",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto final da missão VCIA Takedown."
+   },
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Base de operações e treinamento da equipe."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-20T04:30:50+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-sinfrontera-national-bank",
+  "titulo": "Assalto ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
+  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
+  "passos": [
+   "Conectar-se com Raul Bautista em Vice City",
+   "Executar o planejamento da equipe",
+   "Realizar o assalto ao Sinfrontera National Bank"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Nicole_Park",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Nicole Park",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:38+00:00",
+  "atualizado": "2026-12-20T04:30:50+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-recuperacao-no-grassrivers-visitor-center",
+  "titulo": "Recuperação no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Coleta de um pacote contendo um disco rígido e uma estatueta.",
+  "resumo_original": "Retrieve a bag from the Grassrivers Visitor Center.",
+  "passos": [
+   "Ir ao Visitor Center",
+   "Recuperar a bolsa",
+   "Escapar dos policiais e do capitão Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local onde o pacote foi armazenado"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-20T04:30:50+00:00",
+  "atualizado": "2026-12-20T04:30:50+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-buckingham-bourbon-windsor",
+  "titulo": "Buckingham Bourbon Windsor",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Carro conversível de luxo blindado, raro e sem rastreador, localizado dentro de um estúdio de som.",
+  "resumo_original": "Carro raro Bourbon Windsor no GTA 6",
+  "passos": [
+   "Vá até o estúdio Sound4Sound da gangue San-4-San em Stockyard.",
+   "Entre no estúdio e localize o veículo.",
+   "Pegue o carro, que já estará destrancado, e leve-o para sua garagem para registrar."
+  ],
+  "locais": [
+   {
+    "nome": "Estúdio Sound4Sound",
+    "onde": "Stockyard, Vice City",
+    "detalhe": "Base da gangue San-4-San"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem evidência real no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
+    "video_id": "5f6c9HkezD8",
+    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rqBkgevEyFs",
+    "autor": "VI gamer_25",
+    "titulo": "Onde pegar o Carro Raro Bourbon Windsor no GTA 6! #shorts #gta6",
+    "video_id": "rqBkgevEyFs",
+    "imagem": "https://i.ytimg.com/vi/rqBkgevEyFs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T20:44:51+00:00",
+  "atualizado": "2026-12-20T04:30:46+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Realize um roubo ao banco antes da missão da história liberando acesso através de um glitch de colisão com caminhonete.",
+  "resumo_original": "Rob Sinfrontera National Bank before the Chapter 3 Cartel Heist in GTA 6 using a pickup truck wall breach glitch.",
+  "passos": [
+   "Obtenha uma caminhonete (pickup truck).",
+   "Vá até a entrada secreta do banco Sinfrontera.",
+   "Use o veículo para realizar o glitch de atravessar a parede (wall breach) e entrar no banco.",
+   "Localize os quatro cofres e as gavetas de dinheiro.",
+   "Acesse o cofre do piso subterrâneo.",
+   "Saia do local com as bolsas de dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Leonida",
+    "detalhe": "Banco principal mencionado para o roubo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Nicole_Park",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Nicole Park",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Missions in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vXAgBDTAMyw",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 – You Can Do The Cartel Heist Early",
+    "video_id": "vXAgBDTAMyw",
+    "imagem": "https://i.ytimg.com/vi/vXAgBDTAMyw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-20T04:30:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assaltos-em-gta-6",
+  "titulo": "Assaltos em GTA 6",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Visão geral dos tipos de roubos disponíveis, variando de lojas de conveniência a grandes assaltos a bancos com recompensas distintas.",
+  "resumo_original": "Ranking every major robbery type in GTA 6, from liquor stores and convenience stores to jewelry shops, gang hideouts, tracked vehicles, and massive bank heists.",
+  "passos": [
+   "Identifique o tipo de local (lojas, joalherias ou bancos)",
+   "Execute a abordagem para realizar o saque"
+  ],
+  "locais": [
+   {
+    "nome": "Vários locais",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Inclui lojas de conveniência, lojas de bebidas, joalherias, esconderijos de gangues e veículos rastreados."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de opinião e ranqueamento (clickbait) e não fornece dados específicos, locais exatos ou métodos detalhados de execução para cada assalto.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s_30E6ghwvk",
+    "autor": "Hazard",
+    "titulo": "RANKING EVERY Robbery From WORST To BEST in GTA 6",
+    "video_id": "s_30E6ghwvk",
+    "imagem": "https://i.ytimg.com/vi/s_30E6ghwvk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T04:30:38+00:00",
+  "atualizado": "2026-12-20T04:30:38+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-a-joalheria-stealth",
+  "titulo": "Roubo à Joalheria (Stealth)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para realizar o assalto a uma joalheria sem ser detectado pelos seguranças.",
+  "resumo_original": "How to pull off the perfect stealth jewellery store heist.",
+  "passos": [
+   "Aborde os seguranças com a arma em punho para rendê-los.",
+   "Utilize mecânicas de furtividade para evitar a detecção.",
+   "Garanta uma fuga limpa após coletar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Joalheria",
+    "onde": "Desconhecido",
+    "detalhe": "Local do assalto exibido no vídeo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que demonstra uma mecânica de rendição, mas não especifica a localização exata do estabelecimento no mapa de Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gkVe9n_AQ-g",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 How to Pull Off a PERFECT Stealth Heist!",
+    "video_id": "gkVe9n_AQ-g",
+    "imagem": "https://i.ytimg.com/vi/gkVe9n_AQ-g/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T04:30:34+00:00",
+  "atualizado": "2026-12-20T04:30:34+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-loot-escondido-na-loja-de-tatuagem",
+  "titulo": "Loot Escondido na Loja de Tatuagem",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um suposto item de saque escondido dentro de uma loja de tatuagem em GTA 6, acessível através de uma máquina de arcade.",
+  "resumo_original": "Hidden tattoo shop loot in GTA 6 accessible via arcade machine.",
+  "passos": [
+   "Localize a loja de tatuagem no mapa.",
+   "Encontre a máquina de arcade com tela com interferência.",
+   "Interaja com a máquina para desbloquear o loot."
+  ],
+  "locais": [
+   {
+    "nome": "Loja de Tatuagem",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "Interior da loja, próximo a uma máquina de arcade."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é puramente sensacionalista e especulativo. Não há gameplay comprovando a mecânica ou a existência real desse 'loot' no jogo, servindo apenas como clickbait para canais sociais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HPC2GYRXkws",
+    "autor": "Ultimate Survival",
+    "titulo": "How to Unlock Hidden Tattoo Shop Loot in GTA 6!",
+    "video_id": "HPC2GYRXkws",
+    "imagem": "https://i.ytimg.com/vi/HPC2GYRXkws/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T04:30:29+00:00",
+  "atualizado": "2026-12-20T04:30:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-carros-e-dinheiro-infinito",
+  "titulo": "Glitch de Duplicação de Carros e Dinheiro Infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Suposto método para duplicar veículos e obter dinheiro infinito após uma atualização do jogo.",
+  "resumo_original": "NUEVO GLITCH DINERO INFINITO GTA 6 DESPUÉS DEL PARCHE DUPLICAR AUTOS",
+  "passos": [
+   "Acesse os links fornecidos no vídeo para tentar replicar o método de duplicação."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Segundos",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, utiliza clickbait comum de YouTube e não apresenta gameplay ou instruções reais dentro do vídeo; redireciona para sites de venda de serviços de terceiros, o que é um forte indício de spam ou fraude.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cAf21A97HhQ",
+    "autor": "locardo",
+    "titulo": "🚨 NUEVO GLITCH 💰 DINERO INFINITO GTA 6 DESPUÉS DEL PARCHE 🚗 DUPLICAR AUTOS EN SEGUNDOS",
+    "video_id": "cAf21A97HhQ",
+    "imagem": "https://i.ytimg.com/vi/cAf21A97HhQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BypNjVOW6ds",
+    "autor": "Mini Faisel",
+    "titulo": "$5,000,000 in 30 Seconds! AFTER PATCH - CRAZY DUPLICATE MONEY GLITCH! (INFINITE) in GTA 6 🫡",
+    "video_id": "BypNjVOW6ds",
+    "imagem": "https://i.ytimg.com/vi/BypNjVOW6ds/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T05:20:13+00:00",
+  "atualizado": "2026-12-20T04:30:19+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-exploit-de-dinheiro-infinito-com-bolsa",
+  "titulo": "Exploit de Dinheiro Infinito com Bolsa",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Um método de exploit que permite vender a mesma bolsa de dinheiro repetidamente para obter ganhos ilimitados.",
+  "resumo_original": "Money bag dupe farming method to sell the same bag unlimited times.",
+  "passos": [
+   "Obtenha uma bolsa de dinheiro (Stash Bag).",
+   "Maximize o valor da bolsa utilizando o glitch de duplicação.",
+   "Execute o glitch de duplicação para permitir a venda repetida.",
+   "Venda a bolsa no ponto de entrega para receber o pagamento.",
+   "Repita o processo continuamente para acumular dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Ponto de entrega de itens",
+    "onde": "Não especificado",
+    "detalhe": "Local onde o comprador de itens ilícitos está posicionado."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Indeterminado",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo apresenta um 'glitch' (erro de programação) para ganhar dinheiro. Não há confirmação de que o jogo GTA 6 tenha sido lançado ou que este método funcione, tratando-se de conteúdo especulativo ou clickbait comum em vídeos de pré-lançamento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=STNNVIOH9ZM",
+    "autor": "DPJ",
+    "titulo": "*NEW UNSEEN* BEST MONEY DUPE FARM in GTA 6! (Sell The SAME BAG Unlimited Times)",
+    "video_id": "STNNVIOH9ZM",
+    "imagem": "https://i.ytimg.com/vi/STNNVIOH9ZM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T04:30:14+00:00",
+  "atualizado": "2026-12-20T04:30:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-declasse-mamba-gt",
+  "titulo": "Declasse Mamba GT",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo clássico, raro, que pode ser obtido mesmo sem possuir a Ultimate Edition.",
+  "resumo_original": "Rare classic sports car obtainable without owning the Ultimate Edition.",
+  "passos": [
+   "Assista ao tutorial de método no vídeo",
+   "Verifique os requisitos de desbloqueio",
+   "Localize o veículo no jogo"
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "O vídeo menciona um método de obtenção, mas não descreve a localização geográfica exata do veículo no mundo aberto."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo não foi lançado; a existência deste veículo ou desta localização específica no mapa final é especulativa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DWthkQpail8",
+    "autor": "Japeta",
+    "titulo": "Como Remover os Rastreadores Avançados e Registrar qualquer Carro do GTA 6",
+    "video_id": "DWthkQpail8",
+    "imagem": "https://i.ytimg.com/vi/DWthkQpail8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_M-TIGezldM",
+    "autor": "DPJ",
+    "titulo": "GTA 6 - How To Get The MAMBA GT Without Ultimate Edition! (RAREST CAR IN THE GAME)",
+    "video_id": "_M-TIGezldM",
+    "imagem": "https://i.ytimg.com/vi/_M-TIGezldM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:05:10+00:00",
+  "atualizado": "2026-12-20T04:30:10+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-localizacao-secreta-de-supercarros-sky-garage",
+  "titulo": "Localização Secreta de Supercarros (Sky Garage)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Local secreto contendo 12 supercarros raros, incluindo variantes exclusivas e veículos restaurados dos anos 90, sem rastreadores.",
+  "resumo_original": "Secret location featuring 12 rare supercars with no trackers, including 1 of 1 variants.",
+  "passos": [
+   "Obtenha um helicóptero.",
+   "Voe até o local conhecido como 'Sky Garage'.",
+   "Utilize um dos 3 métodos descritos no vídeo para entrar na garagem antes do Capítulo 5.",
+   "Escolha o veículo desejado.",
+   "Siga o método indicado para retirar o carro da garagem e registrá-lo."
+  ],
+  "locais": [
+   {
+    "nome": "Sky Garage",
+    "onde": "",
+    "detalhe": "Localização secreta acessível via helicóptero."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "10 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui características de 'clickbait' comum em canais de GTA. Não há confirmação oficial de que esses veículos e esse método funcionem no jogo, visto que GTA 6 ainda não foi lançado. O conteúdo parece ser baseado em especulação ou mods de GTA 5 disfarçados de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=J4PWbBau97o",
+    "autor": "DPJ",
+    "titulo": "*NEW* Secret EARLY Location Has ALL BEST SUPERCARS With NO TRACKERS in GTA 6! (Get Them NOW!)",
+    "video_id": "J4PWbBau97o",
+    "imagem": "https://i.ytimg.com/vi/J4PWbBau97o/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T04:29:59+00:00",
+  "atualizado": "2026-12-20T04:29:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-invasao-silenciosa-a-brooks-boatworks",
+  "titulo": "Invasão Silenciosa a Brooks Boatworks",
+  "categoria": "heist",
+  "regiao": "Port Gellhorn",
+  "resumo": "Operação de roubo em estaleiro com foco em furtividade, evitando mortes e detecção policial para bônus máximo.",
+  "resumo_original": "Brooks Boatworks 100% Non-Lethal Stealth Raid",
+  "passos": [
+   "Entre pelo vão na cerca leste do estaleiro em Port Gellhorn.",
+   "Entre no escritório à direita para pegar o fuzil e o código do cofre (6823).",
+   "Use distrações e nocautes não letais para evitar patrulhas.",
+   "Abra o cofre do escritório superior usando o código 6823.",
+   "Pegue o lança-foguetes no depósito e abra o segundo cofre (sem código) no prédio verde a oeste.",
+   "Colete dinheiro e remédios, fuja usando a caminhonete Vapid laranja."
+  ],
+  "locais": [
+   {
+    "nome": "Brooks Boatworks",
+    "onde": "Port Gellhorn",
+    "detalhe": "Estaleiro contendo dois cofres, um fuzil, um lança-foguetes e uma caminhonete Vapid."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo descreve mecânicas e missões de um jogo (GTA 6) que, até o momento, não foram confirmadas como oficiais ou reais. O vídeo parece tratar de conteúdo especulativo ou modificado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eG2ZCSHzaPE",
+    "autor": "Perfect Score",
+    "titulo": "GTA 6 - Brooks Boatworks 100% Non-Lethal Stealth Raid (All Key Valuables Walkthrough)",
+    "video_id": "eG2ZCSHzaPE",
+    "imagem": "https://i.ytimg.com/vi/eG2ZCSHzaPE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T04:29:55+00:00",
+  "atualizado": "2026-12-20T04:29:55+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-fuzil-clunker-556",
+  "titulo": "Fuzil Clunker 556",
+  "categoria": "gun",
+  "regiao": "Port Gellhorn",
+  "resumo": "Arma única encontrada dentro de uma caixa de armas no escritório do estaleiro.",
+  "resumo_original": "Clunker 556 Assault Rifle",
+  "passos": [
+   "Infiltre-se no estaleiro.",
+   "Entre no escritório à direita.",
+   "Abra a caixa de armas para coletar o fuzil."
+  ],
+  "locais": [
+   {
+    "nome": "Escritório do estaleiro",
+    "onde": "Brooks Boatworks, Port Gellhorn",
+    "detalhe": "Dentro de uma caixa de armas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Imediato",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de procedência incerta, provavelmente especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eG2ZCSHzaPE",
+    "autor": "Perfect Score",
+    "titulo": "GTA 6 - Brooks Boatworks 100% Non-Lethal Stealth Raid (All Key Valuables Walkthrough)",
+    "video_id": "eG2ZCSHzaPE",
+    "imagem": "https://i.ytimg.com/vi/eG2ZCSHzaPE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T04:29:55+00:00",
+  "atualizado": "2026-12-20T04:29:55+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-lanca-foguetes-hammers-m-at",
+  "titulo": "Lança-foguetes Hammers M-AT",
+  "categoria": "gun",
+  "regiao": "Port Gellhorn",
+  "resumo": "Arma pesada gratuita encontrada no depósito do estaleiro.",
+  "resumo_original": "Hammers M-AT Rocket Launcher",
+  "passos": [
+   "Acesse o depósito principal no estaleiro.",
+   "Localize e colete o lança-foguetes."
+  ],
+  "locais": [
+   {
+    "nome": "Depósito",
+    "onde": "Brooks Boatworks, Port Gellhorn",
+    "detalhe": "Prédio principal do estaleiro."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Imediato",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de procedência incerta, provavelmente especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eG2ZCSHzaPE",
+    "autor": "Perfect Score",
+    "titulo": "GTA 6 - Brooks Boatworks 100% Non-Lethal Stealth Raid (All Key Valuables Walkthrough)",
+    "video_id": "eG2ZCSHzaPE",
+    "imagem": "https://i.ytimg.com/vi/eG2ZCSHzaPE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T04:29:55+00:00",
+  "atualizado": "2026-12-20T04:29:55+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-caminhonete-vapid",
+  "titulo": "Caminhonete Vapid",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Veículo único de cor laranja localizado no estaleiro, necessário para completar os colecionáveis da missão.",
+  "resumo_original": "Custom Vapid pickup truck",
+  "passos": [
+   "Localize a caminhonete estacionada no estaleiro ao concluir os objetivos.",
+   "Entre no veículo para sair da área."
+  ],
+  "locais": [
+   {
+    "nome": "Brooks Boatworks",
+    "onde": "Port Gellhorn",
+    "detalhe": "Estacionada no pátio do estaleiro."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Imediato",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo de procedência incerta, provavelmente especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eG2ZCSHzaPE",
+    "autor": "Perfect Score",
+    "titulo": "GTA 6 - Brooks Boatworks 100% Non-Lethal Stealth Raid (All Key Valuables Walkthrough)",
+    "video_id": "eG2ZCSHzaPE",
+    "imagem": "https://i.ytimg.com/vi/eG2ZCSHzaPE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T04:29:55+00:00",
+  "atualizado": "2026-12-20T04:29:55+00:00",
+  "status": "retido"
+ },
+ {
   "id": "col-traje-e-moto-do-tommy-vercetti",
   "titulo": "Traje e Moto do Tommy Vercetti",
   "categoria": "col",
@@ -4854,106 +5547,6 @@
   ],
   "criado": "2026-12-12T16:56:50+00:00",
   "atualizado": "2026-12-18T20:26:52+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de grande escala planejado pela equipe de Kordell Grant no aeroporto.",
-  "resumo_original": "VCIA Takedown",
-  "passos": [
-   "Investigar a equipe de Kordell no Ajax Gym",
-   "Infiltrar-se na organização através de treinamento",
-   "Realizar o roubo de carro-forte para ganhar confiança",
-   "Executar a invasão ao aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Aeroporto Internacional de Vice City",
-    "onde": "Vice City",
-    "detalhe": "Local do assalto final da missão VCIA Takedown."
-   },
-   {
-    "nome": "Ajax Gym",
-    "onde": "Vice City",
-    "detalhe": "Base de operações e treinamento da equipe."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-18T20:26:42+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-sinfrontera-national-bank",
-  "titulo": "Assalto ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
-  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
-  "passos": [
-   "Conectar-se com Raul Bautista em Vice City",
-   "Executar o planejamento da equipe",
-   "Realizar o assalto ao Sinfrontera National Bank"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Nicole_Park",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Nicole Park",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:38+00:00",
-  "atualizado": "2026-12-18T20:26:42+00:00",
   "status": "retido"
  },
  {
@@ -14788,61 +15381,6 @@
   ],
   "criado": "2026-12-15T20:58:08+00:00",
   "atualizado": "2026-12-15T20:58:08+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível em um banco usado para lavagem de dinheiro de um cartel, realizado pelo grupo de Raul Bautista.",
-  "resumo_original": "A robbery of Sinfrontera National Bank, where money belonging to a drug cartel is being laundered.",
-  "passos": [
-   "Ser recrutado pelo criminoso Raul Bautista",
-   "Planejar a operação com a equipe",
-   "Executar o assalto ao banco Sinfrontera"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco utilizado por cartéis para lavagem de dinheiro"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 3",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Nicole_Park",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Nicole Park",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Missions in Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-15T17:14:37+00:00",
   "status": "retido"
  },
  {
@@ -33114,37 +33652,6 @@
   "criado": "2026-11-29T04:57:59+00:00",
   "atualizado": "2026-12-09T05:20:37+00:00",
   "status": "confirmado"
- },
- {
-  "id": "farm-glitch-de-duplicacao-de-carros-e-dinheiro-infinito",
-  "titulo": "Glitch de Duplicação de Carros e Dinheiro Infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Suposto método para duplicar veículos e obter dinheiro infinito após uma atualização do jogo.",
-  "resumo_original": "NUEVO GLITCH DINERO INFINITO GTA 6 DESPUÉS DEL PARCHE DUPLICAR AUTOS",
-  "passos": [
-   "Acesse os links fornecidos no vídeo para tentar replicar o método de duplicação."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Segundos",
-  "ganho": 999999,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é sensacionalista, utiliza clickbait comum de YouTube e não apresenta gameplay ou instruções reais dentro do vídeo; redireciona para sites de venda de serviços de terceiros, o que é um forte indício de spam ou fraude.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=cAf21A97HhQ",
-    "autor": "locardo",
-    "titulo": "🚨 NUEVO GLITCH 💰 DINERO INFINITO GTA 6 DESPUÉS DEL PARCHE 🚗 DUPLICAR AUTOS EN SEGUNDOS",
-    "video_id": "cAf21A97HhQ",
-    "imagem": "https://i.ytimg.com/vi/cAf21A97HhQ/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-09T05:20:13+00:00",
-  "atualizado": "2026-12-09T05:20:13+00:00",
-  "status": "retido"
  },
  {
   "id": "car-declasse-vamos-1974",
@@ -70279,43 +70786,6 @@
   "status": "retido"
  },
  {
-  "id": "car-buckingham-bourbon-windsor",
-  "titulo": "Buckingham Bourbon Windsor",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo de luxo sem rastreador.",
-  "resumo_original": "Tracker-free luxury vehicle.",
-  "passos": [
-   "Vá até o local indicado no vídeo no timestamp 4:52."
-  ],
-  "locais": [
-   {
-    "nome": "",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sem evidência real no jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
-    "video_id": "5f6c9HkezD8",
-    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T20:44:51+00:00",
-  "atualizado": "2026-11-25T20:44:51+00:00",
-  "status": "retido"
- },
- {
   "id": "gun-pistola-couch-potato-mustang-357",
   "titulo": "Pistola Couch Potato Mustang .357",
   "categoria": "gun",
@@ -78287,44 +78757,6 @@
   ],
   "criado": "2026-11-23T05:05:14+00:00",
   "atualizado": "2026-11-23T05:05:14+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-declasse-mamba-gt",
-  "titulo": "Declasse Mamba GT",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Localização de um carro secreto (Mamba GT) para coleta.",
-  "resumo_original": "Declasse Mamba GT",
-  "passos": [
-   "Vá até o local indicado no vídeo",
-   "Localize o veículo"
-  ],
-  "locais": [
-   {
-    "nome": "Local do Mamba GT",
-    "onde": "Mapa de GTA 6",
-    "detalhe": "Localização detalhada conforme minuto 02:42 do vídeo"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O jogo não foi lançado; a existência deste veículo ou desta localização específica no mapa final é especulativa.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=DWthkQpail8",
-    "autor": "Japeta",
-    "titulo": "Como Remover os Rastreadores Avançados e Registrar qualquer Carro do GTA 6",
-    "video_id": "DWthkQpail8",
-    "imagem": "https://i.ytimg.com/vi/DWthkQpail8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:05:10+00:00",
-  "atualizado": "2026-11-23T05:05:10+00:00",
   "status": "retido"
  },
  {
