@@ -1,5 +1,795 @@
 [
  {
+  "id": "car-carro-de-kordell-grant",
+  "titulo": "Carro de Kordell Grant",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo utilizado pelo líder de bando Kordell Grant.",
+  "resumo_original": "Black Gauntlet Hellfire",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Base de operações de Kordell Grant"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-20T12:31:22+00:00",
+  "atualizado": "2026-12-20T12:31:22+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-a-cofres-de-banco-dicas-gerais",
+  "titulo": "Assalto a Cofres de Banco (Dicas Gerais)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Dicas estratégicas para facilitar roubos a bancos, incluindo preparação de equipamentos e rotas de fuga.",
+  "resumo_original": "Tips to make Bank Vault Robberies EASIER!",
+  "passos": [
+   "Prepare trajes, máscaras e armas adequadas.",
+   "Estacione o veículo de fuga estrategicamente.",
+   "Utilize o modo Foco (Focus) para rastrear caminhões de segurança."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Cofres de bancos e rotas de veículos",
+    "detalhe": "Abrange cofres e trajetos de transporte de valores"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "media",
+  "alerta": "O vídeo trata de mecânicas de jogo (Capítulo 4) que ainda não foram confirmadas oficialmente pela Rockstar Games para GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=86Bt2rhQaQ0",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - Tips to make Bank Vault Robberies EASIER! (Chapter 4 Tips & Tricks)",
+    "video_id": "86Bt2rhQaQ0",
+    "imagem": "https://i.ytimg.com/vi/86Bt2rhQaQ0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:31:19+00:00",
+  "atualizado": "2026-12-20T12:31:19+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-missao-thats-where-the-money-is-yasmani",
+  "titulo": "Missão 'That’s Where the Money Is' (Yasmani)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Dicas para otimizar o assalto vinculado à missão da personagem Yasmani.",
+  "resumo_original": "Yasmani’s “That’s Where the Money Is” mission",
+  "passos": [
+   "Inicie a missão com Yasmani.",
+   "Siga as orientações para acessar o cofre.",
+   "Certifique-se de encher as bolsas de ambos os personagens para maximizar o saque."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Local da missão",
+    "detalhe": "Banco específico da missão da Yasmani"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "media",
+  "alerta": "O conteúdo descreve uma missão específica ('That’s Where the Money Is') que carece de confirmação oficial de existência no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=86Bt2rhQaQ0",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - Tips to make Bank Vault Robberies EASIER! (Chapter 4 Tips & Tricks)",
+    "video_id": "86Bt2rhQaQ0",
+    "imagem": "https://i.ytimg.com/vi/86Bt2rhQaQ0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:31:19+00:00",
+  "atualizado": "2026-12-20T12:31:19+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-rastreamento-de-caminhoes-de-seguranca",
+  "titulo": "Rastreamento de Caminhões de Segurança",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Método para encontrar caminhões de transporte de valores sem precisar comprar informações de inteligência.",
+  "resumo_original": "Finding security trucks without paying for intel",
+  "passos": [
+   "Utilize a habilidade Foco (Focus) para rastrear a rota dos caminhões."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City e Ocean Beach",
+    "onde": "Ruas da cidade",
+    "detalhe": "Rotas de caminhões blindados"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "A mecânica de 'Foco' e a localização específica de rotas ainda não são informações oficiais do título.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=86Bt2rhQaQ0",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - Tips to make Bank Vault Robberies EASIER! (Chapter 4 Tips & Tricks)",
+    "video_id": "86Bt2rhQaQ0",
+    "imagem": "https://i.ytimg.com/vi/86Bt2rhQaQ0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:31:19+00:00",
+  "atualizado": "2026-12-20T12:31:19+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-localizacao-de-supercarro-em-garagem",
+  "titulo": "Localização de Supercarro em Garagem",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo alega revelar a localização do carro mais rápido de GTA 6 em uma garagem.",
+  "resumo_original": "Found the fastest car in GTA 6! Secret McLaren Supercar Location",
+  "passos": [
+   "Assista ao vídeo para tentar identificar o local específico no mapa."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem desconhecida",
+    "onde": "",
+    "detalhe": "Localização não identificada no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é altamente especulativo e clickbait. Não apresenta informações claras de localização, provas de jogabilidade ou confirmação oficial do conteúdo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IlVgL4stK3s",
+    "autor": "Z95 Gaming YT",
+    "titulo": "Found the fastest car in GTA 6 #gta #gta6 #secret #location",
+    "video_id": "IlVgL4stK3s",
+    "imagem": "https://i.ytimg.com/vi/IlVgL4stK3s/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:31:14+00:00",
+  "atualizado": "2026-12-20T12:31:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-arma-lendaria-nao-identificada",
+  "titulo": "Arma Lendária não identificada",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O vídeo menciona uma arma lendária fácil de ser perdida em GTA 6, mas não fornece localização, método de obtenção ou o nome do item.",
+  "resumo_original": "This Legendary Weapon Is Easy to Miss – GTA 6",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": "Informação não fornecida no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de clickbait genérico que não apresenta imagens reais de gameplay, localização ou detalhes sobre a arma mencionada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dI0fQe86NSs",
+    "autor": "Walking in Games",
+    "titulo": "This Legendary Weapon Is Easy to Miss – GTA 6 #shorts #gta",
+    "video_id": "dI0fQe86NSs",
+    "imagem": "https://i.ytimg.com/vi/dI0fQe86NSs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:31:10+00:00",
+  "atualizado": "2026-12-20T12:31:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-guardian-es-18",
+  "titulo": "Pistola Guardian ES-18",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma rara de ouro que pode ser encontrada no mapa, evitando gastos em lojas.",
+  "resumo_original": "Gold Guardian ES-18 pistol found in the map to save money.",
+  "passos": [
+   "Explore o mapa para localizar a arma em vez de comprá-la na loja."
+  ],
+  "locais": [
+   {
+    "nome": "Localização secreta",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Local exato não especificado no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait; ele menciona as armas, mas não mostra nenhum local ou gameplay real de como encontrá-las. A existência dessas armas como 'secretas' e douradas não é verificada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6LQHBR-SW80",
+    "autor": "Wanted Level",
+    "titulo": "How to Find the Secret Gold Weapons in GTA 6! #GTA6 #Tips",
+    "video_id": "6LQHBR-SW80",
+    "imagem": "https://i.ytimg.com/vi/6LQHBR-SW80/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:31:07+00:00",
+  "atualizado": "2026-12-20T12:31:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-fuzil-vfg-1-com-silenciador",
+  "titulo": "Fuzil VFG-1 com silenciador",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Fuzil equipado com silenciador que pode ser obtido gratuitamente no jogo.",
+  "resumo_original": "VFG-1 rifle with a silencer found for free.",
+  "passos": [
+   "Busque pela arma no mapa para economizar fundos."
+  ],
+  "locais": [
+   {
+    "nome": "Localização secreta",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Local exato não especificado no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo do vídeo é genérico e não fornece provas visuais ou localizações precisas das armas mencionadas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6LQHBR-SW80",
+    "autor": "Wanted Level",
+    "titulo": "How to Find the Secret Gold Weapons in GTA 6! #GTA6 #Tips",
+    "video_id": "6LQHBR-SW80",
+    "imagem": "https://i.ytimg.com/vi/6LQHBR-SW80/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:31:07+00:00",
+  "atualizado": "2026-12-20T12:31:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-fuzil-kingpin-heathen",
+  "titulo": "Fuzil Kingpin Heathen",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Fuzil de ouro que ajuda a economizar dinheiro para investimentos em golpes.",
+  "resumo_original": "Gold Kingpin Heathen rifle to save funds for heist upgrades.",
+  "passos": [
+   "Localize o fuzil no mapa para evitar gastos com equipamentos padrão."
+  ],
+  "locais": [
+   {
+    "nome": "Localização secreta",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Local exato não especificado no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não apresenta a localização real; trata-se de um conteúdo especulativo/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6LQHBR-SW80",
+    "autor": "Wanted Level",
+    "titulo": "How to Find the Secret Gold Weapons in GTA 6! #GTA6 #Tips",
+    "video_id": "6LQHBR-SW80",
+    "imagem": "https://i.ytimg.com/vi/6LQHBR-SW80/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:31:07+00:00",
+  "atualizado": "2026-12-20T12:31:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-pistola-lendaria",
+  "titulo": "Pistola Lendária",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma pistola lendária gratuita que pode ser obtida derrubando um parapente preso em uma árvore.",
+  "resumo_original": "A free legendary pistol you can keep by knocking down a crashed paraglider stuck in a tree.",
+  "passos": [
+   "Localize o parapente acidentado preso no topo de uma árvore.",
+   "Atire nas cordas para derrubá-lo no chão.",
+   "Colete a pistola lendária que estará dentro do parapente caído."
+  ],
+  "locais": [
+   {
+    "nome": "Árvore com parapente",
+    "onde": "",
+    "detalhe": "Parapente preso no alto de uma árvore."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo sensacionalista típico de clickbait; não há confirmação oficial da existência de armas 'lendárias' com este método.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=t-g_eeXptaQ",
+    "autor": "VanTrek Gaming",
+    "titulo": "PRESIDENT'S SECRET TANK LOCATION IN GTA 6",
+    "video_id": "t-g_eeXptaQ",
+    "imagem": "https://i.ytimg.com/vi/t-g_eeXptaQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vYjZ0TGKHtQ",
+    "autor": "cryotalks",
+    "titulo": "GTA 6 Secret Gun You Missed 👀",
+    "video_id": "vYjZ0TGKHtQ",
+    "imagem": "https://i.ytimg.com/vi/vYjZ0TGKHtQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T04:58:03+00:00",
+  "atualizado": "2026-12-20T12:31:02+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-ak-47-de-ouro",
+  "titulo": "AK-47 de Ouro",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma variante rara do fuzil de assalto feita de ouro maciço.",
+  "resumo_original": "There's a solid gold AK in a gang junkyard.",
+  "passos": [
+   "Vá até o ferro-velho da gangue",
+   "Localize a arma no cenário"
+  ],
+  "locais": [
+   {
+    "nome": "Ferro-velho da gangue",
+    "onde": "",
+    "detalhe": "Local onde a AK de ouro está escondida"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KETa4d-_u0Q",
+    "autor": "TheNeonBrief",
+    "titulo": "All 130 Unique Guns in GTA 6 (Every Location)",
+    "video_id": "KETa4d-_u0Q",
+    "imagem": "https://i.ytimg.com/vi/KETa4d-_u0Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:30:58+00:00",
+  "atualizado": "2026-12-20T12:30:58+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-escopeta-do-trono-satanico",
+  "titulo": "Escopeta do Trono Satânico",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Escopeta exclusiva obtida através de um ritual específico em um trono.",
+  "resumo_original": "a shotgun you only get by sitting on a Satanist's throne",
+  "passos": [
+   "Encontre o trono do satanista",
+   "Sente-se no trono para liberar a arma"
+  ],
+  "locais": [
+   {
+    "nome": "Trono do Satanista",
+    "onde": "",
+    "detalhe": "Local onde se deve sentar para coletar a arma"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KETa4d-_u0Q",
+    "autor": "TheNeonBrief",
+    "titulo": "All 130 Unique Guns in GTA 6 (Every Location)",
+    "video_id": "KETa4d-_u0Q",
+    "imagem": "https://i.ytimg.com/vi/KETa4d-_u0Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:30:58+00:00",
+  "atualizado": "2026-12-20T12:30:58+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-pistola-do-advogado",
+  "titulo": "Pistola do Advogado",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma pistola que pertence a um advogado que vive em uma caçamba de lixo.",
+  "resumo_original": "a pistol owned by a lawyer who lives in a dumpster",
+  "passos": [
+   "Localize a caçamba de lixo onde o advogado vive",
+   "Recupere a pistola"
+  ],
+  "locais": [
+   {
+    "nome": "Caçamba de lixo",
+    "onde": "",
+    "detalhe": "Residência do advogado"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KETa4d-_u0Q",
+    "autor": "TheNeonBrief",
+    "titulo": "All 130 Unique Guns in GTA 6 (Every Location)",
+    "video_id": "KETa4d-_u0Q",
+    "imagem": "https://i.ytimg.com/vi/KETa4d-_u0Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:30:58+00:00",
+  "atualizado": "2026-12-20T12:30:58+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-grotti-status-rsx-race-car",
+  "titulo": "Grotti Status RSX Race Car",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Supercarro gratuito localizado em uma plataforma de transporte no Gelhorn Raceway.",
+  "resumo_original": "Grotti Status RSX Race Car (Gelhorn Raceway Flatbed)",
+  "passos": [
+   "Vá até o Gelhorn Raceway.",
+   "Localize o carro em cima de um caminhão-plataforma (flatbed)."
+  ],
+  "locais": [
+   {
+    "nome": "Gelhorn Raceway",
+    "onde": "Port Gellhorn",
+    "detalhe": "Em cima de um caminhão-plataforma (flatbed)"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 7600,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é de um canal clickbait de GTA 6 usando imagens de outros jogos/montagens, já que GTA 6 não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2oEq-UFmncs",
+    "autor": "ShadowGaming",
+    "titulo": "GTA 6: 3 Secret Free Supercar Locations ($57,000+ Payout)",
+    "video_id": "2oEq-UFmncs",
+    "imagem": "https://i.ytimg.com/vi/2oEq-UFmncs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:30:53+00:00",
+  "atualizado": "2026-12-20T12:30:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-chameleon-grotti-itali-rsx",
+  "titulo": "Chameleon Grotti Itali RSX",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Supercarro gratuito disponível em Tequesta. Use disfarce e um clonador de chaves para evitar guardas.",
+  "resumo_original": "Chameleon Grotti Itali RSX (Tequesta, Downtown Vice City)",
+  "passos": [
+   "Equipe um disfarce.",
+   "Utilize um clonador de chaves para acessar o veículo.",
+   "Evite alertar guardas ou a polícia."
+  ],
+  "locais": [
+   {
+    "nome": "Tequesta",
+    "onde": "Downtown Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "curto",
+  "ganho": 26600,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é de um canal clickbait de GTA 6 usando imagens de outros jogos/montagens, já que GTA 6 não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2oEq-UFmncs",
+    "autor": "ShadowGaming",
+    "titulo": "GTA 6: 3 Secret Free Supercar Locations ($57,000+ Payout)",
+    "video_id": "2oEq-UFmncs",
+    "imagem": "https://i.ytimg.com/vi/2oEq-UFmncs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:30:53+00:00",
+  "atualizado": "2026-12-20T12:30:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-progen-emerus-red-black",
+  "titulo": "Progen Emerus (Red & Black)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Supercarro gratuito localizado em uma mansão nas Rialto Islands. Use uma pistola com silenciador para não alertar os guardas.",
+  "resumo_original": "Red & Black Progen Emerus (Rialto Islands Mansion)",
+  "passos": [
+   "Vá até a mansão nas Rialto Islands.",
+   "Use uma pistola com silenciador para neutralizar guardas silenciosamente."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão nas Rialto Islands",
+    "onde": "Rialto Islands",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "curto",
+  "ganho": 33000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é de um canal clickbait de GTA 6 usando imagens de outros jogos/montagens, já que GTA 6 não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2oEq-UFmncs",
+    "autor": "ShadowGaming",
+    "titulo": "GTA 6: 3 Secret Free Supercar Locations ($57,000+ Payout)",
+    "video_id": "2oEq-UFmncs",
+    "imagem": "https://i.ytimg.com/vi/2oEq-UFmncs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:30:53+00:00",
+  "atualizado": "2026-12-20T12:30:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-truffade-thrax-de-andrew-node",
+  "titulo": "Truffade Thrax de Andrew Node",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Método de glitch para obter o carro de Andrew Node e como conseguir uma segunda unidade.",
+  "resumo_original": "Andrew Node's Thrax Early Glitch",
+  "passos": [
+   "Realize o glitch mencionado para obter o carro.",
+   "Siga os passos específicos para duplicar o veículo de Andrew Node."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait que não apresenta gameplays reais de GTA 6, locais ou métodos de obtenção. As imagens exibidas aparentam ser montagens ou mods de GTA 5, não refletindo o jogo real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=CVwIDMweRzU",
+    "autor": "xApplezz",
+    "titulo": "ALL RAREST CAR Locations in GTA 6! (Bugatti, Ferrari, McLaren & More)",
+    "video_id": "CVwIDMweRzU",
+    "imagem": "https://i.ytimg.com/vi/CVwIDMweRzU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA",
+    "autor": "AlibiGator",
+    "titulo": "DON’T Waste Cash on Cars in GTA 6 Until You Find These 8 Secret Rides…",
+    "video_id": "1yL-x37Z1kA",
+    "imagem": "https://i.ytimg.com/vi/1yL-x37Z1kA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lP9Qh_Aw-BE",
+    "autor": "Jay Dunna ",
+    "titulo": "7 Ways to Get the TRUFFADE THRAX in GTA 6 (Fastest Car)",
+    "video_id": "lP9Qh_Aw-BE",
+    "imagem": "https://i.ytimg.com/vi/lP9Qh_Aw-BE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:44:00+00:00",
+  "atualizado": "2026-12-20T12:30:48+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-truffade-thrax-boone-speedway",
+  "titulo": "Truffade Thrax (Boone Speedway)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de spawn do carro esportivo Truffade Thrax no Boone Speedway.",
+  "resumo_original": "Boone Speedway Thrax Spawn",
+  "passos": [
+   "Vá até o Boone Speedway para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Boone Speedway",
+    "onde": "",
+    "detalhe": "Local de spawn do Truffade Thrax."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se refere a um jogo (GTA 6) que ainda não foi lançado. Conteúdo puramente especulativo ou clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lP9Qh_Aw-BE",
+    "autor": "Jay Dunna ",
+    "titulo": "7 Ways to Get the TRUFFADE THRAX in GTA 6 (Fastest Car)",
+    "video_id": "lP9Qh_Aw-BE",
+    "imagem": "https://i.ytimg.com/vi/lP9Qh_Aw-BE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:30:48+00:00",
+  "atualizado": "2026-12-20T12:30:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-missao-no-flushers-marcas-de-utilidade",
+  "titulo": "Missão 'No Flushers' (Marcas de Utilidade)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colete todas as 10 marcas de utilidade espalhadas pelo mapa para a missão No Flushers.",
+  "resumo_original": "No Flushers Quest",
+  "passos": [
+   "Inicie a missão No Flushers.",
+   "Encontre as 10 marcas de utilidade espalhadas pelo mapa.",
+   "Use o código da porta secreta para concluir."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Conteúdo referente a um jogo não lançado. A existência da missão e dos itens não foi confirmada oficialmente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lP9Qh_Aw-BE",
+    "autor": "Jay Dunna ",
+    "titulo": "7 Ways to Get the TRUFFADE THRAX in GTA 6 (Fastest Car)",
+    "video_id": "lP9Qh_Aw-BE",
+    "imagem": "https://i.ytimg.com/vi/lP9Qh_Aw-BE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:30:48+00:00",
+  "atualizado": "2026-12-20T12:30:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-truffade-thrax-de-giorgio",
+  "titulo": "Truffade Thrax de Giorgio",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Como roubar o carro de Giorgio durante o Capítulo 5 usando um glitch.",
+  "resumo_original": "Giorgio's Thrax Chapter 5 Glitch",
+  "passos": [
+   "Avance até o Capítulo 5 da história.",
+   "Aplique o glitch para roubar o veículo de Giorgio."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lP9Qh_Aw-BE",
+    "autor": "Jay Dunna ",
+    "titulo": "7 Ways to Get the TRUFFADE THRAX in GTA 6 (Fastest Car)",
+    "video_id": "lP9Qh_Aw-BE",
+    "imagem": "https://i.ytimg.com/vi/lP9Qh_Aw-BE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:30:48+00:00",
+  "atualizado": "2026-12-20T12:30:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-zorrusso-raro",
+  "titulo": "Zorrusso Raro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um veículo Zorrusso com pintura rara.",
+  "resumo_original": "Secret Rare Zorrusso Location",
+  "passos": [
+   "Vá até o local indicado para encontrar o Zorrusso secreto."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lP9Qh_Aw-BE",
+    "autor": "Jay Dunna ",
+    "titulo": "7 Ways to Get the TRUFFADE THRAX in GTA 6 (Fastest Car)",
+    "video_id": "lP9Qh_Aw-BE",
+    "imagem": "https://i.ytimg.com/vi/lP9Qh_Aw-BE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:30:48+00:00",
+  "atualizado": "2026-12-20T12:30:48+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-black-gauntlet-hellfire",
   "titulo": "Black Gauntlet Hellfire",
   "categoria": "car",
@@ -46073,51 +46863,6 @@
   "status": "confirmado"
  },
  {
-  "id": "car-truffade-thrax-de-andrew-node",
-  "titulo": "Truffade Thrax de Andrew Node",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo raro localizado no estado de Leonida, identificado como 'Andrew Node's Thrax'.",
-  "resumo_original": "Truffade Andrew Node's Thrax",
-  "passos": [
-   "Localize o veículo conforme mostrado na imagem do menu de acesso."
-  ],
-  "locais": [
-   {
-    "nome": "Desconhecido",
-    "onde": "Estado de Leonida",
-    "detalhe": "A fonte não fornece a localização exata, apenas a captura de tela do menu de status do veículo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo genérico de clickbait que não apresenta gameplays reais de GTA 6, locais ou métodos de obtenção. As imagens exibidas aparentam ser montagens ou mods de GTA 5, não refletindo o jogo real.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=CVwIDMweRzU",
-    "autor": "xApplezz",
-    "titulo": "ALL RAREST CAR Locations in GTA 6! (Bugatti, Ferrari, McLaren & More)",
-    "video_id": "CVwIDMweRzU",
-    "imagem": "https://i.ytimg.com/vi/CVwIDMweRzU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA",
-    "autor": "AlibiGator",
-    "titulo": "DON’T Waste Cash on Cars in GTA 6 Until You Find These 8 Secret Rides…",
-    "video_id": "1yL-x37Z1kA",
-    "imagem": "https://i.ytimg.com/vi/1yL-x37Z1kA/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:44:00+00:00",
-  "atualizado": "2026-12-05T04:52:22+00:00",
-  "status": "aguardando"
- },
- {
   "id": "car-progen-emerus-royal-ruby-purple-drank",
   "titulo": "Progen Emerus (Royal Ruby & Purple Drank)",
   "categoria": "car",
@@ -70107,43 +70852,6 @@
   "spoiler": false,
   "confianca": "baixa",
   "alerta": "O vídeo é um conteúdo de especulação/clickbait comum sobre GTA 6; não há evidências confirmadas no jogo que sustentem a existência deste 'tanque do presidente'.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=t-g_eeXptaQ",
-    "autor": "VanTrek Gaming",
-    "titulo": "PRESIDENT'S SECRET TANK LOCATION IN GTA 6",
-    "video_id": "t-g_eeXptaQ",
-    "imagem": "https://i.ytimg.com/vi/t-g_eeXptaQ/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T04:58:03+00:00",
-  "atualizado": "2026-11-26T04:58:03+00:00",
-  "status": "retido"
- },
- {
-  "id": "gun-pistola-lendaria",
-  "titulo": "Pistola Lendária",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Arma de mão rara obtida durante a exploração dos bunkers.",
-  "resumo_original": "Legendary pistol",
-  "passos": [
-   "Encontre o bunker secreto para obter o item."
-  ],
-  "locais": [
-   {
-    "nome": "Bunkers Secretos",
-    "onde": "",
-    "detalhe": "Dentro das instalações dos bunkers."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo sensacionalista típico de clickbait; não há confirmação oficial da existência de armas 'lendárias' com este método.",
   "fontes": [
    {
     "tipo": "YouTube",
