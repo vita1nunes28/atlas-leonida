@@ -1,5 +1,1102 @@
 [
  {
+  "id": "gun-faca-espectral",
+  "titulo": "Faca Espectral",
+  "categoria": "gun",
+  "regiao": "Leonida Keys",
+  "resumo": "Uma faca que brilha em verde obtida ao completar a investigação dos fantasmas do farol.",
+  "resumo_original": "Knife that glows green as a reward for completing the investigation regarding Godfrey Asher & Frank Pudney.",
+  "passos": [
+   "Vá até Little Hardin Island.",
+   "Observe a cena dos fantasmas no topo do farol.",
+   "Encontre a foto de 1909 na base das escadas.",
+   "Siga a cadeia de missões investigativas sobre Godfrey Asher e Frank Pudney."
+  ],
+  "locais": [
+   {
+    "nome": "Farol de Little Hardin Island",
+    "onde": "Little Hardin Island",
+    "detalhe": "Topo do farol e base das escadas"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-20T00:24:03+00:00",
+  "atualizado": "2026-12-21T20:30:19+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-chapeu-de-arthur-morgan",
+  "titulo": "Chapéu de Arthur Morgan",
+  "categoria": "col",
+  "regiao": "Port Gellhorn",
+  "resumo": "Chapéu idêntico ao de Arthur Morgan (RDR2) disponível para compra.",
+  "resumo_original": "A cowboy hat resembling Arthur Morgan's signature headwear can be purchased at a yard sale in Port Gellhorn.",
+  "passos": [
+   "Vá até uma venda de garagem (yard sale) em Port Gellhorn.",
+   "Compre o chapéu descrito como 'Genuine cowboy hat'."
+  ],
+  "locais": [
+   {
+    "nome": "Venda de garagem",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local de venda de itens usados."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo se apresenta como um passo a passo, mas o conteúdo é visual e não descreve exatamente a localização no texto fornecido, sendo necessário assistir ao vídeo para encontrar o ponto exato.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xU3VMbon1PU",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 Chapter 2 COMPLETE WALKTHROUGH (All Missions & Missables)",
+    "video_id": "xU3VMbon1PU",
+    "imagem": "https://i.ytimg.com/vi/xU3VMbon1PU/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T08:55:05+00:00",
+  "atualizado": "2026-12-21T20:30:19+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-bones-mario-e-luigi",
+  "titulo": "Bonés Mario e Luigi",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Obtenha bonés inspirados em Mario e Luigi em um moinho de papel abandonado.",
+  "resumo_original": "The Mario and Luigi hats are unlockable baseball caps... by visiting a ruined paper mill in Lummox County, smoking a bong inside to reveal an invisible floating block.",
+  "passos": [
+   "Vá até o moinho de papel arruinado em Lummox County.",
+   "Use o bong dentro do local para revelar um bloco flutuante invisível.",
+   "Quebre ou atire no bloco para derrubar os chapéus."
+  ],
+  "locais": [
+   {
+    "nome": "Moinho de papel arruinado",
+    "onde": "Lummox County",
+    "detalhe": "Dentro do moinho"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-15T13:19:11+00:00",
+  "atualizado": "2026-12-21T20:30:19+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-recompensa-do-domestobot",
+  "titulo": "Recompensa do Domestobot",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Itens valiosos encontrados dentro do robô Domestobot.",
+  "resumo_original": "Hidden in a warehouse... rewarding the player with a luxury Crowex Submerger watch, $1800 cash reward, and $1200-1400 in pills.",
+  "passos": [
+   "Vá até o armazém na NW 17th St em Vice City.",
+   "Interaja com o Domestobot para abrir o compartimento secreto."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém na NW 17th St",
+    "onde": "Vice City",
+    "detalhe": "Dentro do armazém"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Qualquer",
+  "ganho": 4200,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-20T00:24:03+00:00",
+  "atualizado": "2026-12-21T20:30:19+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-traje-e-moto-de-tommy-vercetti",
+  "titulo": "Traje e Moto de Tommy Vercetti",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Desbloqueia roupas inspiradas em Tommy Vercetti e uma moto exclusiva.",
+  "resumo_original": "Completing this sequence unlocks Tommy Vercetti–inspired attire and a bike.",
+  "passos": [
+   "Resolva o quebra-cabeça dos 12 subestação de energia espalhadas por Leonida.",
+   "Visite o Reator 2 da Turtle Head Power Station durante a noite para abrir um portal."
+  ],
+  "locais": [
+   {
+    "nome": "Turtle Head Power Station",
+    "onde": "Leonida",
+    "detalhe": "Reator 2"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Noturno",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-21T20:30:19+00:00",
+  "atualizado": "2026-12-21T20:30:19+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-sultan-carro-de-baby-driver",
+  "titulo": "Sultan (Carro de Baby Driver)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro esportivo preto obtido ao completar a coleção de carros de Moses.",
+  "resumo_original": "After completing Moses’ car collection, he gifts you a black Sultan.",
+  "passos": [
+   "Complete a missão de coleta de carros para o personagem Moses."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "",
+    "detalhe": "Recompensa de missão."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-21T20:30:19+00:00",
+  "atualizado": "2026-12-21T20:30:19+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-karin-allander",
+  "titulo": "Karin Allander",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um SUV de quatro portas inspirado no Toyota RAV4, frequentemente avistado em áreas comerciais e ruas de Vice City.",
+  "resumo_original": "The Karin Allander is a four-door SUV that appears in Grand Theft Auto VI.",
+  "passos": [
+   "Explore o estacionamento do Cipher Mall em Vice City.",
+   "Procure o veículo nas proximidades do Hank's Waffles ou do Easy Inn em Port Gellhorn.",
+   "Fique atento a ruas residenciais, como em Rockridge."
+  ],
+  "locais": [
+   {
+    "nome": "Cipher Mall",
+    "onde": "Vice City",
+    "detalhe": "Avistado no estacionamento."
+   },
+   {
+    "nome": "Hank's Waffles",
+    "onde": "Port Gellhorn",
+    "detalhe": "Avistado no estacionamento."
+   },
+   {
+    "nome": "Rockridge",
+    "onde": "Vice City",
+    "detalhe": "Avistado em vias públicas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Allander",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Allander",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-21T20:30:13+00:00",
+  "atualizado": "2026-12-21T20:30:13+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-bolsa",
+  "titulo": "Glitch de Duplicação de Bolsa",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método utilizando uma escada para duplicar o valor dos itens contidos na bolsa do personagem.",
+  "resumo_original": "O glitch da bolsa dessa vez está ainda mais fácil! Usando uma simples escada, você pode duplicar o valor dos itens da sua bolsa sem precisar dos dois personagens.",
+  "passos": [
+   "Localize uma escada encostada em uma parede.",
+   "Interaja com a escada para realizar a ação de subida enquanto porta a bolsa."
+  ],
+  "locais": [
+   {
+    "nome": "Escada genérica",
+    "onde": "Qualquer local com escada vertical instalada em paredes",
+    "detalhe": "O vídeo mostra a personagem subindo em uma escada instalada em uma parede azul."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista de clickbait sobre um jogo que ainda não foi lançado. Não há evidências reais no conteúdo sobre a existência desse glitch no GTA VI.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=46QIVMRc1yE",
+    "autor": "Obese Giraffe",
+    "titulo": "The Easiest GTA 6 MONEY GLITCH",
+    "video_id": "46QIVMRc1yE",
+    "imagem": "https://i.ytimg.com/vi/46QIVMRc1yE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6SxqJEZJBNk",
+    "autor": "Guedes Games",
+    "titulo": "NÃO ERRE MAIS O GLITCH DA BOLSA!! NOVO MÉTODO GTA 6",
+    "video_id": "6SxqJEZJBNk",
+    "imagem": "https://i.ytimg.com/vi/6SxqJEZJBNk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xpu9Led-cWY",
+    "autor": "Louerre",
+    "titulo": "Esse é o Glitch de Dinheiro Mais Fácil do GTA 6!",
+    "video_id": "xpu9Led-cWY",
+    "imagem": "https://i.ytimg.com/vi/xpu9Led-cWY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:19:41+00:00",
+  "atualizado": "2026-12-21T20:29:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-garagem-extra-e-porsche-rosa-exclusivo",
+  "titulo": "Garagem Extra e Porsche Rosa Exclusivo",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Localização de uma garagem secreta contendo um Porsche exclusivo na cor rosa.",
+  "resumo_original": "Local onde é possível conseguir uma garagem extra e ainda garantir um carro exclusivo na cor rosa.",
+  "passos": [
+   "Vá até o local indicado no vídeo para encontrar a garagem e o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem Secreta",
+    "onde": "Vice City",
+    "detalhe": "Localização mostrada visualmente no vídeo contendo um Porsche rosa."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo/clickbait comum em plataformas de vídeos curtos sobre GTA 6; não há evidências concretas de que este local específico seja uma garagem funcional para o jogador ou um evento legítimo do jogo, já que GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vIrjDkqtLgc",
+    "autor": "Olv",
+    "titulo": "GARAGEM EXTRA + CARRO EXCLUSIVO NO GTA 6!",
+    "video_id": "vIrjDkqtLgc",
+    "imagem": "https://i.ytimg.com/vi/vIrjDkqtLgc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:29:51+00:00",
+  "atualizado": "2026-12-21T20:29:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-lamborghini-pegassi-manchada",
+  "titulo": "Lamborghini (Pegassi) Manchada",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um carro superesportivo raro com pintura exclusiva localizado no estado de Leonida.",
+  "resumo_original": "Lamborghini com pintura única em Vice City.",
+  "passos": [
+   "Vá até a localização indicada no mapa do vídeo."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Área urbana conforme indicado no mapa do vídeo",
+    "detalhe": "Localização mostrada no GPS do mini-mapa"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de jogos atuais e não confirma a existência do veículo na versão final do jogo, tratando-se de conteúdo especulativo sobre o GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AFjuULmjcxY",
+    "autor": "AlcantaraFPS",
+    "titulo": "🔴 LOCALIZAÇÃO DA LAMBORGHINI MANCHADA — PINTURA ÚNICA NO GTA 6! 📍🏎️🔥🎨 #GTA6 #CarrosGTA6",
+    "video_id": "AFjuULmjcxY",
+    "imagem": "https://i.ytimg.com/vi/AFjuULmjcxY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:29:47+00:00",
+  "atualizado": "2026-12-21T20:29:47+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-em-vice-city-regiao-de-capri",
+  "titulo": "Carro Raro em Vice City (Região de Capri)",
+  "categoria": "car",
+  "regiao": "Leonida Keys",
+  "resumo": "Localização de um veículo considerado raro na região de Capri.",
+  "resumo_original": "Localização de mais um carro raro no GTA 6.",
+  "passos": [
+   "Siga até o distrito de Capri nas Leonida Keys.",
+   "Procure o veículo na área marcada no mapa."
+  ],
+  "locais": [
+   {
+    "nome": "Capri",
+    "onde": "Leonida Keys",
+    "detalhe": "Ponto exato indicado pelo marcador de destino no mapa"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de rede social que utiliza a interface de um mapa genérico de GTA VI. Não há evidências concretas de que o veículo exibido seja classificado como 'raro' pelo jogo ou que tenha spawn fixo, sendo comum esse tipo de título para engajamento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1lm3Iip6FBQ",
+    "autor": "EaeDrizzy",
+    "titulo": "LOCALIZAÇÃO DE MAIS UM CARRO RARO NO GTA 6! PT.21 🚗🔥 #GTA6 #GTAVI #CarrosRaros #GTA6Cars",
+    "video_id": "1lm3Iip6FBQ",
+    "imagem": "https://i.ytimg.com/vi/1lm3Iip6FBQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:29:43+00:00",
+  "atualizado": "2026-12-21T20:29:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-veiculo-raro-preto-com-faixas-douradas",
+  "titulo": "Veículo raro preto com faixas douradas",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo com pintura preta e faixas douradas cromadas, supostamente raro de encontrar no jogo.",
+  "resumo_original": "Um veículo com uma personalização diferenciada, pintura preta e faixas douradas cromadas.",
+  "passos": [
+   "O vídeo não especifica o método de obtenção nem o local exato, apenas menciona a existência do veículo."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo do vídeo é vago, não apresenta gameplay real de obtenção no GTA 6 e foca na venda de serviços de edição de save (modificação externa), sendo um típico conteúdo 'clickbait'.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PIJLo8fCJ44",
+    "autor": "Guedes Games",
+    "titulo": "UM DOS CARROS MAIS DIFÍCEIS DE CONSEGUIR NO GTA 6!!",
+    "video_id": "PIJLo8fCJ44",
+    "imagem": "https://i.ytimg.com/vi/PIJLo8fCJ44/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:29:37+00:00",
+  "atualizado": "2026-12-21T20:29:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-banco-druthers-state",
+  "titulo": "Roubo ao Banco Druthers State",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Roubo realizado de forma furtiva, sem disparar alarmes, sem mortes e com uma fuga limpa.",
+  "resumo_original": "Full stealth. Undetected. Non-lethal. I robbed Druthers State Bank in GTA 6 like John Wick: no alarms, no kills, and a clean getaway.",
+  "passos": [
+   "Entre no banco furtivamente",
+   "Evite ser detectado",
+   "Não elimine nenhum guarda",
+   "Recupere itens de valor",
+   "Realize a fuga sem alarmes"
+  ],
+  "locais": [
+   {
+    "nome": "Druthers State Bank",
+    "onde": "",
+    "detalhe": "Local do roubo"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo criativo (fan-made ou simulação) sobre GTA 6, jogo que ainda não foi lançado. As imagens não representam jogabilidade real do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PMtUSllMwvM",
+    "autor": "SubscribeForTacos",
+    "titulo": "SOLO Bank Heist | GTA 6 (Undetected, Non-Lethal)",
+    "video_id": "PMtUSllMwvM",
+    "imagem": "https://i.ytimg.com/vi/PMtUSllMwvM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:29:34+00:00",
+  "atualizado": "2026-12-21T20:29:34+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-lendarias-com-supressor",
+  "titulo": "Armas Lendárias com Supressor",
+  "categoria": "gun",
+  "regiao": "Leonida Keys",
+  "resumo": "Conjunto de três armas lendárias com silenciador encontradas em um barco abandonado.",
+  "resumo_original": "Acquire three legendary suppressed weapons in GTA 6 by following this early-game guide.",
+  "passos": [
+   "Vá até uma ilha próxima a Key Lentos.",
+   "Localize o barco abandonado.",
+   "Insira os códigos necessários.",
+   "Instale os explosivos para abrir o acesso e coletar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Barco Abandonado",
+    "onde": "Ilha próxima a Key Lentos",
+    "detalhe": "Barco contendo as armas lendárias."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Início do jogo",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo e o texto utilizam imagens de GTA V (ou mods) e não fornecem provas visuais reais do jogo GTA 6, que ainda não foi lançado. As informações parecem ser especulativas ou clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tYTlyqfmIXs",
+    "autor": "Schlayer",
+    "titulo": "How to Get The BEST Legendary Weapons Instantly in GTA 6 #gta6 #tutorial #gaming",
+    "video_id": "tYTlyqfmIXs",
+    "imagem": "https://i.ytimg.com/vi/tYTlyqfmIXs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=t8GyufWNhKs",
+    "autor": "Hazard",
+    "titulo": "5 Best Legendary Suppressed Weapons in GTA 6",
+    "video_id": "t8GyufWNhKs",
+    "imagem": "https://i.ytimg.com/vi/t8GyufWNhKs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-30T16:52:43+00:00",
+  "atualizado": "2026-12-21T20:29:27+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-duplicacao-de-stash-bag-solo-ladder-glitch",
+  "titulo": "Duplicação de Stash Bag (Solo Ladder Glitch)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar bolsas de dinheiro (Stash Bags) no modo história utilizando um glitch de escada.",
+  "resumo_original": "Solo stash bag duplication glitch using the ladder glitch.",
+  "passos": [
+   "Localize uma escada adequada para o glitch.",
+   "Realize a configuração da escada conforme demonstrado no vídeo.",
+   "Execute a duplicação das bolsas de dinheiro (Stash Bags).",
+   "Crie as 'Ghost Stash Bags' e venda para maximizar o lucro."
+  ],
+  "locais": [
+   {
+    "nome": "Local da escada (Ladder Location)",
+    "onde": "Não especificado na fonte",
+    "detalhe": "O vídeo demonstra a localização e setup no capítulo 00:12"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é um vídeo sobre 'glitch' (erro de programação) e não é um recurso oficial do jogo. O termo 'GTA 6' no título é utilizado de forma especulativa ou enganosa, visto que o jogo ainda não foi lançado e não possui modo história com stash bags nos moldes descritos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=96QgfJAJTVU",
+    "autor": "maddox",
+    "titulo": "GTA 6 Money Glitch After Patch! NEW Solo Ladder Stash Bag Dupe",
+    "video_id": "96QgfJAJTVU",
+    "imagem": "https://i.ytimg.com/vi/96QgfJAJTVU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:29:21+00:00",
+  "atualizado": "2026-12-21T20:29:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-a-prova-de-balas",
+  "titulo": "Carro Raro à Prova de Balas",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo raro na cor laranja com rodas douradas, notável por ser à prova de balas.",
+  "resumo_original": "Carro raro laranja com rodas douradas, completamente à prova de balas.",
+  "passos": [
+   "Vá até o norte de Vice City para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Norte de Vice City",
+    "onde": "Vice City",
+    "detalhe": "Localização geral fornecida pelo vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que não mostra gameplay real ou prova concreta da funcionalidade descrita, tratando-se provavelmente de sensacionalismo para engajamento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4l8MUzOPso8",
+    "autor": "Yami Bruno",
+    "titulo": "NUNCA VENDA ESSE CARRO NO GTA 6!",
+    "video_id": "4l8MUzOPso8",
+    "imagem": "https://i.ytimg.com/vi/4l8MUzOPso8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_Zoi2gZXJSU",
+    "autor": "No Cap Space",
+    "titulo": "Bulletproof Car Locations in GTA6! #gta6 #fyp",
+    "video_id": "_Zoi2gZXJSU",
+    "imagem": "https://i.ytimg.com/vi/_Zoi2gZXJSU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vHvj8VkaR_w",
+    "autor": "MrRoflWaffles",
+    "titulo": "WHERE TO FIND ALL BULLETPROOF CARS IN GTA 6",
+    "video_id": "vHvj8VkaR_w",
+    "imagem": "https://i.ytimg.com/vi/vHvj8VkaR_w/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2afI6bP4-C0",
+    "autor": "Dortures",
+    "titulo": "Rare Bulletproof Car Location in GTA 6! #gta6 # #gta #rarecars #location #shorts",
+    "video_id": "2afI6bP4-C0",
+    "imagem": "https://i.ytimg.com/vi/2afI6bP4-C0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-09T17:22:39+00:00",
+  "atualizado": "2026-12-21T20:29:12+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-escondido-em-conteiner",
+  "titulo": "Carro escondido em contêiner",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo localizado dentro de um contêiner de carga, conforme mostrado na imagem do vídeo.",
+  "resumo_original": "Secret car hidden inside a shipping container.",
+  "passos": [
+   "Encontre o contêiner de carga posicionado em área isolada",
+   "Aproxime-se do veículo no interior do contêiner"
+  ],
+  "locais": [
+   {
+    "nome": "Contêiner",
+    "onde": "Não especificado",
+    "detalhe": "O veículo está estacionado dentro de um contêiner de carga metálico."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de redes sociais sem mapa, coordenadas ou contexto geográfico que permita identificar a localização exata do carro no mapa de Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ljIHBziYJss",
+    "autor": "Atom Guy",
+    "titulo": "GTA 6 ലെ Secret Car Location!? 😱🔥 | #shorts #gta6 #funny #games #gta",
+    "video_id": "ljIHBziYJss",
+    "imagem": "https://i.ytimg.com/vi/ljIHBziYJss/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:29:08+00:00",
+  "atualizado": "2026-12-21T20:29:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-fuzil-de-precisao-marksman-rifle-raro",
+  "titulo": "Fuzil de Precisão (Marksman Rifle) Raro",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização de um fuzil de precisão raro no jogo.",
+  "resumo_original": "Find the RARE Marksman Rifle",
+  "passos": [
+   "Siga a localização exata mostrada no vídeo para obter a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Local não especificado",
+    "onde": "Não informado",
+    "detalhe": "O vídeo promete revelar a localização, mas o texto não fornece coordenadas ou detalhes textuais."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é genérico e faz afirmações sensacionalistas sem fornecer detalhes concretos ou provas reais no texto sobre a existência de tais itens no mapa de GTA VI.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2pEz-rwyDiM",
+    "autor": "Colt",
+    "titulo": "RARE Marksman Rifle AND SECRET Car Location In GTA VI! #gta6 #grandtheftauto #gaming",
+    "video_id": "2pEz-rwyDiM",
+    "imagem": "https://i.ytimg.com/vi/2pEz-rwyDiM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:29:05+00:00",
+  "atualizado": "2026-12-21T20:29:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-secreto",
+  "titulo": "Carro Secreto",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um veículo secreto escondido no jogo.",
+  "resumo_original": "Discover the SECRET car location",
+  "passos": [
+   "Siga a localização exata mostrada no vídeo para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Local não especificado",
+    "onde": "Não informado",
+    "detalhe": "O texto não descreve o modelo do carro nem sua localização geográfica."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é clickbait típico de YouTube. Não há informações factuais ou nomes de locais citados no texto fornecido.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2pEz-rwyDiM",
+    "autor": "Colt",
+    "titulo": "RARE Marksman Rifle AND SECRET Car Location In GTA VI! #gta6 #grandtheftauto #gaming",
+    "video_id": "2pEz-rwyDiM",
+    "imagem": "https://i.ytimg.com/vi/2pEz-rwyDiM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:29:05+00:00",
+  "atualizado": "2026-12-21T20:29:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-operacao-kitty-litter-lab-crosstown",
+  "titulo": "Operação Kitty Litter Lab (Crosstown)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Operação de infiltração em um complexo de apartamentos para saquear itens, destruir um laboratório e obter recompensa.",
+  "resumo_original": "Crosstown operation in an apartment complex involving looting, lab destruction, and a cash reward.",
+  "passos": [
+   "Infiltre-se no complexo de apartamentos em Crosstown.",
+   "Saqueie os apartamentos: 009, 109, 108, 209, 206 e 005.",
+   "Colete o stash oculto no telhado.",
+   "Vá até o apartamento 103 para encontrar o laboratório.",
+   "Use uma bomba adesiva (sticky bomb) para destruir o laboratório.",
+   "Fuja da perseguição dos membros da gangue e venda os itens roubados."
+  ],
+  "locais": [
+   {
+    "nome": "Complexo de Apartamentos Crosstown",
+    "onde": "Crosstown",
+    "detalhe": "Local da operação, próximo ao apartamento do Capítulo 3 em VC Heights."
+   },
+   {
+    "nome": "Apartamento 103",
+    "onde": "Complexo de Apartamentos Crosstown",
+    "detalhe": "Localização específica do laboratório Kitty Litter."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Aprox. 8-10 minutos",
+  "ganho": 2000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pUZBDAM2WMk",
+    "autor": "Maxemilio Gaming",
+    "titulo": "GTA 6 – CROSSTOWN KITTY LITTER LAB! | Full Undetected Non Lethal Walkthrough - Collectibles & Loot",
+    "video_id": "pUZBDAM2WMk",
+    "imagem": "https://i.ytimg.com/vi/pUZBDAM2WMk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:29:00+00:00",
+  "atualizado": "2026-12-21T20:29:00+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-carta-colecionavel-anthony-ross",
+  "titulo": "Carta Colecionável Anthony Ross",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Carta colecionável encontrada dentro do complexo de apartamentos da missão.",
+  "resumo_original": "Anthony Ross collectible card found inside the apartment complex.",
+  "passos": [
+   "Entre no apartamento 108 no primeiro andar.",
+   "Procure pelo item colecionável dentro do local."
+  ],
+  "locais": [
+   {
+    "nome": "Apartamento 108",
+    "onde": "Complexo de Apartamentos Crosstown",
+    "detalhe": "Primeiro andar"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pUZBDAM2WMk",
+    "autor": "Maxemilio Gaming",
+    "titulo": "GTA 6 – CROSSTOWN KITTY LITTER LAB! | Full Undetected Non Lethal Walkthrough - Collectibles & Loot",
+    "video_id": "pUZBDAM2WMk",
+    "imagem": "https://i.ytimg.com/vi/pUZBDAM2WMk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:29:00+00:00",
+  "atualizado": "2026-12-21T20:29:00+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-armamento-w10-smg-e-heathen-assault-rifle",
+  "titulo": "Armamento: W10 SMG e Heathen Assault Rifle",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Armas encontradas como saque durante a infiltração nos apartamentos.",
+  "resumo_original": "W10 SMG and Heathen assault rifle found as loot inside the apartments.",
+  "passos": [
+   "Vasculhe os apartamentos durante a operação para encontrar as armas."
+  ],
+  "locais": [
+   {
+    "nome": "Complexo de Apartamentos Crosstown",
+    "onde": "Crosstown",
+    "detalhe": "Espalhadas pelos cômodos saquaveis."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pUZBDAM2WMk",
+    "autor": "Maxemilio Gaming",
+    "titulo": "GTA 6 – CROSSTOWN KITTY LITTER LAB! | Full Undetected Non Lethal Walkthrough - Collectibles & Loot",
+    "video_id": "pUZBDAM2WMk",
+    "imagem": "https://i.ytimg.com/vi/pUZBDAM2WMk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:29:00+00:00",
+  "atualizado": "2026-12-21T20:29:00+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-revista-de-tatuagem-even-death-can-t-part-us-one-life-one-love",
+  "titulo": "Revista de Tatuagem: Even Death Can't Part Us & One Life, One Love",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Revista que desbloqueia as tatuagens \"Even Death Can't Part Us\" e \"One Life, One Love\".",
+  "resumo_original": "Magazine that unlocks Even Death Can't Part Us and One Life, One Love tattoos.",
+  "passos": [
+   "Vá até Lummox County até a área do corpo d'água com uma ponte e uma estrada que leva a um túnel.",
+   "Procure por uma grande pedra coberta com giz e tinta.",
+   "Suba até o pequeno acampamento no topo da pedra.",
+   "Pegue a revista no acampamento."
+  ],
+  "locais": [
+   {
+    "nome": "Acampamento na pedra",
+    "onde": "Lummox County",
+    "detalhe": "Sobre uma grande pedra coberta de giz e tinta, próxima a uma ponte e um túnel."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=aK6HPM6tDd8",
+    "autor": "Stari ⭐️ ",
+    "titulo": "GTA 6 Even Death Can't Part Us & One Life, One Love Tattoo Location #GTA6 #Shorts",
+    "video_id": "aK6HPM6tDd8",
+    "imagem": "https://i.ytimg.com/vi/aK6HPM6tDd8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:28:51+00:00",
+  "atualizado": "2026-12-21T20:28:51+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionavel-carta-collectible-card",
+  "titulo": "Colecionável: Carta (Collectible Card)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Carta colecionável localizada no mesmo acampamento da revista de tatuagens.",
+  "resumo_original": "Collectible card located at the same campsite as the tattoo magazine.",
+  "passos": [
+   "Siga para o acampamento no topo da grande pedra coberta por giz e tinta em Lummox County.",
+   "Colete o item no local."
+  ],
+  "locais": [
+   {
+    "nome": "Acampamento na pedra",
+    "onde": "Lummox County",
+    "detalhe": "No topo da grande pedra coberta por pinturas, próxima à zona da ponte/túnel."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=aK6HPM6tDd8",
+    "autor": "Stari ⭐️ ",
+    "titulo": "GTA 6 Even Death Can't Part Us & One Life, One Love Tattoo Location #GTA6 #Shorts",
+    "video_id": "aK6HPM6tDd8",
+    "imagem": "https://i.ytimg.com/vi/aK6HPM6tDd8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:28:51+00:00",
+  "atualizado": "2026-12-21T20:28:51+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionavel-carta-lenora-rosa",
+  "titulo": "Colecionável: Carta Lenora (Rosa)",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Localização da carta colecionável Lenora na cor rosa.",
+  "resumo_original": "Lenora Pink – Rockridge",
+  "passos": [
+   "Vá até a região de Rockridge para encontrar a carta."
+  ],
+  "locais": [
+   {
+    "nome": "Rockridge",
+    "onde": "Vice City",
+    "detalhe": "Local da carta colecionável Lenora (Rosa)"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=n9lwJYqTIvU",
+    "autor": "wryrush",
+    "titulo": "GTA 6 Collectibles: Lenora Pink, Meghan Bronze & Kalvyn Locations",
+    "video_id": "n9lwJYqTIvU",
+    "imagem": "https://i.ytimg.com/vi/n9lwJYqTIvU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:28:47+00:00",
+  "atualizado": "2026-12-21T20:28:47+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionavel-carta-meghan-bronze",
+  "titulo": "Colecionável: Carta Meghan (Bronze)",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Localização da carta colecionável Meghan na cor bronze.",
+  "resumo_original": "Meghan Bronze – Crosstown",
+  "passos": [
+   "Vá até a região de Crosstown para encontrar a carta."
+  ],
+  "locais": [
+   {
+    "nome": "Crosstown",
+    "onde": "Vice City",
+    "detalhe": "Local da carta colecionável Meghan (Bronze)"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=n9lwJYqTIvU",
+    "autor": "wryrush",
+    "titulo": "GTA 6 Collectibles: Lenora Pink, Meghan Bronze & Kalvyn Locations",
+    "video_id": "n9lwJYqTIvU",
+    "imagem": "https://i.ytimg.com/vi/n9lwJYqTIvU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:28:47+00:00",
+  "atualizado": "2026-12-21T20:28:47+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionavel-carta-kalvyn",
+  "titulo": "Colecionável: Carta Kalvyn",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Localização da carta colecionável Kalvyn.",
+  "resumo_original": "Kalvyn – Ocean Beach",
+  "passos": [
+   "Vá até a região de Ocean Beach para encontrar a carta."
+  ],
+  "locais": [
+   {
+    "nome": "Ocean Beach",
+    "onde": "Vice City",
+    "detalhe": "Local da carta colecionável Kalvyn"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=n9lwJYqTIvU",
+    "autor": "wryrush",
+    "titulo": "GTA 6 Collectibles: Lenora Pink, Meghan Bronze & Kalvyn Locations",
+    "video_id": "n9lwJYqTIvU",
+    "imagem": "https://i.ytimg.com/vi/n9lwJYqTIvU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T20:28:47+00:00",
+  "atualizado": "2026-12-21T20:28:47+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "farm-suposto-glitch-de-dinheiro-infinito",
   "titulo": "Suposto Glitch de Dinheiro Infinito",
   "categoria": "farm",
@@ -616,46 +1713,6 @@
   "status": "confirmado"
  },
  {
-  "id": "gun-faca-espectral",
-  "titulo": "Faca Espectral",
-  "categoria": "gun",
-  "regiao": "Leonida Keys",
-  "resumo": "Uma faca que brilha em verde obtida ao completar a investigação dos fantasmas do farol.",
-  "resumo_original": "Knife that glows green as a reward for completing the investigation regarding Godfrey Asher & Frank Pudney.",
-  "passos": [
-   "Vá até Little Hardin Island.",
-   "Observe a cena dos fantasmas no topo do farol.",
-   "Encontre a foto de 1909 na base das escadas.",
-   "Siga a cadeia de missões investigativas sobre Godfrey Asher e Frank Pudney."
-  ],
-  "locais": [
-   {
-    "nome": "Farol de Little Hardin Island",
-    "onde": "Little Hardin Island",
-    "detalhe": "Topo do farol e base das escadas"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Não especificado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Secrets and Easter Eggs in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-20T00:24:03+00:00",
-  "atualizado": "2026-12-21T08:50:50+00:00",
-  "status": "confirmado"
- },
- {
   "id": "farm-tesouro-do-domestobot",
   "titulo": "Tesouro do Domestobot",
   "categoria": "farm",
@@ -690,52 +1747,6 @@
    }
   ],
   "criado": "2026-12-18T08:40:40+00:00",
-  "atualizado": "2026-12-21T08:50:50+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "col-chapeu-de-arthur-morgan",
-  "titulo": "Chapéu de Arthur Morgan",
-  "categoria": "col",
-  "regiao": "Port Gellhorn",
-  "resumo": "Chapéu idêntico ao de Arthur Morgan (RDR2) disponível para compra.",
-  "resumo_original": "A cowboy hat resembling Arthur Morgan's signature headwear can be purchased at a yard sale in Port Gellhorn.",
-  "passos": [
-   "Vá até uma venda de garagem (yard sale) em Port Gellhorn.",
-   "Compre o chapéu descrito como 'Genuine cowboy hat'."
-  ],
-  "locais": [
-   {
-    "nome": "Venda de garagem",
-    "onde": "Port Gellhorn",
-    "detalhe": "Local de venda de itens usados."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Rápido",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo se apresenta como um passo a passo, mas o conteúdo é visual e não descreve exatamente a localização no texto fornecido, sendo necessário assistir ao vídeo para encontrar o ponto exato.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=xU3VMbon1PU",
-    "autor": "Jay Dunna ",
-    "titulo": "GTA 6 Chapter 2 COMPLETE WALKTHROUGH (All Missions & Missables)",
-    "video_id": "xU3VMbon1PU",
-    "imagem": "https://i.ytimg.com/vi/xU3VMbon1PU/hqdefault.jpg"
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Secrets and Easter Eggs in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T08:55:05+00:00",
   "atualizado": "2026-12-21T08:50:50+00:00",
   "status": "confirmado"
  },
@@ -3938,45 +4949,6 @@
   "status": "confirmado"
  },
  {
-  "id": "farm-glitch-de-duplicacao-de-bolsa",
-  "titulo": "Glitch de Duplicação de Bolsa",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar bolsas de dinheiro para ganhar valores altos rapidamente no modo história.",
-  "resumo_original": "How to do the Bag Duplication Glitch",
-  "passos": [
-   "Acesse o link externo fornecido na descrição para o tutorial detalhado da técnica de duplicação."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "rápido",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata-se de um conteúdo sensacionalista de clickbait sobre um jogo que ainda não foi lançado. Não há evidências reais no conteúdo sobre a existência desse glitch no GTA VI.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=46QIVMRc1yE",
-    "autor": "Obese Giraffe",
-    "titulo": "The Easiest GTA 6 MONEY GLITCH",
-    "video_id": "46QIVMRc1yE",
-    "imagem": "https://i.ytimg.com/vi/46QIVMRc1yE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=6SxqJEZJBNk",
-    "autor": "Guedes Games",
-    "titulo": "NÃO ERRE MAIS O GLITCH DA BOLSA!! NOVO MÉTODO GTA 6",
-    "video_id": "6SxqJEZJBNk",
-    "imagem": "https://i.ytimg.com/vi/6SxqJEZJBNk/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-19T20:19:41+00:00",
-  "atualizado": "2026-12-20T20:34:32+00:00",
-  "status": "aguardando"
- },
- {
   "id": "car-comet-s2",
   "titulo": "Comet S2",
   "categoria": "car",
@@ -4291,59 +5263,6 @@
   "criado": "2026-12-20T20:34:07+00:00",
   "atualizado": "2026-12-20T20:34:07+00:00",
   "status": "retido"
- },
- {
-  "id": "car-carro-raro-a-prova-de-balas",
-  "titulo": "Carro Raro à Prova de Balas",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Veículo raro na cor laranja com rodas douradas, notável por ser à prova de balas.",
-  "resumo_original": "Carro raro laranja com rodas douradas, completamente à prova de balas.",
-  "passos": [
-   "Vá até o norte de Vice City para encontrar o veículo."
-  ],
-  "locais": [
-   {
-    "nome": "Norte de Vice City",
-    "onde": "Vice City",
-    "detalhe": "Localização geral fornecida pelo vídeo"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "indeterminado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo curto (Shorts) que não mostra gameplay real ou prova concreta da funcionalidade descrita, tratando-se provavelmente de sensacionalismo para engajamento.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=4l8MUzOPso8",
-    "autor": "Yami Bruno",
-    "titulo": "NUNCA VENDA ESSE CARRO NO GTA 6!",
-    "video_id": "4l8MUzOPso8",
-    "imagem": "https://i.ytimg.com/vi/4l8MUzOPso8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=_Zoi2gZXJSU",
-    "autor": "No Cap Space",
-    "titulo": "Bulletproof Car Locations in GTA6! #gta6 #fyp",
-    "video_id": "_Zoi2gZXJSU",
-    "imagem": "https://i.ytimg.com/vi/_Zoi2gZXJSU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vHvj8VkaR_w",
-    "autor": "MrRoflWaffles",
-    "titulo": "WHERE TO FIND ALL BULLETPROOF CARS IN GTA 6",
-    "video_id": "vHvj8VkaR_w",
-    "imagem": "https://i.ytimg.com/vi/vHvj8VkaR_w/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-09T17:22:39+00:00",
-  "atualizado": "2026-12-20T20:34:03+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-scarab-windsor-dourado",
@@ -7492,83 +8411,6 @@
   "criado": "2026-12-20T04:29:55+00:00",
   "atualizado": "2026-12-20T04:29:55+00:00",
   "status": "retido"
- },
- {
-  "id": "col-bones-mario-e-luigi",
-  "titulo": "Bonés Mario e Luigi",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Obtenha bonés inspirados em Mario e Luigi em um moinho de papel abandonado.",
-  "resumo_original": "The Mario and Luigi hats are unlockable baseball caps... by visiting a ruined paper mill in Lummox County, smoking a bong inside to reveal an invisible floating block.",
-  "passos": [
-   "Vá até o moinho de papel arruinado em Lummox County.",
-   "Use o bong dentro do local para revelar um bloco flutuante invisível.",
-   "Quebre ou atire no bloco para derrubar os chapéus."
-  ],
-  "locais": [
-   {
-    "nome": "Moinho de papel arruinado",
-    "onde": "Lummox County",
-    "detalhe": "Dentro do moinho"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Secrets and Easter Eggs in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-15T13:19:11+00:00",
-  "atualizado": "2026-12-20T00:24:03+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "farm-recompensa-do-domestobot",
-  "titulo": "Recompensa do Domestobot",
-  "categoria": "farm",
-  "regiao": "Vice City",
-  "resumo": "Itens valiosos encontrados dentro do robô Domestobot.",
-  "resumo_original": "Hidden in a warehouse... rewarding the player with a luxury Crowex Submerger watch, $1800 cash reward, and $1200-1400 in pills.",
-  "passos": [
-   "Vá até o armazém na NW 17th St em Vice City.",
-   "Interaja com o Domestobot para abrir o compartimento secreto."
-  ],
-  "locais": [
-   {
-    "nome": "Armazém na NW 17th St",
-    "onde": "Vice City",
-    "detalhe": "Dentro do armazém"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Qualquer",
-  "ganho": 4200,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Secrets and Easter Eggs in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-20T00:24:03+00:00",
-  "atualizado": "2026-12-20T00:24:03+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-carro-sultan-baby-driver",
@@ -60522,46 +61364,6 @@
   ],
   "criado": "2026-11-30T16:52:49+00:00",
   "atualizado": "2026-11-30T16:52:49+00:00",
-  "status": "retido"
- },
- {
-  "id": "gun-armas-lendarias-com-supressor",
-  "titulo": "Armas Lendárias com Supressor",
-  "categoria": "gun",
-  "regiao": "Leonida Keys",
-  "resumo": "Conjunto de três armas lendárias com silenciador encontradas em um barco abandonado.",
-  "resumo_original": "Acquire three legendary suppressed weapons in GTA 6 by following this early-game guide.",
-  "passos": [
-   "Vá até uma ilha próxima a Key Lentos.",
-   "Localize o barco abandonado.",
-   "Insira os códigos necessários.",
-   "Instale os explosivos para abrir o acesso e coletar os itens."
-  ],
-  "locais": [
-   {
-    "nome": "Barco Abandonado",
-    "onde": "Ilha próxima a Key Lentos",
-    "detalhe": "Barco contendo as armas lendárias."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Início do jogo",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo e o texto utilizam imagens de GTA V (ou mods) e não fornecem provas visuais reais do jogo GTA 6, que ainda não foi lançado. As informações parecem ser especulativas ou clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tYTlyqfmIXs",
-    "autor": "Schlayer",
-    "titulo": "How to Get The BEST Legendary Weapons Instantly in GTA 6 #gta6 #tutorial #gaming",
-    "video_id": "tYTlyqfmIXs",
-    "imagem": "https://i.ytimg.com/vi/tYTlyqfmIXs/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-30T16:52:43+00:00",
-  "atualizado": "2026-11-30T16:52:43+00:00",
   "status": "retido"
  },
  {
