@@ -1,5 +1,850 @@
 [
  {
+  "id": "col-traje-e-moto-do-tommy-vercetti",
+  "titulo": "Traje e Moto do Tommy Vercetti",
+  "categoria": "col",
+  "regiao": "Ambrosia",
+  "resumo": "Desbloqueie o traje inspirado em Tommy Vercetti e uma moto exclusiva.",
+  "resumo_original": "Unlocks Tommy Vercetti–inspired attire and a bike.",
+  "passos": [
+   "Resolva o puzzle dos 12 interruptores de subestação espalhados por Leonida.",
+   "Visite o Reator 2 da Turtle Head Power Station durante a noite.",
+   "Entre no portal para o Malibu Club estilo PS2."
+  ],
+  "locais": [
+   {
+    "nome": "Turtle Head Power Station",
+    "onde": "Leonida",
+    "detalhe": "Reator 2"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Noturno",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-18T08:40:40+00:00",
+  "atualizado": "2026-12-21T08:50:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-faca-espectral",
+  "titulo": "Faca Espectral",
+  "categoria": "gun",
+  "regiao": "Leonida Keys",
+  "resumo": "Uma faca que brilha em verde obtida ao completar a investigação dos fantasmas do farol.",
+  "resumo_original": "Knife that glows green as a reward for completing the investigation regarding Godfrey Asher & Frank Pudney.",
+  "passos": [
+   "Vá até Little Hardin Island.",
+   "Observe a cena dos fantasmas no topo do farol.",
+   "Encontre a foto de 1909 na base das escadas.",
+   "Siga a cadeia de missões investigativas sobre Godfrey Asher e Frank Pudney."
+  ],
+  "locais": [
+   {
+    "nome": "Farol de Little Hardin Island",
+    "onde": "Little Hardin Island",
+    "detalhe": "Topo do farol e base das escadas"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-20T00:24:03+00:00",
+  "atualizado": "2026-12-21T08:50:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-tesouro-do-domestobot",
+  "titulo": "Tesouro do Domestobot",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Interaja com o robô em um armazém para obter dinheiro, relógio e pílulas.",
+  "resumo_original": "The Domestobot... rewarding the player with a luxury Crowex Submerger watch, $1800 cash reward, and $1200-1400 in pills.",
+  "passos": [
+   "Vá até o armazém na NW 17th St",
+   "Encontre e interaja com o Domestobot"
+  ],
+  "locais": [
+   {
+    "nome": "Armazém",
+    "onde": "NW 17th St, Vice City",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 3000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-18T08:40:40+00:00",
+  "atualizado": "2026-12-21T08:50:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-chapeu-de-arthur-morgan",
+  "titulo": "Chapéu de Arthur Morgan",
+  "categoria": "col",
+  "regiao": "Port Gellhorn",
+  "resumo": "Chapéu idêntico ao de Arthur Morgan (RDR2) disponível para compra.",
+  "resumo_original": "A cowboy hat resembling Arthur Morgan's signature headwear can be purchased at a yard sale in Port Gellhorn.",
+  "passos": [
+   "Vá até uma venda de garagem (yard sale) em Port Gellhorn.",
+   "Compre o chapéu descrito como 'Genuine cowboy hat'."
+  ],
+  "locais": [
+   {
+    "nome": "Venda de garagem",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local de venda de itens usados."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo se apresenta como um passo a passo, mas o conteúdo é visual e não descreve exatamente a localização no texto fornecido, sendo necessário assistir ao vídeo para encontrar o ponto exato.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xU3VMbon1PU",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 Chapter 2 COMPLETE WALKTHROUGH (All Missions & Missables)",
+    "video_id": "xU3VMbon1PU",
+    "imagem": "https://i.ytimg.com/vi/xU3VMbon1PU/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T08:55:05+00:00",
+  "atualizado": "2026-12-21T08:50:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-bones-super-mario-bros",
+  "titulo": "Bonés Super Mario Bros",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Bonés com as iniciais de Jason e Lucia inspirados em Mario e Luigi.",
+  "resumo_original": "The Mario and Luigi hats are unlockable baseball caps... by visiting a ruined paper mill in Lummox County.",
+  "passos": [
+   "Visite a fábrica de papel abandonada em Lummox County.",
+   "Use um bong dentro da fábrica para revelar um bloco invisível.",
+   "Destrua o bloco para coletar os bonés."
+  ],
+  "locais": [
+   {
+    "nome": "Fábrica de papel",
+    "onde": "Lummox County",
+    "detalhe": "Ruínas da fábrica."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Médio",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Secrets and Easter Eggs in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-21T08:50:50+00:00",
+  "atualizado": "2026-12-21T08:50:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-raro-com-estampada-de-correntes",
+  "titulo": "Carro Raro com Estampada de Correntes",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo com pintura personalizada de correntes douradas encontrado dentro de uma garagem residencial.",
+  "resumo_original": "DIA 3 MOSTRANDO UMA LOCALIZAÇÃO DE UM CARRO RARO NO GTA 6",
+  "passos": [
+   "Vá até a garagem residencial indicada na imagem."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem residencial",
+    "onde": "",
+    "detalhe": "O veículo está estacionado dentro de uma garagem coberta."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não fornece um mapa, coordenadas ou nome específico do veículo, tratando-se apenas de uma imagem estática de gameplay sem contexto geográfico.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uszMxbOvx7A",
+    "autor": "TG Games ",
+    "titulo": "DIA 3 MOSTRANDO UMA LOCALIZAÇÃO DE UM CARRO RARO NO GTA 6",
+    "video_id": "uszMxbOvx7A",
+    "imagem": "https://i.ytimg.com/vi/uszMxbOvx7A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T08:50:45+00:00",
+  "atualizado": "2026-12-21T08:50:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-faca-lendaria-no-quarto-de-ritual-secreto",
+  "titulo": "Faca Lendária no Quarto de Ritual Secreto",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um ritual secreto recompensa o jogador com uma faca lendária e uma quantia em dinheiro.",
+  "resumo_original": "Secret ritual room ($67,200 + legendary knife)",
+  "passos": [
+   "Siga o guia de vídeo vinculado na descrição para localizar a sala do ritual.",
+   "Realize os passos indicados para concluir o ritual."
+  ],
+  "locais": [
+   {
+    "nome": "Sala do Ritual",
+    "onde": "Leonida",
+    "detalhe": "Localização detalhada disponível apenas no link externo fornecido."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 67200,
+  "spoiler": true,
+  "confianca": "media",
+  "alerta": "O link aponta para um vídeo externo e não detalha os passos no texto da fonte.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_P1CtHYOsVY",
+    "autor": "MrDalekJD",
+    "titulo": "40 SCARIEST GTA 6 Easter Eggs & Secrets You Didn't Know Existed!",
+    "video_id": "_P1CtHYOsVY",
+    "imagem": "https://i.ytimg.com/vi/_P1CtHYOsVY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T08:50:39+00:00",
+  "atualizado": "2026-12-21T08:50:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-smg-crabshack",
+  "titulo": "SMG Crabshack",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma especial obtida ao interagir com o evento do Caranguejo Gigante.",
+  "resumo_original": "The giant crab and the Crabshack SMG",
+  "passos": [
+   "Localize o evento do caranguejo gigante no jogo.",
+   "Interaja com o evento para obter a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Crabshack",
+    "onde": "Leonida",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte menciona o item e o local, mas não especifica o método exato de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_P1CtHYOsVY",
+    "autor": "MrDalekJD",
+    "titulo": "40 SCARIEST GTA 6 Easter Eggs & Secrets You Didn't Know Existed!",
+    "video_id": "_P1CtHYOsVY",
+    "imagem": "https://i.ytimg.com/vi/_P1CtHYOsVY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T08:50:39+00:00",
+  "atualizado": "2026-12-21T08:50:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-localizacao-do-truffade-thrax",
+  "titulo": "Localização do Truffade Thrax",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo alega mostrar a localização do carro Truffade Thrax, descrito como o veículo de rua mais rápido do GTA 6.",
+  "resumo_original": "GTA6: TRUFFADE THRAX Bugatti Car Location Fastest Street Car",
+  "passos": [
+   "Assista ao vídeo para tentar identificar o local específico exibido pelo autor."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de estilo caça-cliques (clickbait) que utiliza imagens de editores ou de jogos anteriores. Não há confirmação de que o Truffade Thrax exista no mapa de Leonida ou que o vídeo mostre uma localização real dentro do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=unyWl8EHSMs",
+    "autor": "GTA6BIG",
+    "titulo": "GTA6: TRUFFADE THRAX Bugatti Car Location Fastest Street Car",
+    "video_id": "unyWl8EHSMs",
+    "imagem": "https://i.ytimg.com/vi/unyWl8EHSMs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T08:50:16+00:00",
+  "atualizado": "2026-12-21T08:50:16+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-granforma-zorrusso-giorgio-gallo-1-de-1",
+  "titulo": "Granforma Zorrusso (Giorgio Gallo 1-de-1)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um supercarro ultra-raro com pintura holográfica exclusiva, rodas douradas e capô de fibra de carbono.",
+  "resumo_original": "Giorgio Gallo's custom Granforma Zorrusso features an exclusive iridescent silver-rainbow holographic paint finish, forged carbon bonnet, and gold rims.",
+  "passos": [
+   "Vá até o Penthouse de Giorgio Gallo na Pegassi Tower, em Tequesta Retreat.",
+   "Utilize um helicóptero para saltar de paraquedas e acessar a varanda da pista de corrida externa, contornando o elevador bloqueado.",
+   "Use o aplicativo Key Cloner para roubar o veículo.",
+   "Leve o carro até a Pay 'n' Spray para registrar e salvar o veículo sem perder a pintura exclusiva."
+  ],
+  "locais": [
+   {
+    "nome": "Pegassi Tower",
+    "onde": "Tequesta Retreat, Vice City",
+    "detalhe": "Penthouse e garagem externa (Sky Garage)"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Rápido",
+  "ganho": 87000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um suposto 'glitch' de jogo, categoria comum em canais de clickbait de GTA. Não há confirmação oficial da existência de mecânicas de 'Sky Garage' ou 'Key Cloner' no jogo real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=aoEaS6IHxtc",
+    "autor": "LaazrGaming",
+    "titulo": "How to Get the RAREST 1-of-1 SUPERCAR in GTA 6 (Giorgio Granforma Zorrusso Glitch – How to Register)",
+    "video_id": "aoEaS6IHxtc",
+    "imagem": "https://i.ytimg.com/vi/aoEaS6IHxtc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T08:49:43+00:00",
+  "atualizado": "2026-12-21T08:49:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-thrax-de-andrew-node",
+  "titulo": "Thrax de Andrew Node",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um dos carros mais rápidos, localizado em uma garagem na face sul da ilha.",
+  "resumo_original": "Andrew Node's Thrax is in a waterfront mansion garage on the south side of Starfish Island.",
+  "passos": [
+   "Siga as marcações 'No Flusher' até chegar à mansão.",
+   "Localize o carro na garagem da mansão à beira-mar.",
+   "Pague $70.000 para registrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Starfish Island",
+    "onde": "Lado sul",
+    "detalhe": "Mansão à beira-mar"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TWzx1Y4mW6I",
+    "autor": "Código Aberto",
+    "titulo": "GTA 6: os 5 melhores carros e onde achar (Thrax sem rastreador)",
+    "video_id": "TWzx1Y4mW6I",
+    "imagem": "https://i.ytimg.com/vi/TWzx1Y4mW6I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqVohapvjIs",
+    "autor": "House of GTA 6",
+    "titulo": "The Rarest Cars in #GTA6 and Exactly Where to Find Them 🔥",
+    "video_id": "zqVohapvjIs",
+    "imagem": "https://i.ytimg.com/vi/zqVohapvjIs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T08:41:13+00:00",
+  "atualizado": "2026-12-21T08:49:13+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-progen-royal-ruby-emerus",
+  "titulo": "Progen Royal Ruby Emerus",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro que pode ser obtido sem rastreador e registrado pelo jogador.",
+  "resumo_original": "Progen Royal Ruby Emerus, carro sem rastreador que você pode registrar.",
+  "passos": [
+   "Siga a rota sugerida no mapa interativo do Rota Gamer.",
+   "Localize o veículo no cenário.",
+   "Realize o registro do veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Localização do Progen Royal Ruby Emerus",
+    "onde": "Não especificado",
+    "detalhe": "Consulte o mapa interativo do Rota Gamer"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
+    "video_id": "0NIez05L0YE",
+    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
+    "video_id": "5f6c9HkezD8",
+    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FYvrV5vYptc",
+    "autor": "Rota Gamer",
+    "titulo": "Como pegar 2 carros únicos sem rastreador no GTA 6 | SF90 e Emerus #shorts #gta6",
+    "video_id": "FYvrV5vYptc",
+    "imagem": "https://i.ytimg.com/vi/FYvrV5vYptc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqVohapvjIs",
+    "autor": "House of GTA 6",
+    "titulo": "The Rarest Cars in #GTA6 and Exactly Where to Find Them 🔥",
+    "video_id": "zqVohapvjIs",
+    "imagem": "https://i.ytimg.com/vi/zqVohapvjIs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T08:56:56+00:00",
+  "atualizado": "2026-12-21T08:49:13+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-progen-seaspray-emerus",
+  "titulo": "Progen Seaspray Emerus",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Carro de alta performance escondido que requer o Key Cloner.",
+  "resumo_original": "Hidden high-performance car requiring Key Cloner.",
+  "passos": [
+   "Obtenha o item Key Cloner.",
+   "Localize o veículo.",
+   "Use o Key Cloner para acessar.",
+   "Pague a taxa de $59.900 para registrar ou venda por $19.900."
+  ],
+  "locais": [
+   {
+    "nome": "Progen Seaspray Emerus",
+    "onde": "Não especificado na fonte",
+    "detalhe": "Requer Key Cloner."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "médio",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
+    "autor": "PAPAMIKE EM QTI ",
+    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
+    "video_id": "kXOWDX8yaP8",
+    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=t0K6HQYyoqs",
+    "autor": "Nexus Retrobyte",
+    "titulo": "CARRO DE 3 MILHÕES NO GTA 6?! 😱🔥 ONDE FICA O EMERUS? #shorts  #gta6 #gta",
+    "video_id": "t0K6HQYyoqs",
+    "imagem": "https://i.ytimg.com/vi/t0K6HQYyoqs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2KPEy6LA8Qc",
+    "autor": "SubscribeForTacos",
+    "titulo": "GTA 6 – All 7 Hidden Stock Cars (Locations + Cost to Register & Sell)",
+    "video_id": "2KPEy6LA8Qc",
+    "imagem": "https://i.ytimg.com/vi/2KPEy6LA8Qc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqVohapvjIs",
+    "autor": "House of GTA 6",
+    "titulo": "The Rarest Cars in #GTA6 and Exactly Where to Find Them 🔥",
+    "video_id": "zqVohapvjIs",
+    "imagem": "https://i.ytimg.com/vi/zqVohapvjIs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:43:58+00:00",
+  "atualizado": "2026-12-21T08:49:13+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-annis-pixel-elegy",
+  "titulo": "Annis Pixel Elegy",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro trancado em um contêiner dentro de uma obra.",
+  "resumo_original": "The Annis Pixel Elegy is in a yellow SCOOP container at a construction site in south Capri, next to the Woodhatch gun shop.",
+  "passos": [
+   "Vá ao canteiro de obras ao lado da loja de armas Woodhatch em Capri.",
+   "Afaste o banheiro químico e o palete de cimento que bloqueiam o contêiner.",
+   "Use a 'Cut-Off Tool' para cortar o cadeado."
+  ],
+  "locais": [
+   {
+    "nome": "Canteiro de obras",
+    "onde": "Sul de Capri",
+    "detalhe": "Ao lado da loja de armas Woodhatch"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+    "autor": "CROWNED",
+    "titulo": "GTA 6 - 10 Custom Car Locations",
+    "video_id": "RmuvXUffzPM",
+    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA",
+    "autor": "AlibiGator",
+    "titulo": "DON’T Waste Cash on Cars in GTA 6 Until You Find These 8 Secret Rides…",
+    "video_id": "1yL-x37Z1kA",
+    "imagem": "https://i.ytimg.com/vi/1yL-x37Z1kA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqVohapvjIs",
+    "autor": "House of GTA 6",
+    "titulo": "The Rarest Cars in #GTA6 and Exactly Where to Find Them 🔥",
+    "video_id": "zqVohapvjIs",
+    "imagem": "https://i.ytimg.com/vi/zqVohapvjIs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T20:43:58+00:00",
+  "atualizado": "2026-12-21T08:49:13+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-progen-black-widow-emerus",
+  "titulo": "Progen Black Widow Emerus",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro guardado dentro de um contêiner SCOOP amarelo no lado leste do porto.",
+  "resumo_original": "The Progen Black Widow Emerus is locked in a yellow SCOOP container on the east side of Port Vice City.",
+  "passos": [
+   "Vá até o lado leste de Port Vice City.",
+   "Utilize a ferramenta 'Cut-Off Tool' (obtida na missão 'Meet the Heders' do Capítulo 3) para abrir o contêiner."
+  ],
+  "locais": [
+   {
+    "nome": "Port Vice City",
+    "onde": "Lado leste",
+    "detalhe": "Dentro de um contêiner amarelo com a inscrição SCOOP"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqVohapvjIs",
+    "autor": "House of GTA 6",
+    "titulo": "The Rarest Cars in #GTA6 and Exactly Where to Find Them 🔥",
+    "video_id": "zqVohapvjIs",
+    "imagem": "https://i.ytimg.com/vi/zqVohapvjIs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2026-12-21T08:49:13+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-1010-cheetah",
+  "titulo": "1010 Cheetah",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão customizada do Grotti Cheetah obtida após encontrar murais espalhados.",
+  "resumo_original": "The 1010 Cheetah is a custom '95 Grotti Cheetah. Photograph all five 1010 murals.",
+  "passos": [
+   "Fotografe os cinco murais '1010' pelo mapa.",
+   "Vá até o Southside Storage em Salton.",
+   "Digite '1010' para liberar o carro e a garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Southside Storage",
+    "onde": "Salton",
+    "detalhe": "Terminal de acesso"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação sensacionalista com mecânicas de caça ao tesouro não confirmadas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqVohapvjIs",
+    "autor": "House of GTA 6",
+    "titulo": "The Rarest Cars in #GTA6 and Exactly Where to Find Them 🔥",
+    "video_id": "zqVohapvjIs",
+    "imagem": "https://i.ytimg.com/vi/zqVohapvjIs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T08:49:13+00:00",
+  "atualizado": "2026-12-21T08:49:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-preziosa-cheetah",
+  "titulo": "Preziosa Cheetah",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão exclusiva do Grotti Cheetah para jogadores da Ultimate Edition.",
+  "resumo_original": "The Preziosa Cheetah is a one-off white and red Grotti Cheetah in the underground garage of the Pegassi Residences in Tequesta Retreat.",
+  "passos": [
+   "Vá até a garagem subterrânea da Pegassi Residences."
+  ],
+  "locais": [
+   {
+    "nome": "Pegassi Residences",
+    "onde": "Tequesta Retreat",
+    "detalhe": "Garagem subterrânea"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Alegação de bônus de 'Ultimate Edition' sem anúncio oficial da Rockstar.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqVohapvjIs",
+    "autor": "House of GTA 6",
+    "titulo": "The Rarest Cars in #GTA6 and Exactly Where to Find Them 🔥",
+    "video_id": "zqVohapvjIs",
+    "imagem": "https://i.ytimg.com/vi/zqVohapvjIs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T08:49:13+00:00",
+  "atualizado": "2026-12-21T08:49:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pfister-growler-da-vanessa",
+  "titulo": "Pfister Growler da Vanessa",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro rosa raro disponível apenas temporariamente no Capítulo 3.",
+  "resumo_original": "Vanessa's pink Pfister Growler is in a garage on Del Rio Boulevard in La Perle.",
+  "passos": [
+   "Durante o Capítulo 3, acesse o laptop no seu apartamento em Vice City.",
+   "Use o código '92665'.",
+   "Vá até a garagem na Del Rio Boulevard em La Perle para pegar o carro."
+  ],
+  "locais": [
+   {
+    "nome": "Del Rio Boulevard",
+    "onde": "La Perle",
+    "detalhe": "Garagem"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Apenas durante o Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Conteúdo altamente especulativo, comum em vídeos de clickbait sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqVohapvjIs",
+    "autor": "House of GTA 6",
+    "titulo": "The Rarest Cars in #GTA6 and Exactly Where to Find Them 🔥",
+    "video_id": "zqVohapvjIs",
+    "imagem": "https://i.ytimg.com/vi/zqVohapvjIs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-21T08:49:13+00:00",
+  "atualizado": "2026-12-21T08:49:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-mapa-interativo-de-leonida",
+  "titulo": "Mapa Interativo de Leonida",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Ferramenta de busca externa para encontrar colecionáveis, veículos e planejar rotas no jogo.",
+  "resumo_original": "Interactive GTA 6 map with filters (collectibles, cards, vehicle spawns, robberies)",
+  "passos": [
+   "Acesse o site grandtheftfinder.com",
+   "Utilize os filtros para localizar itens específicos como colecionáveis ou veículos",
+   "Use o planejador de rotas para otimizar o tempo de viagem"
+  ],
+  "locais": [
+   {
+    "nome": "Grand Theft Finder",
+    "onde": "Online",
+    "detalhe": "Site externo: grandtheftfinder.com"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo e o site referem-se a um mapa interativo de terceiros e não a um conteúdo oficial da Rockstar Games. A existência de '16.371 pontos' e a precisão das localizações não podem ser verificadas como oficiais até o lançamento do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ndi-ZOIOqFQ",
+    "autor": "Lester",
+    "titulo": "GTA 6 Interactive Map 🗺️ Find Every Location, Collectible & Car + Plan Routes (Grand Theft Auto VI)",
+    "video_id": "ndi-ZOIOqFQ",
+    "imagem": "https://i.ytimg.com/vi/ndi-ZOIOqFQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=D1qzfUSqd1Q",
+    "autor": "OverKill Chaos",
+    "titulo": "GTA 6: Every Collectible And Safe Code Location #GTA6 #Tips",
+    "video_id": "D1qzfUSqd1Q",
+    "imagem": "https://i.ytimg.com/vi/D1qzfUSqd1Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-12T01:05:44+00:00",
+  "atualizado": "2026-12-21T08:49:01+00:00",
+  "status": "aguardando"
+ },
+ {
   "id": "car-carro-raro-1",
   "titulo": "Carro Raro 1",
   "categoria": "car",
@@ -6072,45 +6917,6 @@
   "status": "retido"
  },
  {
-  "id": "col-traje-e-moto-do-tommy-vercetti",
-  "titulo": "Traje e Moto do Tommy Vercetti",
-  "categoria": "col",
-  "regiao": "Ambrosia",
-  "resumo": "Desbloqueie o traje inspirado em Tommy Vercetti e uma moto exclusiva.",
-  "resumo_original": "Unlocks Tommy Vercetti–inspired attire and a bike.",
-  "passos": [
-   "Resolva o puzzle dos 12 interruptores de subestação espalhados por Leonida.",
-   "Visite o Reator 2 da Turtle Head Power Station durante a noite.",
-   "Entre no portal para o Malibu Club estilo PS2."
-  ],
-  "locais": [
-   {
-    "nome": "Turtle Head Power Station",
-    "onde": "Leonida",
-    "detalhe": "Reator 2"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Noturno",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Secrets and Easter Eggs in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-18T08:40:40+00:00",
-  "atualizado": "2026-12-20T00:24:03+00:00",
-  "status": "confirmado"
- },
- {
   "id": "col-bones-mario-e-luigi",
   "titulo": "Bonés Mario e Luigi",
   "categoria": "col",
@@ -6146,46 +6952,6 @@
    }
   ],
   "criado": "2026-12-15T13:19:11+00:00",
-  "atualizado": "2026-12-20T00:24:03+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-faca-espectral",
-  "titulo": "Faca Espectral",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Uma faca que brilha em verde obtida ao completar a investigação dos fantasmas do farol.",
-  "resumo_original": "Knife that glows green as a reward for completing the investigation regarding Godfrey Asher & Frank Pudney.",
-  "passos": [
-   "Vá até Little Hardin Island.",
-   "Observe a cena dos fantasmas no topo do farol.",
-   "Encontre a foto de 1909 na base das escadas.",
-   "Siga a cadeia de missões investigativas sobre Godfrey Asher e Frank Pudney."
-  ],
-  "locais": [
-   {
-    "nome": "Farol de Little Hardin Island",
-    "onde": "Little Hardin Island",
-    "detalhe": "Topo do farol e base das escadas"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Não especificado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Secrets and Easter Eggs in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-20T00:24:03+00:00",
   "atualizado": "2026-12-20T00:24:03+00:00",
   "status": "confirmado"
  },
@@ -12589,44 +13355,6 @@
   "status": "retido"
  },
  {
-  "id": "farm-tesouro-do-domestobot",
-  "titulo": "Tesouro do Domestobot",
-  "categoria": "farm",
-  "regiao": "Vice City",
-  "resumo": "Interaja com o robô em um armazém para obter dinheiro, relógio e pílulas.",
-  "resumo_original": "The Domestobot... rewarding the player with a luxury Crowex Submerger watch, $1800 cash reward, and $1200-1400 in pills.",
-  "passos": [
-   "Vá até o armazém na NW 17th St",
-   "Encontre e interaja com o Domestobot"
-  ],
-  "locais": [
-   {
-    "nome": "Armazém",
-    "onde": "NW 17th St, Vice City",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Rápido",
-  "ganho": 3000,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Secrets_and_Easter_Eggs_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Secrets and Easter Eggs in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-18T08:40:40+00:00",
-  "atualizado": "2026-12-18T08:40:40+00:00",
-  "status": "confirmado"
- },
- {
   "id": "col-bones-de-encanador-mario-e-luigi",
   "titulo": "Bonés de Encanador (Mario e Luigi)",
   "categoria": "col",
@@ -16192,44 +16920,6 @@
    }
   ],
   "criado": "2026-12-12T16:56:11+00:00",
-  "atualizado": "2026-12-17T08:41:13+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-thrax-de-andrew-node",
-  "titulo": "Thrax de Andrew Node",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Carro Thrax sem rastreador localizado em Starfish Island.",
-  "resumo_original": "O Thrax do Andrew Node fica em Starfish Island, sem rastreador; registrar custa US$ 70 mil.",
-  "passos": [
-   "Vá até Starfish Island.",
-   "Localize o carro e prepare-se para o custo de registro."
-  ],
-  "locais": [
-   {
-    "nome": "Starfish Island",
-    "onde": "Vice City",
-    "detalhe": "Local onde o Thrax está estacionado sem rastreador."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=TWzx1Y4mW6I",
-    "autor": "Código Aberto",
-    "titulo": "GTA 6: os 5 melhores carros e onde achar (Thrax sem rastreador)",
-    "video_id": "TWzx1Y4mW6I",
-    "imagem": "https://i.ytimg.com/vi/TWzx1Y4mW6I/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-17T08:41:13+00:00",
   "atualizado": "2026-12-17T08:41:13+00:00",
   "status": "confirmado"
  },
@@ -23232,69 +23922,6 @@
   ],
   "criado": "2026-11-29T04:56:25+00:00",
   "atualizado": "2026-12-15T01:08:19+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-progen-royal-ruby-emerus",
-  "titulo": "Progen Royal Ruby Emerus",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Carro raro que pode ser obtido sem rastreador e registrado pelo jogador.",
-  "resumo_original": "Progen Royal Ruby Emerus, carro sem rastreador que você pode registrar.",
-  "passos": [
-   "Siga a rota sugerida no mapa interativo do Rota Gamer.",
-   "Localize o veículo no cenário.",
-   "Realize o registro do veículo."
-  ],
-  "locais": [
-   {
-    "nome": "Localização do Progen Royal Ruby Emerus",
-    "onde": "Não especificado",
-    "detalhe": "Consulte o mapa interativo do Rota Gamer"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre jogo não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0NIez05L0YE",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - 9 MUST HAVE Cars You Don't Want to Miss! (FREE Fast & Furious, Super Cars & Drift Cars)",
-    "video_id": "0NIez05L0YE",
-    "imagem": "https://i.ytimg.com/vi/0NIez05L0YE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
-    "video_id": "5f6c9HkezD8",
-    "imagem": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
-    "autor": "Le Sparks",
-    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
-    "video_id": "oIotknMNxLc",
-    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=FYvrV5vYptc",
-    "autor": "Rota Gamer",
-    "titulo": "Como pegar 2 carros únicos sem rastreador no GTA 6 | SF90 e Emerus #shorts #gta6",
-    "video_id": "FYvrV5vYptc",
-    "imagem": "https://i.ytimg.com/vi/FYvrV5vYptc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T08:56:56+00:00",
-  "atualizado": "2026-12-14T21:06:41+00:00",
   "status": "confirmado"
  },
  {
@@ -30721,70 +31348,6 @@
   "status": "retido"
  },
  {
-  "id": "car-progen-seaspray-emerus",
-  "titulo": "Progen Seaspray Emerus",
-  "categoria": "car",
-  "regiao": "Vice City",
-  "resumo": "Carro de alta performance escondido que requer o Key Cloner.",
-  "resumo_original": "Hidden high-performance car requiring Key Cloner.",
-  "passos": [
-   "Obtenha o item Key Cloner.",
-   "Localize o veículo.",
-   "Use o Key Cloner para acessar.",
-   "Pague a taxa de $59.900 para registrar ou venda por $19.900."
-  ],
-  "locais": [
-   {
-    "nome": "Progen Seaspray Emerus",
-    "onde": "Não especificado na fonte",
-    "detalhe": "Requer Key Cloner."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "médio",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kXOWDX8yaP8",
-    "autor": "PAPAMIKE EM QTI ",
-    "titulo": "7 LOCALIZAÇÕES SECRETAS de CARROS RAROS e GRÁTIS no GTA 6! (Localização Exata no Mapa)",
-    "video_id": "kXOWDX8yaP8",
-    "imagem": "https://i.ytimg.com/vi/kXOWDX8yaP8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=t0K6HQYyoqs",
-    "autor": "Nexus Retrobyte",
-    "titulo": "CARRO DE 3 MILHÕES NO GTA 6?! 😱🔥 ONDE FICA O EMERUS? #shorts  #gta6 #gta",
-    "video_id": "t0K6HQYyoqs",
-    "imagem": "https://i.ytimg.com/vi/t0K6HQYyoqs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2KPEy6LA8Qc",
-    "autor": "SubscribeForTacos",
-    "titulo": "GTA 6 – All 7 Hidden Stock Cars (Locations + Cost to Register & Sell)",
-    "video_id": "2KPEy6LA8Qc",
-    "imagem": "https://i.ytimg.com/vi/2KPEy6LA8Qc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:43:58+00:00",
-  "atualizado": "2026-12-12T16:56:06+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-maibatsu-blue-drake-penumbra",
   "titulo": "Maibatsu Blue Drake Penumbra",
   "categoria": "car",
@@ -33043,45 +33606,6 @@
   "criado": "2026-12-12T01:05:55+00:00",
   "atualizado": "2026-12-12T01:05:55+00:00",
   "status": "aguardando"
- },
- {
-  "id": "col-mapa-interativo-de-leonida",
-  "titulo": "Mapa Interativo de Leonida",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Ferramenta de busca externa para encontrar colecionáveis, veículos e planejar rotas no jogo.",
-  "resumo_original": "Interactive GTA 6 map with filters (collectibles, cards, vehicle spawns, robberies)",
-  "passos": [
-   "Acesse o site grandtheftfinder.com",
-   "Utilize os filtros para localizar itens específicos como colecionáveis ou veículos",
-   "Use o planejador de rotas para otimizar o tempo de viagem"
-  ],
-  "locais": [
-   {
-    "nome": "Grand Theft Finder",
-    "onde": "Online",
-    "detalhe": "Site externo: grandtheftfinder.com"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo e o site referem-se a um mapa interativo de terceiros e não a um conteúdo oficial da Rockstar Games. A existência de '16.371 pontos' e a precisão das localizações não podem ser verificadas como oficiais até o lançamento do jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ndi-ZOIOqFQ",
-    "autor": "Lester",
-    "titulo": "GTA 6 Interactive Map 🗺️ Find Every Location, Collectible & Car + Plan Routes (Grand Theft Auto VI)",
-    "video_id": "ndi-ZOIOqFQ",
-    "imagem": "https://i.ytimg.com/vi/ndi-ZOIOqFQ/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-12T01:05:44+00:00",
-  "atualizado": "2026-12-12T01:05:44+00:00",
-  "status": "retido"
  },
  {
   "id": "car-suv-esportivo-inspirado-na-lamborghini-urus",
@@ -49592,52 +50116,6 @@
   "status": "confirmado"
  },
  {
-  "id": "car-annis-pixel-elegy",
-  "titulo": "Annis Pixel Elegy",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo customizado. Caso não apareça de imediato, salve e recarregue o jogo.",
-  "resumo_original": "Custom car. Try saving and reloading to force spawn.",
-  "passos": [
-   "Vá ao local indicado",
-   "Se o carro não estiver lá, salve e recarregue o jogo até aparecer"
-  ],
-  "locais": [
-   {
-    "nome": "Annis Pixel Elegy",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
-    "autor": "CROWNED",
-    "titulo": "GTA 6 - 10 Custom Car Locations",
-    "video_id": "RmuvXUffzPM",
-    "imagem": "https://i.ytimg.com/vi/RmuvXUffzPM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA",
-    "autor": "AlibiGator",
-    "titulo": "DON’T Waste Cash on Cars in GTA 6 Until You Find These 8 Secret Rides…",
-    "video_id": "1yL-x37Z1kA",
-    "imagem": "https://i.ytimg.com/vi/1yL-x37Z1kA/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T20:43:58+00:00",
-  "atualizado": "2026-12-05T04:52:22+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-progen-emerus-royal-ruby-purple-drank",
   "titulo": "Progen Emerus (Royal Ruby & Purple Drank)",
   "categoria": "car",
@@ -54302,35 +54780,6 @@
   "criado": "2026-11-25T20:44:51+00:00",
   "atualizado": "2026-12-02T21:50:37+00:00",
   "status": "aguardando"
- },
- {
-  "id": "car-progen-black-widow-emerus",
-  "titulo": "Progen Black Widow Emerus",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Modelo Emerus raro sem rastreador.",
-  "resumo_original": "Progen Black Widow Emerus",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
-    "autor": "Le Sparks",
-    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
-    "video_id": "oIotknMNxLc",
-    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-02T21:50:37+00:00",
-  "atualizado": "2026-12-02T21:50:37+00:00",
-  "status": "retido"
  },
  {
   "id": "car-buckingham-bourbon-emerus",
@@ -78794,43 +79243,6 @@
   ],
   "criado": "2026-11-24T08:55:16+00:00",
   "atualizado": "2026-11-24T08:55:16+00:00",
-  "status": "retido"
- },
- {
-  "id": "col-chapeu-de-arthur-morgan",
-  "titulo": "Chapéu de Arthur Morgan",
-  "categoria": "col",
-  "regiao": "Port Gellhorn",
-  "resumo": "Item colecionável escondido disponível durante o Capítulo 2.",
-  "resumo_original": "Collectable Arthur Morgan's Hat.",
-  "passos": [
-   "Procure pelo chapéu seguindo o guia no capítulo 2 antes de partir para Vice City."
-  ],
-  "locais": [
-   {
-    "nome": "Port Gellhorn",
-    "onde": "Port Gellhorn",
-    "detalhe": "Localização específica detalhada no guia em 14:19"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo se apresenta como um passo a passo, mas o conteúdo é visual e não descreve exatamente a localização no texto fornecido, sendo necessário assistir ao vídeo para encontrar o ponto exato.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=xU3VMbon1PU",
-    "autor": "Jay Dunna ",
-    "titulo": "GTA 6 Chapter 2 COMPLETE WALKTHROUGH (All Missions & Missables)",
-    "video_id": "xU3VMbon1PU",
-    "imagem": "https://i.ytimg.com/vi/xU3VMbon1PU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T08:55:05+00:00",
-  "atualizado": "2026-11-24T08:55:05+00:00",
   "status": "retido"
  },
  {
