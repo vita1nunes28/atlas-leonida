@@ -1,5 +1,731 @@
 [
  {
+  "id": "heist-roubo-a-joalheria",
+  "titulo": "Roubo a Joalheria",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Guia de 10 passos para otimizar o roubo a joalherias, abordando desde a preparação e vigilância até a fuga da polícia.",
+  "resumo_original": "10 Advanced Jewelry Store Heist Tips",
+  "passos": [
+   "Realize a preparação do roubo (Jewel Heist Prep).",
+   "Faça o reconhecimento da loja (Scout the Store).",
+   "Estacione o veículo de fuga no local recomendado.",
+   "Gerencie testemunhas e guardas.",
+   "Execute procedimentos de segurança antes de iniciar o assalto.",
+   "Identifique e acesse os cofres.",
+   "Utilize técnicas eficientes de saque.",
+   "Gerencie o nível de procurado (Police Heat).",
+   "Utilize métodos para limpar o nível de procurado.",
+   "Escolha os melhores pontos para realizar o roubo."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 17000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9OsRCr6Zgdc",
+    "autor": "WantedGator",
+    "titulo": "GTA 6 Money Methods RANKED: ATMs, Jewelry Stores & Banks",
+    "video_id": "9OsRCr6Zgdc",
+    "imagem": "https://i.ytimg.com/vi/9OsRCr6Zgdc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=wXjNQeurE20",
+    "autor": "TheUntouchableWolf",
+    "titulo": "GTA 6 How To Rob A Jewelry Store Ultimate Guide!",
+    "video_id": "wXjNQeurE20",
+    "imagem": "https://i.ytimg.com/vi/wXjNQeurE20/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=10gME4kQYjY",
+    "autor": "No Fast Travel",
+    "titulo": "GTA 6 Robbery Guide: How to Make Money and Get Away Clean",
+    "video_id": "10gME4kQYjY",
+    "imagem": "https://i.ytimg.com/vi/10gME4kQYjY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pqt5g9DgLO4",
+    "autor": "Riot Clipping | GTA 6 News, Clips & Viral Moments",
+    "titulo": "How to Rob a Jewelry Store in GTA 6 (Up to $25K) 💎",
+    "video_id": "pqt5g9DgLO4",
+    "imagem": "https://i.ytimg.com/vi/pqt5g9DgLO4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iiZ2HHcmXfU",
+    "autor": "Sleepy Drago",
+    "titulo": "10 Advanced Jewelry Store Heist Tips GTA 6 Doesn't Tell You",
+    "video_id": "iiZ2HHcmXfU",
+    "imagem": "https://i.ytimg.com/vi/iiZ2HHcmXfU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9hy3t8SBWBo",
+    "autor": "SubscribeForTacos",
+    "titulo": "The PERFECT Heist in GTA 6 (No Cops, No Alarms)",
+    "video_id": "9hy3t8SBWBo",
+    "imagem": "https://i.ytimg.com/vi/9hy3t8SBWBo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=g_Imhh20B6c",
+    "autor": "Hunters CLan",
+    "titulo": "💰 GTA 6: CHUVA DE DINHEIRO! COMO FICAR RICO RÁPIDO NO GTA 6?",
+    "video_id": "g_Imhh20B6c",
+    "imagem": "https://i.ytimg.com/vi/g_Imhh20B6c/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JyD4vZ836GA",
+    "autor": "PixelReveal",
+    "titulo": "The CLEANEST Way to Hit Jewelry Stores in GTA 6 (No Cops)",
+    "video_id": "JyD4vZ836GA",
+    "imagem": "https://i.ytimg.com/vi/JyD4vZ836GA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=arnDiDiU-Oc",
+    "autor": "Grand Gabe",
+    "titulo": "Os MELHORES e os PIORES jeitos de ficar rico no GTA 6",
+    "video_id": "arnDiDiU-Oc",
+    "imagem": "https://i.ytimg.com/vi/arnDiDiU-Oc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T02:58:57+00:00",
+  "atualizado": "2026-12-22T15:29:31+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-bonus-de-posto-de-gasolina",
+  "titulo": "Bônus de Posto de Gasolina",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Utilize o posto do outro lado da rua do Randy para garantir um bônus de rendimento.",
+  "resumo_original": "o posto do outro lado da rua do Randy que garante o bônus",
+  "passos": [
+   "Localize o posto em frente ao Randy",
+   "Realize a interação para ativar o bônus de dinheiro"
+  ],
+  "locais": [
+   {
+    "nome": "Posto de Gasolina do Randy",
+    "onde": "",
+    "detalhe": "Posto localizado do outro lado da rua"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "A localização é vaga e depende de referências internas do jogo não detalhadas visualmente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=arnDiDiU-Oc",
+    "autor": "Grand Gabe",
+    "titulo": "Os MELHORES e os PIORES jeitos de ficar rico no GTA 6",
+    "video_id": "arnDiDiU-Oc",
+    "imagem": "https://i.ytimg.com/vi/arnDiDiU-Oc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T15:29:31+00:00",
+  "atualizado": "2026-12-22T15:29:31+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "heist-explosao-de-caixa-eletronico",
+  "titulo": "Explosão de Caixa Eletrônico",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Utilize bombas adesivas para explodir caixas eletrônicos e acessar o dinheiro.",
+  "resumo_original": "bomba adesiva no caixa eletrônico",
+  "passos": [
+   "Encontre um caixa eletrônico",
+   "Aplique uma bomba adesiva",
+   "Detone o dispositivo para liberar o dinheiro"
+  ],
+  "locais": [
+   {
+    "nome": "Caixa Eletrônico",
+    "onde": "",
+    "detalhe": "Qualquer unidade encontrada no mapa"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O ganho específico não foi detalhado, apenas a mecânica de execução.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=arnDiDiU-Oc",
+    "autor": "Grand Gabe",
+    "titulo": "Os MELHORES e os PIORES jeitos de ficar rico no GTA 6",
+    "video_id": "arnDiDiU-Oc",
+    "imagem": "https://i.ytimg.com/vi/arnDiDiU-Oc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T15:29:31+00:00",
+  "atualizado": "2026-12-22T15:29:31+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-ocelot-bloodless-jugular",
+  "titulo": "Ocelot Bloodless Jugular",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro localizado em uma residência, associado a um easter egg sobre o personagem Niko Bellic.",
+  "resumo_original": "Ocelot Bloodless Jugular localizado em North Belville.",
+  "passos": [
+   "Vá até North Belville na Chastity Ave.",
+   "Localize o carro estacionado na residência.",
+   "Tome cuidado, pois o dono está armado ao tentar roubar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Residência em North Belville",
+    "onde": "Chastity Ave",
+    "detalhe": "O carro fica estacionado no local."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo altamente sensacionalista e especulativo, comum em canais de clickbait sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6LEaIQu4C2s",
+    "autor": "KillãoBR",
+    "titulo": "5 CARROS RAROS DE GRAÇA que o GTA 6 ESCONDE de você! (+ BÔNUS)",
+    "video_id": "6LEaIQu4C2s",
+    "imagem": "https://i.ytimg.com/vi/6LEaIQu4C2s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tIF7jbkfDho",
+    "autor": "Yami Bruno",
+    "titulo": "ONDE ACHAR O CARRO SECRETO DO \"NIKO BELLIC\" NO GTA 6!",
+    "video_id": "tIF7jbkfDho",
+    "imagem": "https://i.ytimg.com/vi/tIF7jbkfDho/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T01:12:28+00:00",
+  "atualizado": "2026-12-22T15:29:26+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "heist-assalto-a-carro-forte",
+  "titulo": "Assalto a Carro-Forte",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Método para roubar veículos de segurança blindados em trânsito.",
+  "resumo_original": "How to rob armored security trucks",
+  "passos": [
+   "Aborde o veículo",
+   "Neutralize a segurança",
+   "Roube o conteúdo interno"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O GTA 6 ainda não foi lançado. O conteúdo é especulativo/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
+    "video_id": "5IAL9lWCN-A",
+    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=InZU-ZhG1Wg",
+    "autor": "Fora Do Lobby",
+    "titulo": "O JEITO MAIS RÁPIDO DE FICAR RICO NO GTA 6 💰",
+    "video_id": "InZU-ZhG1Wg",
+    "imagem": "https://i.ytimg.com/vi/InZU-ZhG1Wg/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Hkq_CukJif4",
+    "autor": "TheThirdMeteorite",
+    "titulo": "You're STILL Robbing Banks WRONG In GTA 6! (Complete Bank Vault Guide)",
+    "video_id": "Hkq_CukJif4",
+    "imagem": "https://i.ytimg.com/vi/Hkq_CukJif4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:57:59+00:00",
+  "atualizado": "2026-12-22T15:29:22+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-assalto-a-banco-completo",
+  "titulo": "Assalto a Banco (Completo)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Guia para maximizar o lucro em assaltos a bancos, coletando itens de cofres, gavetas, notas marcadas e caixas de segurança.",
+  "resumo_original": "Complete guide on maximizing bank robbery payouts, covering safes, teller drawers, marked bills, and safety deposit boxes.",
+  "passos": [
+   "Acesse os fundos do banco e a sala de segurança.",
+   "Colete itens do cofre, gavetas e caixas de segurança.",
+   "Utilize o armazenamento do porta-malas do veículo para loot extra.",
+   "Divida a equipe em dois carros para otimizar a fuga."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 300000,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo trata de mecânicas de assalto no GTA 6, porém, as informações sobre a localização e jogabilidade parecem baseadas em especulações ou simulações, visto que o jogo ainda não foi lançado oficialmente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Hkq_CukJif4",
+    "autor": "TheThirdMeteorite",
+    "titulo": "You're STILL Robbing Banks WRONG In GTA 6! (Complete Bank Vault Guide)",
+    "video_id": "Hkq_CukJif4",
+    "imagem": "https://i.ytimg.com/vi/Hkq_CukJif4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T15:29:22+00:00",
+  "atualizado": "2026-12-22T15:29:22+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "heist-estrategia-de-fuga-com-dois-carros",
+  "titulo": "Estratégia de Fuga com Dois Carros",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Tática para escapar de níveis de procurado de quatro estrelas dividindo a equipe e distraindo a polícia.",
+  "resumo_original": "Getaway strategy using two cars and the 'Distract Law' command to escape a four-star wanted level.",
+  "passos": [
+   "Utilize dois veículos durante a fuga.",
+   "Use o comando 'Distract Law' para desviar a atenção da polícia."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "Conteúdo sobre mecânicas de jogo não lançado oficialmente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Hkq_CukJif4",
+    "autor": "TheThirdMeteorite",
+    "titulo": "You're STILL Robbing Banks WRONG In GTA 6! (Complete Bank Vault Guide)",
+    "video_id": "Hkq_CukJif4",
+    "imagem": "https://i.ytimg.com/vi/Hkq_CukJif4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T15:29:22+00:00",
+  "atualizado": "2026-12-22T15:29:22+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-itens-de-vestuario-escondidos-em-leonida",
+  "titulo": "Itens de Vestuário Escondidos em Leonida",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma lista de 10 itens de vestuário raros, incluindo máscaras, chapéus e acessórios, que não estão disponíveis nas lojas comuns de GTA 6.",
+  "resumo_original": "10 hidden clothing items including rare masks, hats, and accessories not found in regular stores.",
+  "passos": [
+   "Explore localizações secretas pelo mapa de Leonida e Vice City.",
+   "Participe de encontros aleatórios e complete missões secundárias para desbloquear itens exclusivos."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City e Leonida",
+    "onde": "Espalhados pelo mapa",
+    "detalhe": "Localizações não especificadas no vídeo"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é genérico e sensacionalista; não apresenta o método ou a localização exata de nenhum item, funcionando apenas como um teaser para o tema de colecionáveis.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zMYWn9-MI3U",
+    "autor": "TJRH",
+    "titulo": "10 Hidden Clothing Items You Probably Missed in GTA 6!",
+    "video_id": "zMYWn9-MI3U",
+    "imagem": "https://i.ytimg.com/vi/zMYWn9-MI3U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T15:29:17+00:00",
+  "atualizado": "2026-12-22T15:29:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-conteiner-secreto-com-armas-em-ambrosia",
+  "titulo": "Contêiner secreto com armas em Ambrosia",
+  "categoria": "gun",
+  "regiao": "Ambrosia",
+  "resumo": "Existe um contêiner localizado na região de Ambrosia que contém armas gratuitas para coleta.",
+  "resumo_original": "Secret container filled with weapons in Ambrosia.",
+  "passos": [
+   "Vá até a área destacada no mapa, na região de Ambrosia."
+  ],
+  "locais": [
+   {
+    "nome": "Ambrosia",
+    "onde": "Região central indicada no mapa",
+    "detalhe": "Procure por um contêiner no local marcado."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait promocional. Não há imagens de gameplay comprovando a existência do contêiner ou o conteúdo exato dentro dele.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3ULED4jOAzw",
+    "autor": "ArmoryAceGaming",
+    "titulo": "FREE Guns & Weapons in GTA 6! (Secret Location)",
+    "video_id": "3ULED4jOAzw",
+    "imagem": "https://i.ytimg.com/vi/3ULED4jOAzw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T15:29:13+00:00",
+  "atualizado": "2026-12-22T15:29:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-lancador-de-foguetes-gun-nut",
+  "titulo": "Lançador de Foguetes (Gun NUT)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma pesada encontrada no esconderijo da Black Eagle.",
+  "resumo_original": "LANZACOHETES H-AT.",
+  "passos": [
+   "Vá até o armazém da Black Eagle.",
+   "Obtenha o código de acesso para a sala secreta.",
+   "Abra o cofre e procure atrás das caixas."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém Black Eagle",
+    "onde": "Condado de Leonardi (conforme imagem)",
+    "detalhe": "Dentro da sala secreta do armazém."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo usa Clickbait. O jogo GTA 6 ainda não está disponível para o público.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VpoJELcX5_E",
+    "autor": "Aiming4Gaming",
+    "titulo": "13 Secret Weapon Locations You NEED To Find In GTA 6!",
+    "video_id": "VpoJELcX5_E",
+    "imagem": "https://i.ytimg.com/vi/VpoJELcX5_E/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FDWazRi1s_A",
+    "autor": "JZ3REP",
+    "titulo": "UBICACIÓN de 3 ARMAS OCULTAS en GTA 6 | DONDE CONSEGUIR ARMAS LEGENDARIAS GUIA PASO A PASO",
+    "video_id": "FDWazRi1s_A",
+    "imagem": "https://i.ytimg.com/vi/FDWazRi1s_A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-03T01:54:33+00:00",
+  "atualizado": "2026-12-22T15:29:10+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-kalinga-50-importada-variante-unica",
+  "titulo": "Kalinga 50 Importada (Variante Única)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma variante única da arma Kalinga 50 escondida no armazém da Black Eagle.",
+  "resumo_original": "Kalinga 50 IMPORTADA DE BLACK EAGLE (VARIANTE ÚNICA).",
+  "passos": [
+   "Vá até o armazém da Black Eagle.",
+   "Obtenha o código de acesso para a sala secreta.",
+   "Abra o cofre e procure atrás das caixas para encontrar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém Black Eagle",
+    "onde": "Condado de Leonardi (conforme imagem)",
+    "detalhe": "Dentro da sala secreta do armazém."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo apresenta um conteúdo sobre um jogo que ainda não foi lançado. Trata-se provavelmente de um vídeo de desinformação, 'clickbait' ou 'mod' de GTA V se passando por GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FDWazRi1s_A",
+    "autor": "JZ3REP",
+    "titulo": "UBICACIÓN de 3 ARMAS OCULTAS en GTA 6 | DONDE CONSEGUIR ARMAS LEGENDARIAS GUIA PASO A PASO",
+    "video_id": "FDWazRi1s_A",
+    "imagem": "https://i.ytimg.com/vi/FDWazRi1s_A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T15:29:10+00:00",
+  "atualizado": "2026-12-22T15:29:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-rifle-m306-tmr-importado",
+  "titulo": "Rifle M306 TMR Importado",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Rifle equipado com silenciador e mira telescópica, disponível no armazém da Black Eagle.",
+  "resumo_original": "RIFLE M306 TMR IMPORTADO DE BLACK EAGLE CON SILENCIADOR Y MIRA TELESCÓPICA.",
+  "passos": [
+   "Vá até o armazém da Black Eagle.",
+   "Obtenha o código de acesso para a sala secreta.",
+   "Abra o cofre e procure atrás das caixas."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém Black Eagle",
+    "onde": "Condado de Leonardi (conforme imagem)",
+    "detalhe": "Dentro da sala secreta do armazém."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é suspeito, pois o jogo ainda não foi lançado. Provável uso de 'clickbait' usando o nome do GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FDWazRi1s_A",
+    "autor": "JZ3REP",
+    "titulo": "UBICACIÓN de 3 ARMAS OCULTAS en GTA 6 | DONDE CONSEGUIR ARMAS LEGENDARIAS GUIA PASO A PASO",
+    "video_id": "FDWazRi1s_A",
+    "imagem": "https://i.ytimg.com/vi/FDWazRi1s_A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T15:29:10+00:00",
+  "atualizado": "2026-12-22T15:29:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-localizacao-da-arma-no-prologo-de-lucia",
+  "titulo": "Localização da arma no prólogo de Lucia",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Identificação da posição de uma arma disponível durante a missão de prólogo da personagem Lucia.",
+  "resumo_original": "GTA 6 Lucia's prologue Weapon location",
+  "passos": [
+   "Inicie a missão do prólogo com Lucia.",
+   "Observe a localização indicada no vídeo para encontrar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Prólogo de Lucia",
+    "onde": "Cenário do prólogo",
+    "detalhe": "Local exato conforme exibido no conteúdo visual"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jQ-oMQE2FC0",
+    "autor": "EchoX",
+    "titulo": "GTA 6 Lucia's prologue Weapon location #gta6 #gta #shorts",
+    "video_id": "jQ-oMQE2FC0",
+    "imagem": "https://i.ytimg.com/vi/jQ-oMQE2FC0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T15:29:03+00:00",
+  "atualizado": "2026-12-22T15:29:03+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-turnt-nipper-arma-lendaria",
+  "titulo": "Turnt Nipper (Arma Lendária)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Localização de uma suposta arma lendária chamada Turnt Nipper que aparece pendurada em uma árvore presa a um paramotor.",
+  "resumo_original": "Location of a supposed legendary weapon called Turnt Nipper that appears hanging in a tree attached to a paramotor.",
+  "passos": [
+   "Localize o paramotor preso nos galhos de uma árvore conforme mostrado na imagem.",
+   "Aproxime-se do equipamento para coletar a Turnt Nipper."
+  ],
+  "locais": [
+   {
+    "nome": "Árvore com Paramotor",
+    "onde": "Não especificado",
+    "detalhe": "A arma está suspensa em uma estrutura de paramotor presa no topo de uma árvore."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é vago, não fornece coordenadas no mapa e o conteúdo apresenta características de 'clickbait', comum em vídeos de especulação sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MhSn0Xvi5tA",
+    "autor": "GTAnt ",
+    "titulo": "GTA 6 - TURNT NIPPER (Legendary Weapon) Location",
+    "video_id": "MhSn0Xvi5tA",
+    "imagem": "https://i.ytimg.com/vi/MhSn0Xvi5tA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T15:28:58+00:00",
+  "atualizado": "2026-12-22T15:28:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-veiculos-lendarios",
+  "titulo": "Veículos Lendários",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo de especulação sobre supostos veículos lendários gratuitos no GTA 6, sem apresentar detalhes concretos ou localizações.",
+  "resumo_original": "5 Best Legendary Vehicles in GTA 6",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é puramente especulativo e clickbait, apresentando imagens genéricas de veículos com etiquetas de 'grátis' sem qualquer comprovação no jogo real ou informações oficiais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4wcX8obMG9k",
+    "autor": "Hazard",
+    "titulo": "5 Best Legendary Vehicles in GTA 6",
+    "video_id": "4wcX8obMG9k",
+    "imagem": "https://i.ytimg.com/vi/4wcX8obMG9k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T15:28:52+00:00",
+  "atualizado": "2026-12-22T15:28:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-tempesta-special-edition",
+  "titulo": "Pegassi Tempesta Special Edition",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão especial do Pegassi Tempesta com modificações off-road, incluindo widebody e kit de elevação.",
+  "resumo_original": "GTA 6's Pegassi Tempesta Special Edition with Offroad Widebody Kit, Lift Kit and more.",
+  "passos": [
+   "Obtenha o veículo Pegassi Tempesta.",
+   "Realize a personalização com o kit widebody off-road e o kit de elevação."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza clickbait e clipes de jogos como Forza Horizon 5 para simular conteúdo de GTA 6, que ainda não foi lançado. Não há confirmação de que este veículo ou customização existam no jogo real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nW5k4fuTIvo",
+    "autor": "AR12Gaming",
+    "titulo": "Only 6% of GTA 6 Players Have This Rare Car!!",
+    "video_id": "nW5k4fuTIvo",
+    "imagem": "https://i.ytimg.com/vi/nW5k4fuTIvo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T15:28:48+00:00",
+  "atualizado": "2026-12-22T15:28:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartas-colecionaveis-los-santos-pounders-vice-city-club-de-futbol-e-delight-",
+  "titulo": "Cartas Colecionáveis (Los Santos Pounders, Vice City Club de Fútbol e Delight Dancers)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localizações de 5 cartas colecionáveis espalhadas pelo estado de Leonida.",
+  "resumo_original": "Locations of 5 collectible cards found across Leonida.",
+  "passos": [
+   "Siga o guia de vídeo para encontrar as localizações das cartas.",
+   "Explore as áreas mencionadas para expandir sua coleção."
+  ],
+  "locais": [
+   {
+    "nome": "Leonida",
+    "onde": "Estado de Leonida",
+    "detalhe": "Locais variados para cartas como Los Santos Pounders, Vice City Club de Fútbol e Delight Dancers."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo menciona cartas colecionáveis em um contexto de GTA 6, mas o jogo ainda não foi lançado. As imagens do vídeo parecem ser montagens ou mods, e as informações não podem ser verificadas com o produto oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HxhOQOR57xM",
+    "autor": "Mø",
+    "titulo": "5 Hidden Collectible Card Locations in GTA 6 (delights and more)",
+    "video_id": "HxhOQOR57xM",
+    "imagem": "https://i.ytimg.com/vi/HxhOQOR57xM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T15:28:43+00:00",
+  "atualizado": "2026-12-22T15:28:43+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-conta-poupanca-familia-buckme",
   "titulo": "Conta Poupança Família BuckMe",
   "categoria": "farm",
@@ -1422,102 +2148,6 @@
   "criado": "2026-12-22T00:33:51+00:00",
   "atualizado": "2026-12-22T00:33:51+00:00",
   "status": "retido"
- },
- {
-  "id": "heist-roubo-a-joalheria",
-  "titulo": "Roubo a Joalheria",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Guia de 10 passos para otimizar o roubo a joalherias, abordando desde a preparação e vigilância até a fuga da polícia.",
-  "resumo_original": "10 Advanced Jewelry Store Heist Tips",
-  "passos": [
-   "Realize a preparação do roubo (Jewel Heist Prep).",
-   "Faça o reconhecimento da loja (Scout the Store).",
-   "Estacione o veículo de fuga no local recomendado.",
-   "Gerencie testemunhas e guardas.",
-   "Execute procedimentos de segurança antes de iniciar o assalto.",
-   "Identifique e acesse os cofres.",
-   "Utilize técnicas eficientes de saque.",
-   "Gerencie o nível de procurado (Police Heat).",
-   "Utilize métodos para limpar o nível de procurado.",
-   "Escolha os melhores pontos para realizar o roubo."
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 17000,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=9OsRCr6Zgdc",
-    "autor": "WantedGator",
-    "titulo": "GTA 6 Money Methods RANKED: ATMs, Jewelry Stores & Banks",
-    "video_id": "9OsRCr6Zgdc",
-    "imagem": "https://i.ytimg.com/vi/9OsRCr6Zgdc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=wXjNQeurE20",
-    "autor": "TheUntouchableWolf",
-    "titulo": "GTA 6 How To Rob A Jewelry Store Ultimate Guide!",
-    "video_id": "wXjNQeurE20",
-    "imagem": "https://i.ytimg.com/vi/wXjNQeurE20/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=10gME4kQYjY",
-    "autor": "No Fast Travel",
-    "titulo": "GTA 6 Robbery Guide: How to Make Money and Get Away Clean",
-    "video_id": "10gME4kQYjY",
-    "imagem": "https://i.ytimg.com/vi/10gME4kQYjY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pqt5g9DgLO4",
-    "autor": "Riot Clipping | GTA 6 News, Clips & Viral Moments",
-    "titulo": "How to Rob a Jewelry Store in GTA 6 (Up to $25K) 💎",
-    "video_id": "pqt5g9DgLO4",
-    "imagem": "https://i.ytimg.com/vi/pqt5g9DgLO4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=iiZ2HHcmXfU",
-    "autor": "Sleepy Drago",
-    "titulo": "10 Advanced Jewelry Store Heist Tips GTA 6 Doesn't Tell You",
-    "video_id": "iiZ2HHcmXfU",
-    "imagem": "https://i.ytimg.com/vi/iiZ2HHcmXfU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=9hy3t8SBWBo",
-    "autor": "SubscribeForTacos",
-    "titulo": "The PERFECT Heist in GTA 6 (No Cops, No Alarms)",
-    "video_id": "9hy3t8SBWBo",
-    "imagem": "https://i.ytimg.com/vi/9hy3t8SBWBo/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=g_Imhh20B6c",
-    "autor": "Hunters CLan",
-    "titulo": "💰 GTA 6: CHUVA DE DINHEIRO! COMO FICAR RICO RÁPIDO NO GTA 6?",
-    "video_id": "g_Imhh20B6c",
-    "imagem": "https://i.ytimg.com/vi/g_Imhh20B6c/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=JyD4vZ836GA",
-    "autor": "PixelReveal",
-    "titulo": "The CLEANEST Way to Hit Jewelry Stores in GTA 6 (No Cops)",
-    "video_id": "JyD4vZ836GA",
-    "imagem": "https://i.ytimg.com/vi/JyD4vZ836GA/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T02:58:57+00:00",
-  "atualizado": "2026-12-22T00:33:47+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-esconderijo-de-loot-secreto",
@@ -39631,43 +40261,6 @@
   "status": "retido"
  },
  {
-  "id": "car-ocelot-bloodless-jugular",
-  "titulo": "Ocelot Bloodless Jugular",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo localizado no campus universitário ao norte de Belville.",
-  "resumo_original": "Ocelot Bloodless Jugular (Norte de Belville • Campus Cellerica)",
-  "passos": [
-   "Vá até o Campus Cellerica ao norte de Belville"
-  ],
-  "locais": [
-   {
-    "nome": "Campus Cellerica",
-    "onde": "Norte de Belville",
-    "detalhe": "Local onde o carro está escondido"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo altamente sensacionalista e especulativo, comum em canais de clickbait sobre GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=6LEaIQu4C2s",
-    "autor": "KillãoBR",
-    "titulo": "5 CARROS RAROS DE GRAÇA que o GTA 6 ESCONDE de você! (+ BÔNUS)",
-    "video_id": "6LEaIQu4C2s",
-    "imagem": "https://i.ytimg.com/vi/6LEaIQu4C2s/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-10T01:12:28+00:00",
-  "atualizado": "2026-12-10T01:12:28+00:00",
-  "status": "retido"
- },
- {
   "id": "car-pegassi-gold-rope-infernus",
   "titulo": "Pegassi Gold Rope Infernus",
   "categoria": "car",
@@ -41404,55 +41997,6 @@
   "criado": "2026-12-09T09:46:24+00:00",
   "atualizado": "2026-12-09T09:46:24+00:00",
   "status": "retido"
- },
- {
-  "id": "heist-assalto-a-carro-forte",
-  "titulo": "Assalto a Carro-Forte",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Método para roubar veículos de segurança blindados em trânsito.",
-  "resumo_original": "How to rob armored security trucks",
-  "passos": [
-   "Aborde o veículo",
-   "Neutralize a segurança",
-   "Roube o conteúdo interno"
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "Curto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O GTA 6 ainda não foi lançado. O conteúdo é especulativo/clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
-    "video_id": "5IAL9lWCN-A",
-    "imagem": "https://i.ytimg.com/vi/5IAL9lWCN-A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=InZU-ZhG1Wg",
-    "autor": "Fora Do Lobby",
-    "titulo": "O JEITO MAIS RÁPIDO DE FICAR RICO NO GTA 6 💰",
-    "video_id": "InZU-ZhG1Wg",
-    "imagem": "https://i.ytimg.com/vi/InZU-ZhG1Wg/hqdefault.jpg"
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-29T04:57:59+00:00",
-  "atualizado": "2026-12-09T05:20:37+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-declasse-vamos-1974",
@@ -57192,44 +57736,6 @@
   "spoiler": false,
   "confianca": "baixa",
   "alerta": "O vídeo usa Clickbait (GTA 6 ainda não foi lançado). As imagens e locais mostrados podem ser montagens ou mods de GTA V.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=VpoJELcX5_E",
-    "autor": "Aiming4Gaming",
-    "titulo": "13 Secret Weapon Locations You NEED To Find In GTA 6!",
-    "video_id": "VpoJELcX5_E",
-    "imagem": "https://i.ytimg.com/vi/VpoJELcX5_E/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-03T01:54:33+00:00",
-  "atualizado": "2026-12-03T01:54:33+00:00",
-  "status": "retido"
- },
- {
-  "id": "gun-lancador-de-foguetes-gun-nut",
-  "titulo": "Lançador de Foguetes (Gun NUT)",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Lançador de granadas/foguetes obtido via interação com Gun NUT SMS.",
-  "resumo_original": "Rocket launcher obtained through Gun NUT SMS interaction.",
-  "passos": [
-   "Verifique as mensagens SMS recebidas do Gun NUT.",
-   "Siga o local indicado no vídeo."
-  ],
-  "locais": [
-   {
-    "nome": "Local não especificado no texto",
-    "onde": "Mapa de Leonida",
-    "detalhe": "Consulte o timestamp 0:44."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo usa Clickbait. O jogo GTA 6 ainda não está disponível para o público.",
   "fontes": [
    {
     "tipo": "YouTube",
