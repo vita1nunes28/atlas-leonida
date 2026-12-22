@@ -1,5 +1,752 @@
 [
  {
+  "id": "farm-conta-poupanca-familia-buckme",
+  "titulo": "Conta Poupança Família BuckMe",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Deposite dinheiro na conta poupança da família para Tomás para desbloquear finais e epílogos positivos.",
+  "resumo_original": "Money deposited into the family savings account for Tomás affects the epilogue.",
+  "passos": [
+   "Acumule dinheiro durante o jogo",
+   "Deposite o valor na conta poupança BuckMe",
+   "Tente atingir a meta de $2.000.000 antes das missões finais"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "Ao longo do jogo",
+  "ganho": 2000000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Endings in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-22T04:41:16+00:00",
+  "atualizado": "2026-12-22T04:41:16+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-esconderijo-no-bunker-de-grassrivers",
+  "titulo": "Esconderijo no Bunker de Grassrivers",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Única forma conhecida de escapar de um Nível de Procurado de 6 estrelas, onde a fuga é impossível.",
+  "resumo_original": "Despite the information shown on the pop-up, it is possible to escape a 6-star wanted level, by going to and entering an underground bunker in Grassrivers Big Pine Coastal Forest Preservation.",
+  "passos": [
+   "Alcance 6 estrelas de procurado",
+   "Vá até a área de preservação Big Pine Coastal em Grassrivers",
+   "Procure por uma porta escondida",
+   "Entre na porta para acessar o bunker subterrâneo e aguarde a busca ser encerrada"
+  ],
+  "locais": [
+   {
+    "nome": "Bunker Subterrâneo",
+    "onde": "Big Pine Coastal Forest Preservation, Grassrivers",
+    "detalhe": "Acesso via porta escondida"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Wanted_Level_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Wanted Level in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-13T05:56:54+00:00",
+  "atualizado": "2026-12-22T04:41:13+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-farm-de-dinheiro-em-bell-point",
+  "titulo": "Farm de dinheiro em Bell Point",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para farmar dinheiro rapidamente utilizando um glitch na região de Bell Point.",
+  "resumo_original": "Glitch 1: Farm em Bell Point",
+  "passos": [
+   "Vá até a localização de Bell Point indicada no vídeo",
+   "Execute o procedimento de farm descrito"
+  ],
+  "locais": [
+   {
+    "nome": "Bell Point",
+    "onde": "Região de Bell Point",
+    "detalhe": "Localização do farm"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui título sensacionalista sobre GTA 6 (jogo ainda não lançado), indicando possível clickbait ou conteúdo sobre outro título da franquia.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cFOEuoaprlM",
+    "autor": "Bosco Play",
+    "titulo": "3 GLITCHES de DINHEIRO INFINITO que AINDA FUNCIONAM no GTA 6",
+    "video_id": "cFOEuoaprlM",
+    "imagem": "https://i.ytimg.com/vi/cFOEuoaprlM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T04:41:10+00:00",
+  "atualizado": "2026-12-22T04:41:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-da-escada-do-yasmani",
+  "titulo": "Glitch da Escada do Yasmani",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Glitch de bolsa infinita utilizando o posicionamento em uma escada, com alerta sobre limite de valor para evitar reset.",
+  "resumo_original": "Glitch 2: Escada do Yasmani (bolsa infinita)",
+  "passos": [
+   "Localize a escada do Yasmani",
+   "Posicione o personagem conforme indicado",
+   "Gerencie o limite seguro de valor por bolsa para evitar reset"
+  ],
+  "locais": [
+   {
+    "nome": "Escada do Yasmani",
+    "onde": "Desconhecido",
+    "detalhe": "Local do glitch"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui título sensacionalista sobre GTA 6 (jogo ainda não lançado), indicando possível clickbait ou conteúdo sobre outro título da franquia.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cFOEuoaprlM",
+    "autor": "Bosco Play",
+    "titulo": "3 GLITCHES de DINHEIRO INFINITO que AINDA FUNCIONAM no GTA 6",
+    "video_id": "cFOEuoaprlM",
+    "imagem": "https://i.ytimg.com/vi/cFOEuoaprlM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T04:41:10+00:00",
+  "atualizado": "2026-12-22T04:41:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-imortalidade",
+  "titulo": "Glitch de Imortalidade",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Glitch que permite ao jogador alcançar um estado de imortalidade no jogo.",
+  "resumo_original": "Glitch 3: Imortalidade",
+  "passos": [
+   "Siga o procedimento de imortalidade demonstrado no vídeo"
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui título sensacionalista sobre GTA 6 (jogo ainda não lançado), indicando possível clickbait ou conteúdo sobre outro título da franquia.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cFOEuoaprlM",
+    "autor": "Bosco Play",
+    "titulo": "3 GLITCHES de DINHEIRO INFINITO que AINDA FUNCIONAM no GTA 6",
+    "video_id": "cFOEuoaprlM",
+    "imagem": "https://i.ytimg.com/vi/cFOEuoaprlM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T04:41:10+00:00",
+  "atualizado": "2026-12-22T04:41:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-locais-de-saque-secretos-sem-combate",
+  "titulo": "Locais de Saque Secretos sem Combate",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Três locais de pilhagem no mapa de GTA 6 onde é possível coletar itens sem enfrentar inimigos.",
+  "resumo_original": "3 SECRET Loot Spots in GTA 6 WITHOUT Fighting ANYONE!",
+  "passos": [
+   "Explore os locais indicados no vídeo para coletar espólios sem ser atacado."
+  ],
+  "locais": [
+   {
+    "nome": "Local de Saque 1",
+    "onde": "",
+    "detalhe": ""
+   },
+   {
+    "nome": "Local de Saque 2",
+    "onde": "",
+    "detalhe": ""
+   },
+   {
+    "nome": "Local de Saque 3",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma peça de clickbait que não mostra a localização real ou o método de obtenção dos itens no conteúdo fornecido.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kQ6WcoQnzN8",
+    "autor": "SKEEBO",
+    "titulo": "3 SECRET Loot Spots in GTA 6 WITHOUT Fighting ANYONE!",
+    "video_id": "kQ6WcoQnzN8",
+    "imagem": "https://i.ytimg.com/vi/kQ6WcoQnzN8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T04:41:06+00:00",
+  "atualizado": "2026-12-22T04:41:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-internal-affairs-ff-sr",
+  "titulo": "Internal Affairs FF-SR",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Rifle de precisão de combate silenciado com 10 tiros, considerado um dos melhores do jogo.",
+  "resumo_original": "Internal Affairs FF-SR, a silenced combat sniper rifle with 10 rounds.",
+  "passos": [
+   "Vá até o topo do estacionamento em Washington Beach durante a noite.",
+   "Assista à cena do tiro de sniper contra um conversível azul.",
+   "Vá para os condomínios em Crimson Palms.",
+   "Use o elevador e as escadas para subir até o telhado com luzes vermelhas para coletar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Estacionamento de Washington Beach",
+    "onde": "Vice City",
+    "detalhe": "Topo do edifício, durante a noite"
+   },
+   {
+    "nome": "Condomínios em Crimson Palms",
+    "onde": "Vice City",
+    "detalhe": "Telhado iluminado por luzes vermelhas"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Noite",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo e o texto descrevem um conteúdo de GTA 6 que ainda não foi confirmado ou lançado oficialmente. A fonte parece ser clickbait sobre rumores ou mods.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tbscfE5hCMU",
+    "autor": "CovertMF",
+    "titulo": "GTA 6 - HIDDEN Legendary Sniper Locations! (UFO Assassin Easter Egg)",
+    "video_id": "tbscfE5hCMU",
+    "imagem": "https://i.ytimg.com/vi/tbscfE5hCMU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+    "autor": "KhrazeGaming",
+    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
+    "video_id": "2px8YpdTxzI",
+    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
+    "video_id": "jUkemUjH-08",
+    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PPeVzKmX_ws",
+    "autor": "VI City Hub",
+    "titulo": "4 Secret Weapon Locations in GTA 6",
+    "video_id": "PPeVzKmX_ws",
+    "imagem": "https://i.ytimg.com/vi/PPeVzKmX_ws/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TiUPfp10yYs",
+    "autor": "Wasted Five Stars",
+    "titulo": "GTA 6 silenced weapons: 5 secret locations (gold rifle, M306, sniper) #shorts",
+    "video_id": "TiUPfp10yYs",
+    "imagem": "https://i.ytimg.com/vi/TiUPfp10yYs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5Tua34YoWs0",
+    "autor": "GTA 6 Radar",
+    "titulo": "GTA 6 BEST Secret Silenced Sniper! Internal Affairs FF SR Location 🎯🤫 #gta6 #gta6radared",
+    "video_id": "5Tua34YoWs0",
+    "imagem": "https://i.ytimg.com/vi/5Tua34YoWs0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-01T21:49:57+00:00",
+  "atualizado": "2026-12-22T04:41:02+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-faca-lendaria",
+  "titulo": "Faca Lendária",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma arma branca rara localizada dentro de uma carcaça de tanque abandonada na costa.",
+  "resumo_original": "Found a SECRET Legendary Knife in GTA 6! 🔪",
+  "passos": [
+   "Vá até a região de North Mariana, nas proximidades de Tola Bay.",
+   "Procure por um tanque destruído na orla da praia.",
+   "Entre no tanque para encontrar a faca."
+  ],
+  "locais": [
+   {
+    "nome": "Tanque abandonado",
+    "onde": "North Mariana, próximo a Tola Bay",
+    "detalhe": "Localizado na faixa de areia da praia."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte não apresenta imagens do jogo ou prova concreta da localização; a existência do item e da região mencionada não foram confirmadas oficialmente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=74c872Njsws",
+    "autor": "Arceus plays",
+    "titulo": "Don’t ignore this secret Weapon Location in GTA 6",
+    "video_id": "74c872Njsws",
+    "imagem": "https://i.ytimg.com/vi/74c872Njsws/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T04:40:58+00:00",
+  "atualizado": "2026-12-22T04:40:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-altn-keles-golden-ak",
+  "titulo": "Altın Keleş (Golden AK)",
+  "categoria": "gun",
+  "regiao": "Leonida Keys",
+  "resumo": "Uma variante dourada permanente do fuzil AK disponível no depósito do cartel.",
+  "resumo_original": "Altın Keleş: Bobcat Key - Palmer Fishing Deposu",
+  "passos": [
+   "Vá até o depósito de pesca Palmer em Bobcat Key.",
+   "Entre pelo vão sob a cerca oeste.",
+   "Elimine os guardas usando o rifle de precisão encontrado próximo às caixas.",
+   "Suba até o andar superior do prédio norte e abra a bolsa no parapeito da janela."
+  ],
+  "locais": [
+   {
+    "nome": "Depósito de Pesca Palmer",
+    "onde": "Bobcat Key",
+    "detalhe": "Prédio norte, andar superior, próximo à janela."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "5-10 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado. Estas informações são especulativas e baseadas em rumores ou mods presentes no vídeo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=aZdBT7aJL-k",
+    "autor": "GTA Bölgesi",
+    "titulo": "GTA 6'da 3 Bedava Altın Silah ve Kasa Şifresi #gta6 #shorts",
+    "video_id": "aZdBT7aJL-k",
+    "imagem": "https://i.ytimg.com/vi/aZdBT7aJL-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T04:40:54+00:00",
+  "atualizado": "2026-12-22T04:40:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-vf-g1-com-silenciador-la-polilla-negra",
+  "titulo": "VF-G1 com Silenciador (La Polilla Negra)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola personalizada com silenciador, obtida em uma casa de cartel.",
+  "resumo_original": "Susturuculu La Polilla Negra VF-G1: Watson Bay - Kartel Evi",
+  "passos": [
+   "Vá até a casa do cartel em Watson Bay.",
+   "Pule a cerca de lona azul.",
+   "Suba as escadas externas e pegue a arma na bolsa abaixo da janela."
+  ],
+  "locais": [
+   {
+    "nome": "Casa do Cartel",
+    "onde": "Watson Bay",
+    "detalhe": "Escadas externas, sob a janela."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "3 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado. Estas informações são especulativas e baseadas em rumores ou mods presentes no vídeo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=aZdBT7aJL-k",
+    "autor": "GTA Bölgesi",
+    "titulo": "GTA 6'da 3 Bedava Altın Silah ve Kasa Şifresi #gta6 #shorts",
+    "video_id": "aZdBT7aJL-k",
+    "imagem": "https://i.ytimg.com/vi/aZdBT7aJL-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T04:40:54+00:00",
+  "atualizado": "2026-12-22T04:40:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-guardian-es18",
+  "titulo": "Guardian ES18",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Espingarda automática (tripla) encontrada no estaleiro dos irmãos Guardia.",
+  "resumo_original": "Üçlü Atan Guardian ES18: Little Cuba - Saber Shipping Yard",
+  "passos": [
+   "Vá ao pátio de navegação Saber em Little Cuba (requer progresso na história).",
+   "Entre sem disparar o alarme.",
+   "Procure a bolsa localizada ao lado do colete à prova de balas no depósito."
+  ],
+  "locais": [
+   {
+    "nome": "Pátio de Navegação Saber",
+    "onde": "Little Cuba",
+    "detalhe": "Dentro do depósito, ao lado do colete."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "5 minutos",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado. Estas informações são especulativas e baseadas em rumores ou mods presentes no vídeo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=aZdBT7aJL-k",
+    "autor": "GTA Bölgesi",
+    "titulo": "GTA 6'da 3 Bedava Altın Silah ve Kasa Şifresi #gta6 #shorts",
+    "video_id": "aZdBT7aJL-k",
+    "imagem": "https://i.ytimg.com/vi/aZdBT7aJL-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T04:40:54+00:00",
+  "atualizado": "2026-12-22T04:40:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-senha-de-cofre-bonus",
+  "titulo": "Senha de Cofre (Bonus)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Código universal para abrir cofres sem precisar buscar pistas.",
+  "resumo_original": "Bonus Kasa Şifresi: 8046",
+  "passos": [
+   "Insira o código '8046' diretamente no teclado do cofre."
+  ],
+  "locais": [
+   {
+    "nome": "Cofres genéricos",
+    "onde": "Qualquer instalação com cofre",
+    "detalhe": "Código 8046."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado. Estas informações são especulativas e baseadas em rumores ou mods presentes no vídeo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=aZdBT7aJL-k",
+    "autor": "GTA Bölgesi",
+    "titulo": "GTA 6'da 3 Bedava Altın Silah ve Kasa Şifresi #gta6 #shorts",
+    "video_id": "aZdBT7aJL-k",
+    "imagem": "https://i.ytimg.com/vi/aZdBT7aJL-k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T04:40:54+00:00",
+  "atualizado": "2026-12-22T04:40:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-caracara",
+  "titulo": "Caracara",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Uma variante de alta performance do Caracara localizada em Port Gellhorn.",
+  "resumo_original": "Grab the Caracara in Port Gellhorn.",
+  "passos": [
+   "Vá até Port Gellhorn e procure pela variante especial do veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de rede social que não apresenta provas reais de gameplay de GTA 6. A autenticidade das localizações é duvidosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=O59FLG_qVGc",
+    "autor": "Cerkons",
+    "titulo": "GTA 6 Rare Car Locations: 5 Secret Elite Variants! #gta6",
+    "video_id": "O59FLG_qVGc",
+    "imagem": "https://i.ytimg.com/vi/O59FLG_qVGc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T04:40:48+00:00",
+  "atualizado": "2026-12-22T04:40:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-so-salty-comet-s2",
+  "titulo": "So Salty Comet S2",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Variante rara 'So Salty' do Comet S2 encontrada em uma garagem.",
+  "resumo_original": "the So Salty Comet S2 in a Waning Sands garage.",
+  "passos": [
+   "Explore garagens na região de Waning Sands para encontrar este veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem em Waning Sands",
+    "onde": "Waning Sands",
+    "detalhe": "Dentro de uma garagem."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem prova visual confirmada no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=O59FLG_qVGc",
+    "autor": "Cerkons",
+    "titulo": "GTA 6 Rare Car Locations: 5 Secret Elite Variants! #gta6",
+    "video_id": "O59FLG_qVGc",
+    "imagem": "https://i.ytimg.com/vi/O59FLG_qVGc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T04:40:48+00:00",
+  "atualizado": "2026-12-22T04:40:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-speed-demon-karin-sultan",
+  "titulo": "Speed Demon Karin Sultan",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão 'Speed Demon' do Karin Sultan localizada em Rialto Islands.",
+  "resumo_original": "the Speed Demon Karin Sultan... on Rialto Islands.",
+  "passos": [
+   "Vá até Rialto Islands para localizar este carro."
+  ],
+  "locais": [
+   {
+    "nome": "Rialto Islands",
+    "onde": "Rialto Islands",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem prova visual confirmada no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=O59FLG_qVGc",
+    "autor": "Cerkons",
+    "titulo": "GTA 6 Rare Car Locations: 5 Secret Elite Variants! #gta6",
+    "video_id": "O59FLG_qVGc",
+    "imagem": "https://i.ytimg.com/vi/O59FLG_qVGc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T04:40:48+00:00",
+  "atualizado": "2026-12-22T04:40:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-comet-88",
+  "titulo": "Comet 88",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Variante rosa do Comet 88 encontrada em Rialto Islands.",
+  "resumo_original": "the pink Comet 88 on Rialto Islands.",
+  "passos": [
+   "Busque pelo Comet 88 de cor rosa na área de Rialto Islands."
+  ],
+  "locais": [
+   {
+    "nome": "Rialto Islands",
+    "onde": "Rialto Islands",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sem prova visual confirmada no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=O59FLG_qVGc",
+    "autor": "Cerkons",
+    "titulo": "GTA 6 Rare Car Locations: 5 Secret Elite Variants! #gta6",
+    "video_id": "O59FLG_qVGc",
+    "imagem": "https://i.ytimg.com/vi/O59FLG_qVGc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T04:40:48+00:00",
+  "atualizado": "2026-12-22T04:40:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-coquette-d10",
+  "titulo": "Coquette D10",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Variante preta 'blacked-out' do Coquette D10 encontrada em uma mansão.",
+  "resumo_original": "blacked-out Coquette D10 at a Starfish Island mansion.",
+  "passos": [
+   "Localize a mansão em Starfish Island e procure pelo veículo estacionado."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Starfish Island",
+    "onde": "Starfish Island",
+    "detalhe": "Estacionado na propriedade."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A imagem sugere o veículo, mas o conteúdo é tratado como rumor/clickbait de redes sociais.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=O59FLG_qVGc",
+    "autor": "Cerkons",
+    "titulo": "GTA 6 Rare Car Locations: 5 Secret Elite Variants! #gta6",
+    "video_id": "O59FLG_qVGc",
+    "imagem": "https://i.ytimg.com/vi/O59FLG_qVGc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-22T04:40:48+00:00",
+  "atualizado": "2026-12-22T04:40:48+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-cartas-right-wing-america-s-hero",
+  "titulo": "Colecionáveis: Cartas Right Wing: America's Hero",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Conjunto de 36 cartas colecionáveis espalhadas por Leonida. Podem ser guardadas no esconderijo ou vendidas em casas de penhores.",
+  "resumo_original": "Find all 36 Right Wing: America's Hero Collectible Cards in Grand Theft Auto VI and complete the set.",
+  "passos": [
+   "Explore o estado de Leonida para encontrar as 36 cartas que compõem este set específico.",
+   "Guarde as cartas no seu esconderijo ou leve-as a uma casa de penhores (Pawn Shop).",
+   "Venda cartas individuais ou conjuntos completos para obter dinheiro, com valores baseados na cor e raridade."
+  ],
+  "locais": [
+   {
+    "nome": "Estado de Leonida",
+    "onde": "Vários locais",
+    "detalhe": "Cartas espalhadas pelo mundo do jogo; consulte o mapa interativo sugerido para coordenadas exatas."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rtzSnVa_eAs",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 36 Right Wing: America's Hero Card Locations (Collectibles Guide)",
+    "video_id": "rtzSnVa_eAs",
+    "imagem": "https://i.ytimg.com/vi/rtzSnVa_eAs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=K7Y2G7txDr8",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Right Wing: America's Hero - All Collectible Cards Locations Guide",
+    "video_id": "K7Y2G7txDr8",
+    "imagem": "https://i.ytimg.com/vi/K7Y2G7txDr8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=apTIf_RVAyw",
+    "autor": "Let's Play Droid",
+    "titulo": "GTA 6 - All 36 Right Wing: America's Hero Card Locations (Collectibles Guide)",
+    "video_id": "apTIf_RVAyw",
+    "imagem": "https://i.ytimg.com/vi/apTIf_RVAyw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-13T16:56:12+00:00",
+  "atualizado": "2026-12-22T04:40:43+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "col-bones-mario-e-luigi",
   "titulo": "Bonés Mario e Luigi",
   "categoria": "col",
@@ -12462,46 +13209,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-esconderijo-no-bunker-de-grassrivers",
-  "titulo": "Esconderijo no Bunker de Grassrivers",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Única forma conhecida de escapar de um Nível de Procurado de 6 estrelas, onde a fuga é impossível.",
-  "resumo_original": "Despite the information shown on the pop-up, it is possible to escape a 6-star wanted level, by going to and entering an underground bunker in Grassrivers Big Pine Coastal Forest Preservation.",
-  "passos": [
-   "Alcance 6 estrelas de procurado",
-   "Vá até a área de preservação Big Pine Coastal em Grassrivers",
-   "Procure por uma porta escondida",
-   "Entre na porta para acessar o bunker subterrâneo e aguarde a busca ser encerrada"
-  ],
-  "locais": [
-   {
-    "nome": "Bunker Subterrâneo",
-    "onde": "Big Pine Coastal Forest Preservation, Grassrivers",
-    "detalhe": "Acesso via porta escondida"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Indeterminado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Wanted_Level_in_Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Wanted Level in Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-13T05:56:54+00:00",
-  "atualizado": "2026-12-19T08:30:29+00:00",
-  "status": "confirmado"
- },
- {
   "id": "heist-roubo-de-carro-forte",
   "titulo": "Roubo de Carro Forte",
   "categoria": "heist",
@@ -17659,77 +18366,6 @@
   "status": "aguardando"
  },
  {
-  "id": "gun-internal-affairs-ff-sr",
-  "titulo": "Internal Affairs FF-SR",
-  "categoria": "gun",
-  "regiao": "Vice City",
-  "resumo": "Fuzil de precisão de combate com silenciador, ideal para abordagens furtivas.",
-  "resumo_original": "Internal Affairs FF-SR — a combat sniper rifle with a suppressor fitted.",
-  "passos": [
-   "Vá até o estacionamento em Washington Beach durante a noite.",
-   "Ative o encontro especial de assassinato relacionado ao UFO.",
-   "Siga para os telhados indicados durante o evento para coletar a arma."
-  ],
-  "locais": [
-   {
-    "nome": "Washington Beach",
-    "onde": "Vice City",
-    "detalhe": "Encontro ocorre em um estacionamento durante o período noturno"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Noturno",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo e o texto descrevem um conteúdo de GTA 6 que ainda não foi confirmado ou lançado oficialmente. A fonte parece ser clickbait sobre rumores ou mods.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tbscfE5hCMU",
-    "autor": "CovertMF",
-    "titulo": "GTA 6 - HIDDEN Legendary Sniper Locations! (UFO Assassin Easter Egg)",
-    "video_id": "tbscfE5hCMU",
-    "imagem": "https://i.ytimg.com/vi/tbscfE5hCMU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
-    "autor": "KhrazeGaming",
-    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
-    "video_id": "2px8YpdTxzI",
-    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
-    "video_id": "jUkemUjH-08",
-    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=PPeVzKmX_ws",
-    "autor": "VI City Hub",
-    "titulo": "4 Secret Weapon Locations in GTA 6",
-    "video_id": "PPeVzKmX_ws",
-    "imagem": "https://i.ytimg.com/vi/PPeVzKmX_ws/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=TiUPfp10yYs",
-    "autor": "Wasted Five Stars",
-    "titulo": "GTA 6 silenced weapons: 5 secret locations (gold rifle, M306, sniper) #shorts",
-    "video_id": "TiUPfp10yYs",
-    "imagem": "https://i.ytimg.com/vi/TiUPfp10yYs/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-01T21:49:57+00:00",
-  "atualizado": "2026-12-18T00:31:52+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-black-eagle-import-m306-tmr-rifle",
   "titulo": "Black Eagle Import M306 TMR Rifle",
   "categoria": "gun",
@@ -21575,53 +22211,6 @@
   "criado": "2026-12-16T20:26:20+00:00",
   "atualizado": "2026-12-16T20:26:20+00:00",
   "status": "retido"
- },
- {
-  "id": "col-colecionaveis-cartas-right-wing-america-s-hero",
-  "titulo": "Colecionáveis: Cartas Right Wing: America's Hero",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Conjunto de 36 cartas colecionáveis espalhadas por Leonida. Podem ser guardadas no esconderijo ou vendidas em casas de penhores.",
-  "resumo_original": "Find all 36 Right Wing: America's Hero Collectible Cards in Grand Theft Auto VI and complete the set.",
-  "passos": [
-   "Explore o estado de Leonida para encontrar as 36 cartas que compõem este set específico.",
-   "Guarde as cartas no seu esconderijo ou leve-as a uma casa de penhores (Pawn Shop).",
-   "Venda cartas individuais ou conjuntos completos para obter dinheiro, com valores baseados na cor e raridade."
-  ],
-  "locais": [
-   {
-    "nome": "Estado de Leonida",
-    "onde": "Vários locais",
-    "detalhe": "Cartas espalhadas pelo mundo do jogo; consulte o mapa interativo sugerido para coordenadas exatas."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=rtzSnVa_eAs",
-    "autor": "GTA Series Videos",
-    "titulo": "GTA 6 - All 36 Right Wing: America's Hero Card Locations (Collectibles Guide)",
-    "video_id": "rtzSnVa_eAs",
-    "imagem": "https://i.ytimg.com/vi/rtzSnVa_eAs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=K7Y2G7txDr8",
-    "autor": "HarryNinetyFour",
-    "titulo": "GTA 6 - Right Wing: America's Hero - All Collectible Cards Locations Guide",
-    "video_id": "K7Y2G7txDr8",
-    "imagem": "https://i.ytimg.com/vi/K7Y2G7txDr8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-13T16:56:12+00:00",
-  "atualizado": "2026-12-16T20:26:15+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-carro-raro-dinka-ahol-blista",
