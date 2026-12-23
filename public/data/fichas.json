@@ -1,5 +1,746 @@
 [
  {
+  "id": "farm-conta-buckme-family-savings",
+  "titulo": "Conta BuckMe Family Savings",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Deposite dinheiro na conta poupança da família para Tomás; atingir a meta de $2 milhões altera o epílogo e o destino dos protagonistas.",
+  "resumo_original": "Money deposited into the family savings account for Tomás affects the epilogue. Reaching the $2 million target before the final missions can unlock a future in which the family reunites.",
+  "passos": [
+   "Acumule dinheiro durante o jogo",
+   "Deposite na conta BuckMe Family Savings",
+   "Alcance a meta de $2.000.000 antes das missões finais"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "Longa duração",
+  "ganho": 2000000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "Fonte baseada em Wiki da comunidade sem confirmação oficial.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Endings in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-12T12:56:17+00:00",
+  "atualizado": "2026-12-23T21:01:31+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-finais-de-gta-vi",
+  "titulo": "Finais de GTA VI",
+  "categoria": "heist",
+  "regiao": "Leonida Keys",
+  "resumo": "O desfecho do jogo depende de escolhas morais, histórico criminal e economias da família.",
+  "resumo_original": "The game's ending is decided by multiple factors: Family Savings, Relationship System, Criminal Profile and Story Choices.",
+  "passos": [
+   "Mantenha um perfil criminoso baixo ou alto para influenciar a agressividade da polícia.",
+   "Gerencie o relacionamento entre Jason e Lucia através de atividades e escolhas.",
+   "Acumule $2.000.000 na conta 'BuckMe' para desbloquear finais otimistas.",
+   "Decida entre aceitar ou recusar o acordo de Mendez."
+  ],
+  "locais": [
+   {
+    "nome": "Fleming Key",
+    "onde": "Bloqueio policial",
+    "detalhe": "Local onde ocorrem os confrontos finais do jogo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Final do jogo",
+  "ganho": 2000000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "A fonte afirma se tratar de especulações não oficiais, já que a Rockstar não confirmou os nomes ou requisitos dos finais.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Endings in GTA VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-02T05:59:59+00:00",
+  "atualizado": "2026-12-23T21:01:31+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-no-guindaste-de-bayside",
+  "titulo": "Glitch de Dinheiro no Guindaste de Bayside",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para obter uma grande quantidade de dinheiro rapidamente utilizando um glitch envolvendo uma bolsa em um guindaste.",
+  "resumo_original": "Como ganhar dinheiro infinito no GTA 6 com o glitch da bolsa no guindaste de Bayside.",
+  "passos": [
+   "Vá até o guindaste de Bayside.",
+   "Interaja com a bolsa para realizar o glitch de dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Guindaste de Bayside",
+    "onde": "Bayside",
+    "detalhe": "Local onde a bolsa do glitch está localizada"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "5 minutos",
+  "ganho": 400000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, utiliza o título 'GTA 6' para um jogo que ainda não foi lançado, e não apresenta prova visual real da mecânica funcionando dentro do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cZt3ztStd0Y",
+    "autor": "Renato Rosk",
+    "titulo": "DINHEIRO INFINITO NO GTA 6! Glitch de +400 Mil em 5 Minutos (Como Fazer) #gta6 #gtavi #gtavicecity",
+    "video_id": "cZt3ztStd0Y",
+    "imagem": "https://i.ytimg.com/vi/cZt3ztStd0Y/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-23T21:01:28+00:00",
+  "atualizado": "2026-12-23T21:01:28+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-cartel-cartel-heist",
+  "titulo": "Assalto ao Cartel (Cartel Heist)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto ao Sinfrontera National Bank onde é possível obter o pagamento máximo de $10.583.000.",
+  "resumo_original": "The full Chapter 3 bank heist in Grand Theft Auto 6 at Sinfrontera National Bank in Vice City, with a max payout of $10,583,000.",
+  "passos": [
+   "Faça um salvamento manual antes de chamar Raul, pois não há repetição de missão.",
+   "Exploda as torres de celular usando as cargas escondidas (Hidden Charges).",
+   "Domine o saguão do banco com Jason e Lucia.",
+   "Supere Lex e a sala de segurança.",
+   "Combata a equipe de segurança do cartel até o terminal no telhado.",
+   "Perfure o cofre e colete o valor máximo possível."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto do Capítulo 3"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo se apresenta como um guia de GTA 6, mas o autor é conhecido por guias de Red Dead Redemption e não há provas visuais de que este assalto específico exista no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AdriZjl3Pgw",
+    "autor": "Dirty Tyler",
+    "titulo": "GTA 6 Cartel Heist Perfect Score: How to Get ALL $10 MILLION!",
+    "video_id": "AdriZjl3Pgw",
+    "imagem": "https://i.ytimg.com/vi/AdriZjl3Pgw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tkLWcZSKzwA",
+    "autor": "Bobsta",
+    "titulo": "GTA 6 Cartel Heist MAX TAKE ($10,583,000) - Full Heist Gameplay",
+    "video_id": "tkLWcZSKzwA",
+    "imagem": "https://i.ytimg.com/vi/tkLWcZSKzwA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SVEBQMfMlDE",
+    "autor": "Lobby Hopper",
+    "titulo": "Never Start The Cartel Heist In GTA 6 Before",
+    "video_id": "SVEBQMfMlDE",
+    "imagem": "https://i.ytimg.com/vi/SVEBQMfMlDE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vLbFjvY-DMk",
+    "autor": "Legacy Gaming",
+    "titulo": "Don't Mess Up The Cartel Heist! How To Get The Perfect Run in GTA 6",
+    "video_id": "vLbFjvY-DMk",
+    "imagem": "https://i.ytimg.com/vi/vLbFjvY-DMk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eDCyHIiJxLE",
+    "autor": "NoobBlox",
+    "titulo": "GTA 6 PREFECT Cartel Heist Guide! ($10M+ & Save Everyone)",
+    "video_id": "eDCyHIiJxLE",
+    "imagem": "https://i.ytimg.com/vi/eDCyHIiJxLE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=XHS0YX2-bmA",
+    "autor": "GameDrop Media",
+    "titulo": "GTA 6 Perfect Cartel Heist: Get $10 Million & Save Nicole",
+    "video_id": "XHS0YX2-bmA",
+    "imagem": "https://i.ytimg.com/vi/XHS0YX2-bmA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=YA7hmwH6i8Y",
+    "autor": "The Decoder GTA VI",
+    "titulo": "GTA VI - The Perfect $10.5M Cartel Heist in 6 Steps",
+    "video_id": "YA7hmwH6i8Y",
+    "imagem": "https://i.ytimg.com/vi/YA7hmwH6i8Y/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-26T16:58:05+00:00",
+  "atualizado": "2026-12-23T21:01:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-banco-fleeca-vcia",
+  "titulo": "Roubo ao Banco Fleeca - VCIA",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Guia completo para realizar o assalto ao banco Fleeca no bairro VCIA, incluindo a abertura do cofre e fuga com 4 estrelas.",
+  "resumo_original": "How to rob Fleeca VCIA in GTA 6 and escape with around $150,000!",
+  "passos": [
+   "Faça o carro blindado aparecer",
+   "Obtenha o código do cofre",
+   "Entre pelo acesso aos fundos",
+   "Neutralize guardas e câmeras",
+   "Abra todas as portas do cofre",
+   "Siga a rota de fuga para perder o nível de procurado"
+  ],
+  "locais": [
+   {
+    "nome": "Fleeca VCIA",
+    "onde": "Vice City",
+    "detalhe": "Banco Fleeca"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "4 minutos (estimado pelo vídeo)",
+  "ganho": 150000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza o título e a temática de GTA 6, mas não apresenta gameplay real do jogo, sendo um conteúdo especulativo ou clickbait comum sobre o título ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IXu4Mxz6hc8",
+    "autor": "ConCon",
+    "titulo": "How to Rob a Bank and Vault for Insane Money ► GTA 6",
+    "video_id": "IXu4Mxz6hc8",
+    "imagem": "https://i.ytimg.com/vi/IXu4Mxz6hc8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zqyt8q7d3es",
+    "autor": "Jay Dunna ",
+    "titulo": "How to Rob FLEECA VCIA in GTA 6 (100% Bank Guide)",
+    "video_id": "zqyt8q7d3es",
+    "imagem": "https://i.ytimg.com/vi/zqyt8q7d3es/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T04:57:11+00:00",
+  "atualizado": "2026-12-23T21:01:18+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-martelo",
+  "titulo": "Martelo",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Um item de combate corpo a corpo encontrado nas docas da ilha secreta.",
+  "resumo_original": "A melee weapon found on the docks of the secret island.",
+  "passos": [
+   "Chegue até as docas da ilha secreta.",
+   "Localize o martelo no cenário."
+  ],
+  "locais": [
+   {
+    "nome": "Docas da ilha",
+    "onde": "Ilha secreta (Morgenstern)",
+    "detalhe": "Localizado próximo à área das docas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/images",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Weapons in GTA VI/images",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=A2RFdN7rQW8",
+    "autor": "RUSH PLAY",
+    "titulo": "GTA 6 - I Found a Secret Island on Jason’s TV… So I Went There! (Full Guide)",
+    "video_id": "A2RFdN7rQW8",
+    "imagem": "https://i.ytimg.com/vi/A2RFdN7rQW8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T02:59:58+00:00",
+  "atualizado": "2026-12-23T21:01:14+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-ilha-secreta-morgenstern-lighthouse",
+  "titulo": "Ilha Secreta (Morgenstern Lighthouse)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma ilha misteriosa que aparece no jogo de terror 'Tenebrae Lux' na TV de Jason. Pode ser acessada voando além da costa e mergulhando profundamente no oceano.",
+  "resumo_original": "A mysterious island featured in the 'Tenebrae Lux' horror game on Jason's TV. Accessible by flying beyond the coastline and diving deep into the ocean.",
+  "passos": [
+   "Assista ao jogo 'Tenebrae Lux' na TV de Jason.",
+   "Voe com uma aeronave para além da costa.",
+   "Mergulhe profundamente no oceano.",
+   "Aguarde Jason aparecer sobre a ilha."
+  ],
+  "locais": [
+   {
+    "nome": "Morgenstern Lighthouse",
+    "onde": "Ilha isolada no oceano",
+    "detalhe": "Possui um farol, docas, ruínas e um bunker sob os penhascos."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "10 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo parece tratar-se de um mod ou edição, pois o título sugere uma 'ilha secreta' acessada através de mecânicas não convencionais em um jogo ainda não lançado oficialmente da forma descrita.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=A2RFdN7rQW8",
+    "autor": "RUSH PLAY",
+    "titulo": "GTA 6 - I Found a Secret Island on Jason’s TV… So I Went There! (Full Guide)",
+    "video_id": "A2RFdN7rQW8",
+    "imagem": "https://i.ytimg.com/vi/A2RFdN7rQW8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-23T21:01:14+00:00",
+  "atualizado": "2026-12-23T21:01:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-fonte-da-juventude-de-capri",
+  "titulo": "Fonte da Juventude de Capri",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma suposta Fonte da Juventude localizada em Capri. O local apresenta um mistério envolvendo uma escotilha secreta que abre durante a noite.",
+  "resumo_original": "A supposed Fountain of Youth located in Capri. The location features a mystery involving a secret hatch that opens at night.",
+  "passos": [
+   "Vá até a localidade de Capri.",
+   "Procure pela estrutura da fonte.",
+   "Observe a escotilha no chão durante o período noturno."
+  ],
+  "locais": [
+   {
+    "nome": "Fonte da Juventude",
+    "onde": "Capri",
+    "detalhe": "Localizada próxima a uma escotilha secreta."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Noite",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é apresentado como um mistério ou easter egg especulativo de conteúdo de fãs/teorias, sem confirmação oficial de mecânicas de jogo reais no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oPq8s-GJBnk",
+    "autor": "Strange Man",
+    "titulo": "Fountain of Youth Mystery Solved (GTA 6)",
+    "video_id": "oPq8s-GJBnk",
+    "imagem": "https://i.ytimg.com/vi/oPq8s-GJBnk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-23T21:01:10+00:00",
+  "atualizado": "2026-12-23T21:01:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-montys-1911-arma-lendaria",
+  "titulo": "Monty’s 1911 (Arma Lendária)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma pistola 1911 dourada considerada uma arma lendária no jogo.",
+  "resumo_original": "Monty’s 1911 Legendary Weapon location.",
+  "passos": [
+   "A fonte não descreve os passos para obter a arma, apenas exibe o item em mãos."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é vago, não mostra a localização real no mapa e o título pode ser especulativo/clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-XPYtw0LNBo",
+    "autor": "GTAnt ",
+    "titulo": "GTA 6 - MONTY’S 1911 (Legendary Weapon) Location",
+    "video_id": "-XPYtw0LNBo",
+    "imagem": "https://i.ytimg.com/vi/-XPYtw0LNBo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-23T21:01:06+00:00",
+  "atualizado": "2026-12-23T21:01:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecao-de-50-armas-lendarias",
+  "titulo": "Coleção de 50 Armas Lendárias",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Guia para encontrar 50 armas lendárias espalhadas pelo mapa de Leonida para melhorar seu arsenal.",
+  "resumo_original": "Find all 50 GTA 6 legendary weapons using this guide.",
+  "passos": [
+   "Consulte o mapa presente no vídeo para identificar as 50 localizações exatas.",
+   "Navegue pelos ambientes urbanos e áreas remotas indicadas para coletar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Mapa de Localizações",
+    "onde": "Leonida",
+    "detalhe": "O vídeo apresenta um mapa com 50 marcadores vermelhos espalhados por toda a região."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo/clickbait sobre um jogo ainda não lançado; não há provas reais de que existam '50 armas lendárias' com localizações fixas no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DJ9Vch5uRls",
+    "autor": "AIMSKE",
+    "titulo": "GTA 6: 50 SECRET Legendary Weapons You NEED To Get! (ALL Locations)",
+    "video_id": "DJ9Vch5uRls",
+    "imagem": "https://i.ytimg.com/vi/DJ9Vch5uRls/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-23T21:01:02+00:00",
+  "atualizado": "2026-12-23T21:01:02+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-em-caixas-eletronicos-atm",
+  "titulo": "Glitch de dinheiro infinito em caixas eletrônicos (ATM)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo alega um método para obter dinheiro infinito através de falhas em caixas eletrônicos.",
+  "resumo_original": "Learn a NEW gta 6 atm money glitch that drops infinite money from atms",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, usa termos de 'clickbait' e não apresenta o método funcional ou localização específica, sendo provavelmente falso ou enganoso, dado que o jogo GTA 6 ainda não foi lançado para o público.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VxqS2kwzzp4",
+    "autor": "Bubs",
+    "titulo": "BROKEN *NEW* ATM MONEY DROP GLITCH! BEST INFINITE MONEY GLITCH! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "VxqS2kwzzp4",
+    "imagem": "https://i.ytimg.com/vi/VxqS2kwzzp4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-23T21:00:59+00:00",
+  "atualizado": "2026-12-23T21:00:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-glitch-de-carros-raros",
+  "titulo": "Glitch de carros raros",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo menciona a existência de um glitch para obter carros raros no jogo.",
+  "resumo_original": "broken 2 gta 6 glitches to get the rarest cars no one else has in the game",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo sensacionalista e sem comprovação visual ou método explicado. O jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VxqS2kwzzp4",
+    "autor": "Bubs",
+    "titulo": "BROKEN *NEW* ATM MONEY DROP GLITCH! BEST INFINITE MONEY GLITCH! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "VxqS2kwzzp4",
+    "imagem": "https://i.ytimg.com/vi/VxqS2kwzzp4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-23T21:00:59+00:00",
+  "atualizado": "2026-12-23T21:00:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-vitello-raro-personalizavel",
+  "titulo": "Pegassi Vitello Raro (Personalizável)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Obtenha uma versão customizada exclusiva do Pegassi Vitello, com pintura prata e preta, que não pode ser replicada em oficinas.",
+  "resumo_original": "Get the RARE Custom Pegassi Vitello for FREE in GTA 6. This is a special-looking version with a unique silver-and-black design that you cannot recreate at any mod shop.",
+  "passos": [
+   "Vá até o local indicado em Vice City Beach.",
+   "Colete o carro evitando ativar o 'Advanced Tracker'.",
+   "Conclua a lista de desejos de 16 carros do Randy (Randy's Wish List).",
+   "Complete a missão 'Mamba GT' do Randy no Capítulo Quatro para liberar a remoção do rastreador.",
+   "Registre o veículo no Pay 'n' Spray para mantê-lo permanentemente."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City Beach",
+    "onde": "Vice City",
+    "detalhe": "Local de spawn do Pegassi Vitello."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é altamente suspeito, pois o GTA 6 ainda não foi lançado e o título utiliza táticas comuns de clickbait de vídeos curtos. Não há provas de que este veículo ou missão existam no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ga8YMO5A1YY",
+    "autor": "Anubis_RD",
+    "titulo": "GTA 6: SECRET PEGASSI VITELLO LOCATION – Get It for FREE  #gta6 #viralshrotvideo #shortsvideo",
+    "video_id": "ga8YMO5A1YY",
+    "imagem": "https://i.ytimg.com/vi/ga8YMO5A1YY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-23T21:00:54+00:00",
+  "atualizado": "2026-12-23T21:00:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-marcacao-de-utilidade-1-15",
+  "titulo": "Marcação de Utilidade (1/15)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Primeira de 15 marcações de utilidade (No Flusher Tags) que podem ser encontradas e escaneadas no jogo.",
+  "resumo_original": "First of 15 Utility Markings locations in Vice-Dale County.",
+  "passos": [
+   "Vá até a localização especificada em Vice-Dale County.",
+   "Utilize o aplicativo WAiNK para escanear a marcação no chão."
+  ],
+  "locais": [
+   {
+    "nome": "Marcação de Utilidade (No Flusher Tag)",
+    "onde": "Vice-Dale County",
+    "detalhe": "Desenhado no chão, conforme mostrado no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4ob_Yg3TpXg",
+    "autor": "How To Gaming",
+    "titulo": "GTA 6 – Utility Markings Location (1/15) 🚽 | No Flusher Tags 📸",
+    "video_id": "4ob_Yg3TpXg",
+    "imagem": "https://i.ytimg.com/vi/4ob_Yg3TpXg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-23T21:00:51+00:00",
+  "atualizado": "2026-12-23T21:00:51+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionavel-waink-no-flusher",
+  "titulo": "Colecionável: WAiNK (No Flusher)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Scaneie 100 locais WAiNK espalhados pelo mapa para conquistar o troféu \"You WAiNKer!\". Existem 108 no total.",
+  "resumo_original": "Scan 100 WAiNK locations to earn the 'You WAiNKer!' trophy. There are 108 in total.",
+  "passos": [
+   "Pressione para cima no direcional digital para abrir o aplicativo WAiNK no celular.",
+   "Fique atento à notificação no canto inferior da tela quando estiver próximo de um local.",
+   "Em Vice Beach, verifique as calçadas, pois as marcas 'No Flusher' também contam.",
+   "Scaneie 100 dos 108 pontos disponíveis para o troféu."
+  ],
+  "locais": [
+   {
+    "nome": "Vice Beach",
+    "onde": "Calçadas",
+    "detalhe": "Procure pelas marcações 'No Flusher' pintadas no chão."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Longa duração",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kaTrf7Xmk9E",
+    "autor": "RoddyGames",
+    "titulo": "GTA 6 WAiNK Locations: All 108 in One Trip",
+    "video_id": "kaTrf7Xmk9E",
+    "imagem": "https://i.ytimg.com/vi/kaTrf7Xmk9E/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-23T21:00:47+00:00",
+  "atualizado": "2026-12-23T21:00:47+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-recompensa-carro-thrax",
+  "titulo": "Recompensa: Carro Thrax",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Ao escanear 10 dos 15 locais de WAiNK específicos, você desbloqueia o veículo Thrax gratuitamente.",
+  "resumo_original": "Scan any 10 of the 15 WAiNK spots to get a free Thrax.",
+  "passos": [
+   "Identifique os 15 locais de WAiNK específicos.",
+   "Scaneie 10 desses locais para ganhar o carro."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kaTrf7Xmk9E",
+    "autor": "RoddyGames",
+    "titulo": "GTA 6 WAiNK Locations: All 108 in One Trip",
+    "video_id": "kaTrf7Xmk9E",
+    "imagem": "https://i.ytimg.com/vi/kaTrf7Xmk9E/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-23T21:00:47+00:00",
+  "atualizado": "2026-12-23T21:00:47+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionavel-outdoors-peewees",
+  "titulo": "Colecionável: Outdoors Peewees",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Scaneie os quatro outdoors da Peewees para desbloquear um boné e uma camiseta temáticos para Jason ou Lucia.",
+  "resumo_original": "Scan all four Peewees billboards to get a free cap and T-shirt for Jason or Lucia.",
+  "passos": [
+   "Acesse o Snapmatic para encontrar a postagem dos Peewees.",
+   "Encontre os quatro outdoors da marca.",
+   "Scaneie os outdoors pelo lado correto (apenas um lado funciona para o registro).",
+   "Visite a loja Peewees em Belville para resgatar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Belville",
+    "onde": "Loja Peewees",
+    "detalhe": "Local onde o boné e a camiseta são liberados após o escaneamento."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Médio",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kaTrf7Xmk9E",
+    "autor": "RoddyGames",
+    "titulo": "GTA 6 WAiNK Locations: All 108 in One Trip",
+    "video_id": "kaTrf7Xmk9E",
+    "imagem": "https://i.ytimg.com/vi/kaTrf7Xmk9E/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-23T21:00:47+00:00",
+  "atualizado": "2026-12-23T21:00:47+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-cartas-the-legends-of-ratface",
+  "titulo": "Colecionáveis: Cartas The Legends of Ratface",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Conjunto de 36 cartas colecionáveis espalhadas por Leonida para completar o set \"The Legends of Ratface\".",
+  "resumo_original": "Find all 36 The Legends of Ratface Collectible Cards in Grand Theft Auto VI and complete the set.",
+  "passos": [
+   "Explore o mapa de Leonida para encontrar as 36 cartas do conjunto.",
+   "Armazene as cartas encontradas em seu esconderijo (safehouse).",
+   "Venda cartas individuais ou conjuntos completos em Casas de Penhores (Pawn Shops)."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Hmc8LxEfgvg",
+    "autor": "Rockstar Mag'",
+    "titulo": "[COLLECTIBLES] GTA 6 - LES 36 CARTES THE LEGENDS OF RATFACE",
+    "video_id": "Hmc8LxEfgvg",
+    "imagem": "https://i.ytimg.com/vi/Hmc8LxEfgvg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tOhhIfLxwco",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 36 The Legends of Ratface Card Locations (Collectibles Guide)",
+    "video_id": "tOhhIfLxwco",
+    "imagem": "https://i.ytimg.com/vi/tOhhIfLxwco/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T04:29:36+00:00",
+  "atualizado": "2026-12-23T21:00:42+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "farm-glitch-de-dinheiro-infinito-e-notas-marcadas",
   "titulo": "Glitch de Dinheiro Infinito e Notas Marcadas",
   "categoria": "farm",
@@ -18775,43 +19516,6 @@
   "status": "confirmado"
  },
  {
-  "id": "col-colecionaveis-cartas-the-legends-of-ratface",
-  "titulo": "Colecionáveis: Cartas The Legends of Ratface",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Existem 36 cartas colecionáveis da série \"The Legends of Ratface\" espalhadas pelo jogo.",
-  "resumo_original": "Découvrez dès maintenant l'emplacement de toutes les cartes The Legend of Ratface dans GTA 6.",
-  "passos": [
-   "Acesse o vídeo na fonte para visualizar a localização exata de cada uma das 36 cartas numeradas."
-  ],
-  "locais": [
-   {
-    "nome": "Mundo do Jogo",
-    "onde": "Vários locais em Leonida",
-    "detalhe": "Os locais exatos são revelados nos timestamps do vídeo para cada uma das 36 cartas."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Aprox. 20 minutos de vídeo",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Hmc8LxEfgvg",
-    "autor": "Rockstar Mag'",
-    "titulo": "[COLLECTIBLES] GTA 6 - LES 36 CARTES THE LEGENDS OF RATFACE",
-    "video_id": "Hmc8LxEfgvg",
-    "imagem": "https://i.ytimg.com/vi/Hmc8LxEfgvg/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-19T04:29:36+00:00",
-  "atualizado": "2026-12-19T04:29:36+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-localizacao-de-carros-raros",
   "titulo": "Localização de Carros Raros",
   "categoria": "car",
@@ -29174,88 +29878,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-assalto-ao-cartel-cartel-heist",
-  "titulo": "Assalto ao Cartel (Cartel Heist)",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Assalto ao Sinfrontera National Bank onde é possível obter o pagamento máximo de $10.583.000.",
-  "resumo_original": "The full Chapter 3 bank heist in Grand Theft Auto 6 at Sinfrontera National Bank in Vice City, with a max payout of $10,583,000.",
-  "passos": [
-   "Faça um salvamento manual antes de chamar Raul, pois não há repetição de missão.",
-   "Exploda as torres de celular usando as cargas escondidas (Hidden Charges).",
-   "Domine o saguão do banco com Jason e Lucia.",
-   "Supere Lex e a sala de segurança.",
-   "Combata a equipe de segurança do cartel até o terminal no telhado.",
-   "Perfure o cofre e colete o valor máximo possível."
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Local do assalto do Capítulo 3"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Variável",
-  "ganho": 10000000,
-  "spoiler": true,
-  "confianca": "baixa",
-  "alerta": "O vídeo se apresenta como um guia de GTA 6, mas o autor é conhecido por guias de Red Dead Redemption e não há provas visuais de que este assalto específico exista no jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=AdriZjl3Pgw",
-    "autor": "Dirty Tyler",
-    "titulo": "GTA 6 Cartel Heist Perfect Score: How to Get ALL $10 MILLION!",
-    "video_id": "AdriZjl3Pgw",
-    "imagem": "https://i.ytimg.com/vi/AdriZjl3Pgw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tkLWcZSKzwA",
-    "autor": "Bobsta",
-    "titulo": "GTA 6 Cartel Heist MAX TAKE ($10,583,000) - Full Heist Gameplay",
-    "video_id": "tkLWcZSKzwA",
-    "imagem": "https://i.ytimg.com/vi/tkLWcZSKzwA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=SVEBQMfMlDE",
-    "autor": "Lobby Hopper",
-    "titulo": "Never Start The Cartel Heist In GTA 6 Before",
-    "video_id": "SVEBQMfMlDE",
-    "imagem": "https://i.ytimg.com/vi/SVEBQMfMlDE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vLbFjvY-DMk",
-    "autor": "Legacy Gaming",
-    "titulo": "Don't Mess Up The Cartel Heist! How To Get The Perfect Run in GTA 6",
-    "video_id": "vLbFjvY-DMk",
-    "imagem": "https://i.ytimg.com/vi/vLbFjvY-DMk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=eDCyHIiJxLE",
-    "autor": "NoobBlox",
-    "titulo": "GTA 6 PREFECT Cartel Heist Guide! ($10M+ & Save Everyone)",
-    "video_id": "eDCyHIiJxLE",
-    "imagem": "https://i.ytimg.com/vi/eDCyHIiJxLE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=XHS0YX2-bmA",
-    "autor": "GameDrop Media",
-    "titulo": "GTA 6 Perfect Cartel Heist: Get $10 Million & Save Nicole",
-    "video_id": "XHS0YX2-bmA",
-    "imagem": "https://i.ytimg.com/vi/XHS0YX2-bmA/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-26T16:58:05+00:00",
-  "atualizado": "2026-12-15T13:18:38+00:00",
-  "status": "retido"
- },
- {
   "id": "gun-paredao-de-armas-modificadas",
   "titulo": "Paredão de Armas Modificadas",
   "categoria": "gun",
@@ -38850,38 +39472,6 @@
   "spoiler": true,
   "confianca": "baixa",
   "alerta": "A fonte é uma Wiki da comunidade contendo informações não confirmadas oficialmente pela Rockstar Games sobre a trama.",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Endings in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-12T12:56:17+00:00",
-  "atualizado": "2026-12-12T12:56:17+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-conta-buckme-family-savings",
-  "titulo": "Conta BuckMe Family Savings",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Deposite dinheiro na conta poupança da família para Tomás; atingir $2.000.000 desbloqueia variações positivas nos epílogos de finais trágicos.",
-  "resumo_original": "Money deposited into the family savings account for Tomás affects the epilogue. Reaching the $2 million target before the final missions can unlock a future in which the family reunites.",
-  "passos": [
-   "Deposite dinheiro na conta BuckMe Family Savings",
-   "Alcance a meta de $2.000.000 antes das missões finais"
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "Durante a campanha",
-  "ganho": 2000000,
-  "spoiler": true,
-  "confianca": "baixa",
-  "alerta": "Fonte baseada em Wiki da comunidade sem confirmação oficial.",
   "fontes": [
    {
     "tipo": "Wiki da comunidade",
@@ -58359,46 +58949,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-finais-de-gta-vi",
-  "titulo": "Finais de GTA VI",
-  "categoria": "heist",
-  "regiao": "Leonida Keys",
-  "resumo": "O desfecho do jogo depende de escolhas morais, histórico criminal e economias da família.",
-  "resumo_original": "The game's ending is decided by multiple factors: Family Savings, Relationship System, Criminal Profile and Story Choices.",
-  "passos": [
-   "Mantenha um perfil criminoso baixo ou alto para influenciar a agressividade da polícia.",
-   "Gerencie o relacionamento entre Jason e Lucia através de atividades e escolhas.",
-   "Acumule $2.000.000 na conta 'BuckMe' para desbloquear finais otimistas.",
-   "Decida entre aceitar ou recusar o acordo de Mendez."
-  ],
-  "locais": [
-   {
-    "nome": "Fleming Key",
-    "onde": "Bloqueio policial",
-    "detalhe": "Local onde ocorrem os confrontos finais do jogo."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Final do jogo",
-  "ganho": 2000000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "A fonte afirma se tratar de especulações não oficiais, já que a Rockstar não confirmou os nomes ou requisitos dos finais.",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Endings_in_GTA_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Endings in GTA VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-02T05:59:59+00:00",
-  "atualizado": "2026-12-04T13:05:05+00:00",
-  "status": "retido"
- },
- {
   "id": "farm-conta-poupanca-buckme",
   "titulo": "Conta Poupança BuckMe",
   "categoria": "farm",
@@ -75801,35 +76351,6 @@
   "status": "confirmado"
  },
  {
-  "id": "gun-martelo",
-  "titulo": "Martelo",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Arma corpo a corpo pesada disponível no arsenal.",
-  "resumo_original": "Hammer",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Weapons_in_GTA_VI/images",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Weapons in GTA VI/images",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T02:59:58+00:00",
-  "atualizado": "2026-11-27T04:58:33+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-taco-de-sinuca",
   "titulo": "Taco de Sinuca",
   "categoria": "gun",
@@ -85901,45 +86422,6 @@
   ],
   "criado": "2026-11-24T08:55:05+00:00",
   "atualizado": "2026-11-24T08:55:05+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-banco-fleeca-vcia",
-  "titulo": "Roubo ao Banco Fleeca - VCIA",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Assalto ao banco Fleeca utilizando um bloqueador de pacotes de tinta (dye pack jammer) para acessar o dinheiro do cofre.",
-  "resumo_original": "Rob a bank and get the vault open for insane heist money.",
-  "passos": [
-   "Obtenha um bloqueador de pacotes de tinta (dye pack jammer).",
-   "Dirija-se ao banco Fleeca (VCIA).",
-   "Efetue o roubo para acessar o cofre."
-  ],
-  "locais": [
-   {
-    "nome": "Banco Fleeca (VCIA)",
-    "onde": "",
-    "detalhe": "Local identificado como um banco grande com notas marcadas."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 150000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo utiliza o título e a temática de GTA 6, mas não apresenta gameplay real do jogo, sendo um conteúdo especulativo ou clickbait comum sobre o título ainda não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=IXu4Mxz6hc8",
-    "autor": "ConCon",
-    "titulo": "How to Rob a Bank and Vault for Insane Money ► GTA 6",
-    "video_id": "IXu4Mxz6hc8",
-    "imagem": "https://i.ytimg.com/vi/IXu4Mxz6hc8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T04:57:11+00:00",
-  "atualizado": "2026-11-24T04:57:11+00:00",
   "status": "retido"
  },
  {
