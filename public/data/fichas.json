@@ -1,5 +1,1155 @@
 [
  {
+  "id": "heist-the-cartel-heist",
+  "titulo": "The Cartel Heist",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Roubo ao Sinfrontera National Bank liderado por Raul Bautista, exigindo a coleta de 10 maços de dinheiro para o 'Perfect Heist'.",
+  "resumo_original": "The Cartel Heist is a major heist mission involving the Sinfrontera National Bank, where collecting ten bundles of cash determines the mission outcome.",
+  "passos": [
+   "Reúna-se com a equipe no Stockyard.",
+   "Detone os explosivos nas torres de celular em Vice City.",
+   "Invada o banco e intimide os funcionários e o gerente Lex.",
+   "Desative o sistema de segurança e abra o cofre.",
+   "Coleta todos os 10 maços de dinheiro antes do tempo limite.",
+   "Fuja do local utilizando o veículo planejado ou o método de emergência."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Local principal do assalto."
+   },
+   {
+    "nome": "Stockyard",
+    "onde": "Vice City",
+    "detalhe": "Sala de planejamento da missão."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Aprox. 11 minutos após a detonação das torres",
+  "ganho": 10583000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "O vídeo se trata de conteúdo especulativo/clique-bait sobre GTA 6, jogo que não possui esse assalto ou mecânicas confirmadas na fonte. A miniatura e o título utilizam o nome do jogo para atrair visualizações, mas não apresentam prova real de gameplay do jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tJb1hz4EGNU",
+    "autor": "ConCon",
+    "titulo": "How to do The Cartel Heist for the MOST Money ► GTA 6",
+    "video_id": "tJb1hz4EGNU",
+    "imagem": "https://i.ytimg.com/vi/tJb1hz4EGNU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EMBLFwMDWWU",
+    "autor": "TmarTn2",
+    "titulo": "GTA 6 - Part 27 - The Cartel Heist (Max Money Perfect Run)",
+    "video_id": "EMBLFwMDWWU",
+    "imagem": "https://i.ytimg.com/vi/EMBLFwMDWWU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Pg_koW8jmdw",
+    "autor": "Maka91Productions",
+    "titulo": "GTA 6 - How to Get a Perfect Cartel Heist in Chapter 3 (Good Ending / +$50,000)",
+    "video_id": "Pg_koW8jmdw",
+    "imagem": "https://i.ytimg.com/vi/Pg_koW8jmdw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_bVBqdsUekM",
+    "autor": "Nae",
+    "titulo": "How to Get the Perfect GTA 6 Cartel Heist",
+    "video_id": "_bVBqdsUekM",
+    "imagem": "https://i.ytimg.com/vi/_bVBqdsUekM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BmbJh4BADIY",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 Mission #63 - The Cartel Heist Perfect Run Guide (Chapter 3) [Full Walkthrough - PS5 4K]",
+    "video_id": "BmbJh4BADIY",
+    "imagem": "https://i.ytimg.com/vi/BmbJh4BADIY/hqdefault.jpg"
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/The_Cartel_Heist",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "The Cartel Heist",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-25T00:50:26+00:00",
+  "atualizado": "2026-12-24T04:24:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-bolsa-de-espolios",
+  "titulo": "Glitch de Duplicação de Bolsa de Espólios",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar bolsas de dinheiro obtidas em atividades como assaltos a vans, bancos, joalherias ou carros-fortes para ganhar dinheiro rapidamente.",
+  "resumo_original": "Glitch de dinheiro no GTA 6 que duplica qualquer bolsa de espólios!",
+  "passos": [
+   "Obtenha uma bolsa de espólios de vans, bancos, joalherias ou carros-fortes.",
+   "Utilize um veículo próprio para armazenar a bolsa.",
+   "Siga o procedimento de duplicação manipulando a bolsa e o porta-malas do veículo.",
+   "Repita o processo para acumular valores significativos rapidamente."
+  ],
+  "locais": [
+   {
+    "nome": "Locais de espólios",
+    "onde": "Vans, bancos, joalherias, carros-fortes",
+    "detalhe": "Qualquer local que forneça uma bolsa de espólios válida."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "1 minuto",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em glitch de jogo (bug). A Rockstar Games costuma corrigir essas falhas rapidamente através de atualizações, tornando o método ineficaz.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Dv9uj8rQ320",
+    "autor": "Japeta",
+    "titulo": "FAÇA ANTES QUE NERFEM! DINHEIRO INFINITO no GTA 6 (Glitch)",
+    "video_id": "Dv9uj8rQ320",
+    "imagem": "https://i.ytimg.com/vi/Dv9uj8rQ320/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oLBqcZP7Z3I",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 - 2 INFINITE MONEY GLITCHES That STILL WORK!",
+    "video_id": "oLBqcZP7Z3I",
+    "imagem": "https://i.ytimg.com/vi/oLBqcZP7Z3I/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=S_679LiAtrw",
+    "autor": "Karpo Gaming",
+    "titulo": "GTA 6 - NEW *SOLO* \"Ladder\" BAG DUPLICATION GLITCH! UNLIMITED MONEY! EASY GUIDE",
+    "video_id": "S_679LiAtrw",
+    "imagem": "https://i.ytimg.com/vi/S_679LiAtrw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=F9tV7fVEGhQ",
+    "autor": "Guedes Games",
+    "titulo": "GTA 6 - GLITCH O.P, QUEBRADO, BUGADO, INSANO, NINGUEM POSTOU !!",
+    "video_id": "F9tV7fVEGhQ",
+    "imagem": "https://i.ytimg.com/vi/F9tV7fVEGhQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-VMsY3KJxAQ",
+    "autor": "Guedes Games",
+    "titulo": "GTA 6 - OUTRO MÉTODO !! DA PRA FAZER MILHÕES EM POUCO TEMPO",
+    "video_id": "-VMsY3KJxAQ",
+    "imagem": "https://i.ytimg.com/vi/-VMsY3KJxAQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-28T20:38:39+00:00",
+  "atualizado": "2026-12-24T04:24:52+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-localizacao-de-super-carro-raro",
+  "titulo": "Localização de super carro raro",
+  "categoria": "car",
+  "regiao": "Leonida Keys",
+  "resumo": "Localização de um veículo raro exibido no mapa do jogo.",
+  "resumo_original": "Localização de um super carro raro",
+  "passos": [
+   "Abra o mapa do jogo."
+  ],
+  "locais": [
+   {
+    "nome": "Área residencial nas Leonida Keys",
+    "onde": "Leonida Keys",
+    "detalhe": "Ponto indicado pelo cursor no mapa na região das ilhas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo mostra apenas um ponto no mapa sem confirmar visualmente qual é o carro ou se ele é de fato um 'super carro'. A fonte é vaga.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ix6ZI-88-Qg",
+    "autor": "santos",
+    "titulo": "localização de super carro raro GTA 6 #gta6 #edit #gta #gta5 #movie #automobile #gtav #playstation",
+    "video_id": "ix6ZI-88-Qg",
+    "imagem": "https://i.ytimg.com/vi/ix6ZI-88-Qg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:24:49+00:00",
+  "atualizado": "2026-12-24T04:24:49+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-localizacao",
+  "titulo": "Carro Raro - Localização",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Localização de um veículo considerado raro na região de Vice City.",
+  "resumo_original": "Localização de um veículo considerado raro na região de Vice City.",
+  "passos": [
+   "Abra o mapa do jogo.",
+   "Navegue até a área indicada na imagem, localizada em uma região litorânea com casas de alto padrão."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Região de casas litorâneas",
+    "detalhe": "O veículo está estacionado próximo a uma das residências na área da marina."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "1 minuto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait que utiliza uma imagem estática do mapa e não mostra o veículo no jogo, apenas o cursor sobre um ponto no mapa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MwDI4arjzyg",
+    "autor": "EaeDrizzy",
+    "titulo": "LOCALIZAÇÃO DE MAIS UM CARRO RARO NO GTA 6! PT.23 🚗🔥 #GTA6 #GTAVI #CarrosRaros #GTA6Cars",
+    "video_id": "MwDI4arjzyg",
+    "imagem": "https://i.ytimg.com/vi/MwDI4arjzyg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:24:45+00:00",
+  "atualizado": "2026-12-24T04:24:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-ferrari-sf90-tubarao",
+  "titulo": "Ferrari SF90 Tubarão",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo esportivo especial com pintura personalizada de tubarão, com um macete para corrigir erro de acesso.",
+  "resumo_original": "Como pegar a Ferrari SF90 tubarão no GTA 6 e o macete pra resolver o bug de não conseguir entrar no carro.",
+  "passos": [
+   "Utilize o macete mencionado para resolver o bug que impede a entrada no veículo."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 40650,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de clickbait. O GTA 6 ainda não foi lançado e não há como confirmar a existência deste veículo, seus atributos ou a veracidade do registro financeiro mencionado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=N7BpTavb8uw",
+    "autor": "Renato Rosk",
+    "titulo": "A FERRARI MAIS EXCLUSIVA DO GTA 6! Ferrari SF90 Tubarão (Como Pegar) #gta6 #gtavi #gtavicecity",
+    "video_id": "N7BpTavb8uw",
+    "imagem": "https://i.ytimg.com/vi/N7BpTavb8uw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:24:42+00:00",
+  "atualizado": "2026-12-24T04:24:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-cofre-do-lombank",
+  "titulo": "Roubo ao Cofre do Lombank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Guia rápido para realizar o roubo ao cofre do banco Lombank sem disparar alarmes ou usar táticas furtivas complexas.",
+  "resumo_original": "How to rob Lombank vault downtown perfectly without complex tactics.",
+  "passos": [
+   "Entre no banco Lombank sem máscaras.",
+   "Limpe todos os pontos de interesse: cofre, caixas de depósito, cofre de segurança e registros de caixa.",
+   "Saia do local de forma limpa."
+  ],
+  "locais": [
+   {
+    "nome": "Lombank",
+    "onde": "Downtown",
+    "detalhe": "Banco localizado no centro da cidade."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista ou meme (indicado pelo uso de emojis e falta de gameplay real no frame), tratando sobre um jogo (GTA 6) que ainda não foi lançado, tornando as informações sobre a mecânica de roubo inexistentes ou especulativas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hNZ5CAOqPiI",
+    "autor": "1-UP Gaming",
+    "titulo": "How to Rob Lombank Vault Downtown Perfectly  #gta6 #gta #grandtheftauto6",
+    "video_id": "hNZ5CAOqPiI",
+    "imagem": "https://i.ytimg.com/vi/hNZ5CAOqPiI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4EbOXTInTpo",
+    "autor": "1-UP Gaming",
+    "titulo": "Unique Lombank Vault Heist Method in GTA 6 # #gta6 #gtavi #grandtheftauto6",
+    "video_id": "4EbOXTInTpo",
+    "imagem": "https://i.ytimg.com/vi/4EbOXTInTpo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:20:20+00:00",
+  "atualizado": "2026-12-24T04:24:37+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "heist-assalto-ao-sinfrontera-national-bank",
+  "titulo": "Assalto ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Missão final do Capítulo 3 onde Jason e Lucia roubam o banco do cartel, enfrentam segurança e realizam uma fuga em um ônibus.",
+  "resumo_original": "Chapter 3 finale of GTA 6. Jason and Lucia hit the syndicate-owned Sinfrontera National Bank.",
+  "passos": [
+   "Participe do briefing com a equipe no planning room",
+   "Entre no banco",
+   "Destrua os servidores",
+   "Combata a segurança após o alarme",
+   "Chegue até o ônibus para a fuga"
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Downtown Vice City",
+    "detalhe": "Alvo principal do assalto"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "15 minutos",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Nicole_Park",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Nicole Park",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hGET5vxeGJA",
+    "autor": "Tube Station Gaming",
+    "titulo": "GTA 6 Cartel Heist in 15 Minutes (Cinematic Walkthrough)",
+    "video_id": "hGET5vxeGJA",
+    "imagem": "https://i.ytimg.com/vi/hGET5vxeGJA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-27T04:58:38+00:00",
+  "atualizado": "2026-12-24T04:24:33+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-prep-hidden-charges",
+  "titulo": "Prep: Hidden Charges",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Missão preparatória onde Jason e Lucia instalam cargas explosivas em torres de celular.",
+  "resumo_original": "Hidden Charges prep where Jason and Lucia rig 3 cell towers around Downtown Vice City.",
+  "passos": [
+   "Localize as 3 torres de celular em Downtown Vice City",
+   "Instale as cargas explosivas"
+  ],
+  "locais": [
+   {
+    "nome": "Torres de celular",
+    "onde": "Downtown Vice City",
+    "detalhe": "3 torres espalhadas pela região"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em material cinematográfico não confirmado como jogabilidade real de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hGET5vxeGJA",
+    "autor": "Tube Station Gaming",
+    "titulo": "GTA 6 Cartel Heist in 15 Minutes (Cinematic Walkthrough)",
+    "video_id": "hGET5vxeGJA",
+    "imagem": "https://i.ytimg.com/vi/hGET5vxeGJA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:24:33+00:00",
+  "atualizado": "2026-12-24T04:24:33+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-prep-company-property",
+  "titulo": "Prep: Company Property",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Missão secundária para garantir cargas explosivas extras e mais tempo durante o assalto ao banco.",
+  "resumo_original": "Protecting weapons crates in Company Property gives you all 3 charges and more time in the heist.",
+  "passos": [
+   "Proteja os caixotes de armas"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "A fonte é um canal de 'cinematic walkthrough' que mistura edições. Não há evidência oficial desta missão.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hGET5vxeGJA",
+    "autor": "Tube Station Gaming",
+    "titulo": "GTA 6 Cartel Heist in 15 Minutes (Cinematic Walkthrough)",
+    "video_id": "hGET5vxeGJA",
+    "imagem": "https://i.ytimg.com/vi/hGET5vxeGJA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:24:33+00:00",
+  "atualizado": "2026-12-24T04:24:33+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-the-cartel-heist-assalto-ao-cartel",
+  "titulo": "The Cartel Heist (Assalto ao Cartel)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto ao Sinfrontera National Bank com recompensa de até $10 milhões.",
+  "resumo_original": "Meet Raul and the crew in the planning room. It's time to hit the Sinfrontera National Bank.",
+  "passos": [
+   "Faça o reconhecimento do banco e resgate Nicole.",
+   "Complete a missão 'Company Property' e encontre Andrea.",
+   "Interrogue completamente Monty.",
+   "Complete o 'Safe Job' (trabalho de cofre).",
+   "Instale as 3 cargas explosivas nas torres de celular.",
+   "Conclua a preparação final antes de iniciar o assalto."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto principal."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 10000000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é um guia para um jogo ainda não lançado oficialmente, tratando-se de material baseado em especulação ou modding (fake). Não há confirmação oficial sobre essas missões no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=X-Y0H08lgwM",
+    "autor": "Fix369",
+    "titulo": "GTA 6 Cartel Heist: Don't Start Until You Do These Things! - Perfect Run Guide!",
+    "video_id": "X-Y0H08lgwM",
+    "imagem": "https://i.ytimg.com/vi/X-Y0H08lgwM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:24:29+00:00",
+  "atualizado": "2026-12-24T04:24:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-itens-de-vestuario-ocultos",
+  "titulo": "Itens de Vestuário Ocultos",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma lista de 10 itens de vestuário raros e acessórios secretos para Jason e Lucia que não estão disponíveis em lojas comuns.",
+  "resumo_original": "10 hidden and rare clothing items including secret clothing locations, unique accessories, and special unlocks.",
+  "passos": [
+   "Explore o mapa para localizar os itens escondidos"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma especulação ou clickbait sobre GTA 6, que ainda não foi lançado. O autor não mostra localizações reais ou evidências comprovadas dentro do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FV8GXDnfWmU",
+    "autor": "Mr Lawrence",
+    "titulo": "10 Hidden Clothing Items in GTA 6!",
+    "video_id": "FV8GXDnfWmU",
+    "imagem": "https://i.ytimg.com/vi/FV8GXDnfWmU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:24:22+00:00",
+  "atualizado": "2026-12-24T04:24:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-infiltracao-no-esconderijo-da-gangue-m7",
+  "titulo": "Infiltração no esconderijo da gangue M7",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Execução de infiltração furtiva no esconderijo da gangue M7.",
+  "resumo_original": "M7 hideout infiltration",
+  "passos": [
+   "Infiltrar-se no local da gangue M7 de forma furtiva."
+  ],
+  "locais": [
+   {
+    "nome": "Esconderijo da M7",
+    "onde": "",
+    "detalhe": "Local de infiltração da gangue M7"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "29 minutos",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma montagem de entretenimento de um canal de conteúdo especulativo; não há evidências visuais reais de jogabilidade de GTA 6 ou localizações confirmadas no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BIqo1CFJeg0",
+    "autor": "Lucky Chamu",
+    "titulo": "Exposing the NEW SECRET Gangs in GTA 6 100% stealth",
+    "video_id": "BIqo1CFJeg0",
+    "imagem": "https://i.ytimg.com/vi/BIqo1CFJeg0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:24:18+00:00",
+  "atualizado": "2026-12-24T04:24:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-tomada-de-garagem-em-hamlet",
+  "titulo": "Tomada de garagem em Hamlet",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Ação de assalto ou tomada de controle em uma garagem localizada em Hamlet.",
+  "resumo_original": "Hamlet garage takeover",
+  "passos": [
+   "Realizar o assalto ou tomada da garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem em Hamlet",
+    "onde": "Hamlet",
+    "detalhe": "Local da tomada de controle"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "13 minutos",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo. Não há provas de que estas missões ou locais existam no GTA 6 real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BIqo1CFJeg0",
+    "autor": "Lucky Chamu",
+    "titulo": "Exposing the NEW SECRET Gangs in GTA 6 100% stealth",
+    "video_id": "BIqo1CFJeg0",
+    "imagem": "https://i.ytimg.com/vi/BIqo1CFJeg0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:24:18+00:00",
+  "atualizado": "2026-12-24T04:24:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-invasao-da-mansao-em-rialto-island",
+  "titulo": "Invasão da mansão em Rialto Island",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Operação de invasão a uma mansão situada em Rialto Island.",
+  "resumo_original": "Rialto Island mansion raid",
+  "passos": [
+   "Invadir a mansão em Rialto Island."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Rialto Island",
+    "onde": "Rialto Island",
+    "detalhe": "Alvo da invasão"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "13 minutos",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo. Não há provas de que estas missões ou locais existam no GTA 6 real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BIqo1CFJeg0",
+    "autor": "Lucky Chamu",
+    "titulo": "Exposing the NEW SECRET Gangs in GTA 6 100% stealth",
+    "video_id": "BIqo1CFJeg0",
+    "imagem": "https://i.ytimg.com/vi/BIqo1CFJeg0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:24:18+00:00",
+  "atualizado": "2026-12-24T04:24:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-aos-cais-de-chatfield",
+  "titulo": "Assalto aos cais de Chatfield",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Execução de um roubo ou assalto nas docas de Chatfield.",
+  "resumo_original": "Chatfield docks heist",
+  "passos": [
+   "Realizar o assalto nos cais de Chatfield."
+  ],
+  "locais": [
+   {
+    "nome": "Cais de Chatfield",
+    "onde": "Chatfield",
+    "detalhe": "Local do assalto"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Não especificado",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo. Não há provas de que estas missões ou locais existam no GTA 6 real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BIqo1CFJeg0",
+    "autor": "Lucky Chamu",
+    "titulo": "Exposing the NEW SECRET Gangs in GTA 6 100% stealth",
+    "video_id": "BIqo1CFJeg0",
+    "imagem": "https://i.ytimg.com/vi/BIqo1CFJeg0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:24:18+00:00",
+  "atualizado": "2026-12-24T04:24:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-presente-de-natal-secreto",
+  "titulo": "Presente de Natal Secreto",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um suposto presente de Natal deixado pela Rockstar em um local secreto dentro do jogo.",
+  "resumo_original": "Free GIFT from Rockstar! Secret Christmas Gift Location in GTA 6!",
+  "passos": [
+   "Vá até o local indicado no vídeo para encontrar a caixa de presente."
+  ],
+  "locais": [
+   {
+    "nome": "Local desconhecido",
+    "onde": "Dentro de uma estrutura com cobertura metálica",
+    "detalhe": "Uma grande caixa de presente com laço dourado e estampa de flocos de neve."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é vago, utiliza uma imagem que parece ser montagem ou mod e não demonstra gameplay real do GTA 6, apenas usa o título para atrair cliques (clickbait).",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1oihU5VQsXI",
+    "autor": "iDeaLPlay",
+    "titulo": "GTA 6 - Free Christmas Gift from Rockstar Spot (Location of Secret Christmas Gift) #gta6 #gtavi",
+    "video_id": "1oihU5VQsXI",
+    "imagem": "https://i.ytimg.com/vi/1oihU5VQsXI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:24:10+00:00",
+  "atualizado": "2026-12-24T04:24:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-cold-war-556-assault-rifle",
+  "titulo": "Cold War 556 Assault Rifle",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma das quatro armas lendárias secretas do jogo, desbloqueável através de pistas e localizações ocultas.",
+  "resumo_original": "One of the 4 secret legendary weapons in GTA 6.",
+  "passos": [
+   "Siga as pistas misteriosas espalhadas pelo mapa",
+   "Localize o bunker secreto onde a arma está escondida"
+  ],
+  "locais": [
+   {
+    "nome": "Bunker secreto",
+    "onde": "Leonida",
+    "detalhe": "Localização específica não revelada no vídeo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait com títulos sensacionalistas. Não apresenta o guia real ou a localização exata, apenas sugere a existência da arma como um chamariz para inscrição no canal.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9ybQMLckoSI",
+    "autor": "ViceCityTheory",
+    "titulo": "How to Unlock ALL 4 SECRET Legendary Weapons in GTA 6! (Full Guide)",
+    "video_id": "9ybQMLckoSI",
+    "imagem": "https://i.ytimg.com/vi/9ybQMLckoSI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:24:06+00:00",
+  "atualizado": "2026-12-24T04:24:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartas-colecionaveis-parte-4",
+  "titulo": "Cartas Colecionáveis - Parte 4",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Busca por 5 cartas colecionáveis escondidas como parte da meta total de 489 itens colecionáveis em GTA 6.",
+  "resumo_original": "5 more hidden collectible cards found in Vice City.",
+  "passos": [
+   "Explore os locais indicados no vídeo para encontrar as 5 cartas.",
+   "Colete os itens para avançar na meta de 489 colecionáveis."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Mapa de GTA 6",
+    "detalhe": "Locais específicos das cartas não detalhados textualmente, apenas exibidos visualmente no vídeo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "não especificado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se refere a um jogo ainda não lançado. As informações e os 'colecionáveis' citados são especulativos ou baseados em mods/conteúdo não oficial, já que o GTA 6 não foi lançado e não possui 489 colecionáveis confirmados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MknH46yR6MQ",
+    "autor": "FENOX RD",
+    "titulo": "GTA 6: 5 MORE HIDDEN COLLECTIBLE CARDS! 📍 | ALL 5 LOCATIONS — PART 4",
+    "video_id": "MknH46yR6MQ",
+    "imagem": "https://i.ytimg.com/vi/MknH46yR6MQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:23:54+00:00",
+  "atualizado": "2026-12-24T04:23:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-missao-de-estranhos-e-doidos-papa-audacity",
+  "titulo": "Missão de Estranhos e Doidos: Papa Audacity",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Linha de missão opcional focada no personagem Papa Audacity.",
+  "resumo_original": "Optional questline for Papa Audacity.",
+  "passos": [
+   "Localize o início da missão no mapa."
+  ],
+  "locais": [
+   {
+    "nome": "Papa Audacity",
+    "onde": "",
+    "detalhe": "Início da missão conforme vídeo no timestamp 4:42."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8XZfg_oqnW4",
+    "autor": "IGN",
+    "titulo": "GTA 6: Strangers and Freaks Trophy Guide – All Questlines and How to Start Them",
+    "video_id": "8XZfg_oqnW4",
+    "imagem": "https://i.ytimg.com/vi/8XZfg_oqnW4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:23:50+00:00",
+  "atualizado": "2026-12-24T04:23:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-missao-de-estranhos-e-doidos-pilot-pete",
+  "titulo": "Missão de Estranhos e Doidos: Pilot Pete",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Missão de personagem opcional integrada ao guia de conquistas.",
+  "resumo_original": "Optional character quest for the trophy guide.",
+  "passos": [
+   "Inicie a sequência com Pilot Pete."
+  ],
+  "locais": [
+   {
+    "nome": "Pilot Pete",
+    "onde": "",
+    "detalhe": "Início da missão conforme vídeo no timestamp 5:26."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8XZfg_oqnW4",
+    "autor": "IGN",
+    "titulo": "GTA 6: Strangers and Freaks Trophy Guide – All Questlines and How to Start Them",
+    "video_id": "8XZfg_oqnW4",
+    "imagem": "https://i.ytimg.com/vi/8XZfg_oqnW4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:23:50+00:00",
+  "atualizado": "2026-12-24T04:23:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-missao-de-estranhos-e-doidos-no-flushers",
+  "titulo": "Missão de Estranhos e Doidos: No Flushers",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Missão secundária necessária para o troféu de Estranhos e Doidos.",
+  "resumo_original": "Side mission required for the trophy.",
+  "passos": [
+   "Encontre o ponto de ativação."
+  ],
+  "locais": [
+   {
+    "nome": "No Flushers",
+    "onde": "",
+    "detalhe": "Início da missão conforme vídeo no timestamp 6:07."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8XZfg_oqnW4",
+    "autor": "IGN",
+    "titulo": "GTA 6: Strangers and Freaks Trophy Guide – All Questlines and How to Start Them",
+    "video_id": "8XZfg_oqnW4",
+    "imagem": "https://i.ytimg.com/vi/8XZfg_oqnW4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:23:50+00:00",
+  "atualizado": "2026-12-24T04:23:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-missao-de-estranhos-e-doidos-freddie-the-doomsday-prepper",
+  "titulo": "Missão de Estranhos e Doidos: Freddie the Doomsday Prepper",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Linha de missão opcional envolvendo um preparador para o apocalipse.",
+  "resumo_original": "Optional questline with a doomsday prepper.",
+  "passos": [
+   "Inicie a missão no local indicado."
+  ],
+  "locais": [
+   {
+    "nome": "Freddie the Doomsday Prepper",
+    "onde": "",
+    "detalhe": "Início da missão conforme vídeo no timestamp 6:44."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8XZfg_oqnW4",
+    "autor": "IGN",
+    "titulo": "GTA 6: Strangers and Freaks Trophy Guide – All Questlines and How to Start Them",
+    "video_id": "8XZfg_oqnW4",
+    "imagem": "https://i.ytimg.com/vi/8XZfg_oqnW4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:23:50+00:00",
+  "atualizado": "2026-12-24T04:23:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-missao-de-estranhos-e-doidos-dodos-rising",
+  "titulo": "Missão de Estranhos e Doidos: Dodos Rising",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Última das nove missões listadas para o troféu 'Strangers and Freaks'.",
+  "resumo_original": "Final quest in the list for the trophy.",
+  "passos": [
+   "Vá até o início da missão conforme o guia."
+  ],
+  "locais": [
+   {
+    "nome": "Dodos Rising",
+    "onde": "",
+    "detalhe": "Início da missão conforme vídeo no timestamp 7:10."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8XZfg_oqnW4",
+    "autor": "IGN",
+    "titulo": "GTA 6: Strangers and Freaks Trophy Guide – All Questlines and How to Start Them",
+    "video_id": "8XZfg_oqnW4",
+    "imagem": "https://i.ytimg.com/vi/8XZfg_oqnW4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:23:50+00:00",
+  "atualizado": "2026-12-24T04:23:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-missao-de-estranhos-e-doidos-skunk-apeology-101",
+  "titulo": "Missão de Estranhos e Doidos: Skunk Apeology 101",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma das nove linhas de missões opcionais necessárias para o troféu 'Strangers and Freaks'.",
+  "resumo_original": "Optional questline for the Strangers and Freaks trophy.",
+  "passos": [
+   "Localize o início da missão conforme indicado no guia.",
+   "Complete as etapas da missão para progredir na conquista."
+  ],
+  "locais": [
+   {
+    "nome": "Skunk Apeology 101",
+    "onde": "",
+    "detalhe": "Início da missão conforme vídeo no timestamp 0:37."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8XZfg_oqnW4",
+    "autor": "IGN",
+    "titulo": "GTA 6: Strangers and Freaks Trophy Guide – All Questlines and How to Start Them",
+    "video_id": "8XZfg_oqnW4",
+    "imagem": "https://i.ytimg.com/vi/8XZfg_oqnW4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:23:49+00:00",
+  "atualizado": "2026-12-24T04:23:49+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-missao-de-estranhos-e-doidos-kyle-mckittrick",
+  "titulo": "Missão de Estranhos e Doidos: Kyle McKittrick",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Linha de missão opcional para o progresso do troféu de personagens estranhos.",
+  "resumo_original": "Optional character questline.",
+  "passos": [
+   "Inicie a missão no local indicado no guia."
+  ],
+  "locais": [
+   {
+    "nome": "Kyle McKittrick",
+    "onde": "",
+    "detalhe": "Início da missão conforme vídeo no timestamp 1:42."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8XZfg_oqnW4",
+    "autor": "IGN",
+    "titulo": "GTA 6: Strangers and Freaks Trophy Guide – All Questlines and How to Start Them",
+    "video_id": "8XZfg_oqnW4",
+    "imagem": "https://i.ytimg.com/vi/8XZfg_oqnW4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:23:49+00:00",
+  "atualizado": "2026-12-24T04:23:49+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-missao-de-estranhos-e-doidos-gellhorn-s-missing-tourists",
+  "titulo": "Missão de Estranhos e Doidos: Gellhorn's Missing Tourists",
+  "categoria": "col",
+  "regiao": "Port Gellhorn",
+  "resumo": "Missão opcional envolvendo turistas desaparecidos em Port Gellhorn.",
+  "resumo_original": "Optional mission involving missing tourists.",
+  "passos": [
+   "Encontre o ponto de início da missão."
+  ],
+  "locais": [
+   {
+    "nome": "Gellhorn's Missing Tourists",
+    "onde": "Port Gellhorn",
+    "detalhe": "Início da missão conforme vídeo no timestamp 2:40."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8XZfg_oqnW4",
+    "autor": "IGN",
+    "titulo": "GTA 6: Strangers and Freaks Trophy Guide – All Questlines and How to Start Them",
+    "video_id": "8XZfg_oqnW4",
+    "imagem": "https://i.ytimg.com/vi/8XZfg_oqnW4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:23:49+00:00",
+  "atualizado": "2026-12-24T04:23:49+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-missao-de-estranhos-e-doidos-yago-jimenez",
+  "titulo": "Missão de Estranhos e Doidos: Yago Jiménez",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma das missões necessárias para completar o troféu 'Strangers and Freaks'.",
+  "resumo_original": "One of the required missions for the trophy.",
+  "passos": [
+   "Inicie a missão no ponto especificado."
+  ],
+  "locais": [
+   {
+    "nome": "Yago Jiménez",
+    "onde": "",
+    "detalhe": "Início da missão conforme vídeo no timestamp 3:53."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8XZfg_oqnW4",
+    "autor": "IGN",
+    "titulo": "GTA 6: Strangers and Freaks Trophy Guide – All Questlines and How to Start Them",
+    "video_id": "8XZfg_oqnW4",
+    "imagem": "https://i.ytimg.com/vi/8XZfg_oqnW4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:23:49+00:00",
+  "atualizado": "2026-12-24T04:23:49+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-cartas-colecionaveis-conjunto-liberty-city-wrath",
+  "titulo": "Cartas Colecionáveis: Conjunto Liberty City Wrath",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Coleção de 24 cartas temáticas da série 'Liberty City Wrath' espalhadas pelo estado de Leonida para completar um conjunto.",
+  "resumo_original": "24 Liberty City Wrath Collectible Cards to find and complete the set.",
+  "passos": [
+   "Explore o mapa para encontrar as 24 cartas do conjunto Liberty City Wrath.",
+   "Armazene as cartas em seu esconderijo ou venda-as individualmente/conjuntos em Pawn Shops."
+  ],
+  "locais": [
+   {
+    "nome": "Estado de Leonida",
+    "onde": "Espalhadas pelo mapa",
+    "detalhe": "Consulte o mapa interativo em gta-maps.com para localizações exatas de todas as 480 cartas."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Varia",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JhjMpQXNmdc",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 24 Liberty City Wrath Card Locations (Collectibles Guide)",
+    "video_id": "JhjMpQXNmdc",
+    "imagem": "https://i.ytimg.com/vi/JhjMpQXNmdc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:23:42+00:00",
+  "atualizado": "2026-12-24T04:23:42+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "farm-conta-buckme-family-savings",
   "titulo": "Conta BuckMe Family Savings",
   "categoria": "farm",
@@ -1848,53 +2998,6 @@
   "criado": "2026-12-23T04:27:50+00:00",
   "atualizado": "2026-12-23T04:27:50+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-assalto-ao-sinfrontera-national-bank",
-  "titulo": "Assalto ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de alto nível a um banco utilizado para lavagem de dinheiro de cartéis, realizado pela equipe de Raul Bautista.",
-  "resumo_original": "The successful operation substantially improves the couple's financial circumstances and allows them to move into more luxurious accommodation.",
-  "passos": [
-   "Conectar-se com Raul Bautista em Vice City",
-   "Executar o planejamento da equipe",
-   "Realizar o assalto ao Sinfrontera National Bank"
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Vice City",
-    "detalhe": "Banco usado para lavagem de dinheiro de cartéis"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Nicole_Park",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Nicole Park",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:38+00:00",
-  "atualizado": "2026-12-23T04:27:47+00:00",
-  "status": "retido"
  },
  {
   "id": "heist-coleta-no-grassrivers-visitor-center",
@@ -4483,70 +5586,6 @@
   ],
   "criado": "2026-12-23T04:16:48+00:00",
   "atualizado": "2026-12-23T04:16:48+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "farm-glitch-de-duplicacao-de-bolsa-de-espolios",
-  "titulo": "Glitch de Duplicação de Bolsa de Espólios",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar bolsas de dinheiro obtidas em atividades como assaltos a vans, bancos, joalherias ou carros-fortes para ganhar dinheiro rapidamente.",
-  "resumo_original": "Glitch de dinheiro no GTA 6 que duplica qualquer bolsa de espólios!",
-  "passos": [
-   "Obtenha uma bolsa de espólios de vans, bancos, joalherias ou carros-fortes.",
-   "Utilize um veículo próprio para armazenar a bolsa.",
-   "Siga o procedimento de duplicação manipulando a bolsa e o porta-malas do veículo.",
-   "Repita o processo para acumular valores significativos rapidamente."
-  ],
-  "locais": [
-   {
-    "nome": "Locais de espólios",
-    "onde": "Vans, bancos, joalherias, carros-fortes",
-    "detalhe": "Qualquer local que forneça uma bolsa de espólios válida."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "1 minuto",
-  "ganho": 1000000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo baseado em glitch de jogo (bug). A Rockstar Games costuma corrigir essas falhas rapidamente através de atualizações, tornando o método ineficaz.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Dv9uj8rQ320",
-    "autor": "Japeta",
-    "titulo": "FAÇA ANTES QUE NERFEM! DINHEIRO INFINITO no GTA 6 (Glitch)",
-    "video_id": "Dv9uj8rQ320",
-    "imagem": "https://i.ytimg.com/vi/Dv9uj8rQ320/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oLBqcZP7Z3I",
-    "autor": "Jay Dunna ",
-    "titulo": "GTA 6 - 2 INFINITE MONEY GLITCHES That STILL WORK!",
-    "video_id": "oLBqcZP7Z3I",
-    "imagem": "https://i.ytimg.com/vi/oLBqcZP7Z3I/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=S_679LiAtrw",
-    "autor": "Karpo Gaming",
-    "titulo": "GTA 6 - NEW *SOLO* \"Ladder\" BAG DUPLICATION GLITCH! UNLIMITED MONEY! EASY GUIDE",
-    "video_id": "S_679LiAtrw",
-    "imagem": "https://i.ytimg.com/vi/S_679LiAtrw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=F9tV7fVEGhQ",
-    "autor": "Guedes Games",
-    "titulo": "GTA 6 - GLITCH O.P, QUEBRADO, BUGADO, INSANO, NINGUEM POSTOU !!",
-    "video_id": "F9tV7fVEGhQ",
-    "imagem": "https://i.ytimg.com/vi/F9tV7fVEGhQ/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-28T20:38:39+00:00",
-  "atualizado": "2026-12-22T21:18:11+00:00",
   "status": "confirmado"
  },
  {
@@ -16850,45 +17889,6 @@
   "criado": "2026-12-13T05:56:20+00:00",
   "atualizado": "2026-12-19T20:20:27+00:00",
   "status": "aguardando"
- },
- {
-  "id": "heist-roubo-ao-cofre-do-lombank",
-  "titulo": "Roubo ao Cofre do Lombank",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Guia rápido para realizar o roubo ao cofre do banco Lombank sem disparar alarmes ou usar táticas furtivas complexas.",
-  "resumo_original": "How to rob Lombank vault downtown perfectly without complex tactics.",
-  "passos": [
-   "Entre no banco Lombank sem máscaras.",
-   "Limpe todos os pontos de interesse: cofre, caixas de depósito, cofre de segurança e registros de caixa.",
-   "Saia do local de forma limpa."
-  ],
-  "locais": [
-   {
-    "nome": "Lombank",
-    "onde": "Downtown",
-    "detalhe": "Banco localizado no centro da cidade."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "não especificado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata-se de um conteúdo sensacionalista ou meme (indicado pelo uso de emojis e falta de gameplay real no frame), tratando sobre um jogo (GTA 6) que ainda não foi lançado, tornando as informações sobre a mecânica de roubo inexistentes ou especulativas.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=hNZ5CAOqPiI",
-    "autor": "1-UP Gaming",
-    "titulo": "How to Rob Lombank Vault Downtown Perfectly  #gta6 #gta #grandtheftauto6",
-    "video_id": "hNZ5CAOqPiI",
-    "imagem": "https://i.ytimg.com/vi/hNZ5CAOqPiI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-19T20:20:20+00:00",
-  "atualizado": "2026-12-19T20:20:20+00:00",
-  "status": "retido"
  },
  {
   "id": "col-easter-egg-porta-de-bronze-da-dalton-island",
@@ -42873,79 +43873,6 @@
   ],
   "criado": "2026-12-11T01:05:20+00:00",
   "atualizado": "2026-12-11T01:05:20+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-the-cartel-heist",
-  "titulo": "The Cartel Heist",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Roubo principal que encerra o Capítulo 3, com possibilidade de final bom e bônus de $50.000.",
-  "resumo_original": "Heist to end Chapter 3 with a good ending and $50,000 bonus.",
-  "passos": [
-   "Gerencie os reféns durante a entrada no banco",
-   "Desative o alarme do cofre",
-   "Desative o terminal de alarme no telhado",
-   "Perfure o cofre com sucesso",
-   "Saqueie o cofre"
-  ],
-  "locais": [
-   {
-    "nome": "Banco",
-    "onde": "Vice City",
-    "detalhe": "Local do roubo do cartel"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Aprox. 10 minutos de gameplay",
-  "ganho": 10583000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "O vídeo se trata de conteúdo especulativo/clique-bait sobre GTA 6, jogo que não possui esse assalto ou mecânicas confirmadas na fonte. A miniatura e o título utilizam o nome do jogo para atrair visualizações, mas não apresentam prova real de gameplay do jogo final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tJb1hz4EGNU",
-    "autor": "ConCon",
-    "titulo": "How to do The Cartel Heist for the MOST Money ► GTA 6",
-    "video_id": "tJb1hz4EGNU",
-    "imagem": "https://i.ytimg.com/vi/tJb1hz4EGNU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=EMBLFwMDWWU",
-    "autor": "TmarTn2",
-    "titulo": "GTA 6 - Part 27 - The Cartel Heist (Max Money Perfect Run)",
-    "video_id": "EMBLFwMDWWU",
-    "imagem": "https://i.ytimg.com/vi/EMBLFwMDWWU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Pg_koW8jmdw",
-    "autor": "Maka91Productions",
-    "titulo": "GTA 6 - How to Get a Perfect Cartel Heist in Chapter 3 (Good Ending / +$50,000)",
-    "video_id": "Pg_koW8jmdw",
-    "imagem": "https://i.ytimg.com/vi/Pg_koW8jmdw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=_bVBqdsUekM",
-    "autor": "Nae",
-    "titulo": "How to Get the Perfect GTA 6 Cartel Heist",
-    "video_id": "_bVBqdsUekM",
-    "imagem": "https://i.ytimg.com/vi/_bVBqdsUekM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=BmbJh4BADIY",
-    "autor": "GTA Series Videos",
-    "titulo": "GTA 6 Mission #63 - The Cartel Heist Perfect Run Guide (Chapter 3) [Full Walkthrough - PS5 4K]",
-    "video_id": "BmbJh4BADIY",
-    "imagem": "https://i.ytimg.com/vi/BmbJh4BADIY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T00:50:26+00:00",
-  "atualizado": "2026-12-11T01:05:13+00:00",
   "status": "retido"
  },
  {
