@@ -1,5 +1,1352 @@
 [
  {
+  "id": "heist-configuracao-da-conta-buckme",
+  "titulo": "Configuração da conta BuckMe",
+  "categoria": "heist",
+  "regiao": "Leonida Keys",
+  "resumo": "Missão introdutória para habilitar o sistema bancário e a conta de economia familiar.",
+  "resumo_original": "It introduces the player about how banking works in the game and the family savings fund.",
+  "passos": [
+   "Vá até a agência do banco Fleeca em Key Lento.",
+   "Fale com o gerente e siga-o conforme as instruções.",
+   "Abra o aplicativo BuckMe no celular.",
+   "Selecione sua conta corrente e transfira o saldo para a conta de economia familiar (Family Savings)."
+  ],
+  "locais": [
+   {
+    "nome": "Agência Fleeca",
+    "onde": "Key Lento",
+    "detalhe": "Local da missão onde o gerente sugere o aplicativo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 100,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Buck_Me",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Buck Me",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-24T21:01:27+00:00",
+  "atualizado": "2026-12-24T21:01:27+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-aplicativo-buckme",
+  "titulo": "Aplicativo BuckMe",
+  "categoria": "farm",
+  "regiao": "Leonida Keys",
+  "resumo": "Aplicativo de banco digital para gerenciar finanças, realizar depósitos via caixas eletrônicos e gerenciar uma poupança familiar compartilhada.",
+  "resumo_original": "A digital banking and payment application by Fleeca in Grand Theft Auto VI.",
+  "passos": [
+   "Complete a missão 'Buck Me' no Capítulo 1 para desbloquear o acesso no celular.",
+   "Use caixas eletrônicos (ATMs) espalhados por Leonida para depositar dinheiro físico na conta corrente.",
+   "Transfira dinheiro da conta corrente para a 'Family Savings' usando a opção 'Buck Yourself'.",
+   "A partir do Capítulo 4, acesse o BuckMe Premium."
+  ],
+  "locais": [
+   {
+    "nome": "Agência Fleeca",
+    "onde": "Key Lento",
+    "detalhe": "Local da missão de abertura da conta inicial."
+   },
+   {
+    "nome": "ATMs",
+    "onde": "Por toda Leonida",
+    "detalhe": "Utilize a ferramenta de busca do aplicativo para encontrar caixas eletrônicos."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Início no Capítulo 1",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Buck_Me",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Buck Me",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/BuckMe",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "BuckMe",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Missions in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T16:58:29+00:00",
+  "atualizado": "2026-12-24T21:01:24+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-bug-de-dinheiro-infinito-mochila",
+  "titulo": "Bug de dinheiro infinito (Mochila)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método explorando falha na mochila para duplicar itens e obter alto retorno financeiro.",
+  "resumo_original": "NOVO BUG DE DINHEIRO INFINITO NO GTA 6! ($2.000.000 FÁCIL)",
+  "passos": [
+   "Prepare sua mochila conforme indicado no vídeo",
+   "Vá até o local especificado no ponto 2:15",
+   "Execute o processo de duplicação",
+   "Venda os itens para concretizar o lucro"
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "10 minutos",
+  "ganho": 2039100,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista e especulativo, comum em canais de clickbait, visto que o jogo GTA 6 ainda não foi lançado. Não há evidências reais ou veracidade nas informações.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MU6qzd7YnnI",
+    "autor": "LIVES DO ZIKZIRA [OFICIAL]",
+    "titulo": "NOVO BUG DE DINHEIRO INFINITO NO GTA 6! ($2.000.000 FÁCIL)",
+    "video_id": "MU6qzd7YnnI",
+    "imagem": "https://i.ytimg.com/vi/MU6qzd7YnnI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:01:17+00:00",
+  "atualizado": "2026-12-24T21:01:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-phoenix",
+  "titulo": "Carro raro Phoenix",
+  "categoria": "car",
+  "regiao": "Leonida Keys",
+  "resumo": "Localização do veículo raro Phoenix em Key Lento.",
+  "resumo_original": "O Phoenix em Key Lento.",
+  "passos": [
+   "Vá até Key Lento para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Key Lento",
+    "onde": "Leonida Keys",
+    "detalhe": "Local de spawn do veículo Phoenix."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um compilado de especulações e pesca; não há prova visual real da localização do veículo ou da garagem no jogo, sendo apenas uma chamada para engajamento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HbYclvBn9Ns",
+    "autor": "Coringa Gameplay",
+    "titulo": "GARAGEM DE GRAÇA + CARRO RARO no GTA 6 🎣🚗",
+    "video_id": "HbYclvBn9Ns",
+    "imagem": "https://i.ytimg.com/vi/HbYclvBn9Ns/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:01:14+00:00",
+  "atualizado": "2026-12-24T21:01:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-garagem-de-graca",
+  "titulo": "Garagem de graça",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Dica sobre uma garagem gratuita disponível no mapa de Leonida.",
+  "resumo_original": "Uma garagem grátis.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O autor não indica a localização, nome ou método para obter a garagem, tratando-se de conteúdo clickbait sem informações práticas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HbYclvBn9Ns",
+    "autor": "Coringa Gameplay",
+    "titulo": "GARAGEM DE GRAÇA + CARRO RARO no GTA 6 🎣🚗",
+    "video_id": "HbYclvBn9Ns",
+    "imagem": "https://i.ytimg.com/vi/HbYclvBn9Ns/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:01:14+00:00",
+  "atualizado": "2026-12-24T21:01:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-dundreary-cherry-bomb-chino",
+  "titulo": "Dundreary Cherry Bomb Chino",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo muscle personalizado raro com supercharger exposto, capota conversível e iluminação underglow.",
+  "resumo_original": "Rare customized muscle car features an exposed supercharger, convertible roof, custom paint, and underglow lighting.",
+  "passos": [
+   "Vá até o Saber Shipping Yard.",
+   "Obtenha o veículo (acesso destrancado, sem segurança ou rastreador).",
+   "Registre o carro por $5.300."
+  ],
+  "locais": [
+   {
+    "nome": "Saber Shipping Yard",
+    "onde": "",
+    "detalhe": "Localização do veículo indicada no mapa do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 12450,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista sobre GTA 6 (jogo ainda não lançado), utilizando imagens possivelmente editadas ou de mods para promover cliques.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2xSBD8ih-_w",
+    "autor": "KingAlexHD",
+    "titulo": "GTA 6 – How to Find SECRET Dundreary Cherry Bomb Chino! (Rare Car Location & Easy Steps)",
+    "video_id": "2xSBD8ih-_w",
+    "imagem": "https://i.ytimg.com/vi/2xSBD8ih-_w/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:01:10+00:00",
+  "atualizado": "2026-12-24T21:01:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-exclusivo-suposto",
+  "titulo": "Carro Exclusivo (Suposto)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um veículo com personalização customizada que, segundo o vídeo, possui um bug ou característica que o faz desaparecer.",
+  "resumo_original": "O CARRO MAIS EXCLUSIVO DO GTA 6! Cuidado, ele pode desaparecer!",
+  "passos": [
+   "O vídeo não fornece passos, locais ou métodos específicos para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Não informado",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é sensacionalista, não apresenta gameplay real ou evidências que confirmem a existência deste carro no GTA 6, tratando-se provavelmente de clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0PDeXn77GtQ",
+    "autor": "Guedes Games",
+    "titulo": "O CARRO MAIS EXCLUSIVO DO GTA 6! Cuidado, ele pode desaparecer!",
+    "video_id": "0PDeXn77GtQ",
+    "imagem": "https://i.ytimg.com/vi/0PDeXn77GtQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:01:06+00:00",
+  "atualizado": "2026-12-24T21:01:06+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-banco-lombank",
+  "titulo": "Roubo ao Banco Lombank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Utilize bombas adesivas para realizar o assalto ao banco de forma rápida e eficiente, minimizando problemas.",
+  "resumo_original": "My sticky bomb strategy makes bank heists ridiculously smooth in GTA 6.",
+  "passos": [
+   "Entre no banco e assuma o controle do local.",
+   "Utilize bombas adesivas para abrir os cofres.",
+   "Execute a fuga após garantir o dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Lombank",
+    "onde": "Ocean Beach",
+    "detalhe": "Local do assalto mencionado no vídeo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "não informado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo é um conteúdo curto genérico (short) que não mostra o gameplay real ou a execução técnica da estratégia, tratando-se de uma alegação sem prova visual concreta.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-5xBeFflKco",
+    "autor": "1-UP Gaming",
+    "titulo": "How to Rob Difficult Bank Vaults Without Back Doors in GTA 6  #gta6 #gtavi #grandtheftauto6",
+    "video_id": "-5xBeFflKco",
+    "imagem": "https://i.ytimg.com/vi/-5xBeFflKco/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PWcvxR9Mpd0",
+    "autor": "ShawnP",
+    "titulo": "I Robbed GTA 6's Bank Vaults for the First Time… $381,000 Solo (Undetected)",
+    "video_id": "PWcvxR9Mpd0",
+    "imagem": "https://i.ytimg.com/vi/PWcvxR9Mpd0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T15:53:46+00:00",
+  "atualizado": "2026-12-24T21:01:02+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-ao-banco-shorefront",
+  "titulo": "Roubo ao Banco Shorefront",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Guia para realizar o roubo ao banco Shorefront de forma perfeita e fácil.",
+  "resumo_original": "Step-by-step guide to clearing Shorefront Bank in GTA 6.",
+  "passos": [
+   "Vá até o banco Shorefront.",
+   "Realize a invasão seguindo os procedimentos padrão de roubo a banco."
+  ],
+  "locais": [
+   {
+    "nome": "Banco Shorefront",
+    "onde": "Ocean Beach",
+    "detalhe": "Localização do assalto indicada no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que não mostra os passos detalhados, apenas afirma ser o banco mais fácil de roubar sem fornecer evidências visuais do método ou do resultado final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KMl_cUkqF-M",
+    "autor": "1-UP Gaming",
+    "titulo": "How to Rob Shorefront Bank Perfectly  #gta6 #gtavi #grandtheftauto6",
+    "video_id": "KMl_cUkqF-M",
+    "imagem": "https://i.ytimg.com/vi/KMl_cUkqF-M/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PWcvxR9Mpd0",
+    "autor": "ShawnP",
+    "titulo": "I Robbed GTA 6's Bank Vaults for the First Time… $381,000 Solo (Undetected)",
+    "video_id": "PWcvxR9Mpd0",
+    "imagem": "https://i.ytimg.com/vi/PWcvxR9Mpd0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T04:37:11+00:00",
+  "atualizado": "2026-12-24T21:01:02+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-ao-banco-fleeca",
+  "titulo": "Roubo ao Banco Fleeca",
+  "categoria": "heist",
+  "regiao": "Ambrosia",
+  "resumo": "Guia para realizar o roubo ao banco Fleeca e garantir uma fuga bem-sucedida.",
+  "resumo_original": "GTA 6 Bank Robbery Guide - $100K in 6 Minutes, Every Time",
+  "passos": [
+   "Acesse o banco Fleeca em Ambrosia",
+   "Execute as mecânicas de roubo conforme explicado no guia",
+   "Realize a fuga seguindo as instruções para escapar sem ser pego"
+  ],
+  "locais": [
+   {
+    "nome": "Banco Fleeca",
+    "onde": "Ambrosia",
+    "detalhe": "Localizado na área de Ambrosia conforme imagem de capa"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "6 minutos",
+  "ganho": 100000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo é um clickbait sobre um jogo ainda não lançado (GTA 6). Não há prova real de gameplay ou mecânicas confirmadas na fonte.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tM1jvS6Y-AU",
+    "autor": "Cowboy",
+    "titulo": "GTA 6 Bank Robbery Guide - $100K in 6 Minutes, Every Time",
+    "video_id": "tM1jvS6Y-AU",
+    "imagem": "https://i.ytimg.com/vi/tM1jvS6Y-AU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PWcvxR9Mpd0",
+    "autor": "ShawnP",
+    "titulo": "I Robbed GTA 6's Bank Vaults for the First Time… $381,000 Solo (Undetected)",
+    "video_id": "PWcvxR9Mpd0",
+    "imagem": "https://i.ytimg.com/vi/PWcvxR9Mpd0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:45:48+00:00",
+  "atualizado": "2026-12-24T21:01:02+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-a-loja-payday-loans",
+  "titulo": "Roubo à Loja Payday Loans",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Assalto ao cofre da loja de empréstimos realizado de forma solo e furtiva.",
+  "resumo_original": "Robbed Payday Loans vault solo and undetected.",
+  "passos": [
+   "Infiltre-se na loja Payday Loans em Little Cuba",
+   "Realize o roubo sem ser detectado"
+  ],
+  "locais": [
+   {
+    "nome": "Payday Loans Store",
+    "onde": "Little Cuba",
+    "detalhe": "Interior da loja"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 12000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PWcvxR9Mpd0",
+    "autor": "ShawnP",
+    "titulo": "I Robbed GTA 6's Bank Vaults for the First Time… $381,000 Solo (Undetected)",
+    "video_id": "PWcvxR9Mpd0",
+    "imagem": "https://i.ytimg.com/vi/PWcvxR9Mpd0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:01:02+00:00",
+  "atualizado": "2026-12-24T21:01:02+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-de-esconderijos-de-gangues",
+  "titulo": "Roubo de Esconderijos de Gangues",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Realize o roubo solo em 10 esconderijos de gangues espalhados pelo mapa de GTA 6 para coletar itens valiosos guardados pelos grupos criminosos.",
+  "resumo_original": "I solo robbed 10 secret gang hideouts in GTA 6, from the top of the map all the way down, and took every key valuable they was guarding.",
+  "passos": [
+   "Localize um dos 10 esconderijos de gangues no mapa.",
+   "Elimine os membros da gangue que protegem o local.",
+   "Recupere os itens valiosos que estão sendo guardados."
+  ],
+  "locais": [
+   {
+    "nome": "Esconderijos de Gangues",
+    "onde": "Espalhados pelo mapa de Leonida",
+    "detalhe": "Existem 10 locais distintos, do norte ao sul do mapa."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo apresenta uma capa e título sensacionalistas (clickbait) comuns em canais que utilizam mods ou edições de outros jogos para simular GTA 6, visto que o jogo ainda não foi lançado. Não há provas concretas no conteúdo de que essa mecânica exista no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OIclmVscjWs",
+    "autor": "BigCartiier",
+    "titulo": "I Robbed EVERY Secret GANG Hideout in GTA 6",
+    "video_id": "OIclmVscjWs",
+    "imagem": "https://i.ytimg.com/vi/OIclmVscjWs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:58+00:00",
+  "atualizado": "2026-12-24T21:00:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-garagem-da-estacao-de-port-gellhorn",
+  "titulo": "Garagem da Estação de Port Gellhorn",
+  "categoria": "col",
+  "regiao": "Port Gellhorn",
+  "resumo": "Garagem gratuita que libera registro de veículos.",
+  "resumo_original": "Port Gellhorn Station Garage and free vehicle registration",
+  "passos": [
+   "Vá até a estação em Port Gellhorn",
+   "Desbloqueie para ganhar registro gratuito de veículos"
+  ],
+  "locais": [
+   {
+    "nome": "Estação de Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo, pois GTA 6 ainda não foi lançado para jogadores; trata-se de conteúdo de clickbait comum em canais de gaming sobre rumores do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1c51hy82Ubk",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 - Free Garage Locations & How To Unlock Them (Missable Garages)",
+    "video_id": "1c51hy82Ubk",
+    "imagem": "https://i.ytimg.com/vi/1c51hy82Ubk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e97t9J9EkQc",
+    "autor": "AirCh2vy Gaming",
+    "titulo": "GTA 6 - STOP Buying Garages! 10 FREE Garage Locations & How To Unlock Them",
+    "video_id": "e97t9J9EkQc",
+    "imagem": "https://i.ytimg.com/vi/e97t9J9EkQc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:29:27+00:00",
+  "atualizado": "2026-12-24T21:00:54+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-garagem-diablo-roofing",
+  "titulo": "Garagem Diablo Roofing",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Garagem que exige completar arte de rua AHOL para desbloqueio.",
+  "resumo_original": "Diablo Roofing garage and AHOL street art requirements",
+  "passos": [
+   "Encontre a arte de rua AHOL",
+   "Complete os requisitos da arte para desbloquear a garagem"
+  ],
+  "locais": [
+   {
+    "nome": "Diablo Roofing",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre um jogo não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1c51hy82Ubk",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 - Free Garage Locations & How To Unlock Them (Missable Garages)",
+    "video_id": "1c51hy82Ubk",
+    "imagem": "https://i.ytimg.com/vi/1c51hy82Ubk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e97t9J9EkQc",
+    "autor": "AirCh2vy Gaming",
+    "titulo": "GTA 6 - STOP Buying Garages! 10 FREE Garage Locations & How To Unlock Them",
+    "video_id": "e97t9J9EkQc",
+    "imagem": "https://i.ytimg.com/vi/e97t9J9EkQc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T05:29:27+00:00",
+  "atualizado": "2026-12-24T21:00:54+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-garagem-del-rio-boulevard-la-perle",
+  "titulo": "Garagem Del Rio Boulevard (La Perle)",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Garagem localizada perto da casa da Auntie, contendo o carro Growler rosa da Vanessa.",
+  "resumo_original": "La Perle, the Del Rio Boulevard Garage next to Auntie's place.",
+  "passos": [
+   "Vá até a localização em La Perle.",
+   "Use a senha do laptop 'Muffins Queen 15'.",
+   "Insira o código da garagem '92665'.",
+   "Obtenha o carro antes do final do Capítulo 3."
+  ],
+  "locais": [
+   {
+    "nome": "La Perle",
+    "onde": "Del Rio Boulevard",
+    "detalhe": "Próximo à casa da Auntie"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O conteúdo descreve mecânicas e missões de GTA 6 que ainda não foram lançadas oficialmente, indicando possível especulação ou erro de identificação do autor.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e97t9J9EkQc",
+    "autor": "AirCh2vy Gaming",
+    "titulo": "GTA 6 - STOP Buying Garages! 10 FREE Garage Locations & How To Unlock Them",
+    "video_id": "e97t9J9EkQc",
+    "imagem": "https://i.ytimg.com/vi/e97t9J9EkQc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:54+00:00",
+  "atualizado": "2026-12-24T21:00:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-southside-storage-salton",
+  "titulo": "Southside Storage (Salton)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Garagem gratuita em Salton que contém um Grotti Cheetah.",
+  "resumo_original": "Southside Storage, Salton. Read the 1010 post on Snapmatic, photograph all five 1010 murals, then use code 1010.",
+  "passos": [
+   "Leia o post '1010' no Snapmatic.",
+   "Fotografe os cinco murais '1010'.",
+   "Use o código '1010' para abrir a garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Southside Storage",
+    "onde": "Salton",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo descreve mecânicas e missões de GTA 6 que ainda não foram lançadas oficialmente, indicando possível especulação ou erro de identificação do autor.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e97t9J9EkQc",
+    "autor": "AirCh2vy Gaming",
+    "titulo": "GTA 6 - STOP Buying Garages! 10 FREE Garage Locations & How To Unlock Them",
+    "video_id": "e97t9J9EkQc",
+    "imagem": "https://i.ytimg.com/vi/e97t9J9EkQc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:54+00:00",
+  "atualizado": "2026-12-24T21:00:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-garagem-scuttlebutt-drive-key-lento",
+  "titulo": "Garagem Scuttlebutt Drive (Key Lento)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Garagem que recompensa com o veículo Blazin' Phoenix.",
+  "resumo_original": "Scuttlebutt Drive, Key Lento. Finish Cal's five fishing challenges as Jason, then pick up the Blazin' Phoenix.",
+  "passos": [
+   "Complete os cinco desafios de pesca do Cal jogando como Jason.",
+   "Vá até a garagem e pegue o carro."
+  ],
+  "locais": [
+   {
+    "nome": "Scuttlebutt Drive",
+    "onde": "Key Lento",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo descreve mecânicas e missões de GTA 6 que ainda não foram lançadas oficialmente, indicando possível especulação ou erro de identificação do autor.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e97t9J9EkQc",
+    "autor": "AirCh2vy Gaming",
+    "titulo": "GTA 6 - STOP Buying Garages! 10 FREE Garage Locations & How To Unlock Them",
+    "video_id": "e97t9J9EkQc",
+    "imagem": "https://i.ytimg.com/vi/e97t9J9EkQc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:54+00:00",
+  "atualizado": "2026-12-24T21:00:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-garagem-domestic-timbers",
+  "titulo": "Garagem Domestic Timbers",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Garagem contendo um Pegassi Tempesta, desbloqueada após completar tarefas de Randy.",
+  "resumo_original": "Domestic Timbers. Finish Randy's wish list and his last job. A Pegassi Tempesta is inside.",
+  "passos": [
+   "Complete a lista de desejos do Randy.",
+   "Conclua o último trabalho de Randy."
+  ],
+  "locais": [
+   {
+    "nome": "Domestic Timbers",
+    "onde": "Vazio",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O conteúdo descreve mecânicas e missões de GTA 6 que ainda não foram lançadas oficialmente, indicando possível especulação ou erro de identificação do autor.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e97t9J9EkQc",
+    "autor": "AirCh2vy Gaming",
+    "titulo": "GTA 6 - STOP Buying Garages! 10 FREE Garage Locations & How To Unlock Them",
+    "video_id": "e97t9J9EkQc",
+    "imagem": "https://i.ytimg.com/vi/e97t9J9EkQc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:54+00:00",
+  "atualizado": "2026-12-24T21:00:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-garagem-mcclane",
+  "titulo": "Garagem McClane",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Garagem do Brian (Capítulo 1), retorna após o fim do jogo para liberar itens exclusivos.",
+  "resumo_original": "McClane Garage, East Hamlet. Brian's garage from Chapter 1. Go back after the credits for Jason's old truck and Brian's pistol.",
+  "passos": [
+   "Retorne ao local após os créditos finais do jogo.",
+   "Recupere o caminhão antigo do Jason e a pistola do Brian."
+  ],
+  "locais": [
+   {
+    "nome": "McClane Garage",
+    "onde": "East Hamlet",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Pós-créditos",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O conteúdo descreve mecânicas e missões de GTA 6 que ainda não foram lançadas oficialmente, indicando possível especulação ou erro de identificação do autor.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e97t9J9EkQc",
+    "autor": "AirCh2vy Gaming",
+    "titulo": "GTA 6 - STOP Buying Garages! 10 FREE Garage Locations & How To Unlock Them",
+    "video_id": "e97t9J9EkQc",
+    "imagem": "https://i.ytimg.com/vi/e97t9J9EkQc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:54+00:00",
+  "atualizado": "2026-12-24T21:00:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-conteiner-de-armas-da-guarda-costeira",
+  "titulo": "Contêiner de Armas da Guarda Costeira",
+  "categoria": "gun",
+  "regiao": "Port Gellhorn",
+  "resumo": "Um contêiner escondido contendo um lançador de foguetes, rifles e suprimentos militares gratuitos.",
+  "resumo_original": "A hidden container in GTA 6 with a free rocket launcher, rifles, body armor and ammo inside.",
+  "passos": [
+   "Vá até a base da Guarda Costeira no oeste de Kelly County, próximo ao Gellhorn Raceway.",
+   "Procure por um contêiner laranja antigo posicionado entre uma lixeira e um barco.",
+   "Arrombe o contêiner para acessar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Base da Guarda Costeira",
+    "onde": "Kelly County",
+    "detalhe": "Contêiner laranja entre a lixeira e o barco, perto do Gellhorn Raceway."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O autor do vídeo afirma que a localização é em 'Kelly County', região não confirmada no lore oficial do jogo até o momento. Além disso, o vídeo apresenta imagens de um jogo que não condiz com os trailers oficiais de GTA 6, sugerindo possível conteúdo falso ou modificado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oYTv2uKWeQA",
+    "autor": "DISTRACTION",
+    "titulo": "Hidden Weapon Container Location in GTA 6 #Shorts #GTA6 #GTA6Weapons",
+    "video_id": "oYTv2uKWeQA",
+    "imagem": "https://i.ytimg.com/vi/oYTv2uKWeQA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:47+00:00",
+  "atualizado": "2026-12-24T21:00:47+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-dinheiro-com-escada",
+  "titulo": "Glitch de Duplicação de Dinheiro com Escada",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Método para duplicar itens de valor e dinheiro usando um glitch em um guindaste amarelo.",
+  "resumo_original": "Duplicate cash, jewelry, and valuable loot using a yellow crane glitch.",
+  "passos": [
+   "Vá até o guindaste amarelo localizado em Bayside.",
+   "Prepare sua mochila (stash bag) com o loot desejado.",
+   "Suba até o guindaste e posicione-se corretamente para o glitch da escada.",
+   "Execute o timing de duplicação conforme o vídeo para duplicar os itens.",
+   "Utilize o truque de troca de personagem para retornar ao solo rapidamente."
+  ],
+  "locais": [
+   {
+    "nome": "Guindaste Amarelo",
+    "onde": "Bayside",
+    "detalhe": "Local onde o glitch de duplicação é executado."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Rápido (segundos)",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um 'glitch' de dinheiro, técnica frequentemente patched ou instável em jogos da Rockstar. O autor menciona que o valor pode começar a diminuir com o uso repetido.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9ThrDd7O60Y",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: DUPLICATE $1,000,000 IN SECONDS!!",
+    "video_id": "9ThrDd7O60Y",
+    "imagem": "https://i.ytimg.com/vi/9ThrDd7O60Y/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Vc6O7IDPfqo",
+    "autor": "BabyBoss",
+    "titulo": "How to Duplicate Money & Loot – Latest Money Glitch (GTA 6)",
+    "video_id": "Vc6O7IDPfqo",
+    "imagem": "https://i.ytimg.com/vi/Vc6O7IDPfqo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QK3WpJMot4o",
+    "autor": "PureblackStudios",
+    "titulo": "New SOLO Money Glitch in GTA 6! 💸",
+    "video_id": "QK3WpJMot4o",
+    "imagem": "https://i.ytimg.com/vi/QK3WpJMot4o/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T00:22:56+00:00",
+  "atualizado": "2026-12-24T21:00:43+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-roubo-de-carros-para-moses",
+  "titulo": "Roubo de carros para Moses",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Realize furtos de veículos específicos a mando de um personagem chamado Moses.",
+  "resumo_original": "stealing cars for Moses",
+  "passos": [
+   "Procure por demandas de roubo de veículos solicitadas por Moses."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo apresenta apenas uma montagem genérica de roubo a banco e não detalha os métodos mencionados ou a localização de 'Moses'.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OoCbDBCCdXI",
+    "autor": "RisingUniqueGTA",
+    "titulo": "Stop Being Broke In GTA 6 (Top 5 Money Methods) 💰 #gta6 #shorts",
+    "video_id": "OoCbDBCCdXI",
+    "imagem": "https://i.ytimg.com/vi/OoCbDBCCdXI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:35+00:00",
+  "atualizado": "2026-12-24T21:00:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-saque-de-cofres-de-bancos",
+  "titulo": "Saque de cofres de bancos",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Invada cofres bancários para coletar dinheiro em espécie (Marked Bills).",
+  "resumo_original": "cleaning out bank vaults",
+  "passos": [
+   "Entre na área do cofre.",
+   "Colete os maços de dinheiro disponíveis (Marked Bills)."
+  ],
+  "locais": [
+   {
+    "nome": "Cofre de Banco",
+    "onde": "Banco",
+    "detalhe": "Área interna restrita com prateleiras contendo dinheiro."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo usa uma cena de gameplay genérica para ilustrar o ponto, sem fornecer mapa ou localização específica de um banco funcional no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OoCbDBCCdXI",
+    "autor": "RisingUniqueGTA",
+    "titulo": "Stop Being Broke In GTA 6 (Top 5 Money Methods) 💰 #gta6 #shorts",
+    "video_id": "OoCbDBCCdXI",
+    "imagem": "https://i.ytimg.com/vi/OoCbDBCCdXI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:35+00:00",
+  "atualizado": "2026-12-24T21:00:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-canis-kamacho-sem-portas",
+  "titulo": "Canis Kamacho (Sem portas)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Uma versão modificada e sem portas do veículo Canis Kamacho que aparece no jogo.",
+  "resumo_original": "Doorless Canis Kamacho",
+  "passos": [
+   "Procure pelo veículo Canis Kamacho na versão sem portas pelo mapa de Leonida."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "Mapa de Leonida",
+    "detalhe": "A localização exata não foi fornecida pelo autor do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo mostra o veículo, mas não oferece qualquer indicação de localização ou método para obtê-lo no mapa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IJXtwRPjVIE",
+    "autor": "BLACKDRAGONZ",
+    "titulo": "GTA 6 Rare Car Location #gta6",
+    "video_id": "IJXtwRPjVIE",
+    "imagem": "https://i.ytimg.com/vi/IJXtwRPjVIE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:31+00:00",
+  "atualizado": "2026-12-24T21:00:31+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-localizacao-de-super-carro-raro",
+  "titulo": "Localização de super carro raro",
+  "categoria": "car",
+  "regiao": "Leonida Keys",
+  "resumo": "Localização de um veículo raro exibido no mapa do jogo.",
+  "resumo_original": "Localização de um super carro raro",
+  "passos": [
+   "Abra o mapa do jogo."
+  ],
+  "locais": [
+   {
+    "nome": "Área residencial nas Leonida Keys",
+    "onde": "Leonida Keys",
+    "detalhe": "Ponto indicado pelo cursor no mapa na região das ilhas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo mostra apenas um ponto no mapa sem confirmar visualmente qual é o carro ou se ele é de fato um 'super carro'. A fonte é vaga.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ix6ZI-88-Qg",
+    "autor": "santos",
+    "titulo": "localização de super carro raro GTA 6 #gta6 #edit #gta #gta5 #movie #automobile #gtav #playstation",
+    "video_id": "ix6ZI-88-Qg",
+    "imagem": "https://i.ytimg.com/vi/ix6ZI-88-Qg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TUKeLHMC8_E",
+    "autor": "Naeem Anwar",
+    "titulo": "GTA 6 Super car location...!!!",
+    "video_id": "TUKeLHMC8_E",
+    "imagem": "https://i.ytimg.com/vi/TUKeLHMC8_E/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T04:24:49+00:00",
+  "atualizado": "2026-12-24T21:00:27+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-dragon-gate-furia-carro",
+  "titulo": "Dragon Gate Furia (Carro)",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um superesportivo raro obtido ao ser confundido com um manobrista em frente ao Y Hotel.",
+  "resumo_original": "A rare Dragon Gate Furia obtained by being mistaken for a valet in front of the Y Hotel.",
+  "passos": [
+   "Chegue ao Capítulo 4.",
+   "Vá até a entrada do Y Hotel em Vice Beach.",
+   "Localize o motorista no serviço de manobrista.",
+   "Entre no carro quando ele entregar as chaves.",
+   "Se o carro não aparecer, retorne ao local em outro momento."
+  ],
+  "locais": [
+   {
+    "nome": "Y Hotel",
+    "onde": "Vice Beach",
+    "detalhe": "Na área de serviço de manobrista (valet drop-off) em frente ao hotel."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 33000,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Kpz9VFwwpFA",
+    "autor": "Young Spark",
+    "titulo": "GTA 6 Furia Location: He Thinks Jason’s the Valet 😂 #Shorts",
+    "video_id": "Kpz9VFwwpFA",
+    "imagem": "https://i.ytimg.com/vi/Kpz9VFwwpFA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:24+00:00",
+  "atualizado": "2026-12-24T21:00:24+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-conteineres-scoop-veiculos-gratuitos",
+  "titulo": "Contêineres Scoop (Veículos Gratuitos)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 17 contêineres espalhados pelo mapa de Leonida que contêm veículos gratuitos para o jogador manter.",
+  "resumo_original": "All 17 Scoop Container locations in GTA 6 with free vehicles.",
+  "passos": [
+   "Explore o mapa de Leonida seguindo os pontos numerados de 1 a 17 indicados no guia visual."
+  ],
+  "locais": [
+   {
+    "nome": "Mapa de Leonida",
+    "onde": "Espalhados por diversas regiões",
+    "detalhe": "17 localizações identificadas numericamente."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo caça-cliques (clickbait) comum em canais de GTA. Não existem informações oficiais sobre 'Contêineres Scoop' ou veículos gratuitos dessa forma no GTA 6, que ainda não foi lançado. O mapa exibido parece ser uma colagem ou manipulação de elementos de jogos anteriores.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cktMphSa_iM",
+    "autor": "GTA Vice Snapped",
+    "titulo": "All 17 GTA 6 SCOOP Container Locations 🚗 Free Cars You Can Keep #shorts #gta6",
+    "video_id": "cktMphSa_iM",
+    "imagem": "https://i.ytimg.com/vi/cktMphSa_iM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:20+00:00",
+  "atualizado": "2026-12-24T21:00:20+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-sem-rastreadores-avancados",
+  "titulo": "Carros sem rastreadores avançados",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Identificação de veículos que podem ser adquiridos sem a presença de rastreadores avançados, facilitando sua obtenção gratuita.",
+  "resumo_original": "5 Best Cars with NO Advanced Trackers in GTA 6",
+  "passos": [
+   "Localize veículos específicos na rua que não possuam dispositivos de rastreamento instalados."
+  ],
+  "locais": [
+   {
+    "nome": "",
+    "onde": "",
+    "detalhe": "Vídeo mostra um supercarro laranja, uma moto esportiva personalizada e um carro esportivo azul estilo JDM (possível Nissan Skyline/Elegy)."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) com clickbait que utiliza imagens genéricas. Não há informações específicas, localizações ou nomes confirmados dos veículos no jogo, sendo apenas uma especulação visual sobre o futuro GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Z4U3g9XQ_Ug",
+    "autor": "Hazard",
+    "titulo": "5 Best Cars with NO Advanced Trackers in GTA 6",
+    "video_id": "Z4U3g9XQ_Ug",
+    "imagem": "https://i.ytimg.com/vi/Z4U3g9XQ_Ug/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:07+00:00",
+  "atualizado": "2026-12-24T21:00:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-truffade-thrax-de-andrew-node",
+  "titulo": "Truffade Thrax de Andrew Node",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão customizada do veículo pertencente a Andrew Node.",
+  "resumo_original": "Andrew Node's custom Thrax",
+  "passos": [
+   "Localize o veículo customizado",
+   "Remova o rastreador avançado",
+   "Registre o veículo para mantê-lo permanentemente"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait que não apresenta gameplays reais de GTA 6, locais ou métodos de obtenção. As imagens exibidas aparentam ser montagens ou mods de GTA 5, não refletindo o jogo real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=CVwIDMweRzU",
+    "autor": "xApplezz",
+    "titulo": "ALL RAREST CAR Locations in GTA 6! (Bugatti, Ferrari, McLaren & More)",
+    "video_id": "CVwIDMweRzU",
+    "imagem": "https://i.ytimg.com/vi/CVwIDMweRzU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA",
+    "autor": "AlibiGator",
+    "titulo": "DON’T Waste Cash on Cars in GTA 6 Until You Find These 8 Secret Rides…",
+    "video_id": "1yL-x37Z1kA",
+    "imagem": "https://i.ytimg.com/vi/1yL-x37Z1kA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lP9Qh_Aw-BE",
+    "autor": "Jay Dunna ",
+    "titulo": "7 Ways to Get the TRUFFADE THRAX in GTA 6 (Fastest Car)",
+    "video_id": "lP9Qh_Aw-BE",
+    "imagem": "https://i.ytimg.com/vi/lP9Qh_Aw-BE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xbTkOcnEdCA",
+    "autor": "My GTA Guy",
+    "titulo": "There Are 4 RARE Bugatti Thrax in GTA 6 🤯",
+    "video_id": "xbTkOcnEdCA",
+    "imagem": "https://i.ytimg.com/vi/xbTkOcnEdCA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:44:00+00:00",
+  "atualizado": "2026-12-24T21:00:03+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-truffade-thrax-boone-speedway",
+  "titulo": "Truffade Thrax (Boone Speedway)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro que pode ser encontrado e guardado na garagem.",
+  "resumo_original": "Boone Speedway spawn",
+  "passos": [
+   "Vá até o Boone Speedway",
+   "Remova o rastreador avançado",
+   "Registre o veículo para mantê-lo permanentemente"
+  ],
+  "locais": [
+   {
+    "nome": "Boone Speedway",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se refere a um jogo (GTA 6) que ainda não foi lançado. Conteúdo puramente especulativo ou clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lP9Qh_Aw-BE",
+    "autor": "Jay Dunna ",
+    "titulo": "7 Ways to Get the TRUFFADE THRAX in GTA 6 (Fastest Car)",
+    "video_id": "lP9Qh_Aw-BE",
+    "imagem": "https://i.ytimg.com/vi/lP9Qh_Aw-BE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xbTkOcnEdCA",
+    "autor": "My GTA Guy",
+    "titulo": "There Are 4 RARE Bugatti Thrax in GTA 6 🤯",
+    "video_id": "xbTkOcnEdCA",
+    "imagem": "https://i.ytimg.com/vi/xbTkOcnEdCA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T12:30:48+00:00",
+  "atualizado": "2026-12-24T21:00:03+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-truffade-thrax-variante-papa-audacity",
+  "titulo": "Truffade Thrax (Variante Papa Audacity)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Variante exclusiva do veículo obtida através de uma missão específica.",
+  "resumo_original": "rare Papa Audacity mission variant",
+  "passos": [
+   "Inicie a missão Papa Audacity",
+   "Obtenha o veículo durante a missão",
+   "Remova o rastreador avançado",
+   "Registre o veículo para mantê-lo permanentemente"
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo parece usar gameplay de GTA Online (modelo Thrax) e tratar como GTA 6, o que é um indício forte de clickbait ou desinformação.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xbTkOcnEdCA",
+    "autor": "My GTA Guy",
+    "titulo": "There Are 4 RARE Bugatti Thrax in GTA 6 🤯",
+    "video_id": "xbTkOcnEdCA",
+    "imagem": "https://i.ytimg.com/vi/xbTkOcnEdCA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:03+00:00",
+  "atualizado": "2026-12-24T21:00:03+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-truffade-thrax-randy-s-wish-list",
+  "titulo": "Truffade Thrax (Randy's Wish List)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão do veículo ligada à lista de desejos de Randy.",
+  "resumo_original": "Randy's Wish List Thrax",
+  "passos": [
+   "Localize o veículo conforme a lista",
+   "Remova o rastreador avançado",
+   "Registre o veículo para mantê-lo permanentemente"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo parece usar gameplay de GTA Online (modelo Thrax) e tratar como GTA 6, o que é um indício forte de clickbait ou desinformação.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xbTkOcnEdCA",
+    "autor": "My GTA Guy",
+    "titulo": "There Are 4 RARE Bugatti Thrax in GTA 6 🤯",
+    "video_id": "xbTkOcnEdCA",
+    "imagem": "https://i.ytimg.com/vi/xbTkOcnEdCA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T21:00:03+00:00",
+  "atualizado": "2026-12-24T21:00:03+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carros-escondidos-de-wyman",
+  "titulo": "Carros escondidos de Wyman",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo menciona a existência de 4 carros escondidos relacionados a um personagem chamado Wyman, mas não fornece localizações específicas, nomes dos veículos ou métodos de obtenção.",
+  "resumo_original": "In GTA 6 4 Hidden Cars Most Players Never Find (All Wyman Car Locations)",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de clickbait/sensacionalista. Não há informações reais, imagens de mapa ou locais confirmados no vídeo. O GTA VI ainda não foi lançado, tornando impossível a existência de 'locais de carros' confirmados desta forma.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=YPqUhTU6fW4",
+    "autor": "@Real OrVice",
+    "titulo": "In GTA 6 4 Hidden Cars Most Players Never Find🔥(All Wyman Car Locations) #gta6 #shorts",
+    "video_id": "YPqUhTU6fW4",
+    "imagem": "https://i.ytimg.com/vi/YPqUhTU6fW4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-24T20:59:59+00:00",
+  "atualizado": "2026-12-24T20:59:59+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-rota-sr-25-leonida-state-route-25",
   "titulo": "Rota SR-25 (Leonida State Route 25)",
   "categoria": "farm",
@@ -568,45 +1915,6 @@
   ],
   "criado": "2026-12-24T15:53:54+00:00",
   "atualizado": "2026-12-24T15:53:54+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-banco-lombank",
-  "titulo": "Roubo ao Banco Lombank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Utilize bombas adesivas para realizar o assalto ao banco de forma rápida e eficiente, minimizando problemas.",
-  "resumo_original": "My sticky bomb strategy makes bank heists ridiculously smooth in GTA 6.",
-  "passos": [
-   "Entre no banco e assuma o controle do local.",
-   "Utilize bombas adesivas para abrir os cofres.",
-   "Execute a fuga após garantir o dinheiro."
-  ],
-  "locais": [
-   {
-    "nome": "Lombank",
-    "onde": "Ocean Beach",
-    "detalhe": "Local do assalto mencionado no vídeo."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "não informado",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo curto genérico (short) que não mostra o gameplay real ou a execução técnica da estratégia, tratando-se de uma alegação sem prova visual concreta.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-5xBeFflKco",
-    "autor": "1-UP Gaming",
-    "titulo": "How to Rob Difficult Bank Vaults Without Back Doors in GTA 6  #gta6 #gtavi #grandtheftauto6",
-    "video_id": "-5xBeFflKco",
-    "imagem": "https://i.ytimg.com/vi/-5xBeFflKco/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-24T15:53:46+00:00",
-  "atualizado": "2026-12-24T15:53:46+00:00",
   "status": "retido"
  },
  {
@@ -1425,43 +2733,6 @@
   "criado": "2026-11-28T20:38:39+00:00",
   "atualizado": "2026-12-24T04:24:52+00:00",
   "status": "confirmado"
- },
- {
-  "id": "car-localizacao-de-super-carro-raro",
-  "titulo": "Localização de super carro raro",
-  "categoria": "car",
-  "regiao": "Leonida Keys",
-  "resumo": "Localização de um veículo raro exibido no mapa do jogo.",
-  "resumo_original": "Localização de um super carro raro",
-  "passos": [
-   "Abra o mapa do jogo."
-  ],
-  "locais": [
-   {
-    "nome": "Área residencial nas Leonida Keys",
-    "onde": "Leonida Keys",
-    "detalhe": "Ponto indicado pelo cursor no mapa na região das ilhas."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Curto",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo mostra apenas um ponto no mapa sem confirmar visualmente qual é o carro ou se ele é de fato um 'super carro'. A fonte é vaga.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ix6ZI-88-Qg",
-    "autor": "santos",
-    "titulo": "localização de super carro raro GTA 6 #gta6 #edit #gta #gta5 #movie #automobile #gtav #playstation",
-    "video_id": "ix6ZI-88-Qg",
-    "imagem": "https://i.ytimg.com/vi/ix6ZI-88-Qg/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-24T04:24:49+00:00",
-  "atualizado": "2026-12-24T04:24:49+00:00",
-  "status": "retido"
  },
  {
   "id": "car-carro-raro-localizacao",
@@ -13310,55 +14581,6 @@
   "status": "confirmado"
  },
  {
-  "id": "farm-aplicativo-buckme",
-  "titulo": "Aplicativo BuckMe",
-  "categoria": "farm",
-  "regiao": "Leonida Keys",
-  "resumo": "Ferramenta financeira que permite depositar dinheiro, mantendo o saldo após a morte do personagem e possibilitando transferências para uma reserva familiar.",
-  "resumo_original": "The player can now deposit money into a shared BuckMe account, allowing the player to keep that money on death and use the deposited money on legitimate purchases.",
-  "passos": [
-   "Abra o celular no jogo.",
-   "Acesse o aplicativo BuckMe.",
-   "Deposite fundos na conta pessoal ou transfira para a 'Family Savings'."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Buck_Me",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Buck Me",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/BuckMe",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "BuckMe",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Missions in Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T16:58:29+00:00",
-  "atualizado": "2026-12-21T00:42:25+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-reparos-e-customizacao-de-veiculos",
   "titulo": "Reparos e customização de veículos",
   "categoria": "car",
@@ -16584,91 +17806,6 @@
   "status": "retido"
  },
  {
-  "id": "car-truffade-thrax-de-andrew-node",
-  "titulo": "Truffade Thrax de Andrew Node",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Método de glitch para obter o carro de Andrew Node e como conseguir uma segunda unidade.",
-  "resumo_original": "Andrew Node's Thrax Early Glitch",
-  "passos": [
-   "Realize o glitch mencionado para obter o carro.",
-   "Siga os passos específicos para duplicar o veículo de Andrew Node."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo genérico de clickbait que não apresenta gameplays reais de GTA 6, locais ou métodos de obtenção. As imagens exibidas aparentam ser montagens ou mods de GTA 5, não refletindo o jogo real.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=CVwIDMweRzU",
-    "autor": "xApplezz",
-    "titulo": "ALL RAREST CAR Locations in GTA 6! (Bugatti, Ferrari, McLaren & More)",
-    "video_id": "CVwIDMweRzU",
-    "imagem": "https://i.ytimg.com/vi/CVwIDMweRzU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA",
-    "autor": "AlibiGator",
-    "titulo": "DON’T Waste Cash on Cars in GTA 6 Until You Find These 8 Secret Rides…",
-    "video_id": "1yL-x37Z1kA",
-    "imagem": "https://i.ytimg.com/vi/1yL-x37Z1kA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=lP9Qh_Aw-BE",
-    "autor": "Jay Dunna ",
-    "titulo": "7 Ways to Get the TRUFFADE THRAX in GTA 6 (Fastest Car)",
-    "video_id": "lP9Qh_Aw-BE",
-    "imagem": "https://i.ytimg.com/vi/lP9Qh_Aw-BE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:44:00+00:00",
-  "atualizado": "2026-12-20T12:30:48+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "car-truffade-thrax-boone-speedway",
-  "titulo": "Truffade Thrax (Boone Speedway)",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Localização de spawn do carro esportivo Truffade Thrax no Boone Speedway.",
-  "resumo_original": "Boone Speedway Thrax Spawn",
-  "passos": [
-   "Vá até o Boone Speedway para encontrar o veículo."
-  ],
-  "locais": [
-   {
-    "nome": "Boone Speedway",
-    "onde": "",
-    "detalhe": "Local de spawn do Truffade Thrax."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo se refere a um jogo (GTA 6) que ainda não foi lançado. Conteúdo puramente especulativo ou clickbait.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=lP9Qh_Aw-BE",
-    "autor": "Jay Dunna ",
-    "titulo": "7 Ways to Get the TRUFFADE THRAX in GTA 6 (Fastest Car)",
-    "video_id": "lP9Qh_Aw-BE",
-    "imagem": "https://i.ytimg.com/vi/lP9Qh_Aw-BE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-20T12:30:48+00:00",
-  "atualizado": "2026-12-20T12:30:48+00:00",
-  "status": "retido"
- },
- {
   "id": "col-missao-no-flushers-marcas-de-utilidade",
   "titulo": "Missão 'No Flushers' (Marcas de Utilidade)",
   "categoria": "col",
@@ -18640,50 +19777,6 @@
   ],
   "criado": "2026-12-20T00:23:04+00:00",
   "atualizado": "2026-12-20T00:23:04+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-glitch-de-duplicacao-de-dinheiro-com-escada",
-  "titulo": "Glitch de Duplicação de Dinheiro com Escada",
-  "categoria": "farm",
-  "regiao": "Vice City",
-  "resumo": "Use uma escada e o momento exato de interação para duplicar o valor de uma bolsa de itens (stash bag).",
-  "resumo_original": "This NEW GTA 6 solo money glitch lets you double the value of a stash bag using a ladder.",
-  "passos": [
-   "Encontre uma escada e uma bolsa de itens (stash bag).",
-   "Fique de costas para a escada, olhe para a esquerda ou direita e solte a bolsa pelo menu de itens.",
-   "Vire-se para a bolsa, pressione Triângulo/Y para pegá-la e empurre o analógico em direção à escada imediatamente ao iniciar a animação de coleta."
-  ],
-  "locais": [
-   {
-    "nome": "Outdoor (Billboard)",
-    "onde": "Norte de Vice City",
-    "detalhe": "Local mais seguro para realizar o glitch."
-   },
-   {
-    "nome": "Base de Radar Mill Station",
-    "onde": "Esconderijo de gangue",
-    "detalhe": "Possui narcóticos e uma escada no mesmo local."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "10 minutos",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata de um 'glitch' de dinheiro, técnica frequentemente patched ou instável em jogos da Rockstar. O autor menciona que o valor pode começar a diminuir com o uso repetido.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=9ThrDd7O60Y",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: DUPLICATE $1,000,000 IN SECONDS!!",
-    "video_id": "9ThrDd7O60Y",
-    "imagem": "https://i.ytimg.com/vi/9ThrDd7O60Y/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-20T00:22:56+00:00",
-  "atualizado": "2026-12-20T00:22:56+00:00",
   "status": "retido"
  },
  {
@@ -24493,44 +25586,6 @@
   "criado": "2026-12-18T04:37:15+00:00",
   "atualizado": "2026-12-18T04:37:15+00:00",
   "status": "aguardando"
- },
- {
-  "id": "heist-roubo-ao-banco-shorefront",
-  "titulo": "Roubo ao Banco Shorefront",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Guia para realizar o roubo ao banco Shorefront de forma perfeita e fácil.",
-  "resumo_original": "Step-by-step guide to clearing Shorefront Bank in GTA 6.",
-  "passos": [
-   "Vá até o banco Shorefront.",
-   "Realize a invasão seguindo os procedimentos padrão de roubo a banco."
-  ],
-  "locais": [
-   {
-    "nome": "Banco Shorefront",
-    "onde": "Ocean Beach",
-    "detalhe": "Localização do assalto indicada no vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo curto (Shorts) que não mostra os passos detalhados, apenas afirma ser o banco mais fácil de roubar sem fornecer evidências visuais do método ou do resultado final.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=KMl_cUkqF-M",
-    "autor": "1-UP Gaming",
-    "titulo": "How to Rob Shorefront Bank Perfectly  #gta6 #gtavi #grandtheftauto6",
-    "video_id": "KMl_cUkqF-M",
-    "imagem": "https://i.ytimg.com/vi/KMl_cUkqF-M/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-18T04:37:11+00:00",
-  "atualizado": "2026-12-18T04:37:11+00:00",
-  "status": "retido"
  },
  {
   "id": "gun-arma-lendaria-no-armazem-dos-marabunta-grande",
@@ -33192,82 +34247,6 @@
   ],
   "criado": "2026-12-15T05:29:38+00:00",
   "atualizado": "2026-12-15T05:29:38+00:00",
-  "status": "retido"
- },
- {
-  "id": "col-garagem-da-estacao-de-port-gellhorn",
-  "titulo": "Garagem da Estação de Port Gellhorn",
-  "categoria": "col",
-  "regiao": "Port Gellhorn",
-  "resumo": "Garagem gratuita que libera registro de veículos.",
-  "resumo_original": "Port Gellhorn Station Garage and free vehicle registration",
-  "passos": [
-   "Vá até a estação em Port Gellhorn",
-   "Desbloqueie para ganhar registro gratuito de veículos"
-  ],
-  "locais": [
-   {
-    "nome": "Estação de Port Gellhorn",
-    "onde": "Port Gellhorn",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é especulativo, pois GTA 6 ainda não foi lançado para jogadores; trata-se de conteúdo de clickbait comum em canais de gaming sobre rumores do jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=1c51hy82Ubk",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 - Free Garage Locations & How To Unlock Them (Missable Garages)",
-    "video_id": "1c51hy82Ubk",
-    "imagem": "https://i.ytimg.com/vi/1c51hy82Ubk/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-15T05:29:27+00:00",
-  "atualizado": "2026-12-15T05:29:27+00:00",
-  "status": "retido"
- },
- {
-  "id": "col-garagem-diablo-roofing",
-  "titulo": "Garagem Diablo Roofing",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Garagem que exige completar arte de rua AHOL para desbloqueio.",
-  "resumo_original": "Diablo Roofing garage and AHOL street art requirements",
-  "passos": [
-   "Encontre a arte de rua AHOL",
-   "Complete os requisitos da arte para desbloquear a garagem"
-  ],
-  "locais": [
-   {
-    "nome": "Diablo Roofing",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre um jogo não lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=1c51hy82Ubk",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 - Free Garage Locations & How To Unlock Them (Missable Garages)",
-    "video_id": "1c51hy82Ubk",
-    "imagem": "https://i.ytimg.com/vi/1c51hy82Ubk/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-15T05:29:27+00:00",
-  "atualizado": "2026-12-15T05:29:27+00:00",
   "status": "retido"
  },
  {
@@ -86697,45 +87676,6 @@
   ],
   "criado": "2026-11-24T20:45:54+00:00",
   "atualizado": "2026-11-24T20:45:54+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-banco-fleeca",
-  "titulo": "Roubo ao Banco Fleeca",
-  "categoria": "heist",
-  "regiao": "Ambrosia",
-  "resumo": "Guia para realizar o roubo ao banco Fleeca e garantir uma fuga bem-sucedida.",
-  "resumo_original": "GTA 6 Bank Robbery Guide - $100K in 6 Minutes, Every Time",
-  "passos": [
-   "Acesse o banco Fleeca em Ambrosia",
-   "Execute as mecânicas de roubo conforme explicado no guia",
-   "Realize a fuga seguindo as instruções para escapar sem ser pego"
-  ],
-  "locais": [
-   {
-    "nome": "Banco Fleeca",
-    "onde": "Ambrosia",
-    "detalhe": "Localizado na área de Ambrosia conforme imagem de capa"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "6 minutos",
-  "ganho": 100000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um clickbait sobre um jogo ainda não lançado (GTA 6). Não há prova real de gameplay ou mecânicas confirmadas na fonte.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tM1jvS6Y-AU",
-    "autor": "Cowboy",
-    "titulo": "GTA 6 Bank Robbery Guide - $100K in 6 Minutes, Every Time",
-    "video_id": "tM1jvS6Y-AU",
-    "imagem": "https://i.ytimg.com/vi/tM1jvS6Y-AU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:45:48+00:00",
-  "atualizado": "2026-11-24T20:45:48+00:00",
   "status": "retido"
  },
  {
