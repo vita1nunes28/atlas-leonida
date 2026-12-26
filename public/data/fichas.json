@@ -1,5 +1,939 @@
 [
  {
+  "id": "farm-suposto-glitch-de-dinheiro-infinito",
+  "titulo": "Suposto Glitch de Dinheiro Infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar itens de valor (bolsas) e ganhar dinheiro vendendo-os repetidamente.",
+  "resumo_original": "Basta soltar a bolsa no chão, pegar novamente e aproveitar o dinheiro. Depois, é só duplicar elas e vender tudo!",
+  "passos": [
+   "Solte a bolsa no chão.",
+   "Pegue a bolsa novamente.",
+   "Duplique as bolsas.",
+   "Venda os itens para obter dinheiro."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 50000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
+    "autor": "Bubs",
+    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
+    "video_id": "NbplulUtnVk",
+    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
+    "autor": "Bubs",
+    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
+    "video_id": "cokySke2MBg",
+    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
+    "autor": "Xee Gaming",
+    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
+    "video_id": "4dWeuiLuqTA",
+    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
+    "autor": "YTLukeyy",
+    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
+    "video_id": "si_oAlgehIU",
+    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
+    "autor": "Universo Paralelo",
+    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
+    "video_id": "phZPrGW2230",
+    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
+    "autor": "Bosco Play",
+    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
+    "video_id": "UPJhDcC4LD8",
+    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
+    "autor": "MrDalekJD",
+    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
+    "video_id": "Xq7sZpES60w",
+    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
+    "autor": "MrRoflWaffles",
+    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
+    "video_id": "MLYmcKdmpcM",
+    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
+    "video_id": "vMDeoayejkY",
+    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SExkjeDWKls",
+    "autor": "Gugaralho",
+    "titulo": "COMO GANHAR MILHÕES COM ESSE NOVO GLITCH DE DINHEIRO NO GTA 6 (EM MENOS DE 5 MINUTOS)",
+    "video_id": "SExkjeDWKls",
+    "imagem": "https://i.ytimg.com/vi/SExkjeDWKls/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2ZYFiCWQdd4",
+    "autor": "Mercena",
+    "titulo": "GTA 6 - O MELHOR GLITCH DE DINHEIRO INFINITO!!! NOVO após atualização",
+    "video_id": "2ZYFiCWQdd4",
+    "imagem": "https://i.ytimg.com/vi/2ZYFiCWQdd4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IEZ3VkYK7g8",
+    "autor": "AnderLyneGames",
+    "titulo": "O GLITCH DE DINHEIRO INFINITO MAIS TOP DE TODOS! - 1 MILHÃO EM POUCOS MINUTOS APÓS A ATUALIZAÇÃO!",
+    "video_id": "IEZ3VkYK7g8",
+    "imagem": "https://i.ytimg.com/vi/IEZ3VkYK7g8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kZ9OWQ2ao_A",
+    "autor": "OiAvogadro",
+    "titulo": "NEW GTA 6 Unlimited Money Glitch - AFTER PATCH🤑 #GTA6",
+    "video_id": "kZ9OWQ2ao_A",
+    "imagem": "https://i.ytimg.com/vi/kZ9OWQ2ao_A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0vJ3FQUwEbw",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH DE DINERO INFINITO GTA 6 DESPUES DEL PARCHE / TRUCO para VENDER MASIVO en GTA VI",
+    "video_id": "0vJ3FQUwEbw",
+    "imagem": "https://i.ytimg.com/vi/0vJ3FQUwEbw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hWBS6mEwFBk",
+    "autor": "DPJ",
+    "titulo": "*NEW* BEST GTA 6 UNLIMITED MONEY GLITCH After Latest Patch! (NEW FASTER METHOD)",
+    "video_id": "hWBS6mEwFBk",
+    "imagem": "https://i.ytimg.com/vi/hWBS6mEwFBk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vQ9h82dFKKM",
+    "autor": "Astronordico | CanalSaveRoom",
+    "titulo": "🔥 BUG DE DINHEIRO INFINITO NO GTA 6! 💰",
+    "video_id": "vQ9h82dFKKM",
+    "imagem": "https://i.ytimg.com/vi/vQ9h82dFKKM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KYUAOPNVzkY",
+    "autor": "Gugaralho",
+    "titulo": "NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6! FUNCIONANDO APÓS A ÚLTIMA ATUALIZAÇÃO!",
+    "video_id": "KYUAOPNVzkY",
+    "imagem": "https://i.ytimg.com/vi/KYUAOPNVzkY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6YIVomSEDZs",
+    "autor": "Kromer",
+    "titulo": "GTA 6 - O INFAME GLITCH DE DINHEIRO INFINITO 💸🤑 #shorts",
+    "video_id": "6YIVomSEDZs",
+    "imagem": "https://i.ytimg.com/vi/6YIVomSEDZs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nvfsBDob1fU",
+    "autor": "Bubs",
+    "titulo": "*DO ASAP* 5 SECOND INFINITE GTA 6 MONEY GLITCH YOU NEED! (GTA 6 GLITCHES) #gta6 #gtavi",
+    "video_id": "nvfsBDob1fU",
+    "imagem": "https://i.ytimg.com/vi/nvfsBDob1fU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4UpPXuvFQ_4",
+    "autor": "Neon",
+    "titulo": "GTA 6 MONEY GLITCH! *AFTER PATCH* INFINITE MILLIONS EASY FAST GTA 6 MONEY GLITCH GTA 6 GLITCHES!",
+    "video_id": "4UpPXuvFQ_4",
+    "imagem": "https://i.ytimg.com/vi/4UpPXuvFQ_4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=w09QG903cFs",
+    "autor": "Mile High 28",
+    "titulo": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "w09QG903cFs",
+    "imagem": "https://i.ytimg.com/vi/w09QG903cFs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zO1RTW1ZfqI",
+    "autor": "Cbass",
+    "titulo": "*INSANE* GTA 6 UNLIMITED MONEY GLITCH! (GTA 6 Fastest Way Make Money PS5 & XBOX)",
+    "video_id": "zO1RTW1ZfqI",
+    "imagem": "https://i.ytimg.com/vi/zO1RTW1ZfqI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=g4zyCt1iRS4",
+    "autor": "Bosco Play",
+    "titulo": "MELHOR GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
+    "video_id": "g4zyCt1iRS4",
+    "imagem": "https://i.ytimg.com/vi/g4zyCt1iRS4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yQm37MBK6h0",
+    "autor": "Mile High 28",
+    "titulo": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "yQm37MBK6h0",
+    "imagem": "https://i.ytimg.com/vi/yQm37MBK6h0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=n9E7LTsS0r0",
+    "autor": "Vilhena",
+    "titulo": "NOVO GLITCH DE DINHEIRO INFINITO! SUPER FÁCIL! GTA 6 #shorts",
+    "video_id": "n9E7LTsS0r0",
+    "imagem": "https://i.ytimg.com/vi/n9E7LTsS0r0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=16E9pIZsvqU",
+    "autor": "Mile High 28",
+    "titulo": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "16E9pIZsvqU",
+    "imagem": "https://i.ytimg.com/vi/16E9pIZsvqU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HBfEWZHsHhM",
+    "autor": "Bubs",
+    "titulo": "*DON'T MISS* INFINITE MONEY GLITCH for 999 MILLION! GTA 6 GLITCHES! #gta6 #gtavi",
+    "video_id": "HBfEWZHsHhM",
+    "imagem": "https://i.ytimg.com/vi/HBfEWZHsHhM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SSx_MFxgzNQ",
+    "autor": "ErwinPlays",
+    "titulo": "NEW MONEY GLITCH IN GTA 6! 💰 #shorts #gta6 #gaming",
+    "video_id": "SSx_MFxgzNQ",
+    "imagem": "https://i.ytimg.com/vi/SSx_MFxgzNQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yWf9VxT_h6E",
+    "autor": "Bosco Play",
+    "titulo": "Como ficar RICO no GTA 6!   GLITCH de DINHEIRO INFINITO FÁCIL e RÁPIDO",
+    "video_id": "yWf9VxT_h6E",
+    "imagem": "https://i.ytimg.com/vi/yWf9VxT_h6E/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=fdtQjWCp4Vs",
+    "autor": "Mile High 28",
+    "titulo": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "fdtQjWCp4Vs",
+    "imagem": "https://i.ytimg.com/vi/fdtQjWCp4Vs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2x-Ui8L_JuM",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / 1 MILLON en 3 MIN. GTA VI (método propio)",
+    "video_id": "2x-Ui8L_JuM",
+    "imagem": "https://i.ytimg.com/vi/2x-Ui8L_JuM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8HtN4d7skK0",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / 1 MILLON en 3 MIN. GTA VI (NUEVO METODO)",
+    "video_id": "8HtN4d7skK0",
+    "imagem": "https://i.ytimg.com/vi/8HtN4d7skK0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2nMkzrAK6lA",
+    "autor": "Artioli Garage",
+    "titulo": "Novo GLITCH de Dinheiro INFINITO no GTA 6?",
+    "video_id": "2nMkzrAK6lA",
+    "imagem": "https://i.ytimg.com/vi/2nMkzrAK6lA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=k2hYbP5DMKw",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / Hasta 1 MILLON en 3 MIN. SOLO GTA VI",
+    "video_id": "k2hYbP5DMKw",
+    "imagem": "https://i.ytimg.com/vi/k2hYbP5DMKw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZrUl3N8Ggq4",
+    "autor": "Mile High 28",
+    "titulo": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "ZrUl3N8Ggq4",
+    "imagem": "https://i.ytimg.com/vi/ZrUl3N8Ggq4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8Ry19gPPcZE",
+    "autor": "Mile High 28",
+    "titulo": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
+    "video_id": "8Ry19gPPcZE",
+    "imagem": "https://i.ytimg.com/vi/8Ry19gPPcZE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bQUplQrlmDA",
+    "autor": "AnderLyneGames",
+    "titulo": "GTA 6 NOVO GLITCH INÉDITO DE DINHEIRO INFINITO! GANHE MILHÕES EM MINUTOS! 💰(FUNCIONANDO)",
+    "video_id": "bQUplQrlmDA",
+    "imagem": "https://i.ytimg.com/vi/bQUplQrlmDA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:47:13+00:00",
+  "atualizado": "2026-12-26T11:14:19+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-declasse-twinstripe-vigero",
+  "titulo": "Declasse Twinstripe Vigero",
+  "categoria": "car",
+  "regiao": "Leonida Keys",
+  "resumo": "Veículo raro localizado em um estacionamento durante o dia. Requer o item Key Cloner para ser utilizado.",
+  "resumo_original": "Rare vehicle located in a parking lot during the day. Requires Key Cloner item to be driven.",
+  "passos": [
+   "Avance na história principal até atingir o Capítulo 3.",
+   "Obtenha o item Key Cloner.",
+   "Vá até Key Lento, em Mariana County, durante o período diurno.",
+   "Localize a Sunset Drive e procure pelo pequeno estacionamento em frente ao Brian's Lockup, próximo ao píer."
+  ],
+  "locais": [
+   {
+    "nome": "Brian's Lockup",
+    "onde": "Key Lento, Mariana County",
+    "detalhe": "Pequeno estacionamento próximo ao píer na Sunset Drive."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Dependente do progresso na história",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O GTA 6 ainda não foi lançado. O conteúdo deste vídeo trata-se de um conceito ou mod, não sendo informações oficiais do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=U8VxF_VIGjo",
+    "autor": "The Master Miner",
+    "titulo": "How to Get the Declasse Twinstripe Vigero in GTA 6 (Rare Car Location)",
+    "video_id": "U8VxF_VIGjo",
+    "imagem": "https://i.ytimg.com/vi/U8VxF_VIGjo/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kgZfRD2fA6k",
+    "autor": "The Man Cave Channel: Cars",
+    "titulo": "How to Find the Declasse Twinstripe Vigero in GTA 6 (Rare Car Location)",
+    "video_id": "kgZfRD2fA6k",
+    "imagem": "https://i.ytimg.com/vi/kgZfRD2fA6k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T09:50:28+00:00",
+  "atualizado": "2026-12-26T11:07:37+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-carro-de-anime-itasha",
+  "titulo": "Carro de Anime (Itasha)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro customizado com envelopamento estilo anime (Itasha) encontrado no mundo do jogo.",
+  "resumo_original": "Achei o carro de anime (estilo Itasha) no GTA 6!",
+  "passos": [
+   "Explore o mapa para encontrar o veículo spawnado no cenário."
+  ],
+  "locais": [
+   {
+    "nome": "Localização desconhecida",
+    "onde": "",
+    "detalhe": "O vídeo não especifica o local exato, apenas menciona que é uma localização secreta."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de clickbait que não mostra a localização real ou o método de obtenção, apenas utiliza imagens ilustrativas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1K4NVtNxB9Q",
+    "autor": "Absolut 3D",
+    "titulo": "COMO PEGAR O CARRO DE ANIME NO GTA 6! (Localização Secreta!) 🔥 #GTA6 #GTAVI #Shorts #CarroDeAnime",
+    "video_id": "1K4NVtNxB9Q",
+    "imagem": "https://i.ytimg.com/vi/1K4NVtNxB9Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-26T11:07:30+00:00",
+  "atualizado": "2026-12-26T11:07:30+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-pequeno-raro",
+  "titulo": "Carro pequeno raro",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um veículo de pequeno porte considerado raro pode ser encontrado em uma localização específica, conforme sugerido pelo vídeo.",
+  "resumo_original": "Carro raro pequeno no GTA 6.",
+  "passos": [
+   "Vá até a localização indicada no vídeo para encontrar o carro."
+  ],
+  "locais": [
+   {
+    "nome": "Localização do carro raro",
+    "onde": "",
+    "detalhe": "O veículo está estacionado próximo a uma residência moderna com palmeiras, conforme exibido na imagem da thumbnail."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é altamente especulativo e clickbait. A imagem utilizada parece ser manipulada ou renderizada, não havendo provas concretas da existência deste veículo no jogo real ou de sua localização precisa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Yg3Z2vFUZEY",
+    "autor": "KRATOS BREEZY",
+    "titulo": "GTA 6: carro raro pequeno | Localização #gta6",
+    "video_id": "Yg3Z2vFUZEY",
+    "imagem": "https://i.ytimg.com/vi/Yg3Z2vFUZEY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-26T11:07:26+00:00",
+  "atualizado": "2026-12-26T11:07:26+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-cartel-cartel-heist",
+  "titulo": "Roubo ao Cartel (Cartel Heist)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Guia para realizar o assalto perfeito, garantindo a sobrevivência de toda a equipe e um lucro superior a 10 milhões de dólares.",
+  "resumo_original": "Guide to the perfect Cartel Heist, ensuring crew survival and over $10 million profit.",
+  "passos": [
+   "Realize as missões preparatórias cruciais para garantir o melhor final.",
+   "Na missão 'Company Property', proteja todos os engradados de explosivos.",
+   "Em 'The Safe Word', execute um treino perfeito.",
+   "Conclua o interrogatório de Monty na missão 'The Missing Link'.",
+   "Prepare todas as três torres de comunicação em 'Hidden Charges'.",
+   "Ligue para a Nicole antes de iniciar o assalto.",
+   "Maximize o tempo dentro do cofre para coletar mais de 10 milhões."
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 150000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ODjLadL3sWY",
+    "autor": "FunnyFoz | GTA 6 Guides",
+    "titulo": "GTA 6 Cartel Heist: Good vs Bad Ending + Secret Bad Driver Mission",
+    "video_id": "ODjLadL3sWY",
+    "imagem": "https://i.ytimg.com/vi/ODjLadL3sWY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=T028cikJMrI",
+    "autor": "Goody",
+    "titulo": "GTA 6: The PERFECT Cartel Heist Guide – Everyone Survives & $10 Million+!",
+    "video_id": "T028cikJMrI",
+    "imagem": "https://i.ytimg.com/vi/T028cikJMrI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=plP6VRZf160",
+    "autor": "GTA6 Guide Vault",
+    "titulo": "GTA 6 Cartel Heist Guide: Perfect Run & Max Money Payout",
+    "video_id": "plP6VRZf160",
+    "imagem": "https://i.ytimg.com/vi/plP6VRZf160/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-15T13:18:57+00:00",
+  "atualizado": "2026-12-26T11:07:22+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-garage-loot-spot-escondida",
+  "titulo": "Garage Loot Spot Escondida",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Localização de uma garagem escondida com itens de saque em Leonida.",
+  "resumo_original": "Hidden garage loot spot in Leonida.",
+  "passos": [
+   "Procure pela garagem escondida descrita no vídeo na região de Leonida."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem Escondida",
+    "onde": "Leonida",
+    "detalhe": "Local de saque não marcado no mapa."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza clickbait e não fornece evidências concretas ou localização geográfica específica no mapa de Leonida, tratando-se de conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RoXvpPJpT80",
+    "autor": "Mr ZEUS OK",
+    "titulo": "You KEEP Driving Past This HIDDEN Garage Loot Spot in GTA 6!",
+    "video_id": "RoXvpPJpT80",
+    "imagem": "https://i.ytimg.com/vi/RoXvpPJpT80/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-26T11:07:17+00:00",
+  "atualizado": "2026-12-26T11:07:17+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-salas-secretas-e-locais-de-loot-em-leonida",
+  "titulo": "Salas Secretas e Locais de Loot em Leonida",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "O vídeo lista diversos locais secretos espalhados pelo mapa que contêm itens de valor (loot).",
+  "resumo_original": "NEW Secret Rooms in GTA 6 and How To Find Them… (INSANE LOOT)",
+  "passos": [
+   "Explore o mapa seguindo os pontos listados nos timestamps do vídeo.",
+   "Vasculhe locais como o Dawson Dam, Sinkhole, Lumber Warehouse, Swamp Shack, entre outros.",
+   "Verifique interiores, armazéns e esconderijos específicos indicados."
+  ],
+  "locais": [
+   {
+    "nome": "Vários",
+    "onde": "Todo o estado de Leonida",
+    "detalhe": "Inclui Dawson Dam, Sinkhole, Lumber Warehouse, Swamp Shack, Millport, Laundromat, etc."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza Clickbait comum no YouTube. Não há confirmação oficial de que esses locais sejam 'salas secretas' reais no jogo final, podendo ser especulação ou baseada em materiais de pré-lançamento/vazamentos não confirmados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HUFwXE0NYdU",
+    "autor": "dkdynamite",
+    "titulo": "NEW Secret Rooms in GTA 6 & How to Find Them… (INSANE LOOT)",
+    "video_id": "HUFwXE0NYdU",
+    "imagem": "https://i.ytimg.com/vi/HUFwXE0NYdU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-26T11:07:13+00:00",
+  "atualizado": "2026-12-26T11:07:13+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-w-10-smg-de-tyrone-versao-dourada",
+  "titulo": "W-10 SMG de Tyrone (Versão Dourada)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Arma única e secreta com acabamento dourado associada ao personagem Tyrone.",
+  "resumo_original": "Secret gold W-10 SMG weapon location.",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Localização secreta do W-10 SMG",
+    "onde": "Não especificado na fonte",
+    "detalhe": "A fonte promete um guia, mas não revela a localização real ou os passos no texto fornecido."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo clássico de 'clickbait'. O conteúdo do vídeo (que não foi fornecido) não apresenta provas reais da existência desta arma em GTA 6, dado que o jogo ainda não foi lançado. Trata-se de especulação ou montagem.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bWIyUtHqMw8",
+    "autor": "KingAlexHD",
+    "titulo": "GTA 6 - How to Get Tyrone's W-10 SMG (Secret Gold Weapon Location - Easy Steps!)",
+    "video_id": "bWIyUtHqMw8",
+    "imagem": "https://i.ytimg.com/vi/bWIyUtHqMw8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-26T11:07:08+00:00",
+  "atualizado": "2026-12-26T11:07:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-chronic-vatra-smg",
+  "titulo": "Chronic Vatra SMG",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma variação personalizada da submetralhadora SMG, localizada dentro de uma instalação de cultivo de maconha industrial.",
+  "resumo_original": "Chronic Vatra SMG located inside the Industrial Weed Grow facility.",
+  "passos": [
+   "Vá até a instalação de cultivo de maconha industrial (Industrial Weed Grow).",
+   "Localize a maleta de armas escondida no interior da instalação.",
+   "Obtenha a arma no local indicado."
+  ],
+  "locais": [
+   {
+    "nome": "Industrial Weed Grow",
+    "onde": "GTA 6",
+    "detalhe": "Instalação de cultivo de maconha industrial"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O GTA 6 ainda não foi lançado. O vídeo utiliza clickbait e montagens para atrair visualizações, tratando-se de conteúdo especulativo ou fake.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=n3yn-bv7GsM",
+    "autor": "KingAlexHD",
+    "titulo": "GTA 6 - How to Get the Chronic Vatra SMG (Secret Weapon Location - EASY STEPS)",
+    "video_id": "n3yn-bv7GsM",
+    "imagem": "https://i.ytimg.com/vi/n3yn-bv7GsM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-26T11:06:58+00:00",
+  "atualizado": "2026-12-26T11:06:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-esconderijo-de-1-milhao",
+  "titulo": "Esconderijo de $1 Milhão",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo alega a existência de um local secreto com $1 milhão em espólios, mas não apresenta localização ou método real.",
+  "resumo_original": "Discover this hidden location with $1 MILLION worth of loot!",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Local não especificado",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista, utiliza imagens genéricas e não fornece informações reais, provas visuais ou localização específica dentro do jogo para justificar o título.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cZEdIkmeJeY",
+    "autor": "Nocode GTA",
+    "titulo": "How to Get $1 MILLION money in GTA 6! 💰 (Hidden Loot Location) #gta6 #gta #gtavi",
+    "video_id": "cZEdIkmeJeY",
+    "imagem": "https://i.ytimg.com/vi/cZEdIkmeJeY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-26T11:06:54+00:00",
+  "atualizado": "2026-12-26T11:06:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-declasse-64-mamba-gt-shelby-daytona-coupe",
+  "titulo": "Declasse '64 Mamba GT (Shelby Daytona Coupe)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo secreto que pode ser restaurado no projeto 'Wyman's Auto Salvage' na Ultimate Edition.",
+  "resumo_original": "Secret sunken 1964 Shelby Daytona Coupe restoration project.",
+  "passos": [
+   "Escaneie os 4 locais das carcaças do Mamba GT ($150 por scan).",
+   "Pague $1.500 para Wyman através do app BuckMe.",
+   "Busque o veículo restaurado no Wyman's Auto Salvage.",
+   "Registre o carro por $100 (sem rastreador)."
+  ],
+  "locais": [
+   {
+    "nome": "Carcaça 1",
+    "onde": "Port Gellhorn",
+    "detalhe": "Garagem branca na fazenda cinza ao norte da prisão estadual de Leonida."
+   },
+   {
+    "nome": "Carcaça 2",
+    "onde": "Ambrosia",
+    "detalhe": "Beco da C.H.O. Appliances atrás do posto de gasolina."
+   },
+   {
+    "nome": "Carcaça 3",
+    "onde": "Moreau",
+    "detalhe": "Parcialmente submersa sob a ponte quebrada a leste de Bonanza."
+   },
+   {
+    "nome": "Carcaça 4",
+    "onde": "Thrillbilly Mud Club",
+    "detalhe": "Parcialmente submersa no lago alagado."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 20650,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se refere a um jogo (GTA 6) que ainda não foi lançado. As informações são tratadas como especulação ou conteúdo de mods/fan-fiction, dada a natureza de vídeos de 'secret locations' pré-lançamento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FGntnbLDPfA",
+    "autor": "Leonida Stream",
+    "titulo": "Secret Cars in GTA 6: Sunken 1964 Shelby Daytona Coupe (All 4 Mamba GT Locations) #Shorts",
+    "video_id": "FGntnbLDPfA",
+    "imagem": "https://i.ytimg.com/vi/FGntnbLDPfA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-26T11:06:47+00:00",
+  "atualizado": "2026-12-26T11:06:47+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-carta-pink-ian-harris",
+  "titulo": "Carta Pink Ian Harris",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Carta colecionável que pode ser vendida em lojas de penhores por $840.",
+  "resumo_original": "Exact location of the $840 Ian Harris Pink card in GTA 6. Sell it at a pawn shop that buys collectibles.",
+  "passos": [
+   "Vá até Ocean Beach, na região de Adella Whittaker.",
+   "Localize a carta no mapa e faça a coleta."
+  ],
+  "locais": [
+   {
+    "nome": "Ocean Beach",
+    "onde": "Adella Whittaker",
+    "detalhe": "Localização da carta Ian Harris Pink"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 840,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um Short promocional genérico e não mostra a localização real no jogo ou gameplay conclusivo, apenas o card estático.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4QwzFR2_18c",
+    "autor": "RaQ On GTA 6",
+    "titulo": "GTA 6 $840 Ian Harris Pink Card Location 💰 (Ocean Beach) #gta6 #shorts",
+    "video_id": "4QwzFR2_18c",
+    "imagem": "https://i.ytimg.com/vi/4QwzFR2_18c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-26T11:06:37+00:00",
+  "atualizado": "2026-12-26T11:06:37+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartas-colecionaveis-ciclo-rapido",
+  "titulo": "Cartas Colecionáveis (Ciclo Rápido)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Método para farmar todas as cartas colecionáveis usando o sistema de tempo do jogo.",
+  "resumo_original": "How to obtain every collectible card fast by sleeping and checking the storage box.",
+  "passos": [
+   "Vá até o banco Fleeca em Peacock Bay.",
+   "Entre na sala de armazenamento (storage room).",
+   "Abra a caixa preta para pegar a carta.",
+   "Pegue um veículo 'Ryde Me' e vá para casa.",
+   "Durma duas vezes para avançar o tempo até a manhã seguinte.",
+   "Retorne à mesma sala no Fleeca para pegar uma nova carta na caixa."
+  ],
+  "locais": [
+   {
+    "nome": "Fleeca Bank",
+    "onde": "Peacock Bay",
+    "detalhe": "Sala de armazenamento (storage room)"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se baseia em suposições ou vídeos gerados sobre GTA 6, que ainda não foi lançado. As informações podem ser falsas ou especulativas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6sWBJZkQJzs",
+    "autor": "TheSixthStar",
+    "titulo": "How To Obtain EVERY Collectible Card FAST In GTA 6",
+    "video_id": "6sWBJZkQJzs",
+    "imagem": "https://i.ytimg.com/vi/6sWBJZkQJzs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-26T11:06:32+00:00",
+  "atualizado": "2026-12-26T11:06:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-cartas-los-santos-corkers",
+  "titulo": "Colecionáveis: Cartas Los Santos Corkers",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Conjunto de 24 cartões colecionáveis do time Los Santos Corkers espalhados por Leonida para completar o set.",
+  "resumo_original": "Find all 24 Los Santos Corkers Collectible Cards in Grand Theft Auto VI and complete the set.",
+  "passos": [
+   "Explore o estado de Leonida para encontrar os 24 cartões específicos do conjunto Los Santos Corkers.",
+   "Guarde os cartões encontrados em seu esconderijo ou venda-os individualmente em Casas de Penhores (Pawn Shops).",
+   "Venda conjuntos completos em Casas de Penhores para obter melhores valores baseados na raridade."
+  ],
+  "locais": [
+   {
+    "nome": "Estado de Leonida",
+    "onde": "Espalhados pelo mapa",
+    "detalhe": "Consulte o mapa interativo em https://gta-maps.com para as localizações exatas."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Varia",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo afirma ser um guia de GTA 6, porém, o conteúdo e os locais citados (como 'Los Santos Corkers') são referências fictícias ou não confirmadas oficialmente para o mapa de Leonida no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7WzyWz8N1Fs",
+    "autor": "GRILLAZ",
+    "titulo": "GTA 6: ALL Los Santos Corkers Collectible Card Locations (100% Completion Guide)",
+    "video_id": "7WzyWz8N1Fs",
+    "imagem": "https://i.ytimg.com/vi/7WzyWz8N1Fs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7n2TwP9HJPA",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Los Santos Corkers - All Collectible Cards Locations Guide",
+    "video_id": "7n2TwP9HJPA",
+    "imagem": "https://i.ytimg.com/vi/7n2TwP9HJPA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7aQW8fl900A",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 24 Los Santos Corkers Card Locations (Collectibles Guide)",
+    "video_id": "7aQW8fl900A",
+    "imagem": "https://i.ytimg.com/vi/7aQW8fl900A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nD0tE9uaEf8",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Los Santos Pounders - All Collectible Cards Locations Guide",
+    "video_id": "nD0tE9uaEf8",
+    "imagem": "https://i.ytimg.com/vi/nD0tE9uaEf8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NPPD3EmbijY",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 24 Los Santos Pounders Card Locations (Collectibles Guide)",
+    "video_id": "NPPD3EmbijY",
+    "imagem": "https://i.ytimg.com/vi/NPPD3EmbijY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZF875hxYxDE",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 24 Los Santos Panic Card Locations (Collectibles Guide)",
+    "video_id": "ZF875hxYxDE",
+    "imagem": "https://i.ytimg.com/vi/ZF875hxYxDE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T04:58:02+00:00",
+  "atualizado": "2026-12-26T11:06:28+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-colecionaveis-cartas-vice-city-flamingos",
+  "titulo": "Colecionáveis: Cartas Vice City Flamingos",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Existem 24 cartas colecionáveis do set 'Vice City Flamingos' espalhadas pelo mapa para completar a coleção.",
+  "resumo_original": "All 24 Vice City Flamingos Card Locations.",
+  "passos": [
+   "Localize as 24 cartas específicas do set Vice City Flamingos espalhadas pelo mapa.",
+   "Armazene as cartas em seu esconderijo ou venda cartas individuais e sets completos em Casas de Penhores."
+  ],
+  "locais": [
+   {
+    "nome": "Set completo de 24 cartas",
+    "onde": "Espalhadas por Vice City",
+    "detalhe": "As localizações exatas de cada uma das 24 cartas estão detalhadas nos timestamps do vídeo de 0:43 a 18:28."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Aprox. 20 minutos (apenas coleta)",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8RzT1n9wcQ4",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 24 Vice City Flamingos Card Locations (Collectibles Guide)",
+    "video_id": "8RzT1n9wcQ4",
+    "imagem": "https://i.ytimg.com/vi/8RzT1n9wcQ4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-26T11:06:23+00:00",
+  "atualizado": "2026-12-26T11:06:23+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "car-lamborghini-super-rara-1-1",
   "titulo": "Lamborghini Super Rara (1-1)",
   "categoria": "car",
@@ -3358,320 +4292,6 @@
   "criado": "2026-12-13T20:45:27+00:00",
   "atualizado": "2026-12-25T15:25:06+00:00",
   "status": "aguardando"
- },
- {
-  "id": "farm-suposto-glitch-de-dinheiro-infinito",
-  "titulo": "Suposto Glitch de Dinheiro Infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar itens de valor (bolsas) e ganhar dinheiro vendendo-os repetidamente.",
-  "resumo_original": "Basta soltar a bolsa no chão, pegar novamente e aproveitar o dinheiro. Depois, é só duplicar elas e vender tudo!",
-  "passos": [
-   "Solte a bolsa no chão.",
-   "Pegue a bolsa novamente.",
-   "Duplique as bolsas.",
-   "Venda os itens para obter dinheiro."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "rápido",
-  "ganho": 50000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é sensacionalista, utiliza clickbait e não apresenta o método ou localização real, apenas imagens genéricas de interface. Não há prova de que o conteúdo seja real ou funcional.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=NbplulUtnVk",
-    "autor": "Bubs",
-    "titulo": "*NEW* BEST UNLIMITED MONEY GLITCH FOUND! MILLIONS/50K per MINS! (GTA 6 MONEY GLITCH) GTA 6 GLITCHES!",
-    "video_id": "NbplulUtnVk",
-    "imagem": "https://i.ytimg.com/vi/NbplulUtnVk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=cokySke2MBg",
-    "autor": "Bubs",
-    "titulo": "GTA 6: BROKEN MILLIONS PER HOUR! INFINITE GTA 6 MONEY GLITCH for ALL CHAPTERS! #gta6",
-    "video_id": "cokySke2MBg",
-    "imagem": "https://i.ytimg.com/vi/cokySke2MBg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=4dWeuiLuqTA",
-    "autor": "Xee Gaming",
-    "titulo": "GTA 6 UNLIMITED MONEY GLITCH ($290,000,000)",
-    "video_id": "4dWeuiLuqTA",
-    "imagem": "https://i.ytimg.com/vi/4dWeuiLuqTA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=si_oAlgehIU",
-    "autor": "YTLukeyy",
-    "titulo": "*UNSEEN* $1 MILLION in 1 MINUTE GTA 6 UNLIMITED MONEY GLITCH",
-    "video_id": "si_oAlgehIU",
-    "imagem": "https://i.ytimg.com/vi/si_oAlgehIU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=phZPrGW2230",
-    "autor": "Universo Paralelo",
-    "titulo": "Novo GLITCH INSANO de DINHEIRO INFINITO em GTA 6! O MELHOR método, muito RÁPIDO mesmo!",
-    "video_id": "phZPrGW2230",
-    "imagem": "https://i.ytimg.com/vi/phZPrGW2230/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=UPJhDcC4LD8",
-    "autor": "Bosco Play",
-    "titulo": "NOVO GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
-    "video_id": "UPJhDcC4LD8",
-    "imagem": "https://i.ytimg.com/vi/UPJhDcC4LD8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Xq7sZpES60w",
-    "autor": "MrDalekJD",
-    "titulo": "NEW UNLIMITED MONEY GLITCH TO EARN $500K IN SECONDS IN GTA 6! 😮💸",
-    "video_id": "Xq7sZpES60w",
-    "imagem": "https://i.ytimg.com/vi/Xq7sZpES60w/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MLYmcKdmpcM",
-    "autor": "MrRoflWaffles",
-    "titulo": "NEW GTA 6 INFINITE MONEY GLITCH GUIDE (ANY CHAPTER)",
-    "video_id": "MLYmcKdmpcM",
-    "imagem": "https://i.ytimg.com/vi/MLYmcKdmpcM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vMDeoayejkY",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH: MAKE $1,000,000 IN MINUTES!!",
-    "video_id": "vMDeoayejkY",
-    "imagem": "https://i.ytimg.com/vi/vMDeoayejkY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=SExkjeDWKls",
-    "autor": "Gugaralho",
-    "titulo": "COMO GANHAR MILHÕES COM ESSE NOVO GLITCH DE DINHEIRO NO GTA 6 (EM MENOS DE 5 MINUTOS)",
-    "video_id": "SExkjeDWKls",
-    "imagem": "https://i.ytimg.com/vi/SExkjeDWKls/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2ZYFiCWQdd4",
-    "autor": "Mercena",
-    "titulo": "GTA 6 - O MELHOR GLITCH DE DINHEIRO INFINITO!!! NOVO após atualização",
-    "video_id": "2ZYFiCWQdd4",
-    "imagem": "https://i.ytimg.com/vi/2ZYFiCWQdd4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=IEZ3VkYK7g8",
-    "autor": "AnderLyneGames",
-    "titulo": "O GLITCH DE DINHEIRO INFINITO MAIS TOP DE TODOS! - 1 MILHÃO EM POUCOS MINUTOS APÓS A ATUALIZAÇÃO!",
-    "video_id": "IEZ3VkYK7g8",
-    "imagem": "https://i.ytimg.com/vi/IEZ3VkYK7g8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kZ9OWQ2ao_A",
-    "autor": "OiAvogadro",
-    "titulo": "NEW GTA 6 Unlimited Money Glitch - AFTER PATCH🤑 #GTA6",
-    "video_id": "kZ9OWQ2ao_A",
-    "imagem": "https://i.ytimg.com/vi/kZ9OWQ2ao_A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=0vJ3FQUwEbw",
-    "autor": "VEENDETTA",
-    "titulo": "NUEVO GLITCH DE DINERO INFINITO GTA 6 DESPUES DEL PARCHE / TRUCO para VENDER MASIVO en GTA VI",
-    "video_id": "0vJ3FQUwEbw",
-    "imagem": "https://i.ytimg.com/vi/0vJ3FQUwEbw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=hWBS6mEwFBk",
-    "autor": "DPJ",
-    "titulo": "*NEW* BEST GTA 6 UNLIMITED MONEY GLITCH After Latest Patch! (NEW FASTER METHOD)",
-    "video_id": "hWBS6mEwFBk",
-    "imagem": "https://i.ytimg.com/vi/hWBS6mEwFBk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vQ9h82dFKKM",
-    "autor": "Astronordico | CanalSaveRoom",
-    "titulo": "🔥 BUG DE DINHEIRO INFINITO NO GTA 6! 💰",
-    "video_id": "vQ9h82dFKKM",
-    "imagem": "https://i.ytimg.com/vi/vQ9h82dFKKM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=KYUAOPNVzkY",
-    "autor": "Gugaralho",
-    "titulo": "NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6! FUNCIONANDO APÓS A ÚLTIMA ATUALIZAÇÃO!",
-    "video_id": "KYUAOPNVzkY",
-    "imagem": "https://i.ytimg.com/vi/KYUAOPNVzkY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=6YIVomSEDZs",
-    "autor": "Kromer",
-    "titulo": "GTA 6 - O INFAME GLITCH DE DINHEIRO INFINITO 💸🤑 #shorts",
-    "video_id": "6YIVomSEDZs",
-    "imagem": "https://i.ytimg.com/vi/6YIVomSEDZs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=nvfsBDob1fU",
-    "autor": "Bubs",
-    "titulo": "*DO ASAP* 5 SECOND INFINITE GTA 6 MONEY GLITCH YOU NEED! (GTA 6 GLITCHES) #gta6 #gtavi",
-    "video_id": "nvfsBDob1fU",
-    "imagem": "https://i.ytimg.com/vi/nvfsBDob1fU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=4UpPXuvFQ_4",
-    "autor": "Neon",
-    "titulo": "GTA 6 MONEY GLITCH! *AFTER PATCH* INFINITE MILLIONS EASY FAST GTA 6 MONEY GLITCH GTA 6 GLITCHES!",
-    "video_id": "4UpPXuvFQ_4",
-    "imagem": "https://i.ytimg.com/vi/4UpPXuvFQ_4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=w09QG903cFs",
-    "autor": "Mile High 28",
-    "titulo": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
-    "video_id": "w09QG903cFs",
-    "imagem": "https://i.ytimg.com/vi/w09QG903cFs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=zO1RTW1ZfqI",
-    "autor": "Cbass",
-    "titulo": "*INSANE* GTA 6 UNLIMITED MONEY GLITCH! (GTA 6 Fastest Way Make Money PS5 & XBOX)",
-    "video_id": "zO1RTW1ZfqI",
-    "imagem": "https://i.ytimg.com/vi/zO1RTW1ZfqI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=g4zyCt1iRS4",
-    "autor": "Bosco Play",
-    "titulo": "MELHOR GLITCH de DINHEIRO INFINITO MUITO FÁCIL no GTA 6",
-    "video_id": "g4zyCt1iRS4",
-    "imagem": "https://i.ytimg.com/vi/g4zyCt1iRS4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=yQm37MBK6h0",
-    "autor": "Mile High 28",
-    "titulo": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
-    "video_id": "yQm37MBK6h0",
-    "imagem": "https://i.ytimg.com/vi/yQm37MBK6h0/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=n9E7LTsS0r0",
-    "autor": "Vilhena",
-    "titulo": "NOVO GLITCH DE DINHEIRO INFINITO! SUPER FÁCIL! GTA 6 #shorts",
-    "video_id": "n9E7LTsS0r0",
-    "imagem": "https://i.ytimg.com/vi/n9E7LTsS0r0/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=16E9pIZsvqU",
-    "autor": "Mile High 28",
-    "titulo": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
-    "video_id": "16E9pIZsvqU",
-    "imagem": "https://i.ytimg.com/vi/16E9pIZsvqU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=HBfEWZHsHhM",
-    "autor": "Bubs",
-    "titulo": "*DON'T MISS* INFINITE MONEY GLITCH for 999 MILLION! GTA 6 GLITCHES! #gta6 #gtavi",
-    "video_id": "HBfEWZHsHhM",
-    "imagem": "https://i.ytimg.com/vi/HBfEWZHsHhM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=SSx_MFxgzNQ",
-    "autor": "ErwinPlays",
-    "titulo": "NEW MONEY GLITCH IN GTA 6! 💰 #shorts #gta6 #gaming",
-    "video_id": "SSx_MFxgzNQ",
-    "imagem": "https://i.ytimg.com/vi/SSx_MFxgzNQ/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=yWf9VxT_h6E",
-    "autor": "Bosco Play",
-    "titulo": "Como ficar RICO no GTA 6!   GLITCH de DINHEIRO INFINITO FÁCIL e RÁPIDO",
-    "video_id": "yWf9VxT_h6E",
-    "imagem": "https://i.ytimg.com/vi/yWf9VxT_h6E/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=fdtQjWCp4Vs",
-    "autor": "Mile High 28",
-    "titulo": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
-    "video_id": "fdtQjWCp4Vs",
-    "imagem": "https://i.ytimg.com/vi/fdtQjWCp4Vs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2x-Ui8L_JuM",
-    "autor": "VEENDETTA",
-    "titulo": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / 1 MILLON en 3 MIN. GTA VI (método propio)",
-    "video_id": "2x-Ui8L_JuM",
-    "imagem": "https://i.ytimg.com/vi/2x-Ui8L_JuM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8HtN4d7skK0",
-    "autor": "VEENDETTA",
-    "titulo": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / 1 MILLON en 3 MIN. GTA VI (NUEVO METODO)",
-    "video_id": "8HtN4d7skK0",
-    "imagem": "https://i.ytimg.com/vi/8HtN4d7skK0/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2nMkzrAK6lA",
-    "autor": "Artioli Garage",
-    "titulo": "Novo GLITCH de Dinheiro INFINITO no GTA 6?",
-    "video_id": "2nMkzrAK6lA",
-    "imagem": "https://i.ytimg.com/vi/2nMkzrAK6lA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=k2hYbP5DMKw",
-    "autor": "VEENDETTA",
-    "titulo": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / Hasta 1 MILLON en 3 MIN. SOLO GTA VI",
-    "video_id": "k2hYbP5DMKw",
-    "imagem": "https://i.ytimg.com/vi/k2hYbP5DMKw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ZrUl3N8Ggq4",
-    "autor": "Mile High 28",
-    "titulo": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
-    "video_id": "ZrUl3N8Ggq4",
-    "imagem": "https://i.ytimg.com/vi/ZrUl3N8Ggq4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8Ry19gPPcZE",
-    "autor": "Mile High 28",
-    "titulo": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
-    "video_id": "8Ry19gPPcZE",
-    "imagem": "https://i.ytimg.com/vi/8Ry19gPPcZE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:47:13+00:00",
-  "atualizado": "2026-12-25T15:24:59+00:00",
-  "status": "confirmado"
  },
  {
   "id": "farm-metodos-de-dinheiro-rapido",
@@ -14428,51 +15048,6 @@
   ],
   "criado": "2026-12-22T21:17:56+00:00",
   "atualizado": "2026-12-22T21:17:56+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-cartel-cartel-heist",
-  "titulo": "Roubo ao Cartel (Cartel Heist)",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Guia para realizar o assalto perfeito, garantindo a sobrevivência de toda a equipe e um lucro superior a 10 milhões de dólares.",
-  "resumo_original": "Guide to the perfect Cartel Heist, ensuring crew survival and over $10 million profit.",
-  "passos": [
-   "Realize as missões preparatórias cruciais para garantir o melhor final.",
-   "Na missão 'Company Property', proteja todos os engradados de explosivos.",
-   "Em 'The Safe Word', execute um treino perfeito.",
-   "Conclua o interrogatório de Monty na missão 'The Missing Link'.",
-   "Prepare todas as três torres de comunicação em 'Hidden Charges'.",
-   "Ligue para a Nicole antes de iniciar o assalto.",
-   "Maximize o tempo dentro do cofre para coletar mais de 10 milhões."
-  ],
-  "locais": [],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 150000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ODjLadL3sWY",
-    "autor": "FunnyFoz | GTA 6 Guides",
-    "titulo": "GTA 6 Cartel Heist: Good vs Bad Ending + Secret Bad Driver Mission",
-    "video_id": "ODjLadL3sWY",
-    "imagem": "https://i.ytimg.com/vi/ODjLadL3sWY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=T028cikJMrI",
-    "autor": "Goody",
-    "titulo": "GTA 6: The PERFECT Cartel Heist Guide – Everyone Survives & $10 Million+!",
-    "video_id": "T028cikJMrI",
-    "imagem": "https://i.ytimg.com/vi/T028cikJMrI/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-15T13:18:57+00:00",
-  "atualizado": "2026-12-22T21:17:53+00:00",
   "status": "retido"
  },
  {
@@ -36436,77 +37011,6 @@
   "status": "confirmado"
  },
  {
-  "id": "col-colecionaveis-cartas-los-santos-corkers",
-  "titulo": "Colecionáveis: Cartas Los Santos Corkers",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Conjunto de 24 cartões colecionáveis do time Los Santos Corkers espalhados por Leonida para completar o set.",
-  "resumo_original": "Find all 24 Los Santos Corkers Collectible Cards in Grand Theft Auto VI and complete the set.",
-  "passos": [
-   "Explore o estado de Leonida para encontrar os 24 cartões específicos do conjunto Los Santos Corkers.",
-   "Guarde os cartões encontrados em seu esconderijo ou venda-os individualmente em Casas de Penhores (Pawn Shops).",
-   "Venda conjuntos completos em Casas de Penhores para obter melhores valores baseados na raridade."
-  ],
-  "locais": [
-   {
-    "nome": "Estado de Leonida",
-    "onde": "Espalhados pelo mapa",
-    "detalhe": "Consulte o mapa interativo em https://gta-maps.com para as localizações exatas."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Varia",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo afirma ser um guia de GTA 6, porém, o conteúdo e os locais citados (como 'Los Santos Corkers') são referências fictícias ou não confirmadas oficialmente para o mapa de Leonida no GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=7WzyWz8N1Fs",
-    "autor": "GRILLAZ",
-    "titulo": "GTA 6: ALL Los Santos Corkers Collectible Card Locations (100% Completion Guide)",
-    "video_id": "7WzyWz8N1Fs",
-    "imagem": "https://i.ytimg.com/vi/7WzyWz8N1Fs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=7n2TwP9HJPA",
-    "autor": "HarryNinetyFour",
-    "titulo": "GTA 6 - Los Santos Corkers - All Collectible Cards Locations Guide",
-    "video_id": "7n2TwP9HJPA",
-    "imagem": "https://i.ytimg.com/vi/7n2TwP9HJPA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=7aQW8fl900A",
-    "autor": "GTA Series Videos",
-    "titulo": "GTA 6 - All 24 Los Santos Corkers Card Locations (Collectibles Guide)",
-    "video_id": "7aQW8fl900A",
-    "imagem": "https://i.ytimg.com/vi/7aQW8fl900A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=nD0tE9uaEf8",
-    "autor": "HarryNinetyFour",
-    "titulo": "GTA 6 - Los Santos Pounders - All Collectible Cards Locations Guide",
-    "video_id": "nD0tE9uaEf8",
-    "imagem": "https://i.ytimg.com/vi/nD0tE9uaEf8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=NPPD3EmbijY",
-    "autor": "GTA Series Videos",
-    "titulo": "GTA 6 - All 24 Los Santos Pounders Card Locations (Collectibles Guide)",
-    "video_id": "NPPD3EmbijY",
-    "imagem": "https://i.ytimg.com/vi/NPPD3EmbijY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T04:58:02+00:00",
-  "atualizado": "2026-12-16T08:45:05+00:00",
-  "status": "confirmado"
- },
- {
   "id": "farm-glitch-de-farm-de-dinheiro",
   "titulo": "Glitch de Farm de Dinheiro",
   "categoria": "farm",
@@ -38445,44 +38949,6 @@
   ],
   "criado": "2026-12-15T13:18:19+00:00",
   "atualizado": "2026-12-15T13:18:19+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-declasse-twinstripe-vigero",
-  "titulo": "Declasse Twinstripe Vigero",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Um carro muscular conversível raro, com pintura branca, faixas azuis e rodas pretas.",
-  "resumo_original": "This unique convertible muscle car features white paint, blue racing stripes and black rims.",
-  "passos": [
-   "Vá até o Isla Tropical Private Club.",
-   "Caso o veículo não esteja presente, retorne mais tarde ou recarregue a sessão do jogo até que ele apareça."
-  ],
-  "locais": [
-   {
-    "nome": "Isla Tropical Private Club",
-    "onde": "",
-    "detalhe": "Ponto de spawn do veículo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O GTA 6 ainda não foi lançado. O conteúdo deste vídeo trata-se de um conceito ou mod, não sendo informações oficiais do jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=U8VxF_VIGjo",
-    "autor": "The Master Miner",
-    "titulo": "How to Get the Declasse Twinstripe Vigero in GTA 6 (Rare Car Location)",
-    "video_id": "U8VxF_VIGjo",
-    "imagem": "https://i.ytimg.com/vi/U8VxF_VIGjo/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-15T09:50:28+00:00",
-  "atualizado": "2026-12-15T09:50:28+00:00",
   "status": "retido"
  },
  {
