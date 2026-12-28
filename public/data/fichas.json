@@ -1,5 +1,1904 @@
 [
  {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Realize um roubo ao banco antes da missão da história liberando acesso através de um glitch de colisão com caminhonete.",
+  "resumo_original": "Rob Sinfrontera National Bank before the Chapter 3 Cartel Heist in GTA 6 using a pickup truck wall breach glitch.",
+  "passos": [
+   "Obtenha uma caminhonete (pickup truck).",
+   "Vá até a entrada secreta do banco Sinfrontera.",
+   "Use o veículo para realizar o glitch de atravessar a parede (wall breach) e entrar no banco.",
+   "Localize os quatro cofres e as gavetas de dinheiro.",
+   "Acesse o cofre do piso subterrâneo.",
+   "Saia do local com as bolsas de dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Leonida",
+    "detalhe": "Banco principal mencionado para o roubo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Nicole_Park",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Nicole Park",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Missions in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vXAgBDTAMyw",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 – You Can Do The Cartel Heist Early",
+    "video_id": "vXAgBDTAMyw",
+    "imagem": "https://i.ytimg.com/vi/vXAgBDTAMyw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-28T04:14:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-coleta-no-grassrivers-visitor-center",
+  "titulo": "Coleta no Grassrivers Visitor Center",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
+  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
+  "passos": [
+   "Ir até o centro de visitantes",
+   "Recuperar a bolsa alvo",
+   "Escapar da emboscada de Aldo Méndez"
+  ],
+  "locais": [
+   {
+    "nome": "Grassrivers Visitor Center",
+    "onde": "Grassrivers",
+    "detalhe": "Local da emboscada"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Capítulo 1",
+  "ganho": 10000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-28T04:13:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de grande escala planejado pela equipe de Kordell Grant no aeroporto.",
+  "resumo_original": "VCIA Takedown",
+  "passos": [
+   "Investigar a equipe de Kordell no Ajax Gym",
+   "Infiltrar-se na organização através de treinamento",
+   "Realizar o roubo de carro-forte para ganhar confiança",
+   "Executar a invasão ao aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Aeroporto Internacional de Vice City",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto final da missão VCIA Takedown."
+   },
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Base de operações e treinamento da equipe."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2026-12-28T04:13:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-a-propriedade-de-giorgio-gallo",
+  "titulo": "Assalto à Propriedade de Giorgio Gallo",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto final a um prédio de luxo para recuperar informações sobre a conspiração.",
+  "resumo_original": "Jason and Lucia launch an assault on Giorgio's high-rise property and attempt to recover the information needed to expose the conspiracy.",
+  "passos": [
+   "Localize o prédio de luxo de Giorgio Gallo.",
+   "Lance o ataque contra a propriedade.",
+   "Recupere as provas para expor a conspiração."
+  ],
+  "locais": [
+   {
+    "nome": "Propriedade de Giorgio Gallo",
+    "onde": "Vice City",
+    "detalhe": "Prédio de luxo (high-rise)."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-26T08:59:09+00:00",
+  "atualizado": "2026-12-28T04:13:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-delights-cabaret",
+  "titulo": "Roubo ao Delights Cabaret",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Jason e Lucia auxiliam a dançarina Vicki a assaltar o clube Delights Cabaret enquanto estão escondidos em Port Gellhorn.",
+  "resumo_original": "The pair begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
+  "passos": [
+   "Conheça Vicki no Delights Cabaret",
+   "Realize roubos menores pela região de Kelly County",
+   "Auxilie Vicki no assalto ao clube"
+  ],
+  "locais": [
+   {
+    "nome": "Delights Cabaret",
+    "onde": "Port Gellhorn, Kelly County",
+    "detalhe": "Clube onde Vicki trabalha como dançarina"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-28T04:13:51+00:00",
+  "atualizado": "2026-12-28T04:13:51+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-porsche-vintage",
+  "titulo": "Porsche Vintage",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Um veículo raro localizado dentro de uma garagem secreta.",
+  "resumo_original": "Rare vintage Porsche tucked away in a secret garage.",
+  "passos": [
+   "Localize a garagem secreta em Vice City para encontrar o veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem secreta",
+    "onde": "Vice City",
+    "detalhe": "Localização específica não revelada no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de clickbait genérico que não mostra o gameplay real ou a localização exata do carro, apenas utiliza cenas do trailer oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BSmqA2-QH-Q",
+    "autor": "GTA GAMER 7",
+    "titulo": "GTA 6 Hidden Secrets & Rare Car Location! 🚗 #GTA6 #GamingSecrets",
+    "video_id": "BSmqA2-QH-Q",
+    "imagem": "https://i.ytimg.com/vi/BSmqA2-QH-Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:13:45+00:00",
+  "atualizado": "2026-12-28T04:13:45+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-tesouro-da-igreja",
+  "titulo": "Tesouro da Igreja",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Local com saque secreto escondido em uma igreja barricada.",
+  "resumo_original": "Barricaded church hiding secret loot.",
+  "passos": [
+   "Localize a igreja barricada.",
+   "Explore o local para encontrar os itens escondidos."
+  ],
+  "locais": [
+   {
+    "nome": "Igreja Barricada",
+    "onde": "Leonida",
+    "detalhe": "Local onde Martha e Lyle esconderam itens"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "00:00",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é especulativo/clickbait sobre um jogo ainda não lançado com gameplay real confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vEdVF7vSRrE",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots You're STILL Missing in GTA 6",
+    "video_id": "vEdVF7vSRrE",
+    "imagem": "https://i.ytimg.com/vi/vEdVF7vSRrE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:13:41+00:00",
+  "atualizado": "2026-12-28T04:13:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-armazem-oculto-de-port-vice-city",
+  "titulo": "Armazém Oculto de Port Vice City",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Armazém escondido contendo diversos itens de valor.",
+  "resumo_original": "Port Vice City Hidden Warehouse.",
+  "passos": [
+   "Procure pelo armazém oculto na região portuária."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém de Port Vice City",
+    "onde": "Port Vice City",
+    "detalhe": "Escondido na zona portuária"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "06:52",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo do vídeo é falso/especulativo, pois GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vEdVF7vSRrE",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots You're STILL Missing in GTA 6",
+    "video_id": "vEdVF7vSRrE",
+    "imagem": "https://i.ytimg.com/vi/vEdVF7vSRrE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:13:41+00:00",
+  "atualizado": "2026-12-28T04:13:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-esconderijo-da-gangue-em-palmis-liquor",
+  "titulo": "Esconderijo da Gangue em Palmis Liquor",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Local de esconderijo de gangue com itens valiosos.",
+  "resumo_original": "Palmis Liquor Secret Gang Hideout.",
+  "passos": [
+   "Infiltre-se no esconderijo da gangue em Palmis Liquor."
+  ],
+  "locais": [
+   {
+    "nome": "Palmis Liquor",
+    "onde": "",
+    "detalhe": "Esconderijo de gangue"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "12:27",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo gerado para engajamento sobre um jogo inexistente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vEdVF7vSRrE",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots You're STILL Missing in GTA 6",
+    "video_id": "vEdVF7vSRrE",
+    "imagem": "https://i.ytimg.com/vi/vEdVF7vSRrE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:13:41+00:00",
+  "atualizado": "2026-12-28T04:13:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-acampamento-hippie",
+  "titulo": "Acampamento Hippie",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Área repleta de objetos de valor escondidos.",
+  "resumo_original": "Hippy Camp Packed with Valuables.",
+  "passos": [
+   "Vasculhe o acampamento hippie para encontrar espólios."
+  ],
+  "locais": [
+   {
+    "nome": "Acampamento Hippie",
+    "onde": "",
+    "detalhe": "Local repleto de itens"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "15:52",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Vídeo sensacionalista sem evidências reais do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vEdVF7vSRrE",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots You're STILL Missing in GTA 6",
+    "video_id": "vEdVF7vSRrE",
+    "imagem": "https://i.ytimg.com/vi/vEdVF7vSRrE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:13:41+00:00",
+  "atualizado": "2026-12-28T04:13:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-garagens-ocultas",
+  "titulo": "Garagens Ocultas",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Seis garagens não marcadas no mapa contendo veículos de destaque.",
+  "resumo_original": "6 Unmarked Hidden Garages.",
+  "passos": [
+   "Procure pelas seis garagens escondidas espalhadas pelo mapa."
+  ],
+  "locais": [
+   {
+    "nome": "Garagens Secretas",
+    "onde": "",
+    "detalhe": "6 locais não marcados"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "23:24",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação não verificável, visto que o jogo não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vEdVF7vSRrE",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots You're STILL Missing in GTA 6",
+    "video_id": "vEdVF7vSRrE",
+    "imagem": "https://i.ytimg.com/vi/vEdVF7vSRrE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:13:41+00:00",
+  "atualizado": "2026-12-28T04:13:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-esconderijo-da-espia-nancy",
+  "titulo": "Esconderijo da Espiã Nancy",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Local de um stash bag e um veículo exclusivo.",
+  "resumo_original": "Nancy the Spy (Stash Bag + Stand-out Car).",
+  "passos": [
+   "Encontre o stash bag e o carro de Nancy."
+  ],
+  "locais": [
+   {
+    "nome": "Esconderijo de Nancy",
+    "onde": "",
+    "detalhe": "Contém stash bag e carro"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "26:52",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo fictício criado para clickbait.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vEdVF7vSRrE",
+    "autor": "Millzaa",
+    "titulo": "The BEST Loot Spots You're STILL Missing in GTA 6",
+    "video_id": "vEdVF7vSRrE",
+    "imagem": "https://i.ytimg.com/vi/vEdVF7vSRrE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:13:41+00:00",
+  "atualizado": "2026-12-28T04:13:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-arma-lendaria-secreta-em-tanque-abandonado",
+  "titulo": "Arma Lendária Secreta em Tanque Abandonado",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Um tanque enferrujado na praia contém uma arma lendária escondida em seu interior.",
+  "resumo_original": "A rusted tank wreck on the beach hides a secret legendary weapon inside.",
+  "passos": [
+   "Vá até a praia onde o tanque está localizado.",
+   "Inspecione o interior do tanque para encontrar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Tanque abandonado na praia",
+    "onde": "Vice City",
+    "detalhe": "Um tanque enferrujado parcialmente submerso na areia da praia."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e não apresenta provas concretas, gameplay real ou a localização exata no mapa, tratando-se de conteúdo clickbait comum em redes sociais sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=u_2MR0gttwQ",
+    "autor": "GameTacticest",
+    "titulo": "Tank Wreck Hides a Secret Legendary Weapon in GTA 6! 😱 #gta6 #shorts",
+    "video_id": "u_2MR0gttwQ",
+    "imagem": "https://i.ytimg.com/vi/u_2MR0gttwQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:12:08+00:00",
+  "atualizado": "2026-12-28T04:12:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-kingfishers-w-22",
+  "titulo": "Kingfishers W-22",
+  "categoria": "gun",
+  "regiao": "Leonida Keys",
+  "resumo": "Rifle de precisão silenciado para abates à distância.",
+  "resumo_original": "The Kingfishers W-22 is a silenced small game rifle built for quiet shots from a distance.",
+  "passos": [
+   "Vá até as cabanas de pesca em Wetman Bay (noroeste de Key Lento).",
+   "Utilize um barco para se aproximar.",
+   "Entre sorrateiramente na cabana maior.",
+   "Encontre a maleta sobre o balcão da cozinha."
+  ],
+  "locais": [
+   {
+    "nome": "Fishing Shacks",
+    "onde": "Wetman Bay",
+    "detalhe": "Cabana grande sobre a água."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GxoUusz9Js4",
+    "autor": "Spawn Szn",
+    "titulo": "3 Secret Guns You Can Get Early in GTA 6 (Locations) #GTA6 #shorts",
+    "video_id": "GxoUusz9Js4",
+    "imagem": "https://i.ytimg.com/vi/GxoUusz9Js4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
+    "video_id": "jUkemUjH-08",
+    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TiUPfp10yYs",
+    "autor": "Wasted Five Stars",
+    "titulo": "GTA 6 silenced weapons: 5 secret locations (gold rifle, M306, sniper) #shorts",
+    "video_id": "TiUPfp10yYs",
+    "imagem": "https://i.ytimg.com/vi/TiUPfp10yYs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IWqvTQmacg8",
+    "autor": "House of GTA 6",
+    "titulo": "Three SILENCED Weapons you NEED in #GTA6 😈🤫",
+    "video_id": "IWqvTQmacg8",
+    "imagem": "https://i.ytimg.com/vi/IWqvTQmacg8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xGfF5rdUFtk",
+    "autor": "GTA 6 Moments",
+    "titulo": "GTA 6: 6 Legendary Weapons You Can Grab in Chapter 1 (All Shown on the Map)",
+    "video_id": "xGfF5rdUFtk",
+    "imagem": "https://i.ytimg.com/vi/xGfF5rdUFtk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T00:47:19+00:00",
+  "atualizado": "2026-12-28T04:12:04+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-assassin-nipper-38",
+  "titulo": "Assassin Nipper .38",
+  "categoria": "gun",
+  "regiao": "Leonida Keys",
+  "resumo": "Pistola com silenciador localizada dentro de uma escotilha em um barco naufragado.",
+  "resumo_original": "Assassin Nipper .38 – suppressed pistol, in the deck hatch of a wrecked boat on a small island in the Permit Keys",
+  "passos": [
+   "Vá até uma pequena ilha na região de Permit Keys.",
+   "Localize o barco naufragado.",
+   "Abra a escotilha no convés para pegar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Barco naufragado",
+    "onde": "Permit Keys",
+    "detalhe": "Dentro da escotilha do convés"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo/sensacionalista.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WH8IfSdpB0w",
+    "autor": "Vexies",
+    "titulo": "15 Secret Weapons NOBODY Told Me About (GTA 6)",
+    "video_id": "WH8IfSdpB0w",
+    "imagem": "https://i.ytimg.com/vi/WH8IfSdpB0w/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kSByFdB_KQ8",
+    "autor": "100% Guides",
+    "titulo": "GTA 6 10 Unique Weapon Locations (Legendary Weapon Variants)",
+    "video_id": "kSByFdB_KQ8",
+    "imagem": "https://i.ytimg.com/vi/kSByFdB_KQ8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VxM4Zhb1cVk",
+    "autor": "TagBackTV",
+    "titulo": "GTA 6 - Best Legendary Weapons To Get Early",
+    "video_id": "VxM4Zhb1cVk",
+    "imagem": "https://i.ytimg.com/vi/VxM4Zhb1cVk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GxoUusz9Js4",
+    "autor": "Spawn Szn",
+    "titulo": "3 Secret Guns You Can Get Early in GTA 6 (Locations) #GTA6 #shorts",
+    "video_id": "GxoUusz9Js4",
+    "imagem": "https://i.ytimg.com/vi/GxoUusz9Js4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3WmCL-0CoJI",
+    "autor": "NyxVice",
+    "titulo": "HOW TO GET 3 BEST WEAPONS IN GTA 6 (AND WHERE TO FIND THEM) - PART 3",
+    "video_id": "3WmCL-0CoJI",
+    "imagem": "https://i.ytimg.com/vi/3WmCL-0CoJI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NP02EJWbOn8",
+    "autor": "Legacy Gaming",
+    "titulo": "10 Secret Weapons You NEED To Find in GTA 6 (Legendary Guide)",
+    "video_id": "NP02EJWbOn8",
+    "imagem": "https://i.ytimg.com/vi/NP02EJWbOn8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VpoJELcX5_E",
+    "autor": "Aiming4Gaming",
+    "titulo": "13 Secret Weapon Locations You NEED To Find In GTA 6!",
+    "video_id": "VpoJELcX5_E",
+    "imagem": "https://i.ytimg.com/vi/VpoJELcX5_E/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
+    "video_id": "jUkemUjH-08",
+    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TiUPfp10yYs",
+    "autor": "Wasted Five Stars",
+    "titulo": "GTA 6 silenced weapons: 5 secret locations (gold rifle, M306, sniper) #shorts",
+    "video_id": "TiUPfp10yYs",
+    "imagem": "https://i.ytimg.com/vi/TiUPfp10yYs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=C0yuMPOCzSI",
+    "autor": "ViceVerse HQ",
+    "titulo": "GTA 6 How to Get 5 Secret FREE Weapons — All Locations in Chapter 1",
+    "video_id": "C0yuMPOCzSI",
+    "imagem": "https://i.ytimg.com/vi/C0yuMPOCzSI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dEj_LisOSP8",
+    "autor": "Leonida Actu",
+    "titulo": "GTA 6: 2 Legendary Guns You Can Get Free (Exact Locations)",
+    "video_id": "dEj_LisOSP8",
+    "imagem": "https://i.ytimg.com/vi/dEj_LisOSP8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xGfF5rdUFtk",
+    "autor": "GTA 6 Moments",
+    "titulo": "GTA 6: 6 Legendary Weapons You Can Grab in Chapter 1 (All Shown on the Map)",
+    "video_id": "xGfF5rdUFtk",
+    "imagem": "https://i.ytimg.com/vi/xGfF5rdUFtk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T02:59:06+00:00",
+  "atualizado": "2026-12-28T04:12:04+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-smuggler-gorse-425",
+  "titulo": "Smuggler Gorse 425",
+  "categoria": "gun",
+  "regiao": "Leonida Keys",
+  "resumo": "Espingarda encontrada no chão próximo a um barco encalhado na ilha mais ao norte.",
+  "resumo_original": "Smuggler Gorse 425 – shotgun, on the ground next to a beached boat on the northernmost island of the Permit Keys",
+  "passos": [
+   "Vá até a ilha mais ao norte de Permit Keys.",
+   "Procure pelo barco encalhado.",
+   "Pegue a arma que está no chão ao lado dele."
+  ],
+  "locais": [
+   {
+    "nome": "Barco encalhado",
+    "onde": "Permit Keys",
+    "detalhe": "Ilha mais ao norte, no chão ao lado do barco"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "Conteúdo especulativo/sensacionalista.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WH8IfSdpB0w",
+    "autor": "Vexies",
+    "titulo": "15 Secret Weapons NOBODY Told Me About (GTA 6)",
+    "video_id": "WH8IfSdpB0w",
+    "imagem": "https://i.ytimg.com/vi/WH8IfSdpB0w/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kSByFdB_KQ8",
+    "autor": "100% Guides",
+    "titulo": "GTA 6 10 Unique Weapon Locations (Legendary Weapon Variants)",
+    "video_id": "kSByFdB_KQ8",
+    "imagem": "https://i.ytimg.com/vi/kSByFdB_KQ8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GxoUusz9Js4",
+    "autor": "Spawn Szn",
+    "titulo": "3 Secret Guns You Can Get Early in GTA 6 (Locations) #GTA6 #shorts",
+    "video_id": "GxoUusz9Js4",
+    "imagem": "https://i.ytimg.com/vi/GxoUusz9Js4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NP02EJWbOn8",
+    "autor": "Legacy Gaming",
+    "titulo": "10 Secret Weapons You NEED To Find in GTA 6 (Legendary Guide)",
+    "video_id": "NP02EJWbOn8",
+    "imagem": "https://i.ytimg.com/vi/NP02EJWbOn8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VpoJELcX5_E",
+    "autor": "Aiming4Gaming",
+    "titulo": "13 Secret Weapon Locations You NEED To Find In GTA 6!",
+    "video_id": "VpoJELcX5_E",
+    "imagem": "https://i.ytimg.com/vi/VpoJELcX5_E/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=r4QPNRrwjKI",
+    "autor": "Boss Bulletin",
+    "titulo": "Where to Find Legendary Weapons in GTA 6",
+    "video_id": "r4QPNRrwjKI",
+    "imagem": "https://i.ytimg.com/vi/r4QPNRrwjKI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=C0yuMPOCzSI",
+    "autor": "ViceVerse HQ",
+    "titulo": "GTA 6 How to Get 5 Secret FREE Weapons — All Locations in Chapter 1",
+    "video_id": "C0yuMPOCzSI",
+    "imagem": "https://i.ytimg.com/vi/C0yuMPOCzSI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dEj_LisOSP8",
+    "autor": "Leonida Actu",
+    "titulo": "GTA 6: 2 Legendary Guns You Can Get Free (Exact Locations)",
+    "video_id": "dEj_LisOSP8",
+    "imagem": "https://i.ytimg.com/vi/dEj_LisOSP8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xGfF5rdUFtk",
+    "autor": "GTA 6 Moments",
+    "titulo": "GTA 6: 6 Legendary Weapons You Can Grab in Chapter 1 (All Shown on the Map)",
+    "video_id": "xGfF5rdUFtk",
+    "imagem": "https://i.ytimg.com/vi/xGfF5rdUFtk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T02:59:06+00:00",
+  "atualizado": "2026-12-28T04:12:04+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-marabunta-grande-hobo",
+  "titulo": "Marabunta Grande Hobo",
+  "categoria": "gun",
+  "regiao": "Grassrivers",
+  "resumo": "Escopeta serrada encontrada em um estojo de armas.",
+  "resumo_original": "Marabunta Grande Hobo (sawed-off shotgun) — Hamlet Storage",
+  "passos": [
+   "Vá até o Hamlet Storage, localizado atrás da casa de penhores em Hamlet.",
+   "Localize o estojo de armas aberto e colete o item."
+  ],
+  "locais": [
+   {
+    "nome": "Hamlet Storage",
+    "onde": "Hamlet",
+    "detalhe": "Atrás da Hamlet Pawn."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xGfF5rdUFtk",
+    "autor": "GTA 6 Moments",
+    "titulo": "GTA 6: 6 Legendary Weapons You Can Grab in Chapter 1 (All Shown on the Map)",
+    "video_id": "xGfF5rdUFtk",
+    "imagem": "https://i.ytimg.com/vi/xGfF5rdUFtk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:12:04+00:00",
+  "atualizado": "2026-12-28T04:12:04+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-swamp-bait-akulus",
+  "titulo": "Swamp Bait Akulus",
+  "categoria": "gun",
+  "regiao": "Grassrivers",
+  "resumo": "Revólver pesado encontrado dentro de uma cabana abandonada.",
+  "resumo_original": "Swamp Bait Akulus (heavy revolver) — wrecked hunter's cabin, Pelican Valley",
+  "passos": [
+   "Vá até Pelican Valley, na região de Gullet Marsh, a sudoeste de Hamlet.",
+   "Entre na cabana de caçador destruída.",
+   "O revólver está no chão da cabana."
+  ],
+  "locais": [
+   {
+    "nome": "Cabana de Caçador",
+    "onde": "Pelican Valley (Gullet Marsh)",
+    "detalhe": "Dentro da cabana destruída."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xGfF5rdUFtk",
+    "autor": "GTA 6 Moments",
+    "titulo": "GTA 6: 6 Legendary Weapons You Can Grab in Chapter 1 (All Shown on the Map)",
+    "video_id": "xGfF5rdUFtk",
+    "imagem": "https://i.ytimg.com/vi/xGfF5rdUFtk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:12:04+00:00",
+  "atualizado": "2026-12-28T04:12:04+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-cruel-huntsman-s-sm-69",
+  "titulo": "Cruel Huntsman's SM-69",
+  "categoria": "gun",
+  "regiao": "Grassrivers",
+  "resumo": "Rifle de precisão encontrado na área externa de uma cabana.",
+  "resumo_original": "Cruel Huntsman's SM-69 (sniper rifle) — Pelican Valley cabin boardwalk",
+  "passos": [
+   "Vá até a mesma cabana de caçador em Pelican Valley (Gullet Marsh).",
+   "Procure no deck de madeira entre as duas construções da cabana.",
+   "A arma estará próxima a munição de sniper."
+  ],
+  "locais": [
+   {
+    "nome": "Cabana de Caçador",
+    "onde": "Pelican Valley (Gullet Marsh)",
+    "detalhe": "No deck entre os dois prédios da cabana."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xGfF5rdUFtk",
+    "autor": "GTA 6 Moments",
+    "titulo": "GTA 6: 6 Legendary Weapons You Can Grab in Chapter 1 (All Shown on the Map)",
+    "video_id": "xGfF5rdUFtk",
+    "imagem": "https://i.ytimg.com/vi/xGfF5rdUFtk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:12:04+00:00",
+  "atualizado": "2026-12-28T04:12:04+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-submetralhadora-crabshack-vf5-e-dinheiro",
+  "titulo": "Submetralhadora Crabshack VF5 e Dinheiro",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Submetralhadora encontrada em um barraco, protegida por códigos, acompanhada de uma bolsa com dinheiro.",
+  "resumo_original": "Crabshack VF5 SMG reached by airboat with cash.",
+  "passos": [
+   "Use um aerobarco para chegar até o barraco.",
+   "Insira a senha do barraco.",
+   "Use o código do cofre (0072).",
+   "Use o código da porta (0212).",
+   "Pegue a arma e a bolsa com dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Crabshack",
+    "onde": "Barraco",
+    "detalhe": "Acesso via aerobarco."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 10000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo fornecido é apenas um clipe curto de 15 segundos que não mostra o mapa, a localização exata, a resolução do puzzle ou a prova visual da coleta do item; o conteúdo é meramente promocional.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IS0J07IqTAs",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - Secret Easter Egg SMG & $10,000 You Can Get for FREE!",
+    "video_id": "IS0J07IqTAs",
+    "imagem": "https://i.ytimg.com/vi/IS0J07IqTAs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DxH-LAkV_R0",
+    "autor": "GTA 6 First Cut",
+    "titulo": "4 Secret Legendary Weapon Locations in GTA 6",
+    "video_id": "DxH-LAkV_R0",
+    "imagem": "https://i.ytimg.com/vi/DxH-LAkV_R0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T00:47:24+00:00",
+  "atualizado": "2026-12-28T04:11:58+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "gun-sniper-iaa-sms-01-dourada",
+  "titulo": "Sniper IAA SMS-01 (Dourada)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Sniper lendária de ouro localizada em um telhado durante o período noturno.",
+  "resumo_original": "Gold IAA SMS-01 sniper on a rooftop at night.",
+  "passos": [
+   "Vá até o local durante a noite.",
+   "Suba pelo elevador.",
+   "Escale a parede para acessar o telhado onde a arma está."
+  ],
+  "locais": [
+   {
+    "nome": "Telhado",
+    "onde": "Telhado",
+    "detalhe": "Após o elevador e uma escalada de parede."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Noturno",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo e as informações são de uma página de fã não oficial. GTA 6 ainda não foi lançado e a veracidade dessas localizações não pode ser confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DxH-LAkV_R0",
+    "autor": "GTA 6 First Cut",
+    "titulo": "4 Secret Legendary Weapon Locations in GTA 6",
+    "video_id": "DxH-LAkV_R0",
+    "imagem": "https://i.ytimg.com/vi/DxH-LAkV_R0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:11:58+00:00",
+  "atualizado": "2026-12-28T04:11:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-sniper-ffsr-com-silenciador",
+  "titulo": "Sniper FFSR (Com Silenciador)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Sniper com silenciador localizada em um telhado.",
+  "resumo_original": "Internal affairs FFSR sniper with a silencer.",
+  "passos": [
+   "Vá até o telhado indicado.",
+   "Procure no lado noroeste do segundo telhado."
+  ],
+  "locais": [
+   {
+    "nome": "Telhado",
+    "onde": "Segundo telhado",
+    "detalhe": "Lado noroeste."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo e as informações são de uma página de fã não oficial. GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DxH-LAkV_R0",
+    "autor": "GTA 6 First Cut",
+    "titulo": "4 Secret Legendary Weapon Locations in GTA 6",
+    "video_id": "DxH-LAkV_R0",
+    "imagem": "https://i.ytimg.com/vi/DxH-LAkV_R0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:11:58+00:00",
+  "atualizado": "2026-12-28T04:11:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-sniper-fib-sm-69-dourada",
+  "titulo": "Sniper FIB SM-69 (Dourada)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Sniper lendária de ouro localizada no lado noroeste do terceiro telhado.",
+  "resumo_original": "Gold FIB SM-69 sniper on the northwest side of the third roof.",
+  "passos": [
+   "Localize o terceiro telhado.",
+   "Vá até o lado noroeste para encontrar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Telhado",
+    "onde": "Terceiro telhado",
+    "detalhe": "Lado noroeste."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo e as informações são de uma página de fã não oficial. GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=DxH-LAkV_R0",
+    "autor": "GTA 6 First Cut",
+    "titulo": "4 Secret Legendary Weapon Locations in GTA 6",
+    "video_id": "DxH-LAkV_R0",
+    "imagem": "https://i.ytimg.com/vi/DxH-LAkV_R0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:11:58+00:00",
+  "atualizado": "2026-12-28T04:11:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-silenciadas-lendarias-12-unidades",
+  "titulo": "Armas Silenciadas Lendárias (12 unidades)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma coleção de 12 armas com silenciador espalhadas pelo mapa de Leonida, que podem ser obtidas gratuitamente.",
+  "resumo_original": "12 legendary silenced weapons you can collect for free in GTA 6.",
+  "passos": [
+   "Procure por caixas de armas escondidas.",
+   "Verifique o contêiner de transporte em Millport.",
+   "Explore o telhado em Washington Beach.",
+   "Investigue o quarto no Sunlite Motel.",
+   "Busque nos destroços de uma embarcação espiã em Permit Keys.",
+   "Observe requisitos de progresso na história ou eventos específicos."
+  ],
+  "locais": [
+   {
+    "nome": "Millport",
+    "onde": "Porto/Área industrial",
+    "detalhe": "Dentro de um contêiner de transporte."
+   },
+   {
+    "nome": "Washington Beach",
+    "onde": "Área urbana",
+    "detalhe": "Em um telhado."
+   },
+   {
+    "nome": "Sunlite Motel",
+    "onde": "Desconhecido",
+    "detalhe": "Dentro de um dos quartos."
+   },
+   {
+    "nome": "Permit Keys",
+    "onde": "Área costeira/arquipélago",
+    "detalhe": "Em um navio espião naufragado."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de 'Shorts' promocional que não mostra os locais exatos, apenas cita nomes de regiões. Não há confirmação oficial ou gameplay comprovando a existência desses 12 itens específicos como 'lendários' ou 'gratuitos' no jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TWAJ5GmNLXU",
+    "autor": "GTAgent 6",
+    "titulo": "12 FREE Legendary Silenced Weapons in GTA 6! #GTA6 #GTAVI #GTA6Weapons #ViceCity #Shorts",
+    "video_id": "TWAJ5GmNLXU",
+    "imagem": "https://i.ytimg.com/vi/TWAJ5GmNLXU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:11:53+00:00",
+  "atualizado": "2026-12-28T04:11:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-black-eagle-import-m306-tmr-rifle",
+  "titulo": "Black Eagle Import M306 TMR Rifle",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Rifle de precisão silenciado localizado em um armazém.",
+  "resumo_original": "Black Eagle Import M306 TMR (silenced marksman rifle): in the Black Eagle warehouse in Balsero.",
+  "passos": [
+   "Vá até o armazém da Black Eagle em Balsero.",
+   "Localize o espaço atrás das caixas.",
+   "Utilize a personagem Lucia para passar pela abertura."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém da Black Eagle",
+    "onde": "Balsero",
+    "detalhe": "Próximo à loja Ammu-Nation."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo se apresenta como guia de GTA 6, mas o conteúdo pode ser mod ou clickbait, dado que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kSByFdB_KQ8",
+    "autor": "100% Guides",
+    "titulo": "GTA 6 10 Unique Weapon Locations (Legendary Weapon Variants)",
+    "video_id": "kSByFdB_KQ8",
+    "imagem": "https://i.ytimg.com/vi/kSByFdB_KQ8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
+    "autor": "GameCraft",
+    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
+    "video_id": "QVT66Ule-qs",
+    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=B68Nfjm8Tjk",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - MUST HAVE Black Eagle Rifle Location!",
+    "video_id": "B68Nfjm8Tjk",
+    "imagem": "https://i.ytimg.com/vi/B68Nfjm8Tjk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
+    "autor": "Caspahz",
+    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
+    "video_id": "-3sXgmXlubI",
+    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
+    "autor": "TheGigaDad",
+    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
+    "video_id": "MeqaTaCGIHs",
+    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+    "autor": "KhrazeGaming",
+    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
+    "video_id": "2px8YpdTxzI",
+    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
+    "video_id": "jUkemUjH-08",
+    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TiUPfp10yYs",
+    "autor": "Wasted Five Stars",
+    "titulo": "GTA 6 silenced weapons: 5 secret locations (gold rifle, M306, sniper) #shorts",
+    "video_id": "TiUPfp10yYs",
+    "imagem": "https://i.ytimg.com/vi/TiUPfp10yYs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=os_ThdI1J1Q",
+    "autor": "NextFuelGaming",
+    "titulo": "GTA 6 FREE Tactical Rifle Location! 😱 Black Eagle M306 TMR | Hidden Loot #2",
+    "video_id": "os_ThdI1J1Q",
+    "imagem": "https://i.ytimg.com/vi/os_ThdI1J1Q/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sanF2-T-_Fw",
+    "autor": "LinkedIn Felon",
+    "titulo": "How to Get 2 Hidden Legendary Weapons at Black Eagle in GTA 6",
+    "video_id": "sanF2-T-_Fw",
+    "imagem": "https://i.ytimg.com/vi/sanF2-T-_Fw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T05:04:54+00:00",
+  "atualizado": "2026-12-28T04:09:52+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-black-eagle-import-kalinga-50-cal",
+  "titulo": "Black Eagle Import Kalinga .50 Cal",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma pistola com supressor, disponível para coleta gratuita na loja Black Eagle.",
+  "resumo_original": "Black Eagle Import Kalinga .50, a suppressed pistol",
+  "passos": [
+   "Vá até a loja de armas Black Eagle em Balsero.",
+   "Acesse as áreas ocultas da loja para coletar a pistola."
+  ],
+  "locais": [
+   {
+    "nome": "Black Eagle",
+    "onde": "Balsero, a oeste de Vice City",
+    "detalhe": "Loja de armas"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra a localização real no mapa, apenas cita os nomes das armas. Não há prova visual da existência dessas armas no jogo oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8T84MoOrd5c",
+    "autor": "FlayHQ",
+    "titulo": "3 SECRET Legendary Gun Locations in GTA 6!",
+    "video_id": "8T84MoOrd5c",
+    "imagem": "https://i.ytimg.com/vi/8T84MoOrd5c/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sanF2-T-_Fw",
+    "autor": "LinkedIn Felon",
+    "titulo": "How to Get 2 Hidden Legendary Weapons at Black Eagle in GTA 6",
+    "video_id": "sanF2-T-_Fw",
+    "imagem": "https://i.ytimg.com/vi/sanF2-T-_Fw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T04:57:10+00:00",
+  "atualizado": "2026-12-28T04:09:52+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-com-bolsas-invisiveis",
+  "titulo": "Glitch de Dinheiro Infinito com Bolsas Invisíveis",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Exploração de uma falha (glitch) para duplicar e vender bolsas invisíveis em Yasmani's Shop para ganhar dinheiro rápido.",
+  "resumo_original": "Unlimited money glitch using invisible bag duplication method to sell for millions.",
+  "passos": [
+   "Vá até a localização de Yasmani's Shop em Vice City.",
+   "Suba até a área acima da loja (indicada pela escada na imagem).",
+   "Utilize o método de duplicação para criar bolsas invisíveis.",
+   "Venda as bolsas para obter o valor de $10.000.000."
+  ],
+  "locais": [
+   {
+    "nome": "Yasmani's Shop",
+    "onde": "Vice City",
+    "detalhe": "Área acima da loja, acessada por uma escada."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "5 minutos",
+  "ganho": 10000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui características de 'clickbait' comum em vídeos de GTA. Não há evidências sólidas ou gameplay real que comprovem a existência desse glitch no jogo, que sequer foi lançado oficialmente na data desta análise.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1FkysR4oLnA",
+    "autor": "OllMS",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY GLITCH! $10,000,000 in MINUTES! (Invisible Bag Duplication)",
+    "video_id": "1FkysR4oLnA",
+    "imagem": "https://i.ytimg.com/vi/1FkysR4oLnA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:09:47+00:00",
+  "atualizado": "2026-12-28T04:09:47+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-suposto-local-de-ouro-e-dinheiro",
+  "titulo": "Suposto local de ouro e dinheiro",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo sugere a existência de um local escondido com $800 mil em tesouros e dinheiro em GTA 6.",
+  "resumo_original": "NEW $800K GOLDMINE SPOT in GTA 6!",
+  "passos": [
+   "O vídeo não fornece um mapa, coordenadas ou instruções de como chegar ao local mencionado."
+  ],
+  "locais": [
+   {
+    "nome": "Local escondido",
+    "onde": "Desconhecido",
+    "detalhe": "A imagem mostra uma entrada de bunker em uma praia, mas não há informações geográficas confirmadas."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 800000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui caráter sensacionalista (clickbait). Não há evidências de que este local exista no jogo, nem informações sobre sua localização real ou método de obtenção.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EQGOwW7sNmY",
+    "autor": "Termite Gamer",
+    "titulo": "NEW $800K GOLDMINE SPOT in GTA 6! 🤯🔥",
+    "video_id": "EQGOwW7sNmY",
+    "imagem": "https://i.ytimg.com/vi/EQGOwW7sNmY/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:09:32+00:00",
+  "atualizado": "2026-12-28T04:09:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-duplicacao-de-bolsa",
+  "titulo": "Glitch de Duplicação de Bolsa",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método utilizando uma escada para duplicar o valor dos itens contidos na bolsa do personagem.",
+  "resumo_original": "O glitch da bolsa dessa vez está ainda mais fácil! Usando uma simples escada, você pode duplicar o valor dos itens da sua bolsa sem precisar dos dois personagens.",
+  "passos": [
+   "Localize uma escada encostada em uma parede.",
+   "Interaja com a escada para realizar a ação de subida enquanto porta a bolsa."
+  ],
+  "locais": [
+   {
+    "nome": "Escada genérica",
+    "onde": "Qualquer local com escada vertical instalada em paredes",
+    "detalhe": "O vídeo mostra a personagem subindo em uma escada instalada em uma parede azul."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo sensacionalista de clickbait sobre um jogo que ainda não foi lançado. Não há evidências reais no conteúdo sobre a existência desse glitch no GTA VI.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=46QIVMRc1yE",
+    "autor": "Obese Giraffe",
+    "titulo": "The Easiest GTA 6 MONEY GLITCH",
+    "video_id": "46QIVMRc1yE",
+    "imagem": "https://i.ytimg.com/vi/46QIVMRc1yE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6SxqJEZJBNk",
+    "autor": "Guedes Games",
+    "titulo": "NÃO ERRE MAIS O GLITCH DA BOLSA!! NOVO MÉTODO GTA 6",
+    "video_id": "6SxqJEZJBNk",
+    "imagem": "https://i.ytimg.com/vi/6SxqJEZJBNk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xpu9Led-cWY",
+    "autor": "Louerre",
+    "titulo": "Esse é o Glitch de Dinheiro Mais Fácil do GTA 6!",
+    "video_id": "xpu9Led-cWY",
+    "imagem": "https://i.ytimg.com/vi/xpu9Led-cWY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jD70zX2a59w",
+    "autor": "Droid Utilidades ",
+    "titulo": "1 MILHÃO EM 10 MINUTOS NO GTA 6 - NOVO GLITCH ATUALIZADO. DUPLICAÇÃO DE BOLSAS.",
+    "video_id": "jD70zX2a59w",
+    "imagem": "https://i.ytimg.com/vi/jD70zX2a59w/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uzqjG2V8u7k",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 NEW INFINITE MONEY GLITCH + 2 More Duplication!",
+    "video_id": "uzqjG2V8u7k",
+    "imagem": "https://i.ytimg.com/vi/uzqjG2V8u7k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T20:19:41+00:00",
+  "atualizado": "2026-12-28T04:09:28+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-em-capri-island",
+  "titulo": "Glitch de Dinheiro Infinito em Capri Island",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Exploração de um glitch de loot infinito em Capri Island para acumular dinheiro rapidamente.",
+  "resumo_original": "Capri Island Money Glitch",
+  "passos": [
+   "Vá até Capri Island utilizando o método de transporte mostrado.",
+   "Execute o procedimento de glitch conforme demonstrado para coletar o loot."
+  ],
+  "locais": [
+   {
+    "nome": "Capri Island",
+    "onde": "",
+    "detalhe": "Localização do glitch de dinheiro."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é puramente sensacionalista e focado em 'glitches' de um jogo que, no momento da criação do conteúdo, não possui essas mecânicas confirmadas ou funcionais da forma descrita; trata-se de clickbait típico de pré-lançamento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uzqjG2V8u7k",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 NEW INFINITE MONEY GLITCH + 2 More Duplication!",
+    "video_id": "uzqjG2V8u7k",
+    "imagem": "https://i.ytimg.com/vi/uzqjG2V8u7k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:09:28+00:00",
+  "atualizado": "2026-12-28T04:09:28+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-loot-infinito-em-caminhao-igreja-de-port-gellhorn",
+  "titulo": "Glitch de Loot Infinito em Caminhão (Igreja de Port Gellhorn)",
+  "categoria": "farm",
+  "regiao": "Port Gellhorn",
+  "resumo": "Utilize o celular para resetar o loot de caminhões na igreja de Port Gellhorn.",
+  "resumo_original": "Port Gellhorn Church Money Glitch / Instant Loot Respawn Phone Glitch",
+  "passos": [
+   "Vá até a igreja em Port Gellhorn.",
+   "Faça o spawn dos caminhões corretos.",
+   "Utilize o celular para forçar o respawn imediato do loot."
+  ],
+  "locais": [
+   {
+    "nome": "Igreja de Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local onde os caminhões aparecem."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo/clickbait. Não há evidências reais de funcionamento desta mecânica em GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uzqjG2V8u7k",
+    "autor": "Jay Dunna ",
+    "titulo": "GTA 6 NEW INFINITE MONEY GLITCH + 2 More Duplication!",
+    "video_id": "uzqjG2V8u7k",
+    "imagem": "https://i.ytimg.com/vi/uzqjG2V8u7k/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:09:28+00:00",
+  "atualizado": "2026-12-28T04:09:28+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartoes-colecionaveis-em-banheiro-publico",
+  "titulo": "Cartões Colecionáveis em Banheiro Público",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Dois cartões colecionáveis encontrados em um banheiro público dentro do jogo.",
+  "resumo_original": "2 COLLECTIBLE Cards Location in GTA 6",
+  "passos": [
+   "Vá até o banheiro público mostrado no vídeo.",
+   "Procure pelos cartões colecionáveis."
+  ],
+  "locais": [
+   {
+    "nome": "Banheiro Público",
+    "onde": "Leonida",
+    "detalhe": "Ambiente interno com sanitário e barras de apoio."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não apresenta imagens reais de gameplay ou prova de que se trata de uma mecânica confirmada do GTA 6, podendo ser montagem ou conteúdo especulativo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vWr6zJtj6VE",
+    "autor": "Game Logical",
+    "titulo": "😱 2 COLLECTIBLE Cards Location in GTA 6 #gta6",
+    "video_id": "vWr6zJtj6VE",
+    "imagem": "https://i.ytimg.com/vi/vWr6zJtj6VE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:07:41+00:00",
+  "atualizado": "2026-12-28T04:07:41+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-cartoes-de-flamingo-de-vice-city",
+  "titulo": "Cartões de Flamingo de Vice City",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Colecionável composto por 24 cartões de flamingo espalhados pela cidade de Vice City.",
+  "resumo_original": "All 24 Vice City Flamingos Card Locations",
+  "passos": [
+   "Explore a região de Vice City para localizar os 24 cartões."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Vice City",
+    "detalhe": "Localização geral dos 24 cartões."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "O vídeo fornecido é apenas um título e não contém imagens ou demonstração da localização dos colecionáveis, apesar de se autodenominar um guia.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hHDl42yRx3Q",
+    "autor": "RTX Ultra",
+    "titulo": "GTA 6 - All 24 Vice City Flamingos Card Locations (Collectibles Guide)",
+    "video_id": "hHDl42yRx3Q",
+    "imagem": "https://i.ytimg.com/vi/hHDl42yRx3Q/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QVq0Ra5xFRA",
+    "autor": "RTX Ultra",
+    "titulo": "GTA 6 - All 24 Vice City Flamingos Card Locations (Collectibles Guide)",
+    "video_id": "QVq0Ra5xFRA",
+    "imagem": "https://i.ytimg.com/vi/QVq0Ra5xFRA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-27T17:41:14+00:00",
+  "atualizado": "2026-12-28T04:07:30+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-flower-powered-rancher",
+  "titulo": "Flower Powered Rancher",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Rancher customizado com tema floral.",
+  "resumo_original": "Flower Powered Rancher.",
+  "passos": [
+   "Vá até o reservatório de Kalaga.",
+   "Salve o jogo antes de chegar para garantir o spawn do veículo."
+  ],
+  "locais": [
+   {
+    "nome": "Kalaga Reservoir",
+    "onde": "Kalaga Reservoir",
+    "detalhe": "Localização específica conforme capítulo do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se refere a um jogo (GTA 6) que ainda não foi lançado; trata-se de especulação ou modding.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eIpdN6sg57Q",
+    "autor": "Zancudo",
+    "titulo": "EVERY SUPER Rare Off-Road Truck in GTA 6... (Exact Locations)",
+    "video_id": "eIpdN6sg57Q",
+    "imagem": "https://i.ytimg.com/vi/eIpdN6sg57Q/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=R3kqmPr2xbw",
+    "autor": "Mizly",
+    "titulo": "2 Free Loot Spots With No Enemies in GTA 6 💰",
+    "video_id": "R3kqmPr2xbw",
+    "imagem": "https://i.ytimg.com/vi/R3kqmPr2xbw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-23T04:26:30+00:00",
+  "atualizado": "2026-12-28T04:07:24+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-loot-em-casa-abandonada",
+  "titulo": "Loot em Casa Abandonada",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Local de saque tranquilo em uma casa abandonada com celeiro, contendo colecionáveis, dinheiro e um veículo raro.",
+  "resumo_original": "Abandoned house with an old barn containing loot, collectibles, and a rare truck.",
+  "passos": [
+   "Localize a casa abandonada e o celeiro antigo.",
+   "Entre livremente no local.",
+   "Colete os itens de valor e o veículo disponível."
+  ],
+  "locais": [
+   {
+    "nome": "Casa abandonada com celeiro",
+    "onde": "",
+    "detalhe": "Local de saque sem inimigos."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra o mapa ou coordenadas específicas, apenas imagens genéricas, tornando a localização impossível de identificar no momento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=R3kqmPr2xbw",
+    "autor": "Mizly",
+    "titulo": "2 Free Loot Spots With No Enemies in GTA 6 💰",
+    "video_id": "R3kqmPr2xbw",
+    "imagem": "https://i.ytimg.com/vi/R3kqmPr2xbw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:07:24+00:00",
+  "atualizado": "2026-12-28T04:07:24+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-loot-em-lavanderia-abandonada",
+  "titulo": "Loot em Lavanderia Abandonada",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Ponto de saque em uma lavanderia abandonada contendo dinheiro e produtos.",
+  "resumo_original": "Abandoned laundromat containing cash and product.",
+  "passos": [
+   "Localize a lavanderia abandonada.",
+   "Entre no estabelecimento sem resistência de inimigos.",
+   "Abra o cofre e colete os produtos espalhados."
+  ],
+  "locais": [
+   {
+    "nome": "Lavanderia abandonada",
+    "onde": "",
+    "detalhe": "Contém um cofre com dinheiro e mercadorias."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não fornece referências geográficas ou visuais que permitam localizar o ponto no mapa de Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=R3kqmPr2xbw",
+    "autor": "Mizly",
+    "titulo": "2 Free Loot Spots With No Enemies in GTA 6 💰",
+    "video_id": "R3kqmPr2xbw",
+    "imagem": "https://i.ytimg.com/vi/R3kqmPr2xbw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:07:24+00:00",
+  "atualizado": "2026-12-28T04:07:24+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-em-key-lento",
+  "titulo": "Colecionáveis em Key Lento",
+  "categoria": "col",
+  "regiao": "Leonida Keys",
+  "resumo": "Mapa detalhado com a localização de diversos colecionáveis espalhados pela ilha de Key Lento.",
+  "resumo_original": "All collectibles on key lento in GTA 6",
+  "passos": [
+   "Analise o mapa apresentado no vídeo para identificar os pontos de interesse marcados na região de Key Lento.",
+   "Visite cada ícone exibido para coletar os itens correspondentes."
+  ],
+  "locais": [
+   {
+    "nome": "Key Lento",
+    "onde": "Leonida Keys",
+    "detalhe": "Toda a extensão da ilha de Key Lento conforme marcado no mapa do jogo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um mapa genérico de marcadores. Não há detalhamento específico de cada item, apenas a indicação visual de que existem cartões, locais 'waink', cestas de basquete, livros e revistas na área.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7pWzBISF93k",
+    "autor": "KingTom",
+    "titulo": "Key Lento GTA 6 Collectibles Locations!",
+    "video_id": "7pWzBISF93k",
+    "imagem": "https://i.ytimg.com/vi/7pWzBISF93k/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QBUzNlYEf6g",
+    "autor": "skit 2",
+    "titulo": "All collectibles on key￼ lento in GTA 6 #gtavi #gta6 #gta #gaming g",
+    "video_id": "QBUzNlYEf6g",
+    "imagem": "https://i.ytimg.com/vi/QBUzNlYEf6g/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-14T05:36:27+00:00",
+  "atualizado": "2026-12-28T04:07:18+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-comida-gratuita-ilimitada",
+  "titulo": "Comida Gratuita Ilimitada",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "É possível obter comida grátis de forma ilimitada nos restaurantes da rede Pewees.",
+  "resumo_original": "Unlimited free food from pewees restaurants.",
+  "passos": [
+   "Vá até um restaurante da rede Pewees.",
+   "Interaja para obter comida sem custo."
+  ],
+  "locais": [
+   {
+    "nome": "Restaurantes Pewees",
+    "onde": "Espalhados pelo mapa",
+    "detalhe": "Localize os estabelecimentos da rede Pewees."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "imediato",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo menciona diversos itens de personalização e mecânicas, mas não fornece localização específica ou método detalhado para a obtenção dos mesmos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KpKqbOFSKvg",
+    "autor": "Unknown Player",
+    "titulo": "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food",
+    "video_id": "KpKqbOFSKvg",
+    "imagem": "https://i.ytimg.com/vi/KpKqbOFSKvg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:06:52+00:00",
+  "atualizado": "2026-12-28T04:06:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-itens-de-personalizacao-e-equipamentos",
+  "titulo": "Itens de Personalização e Equipamentos",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Itens raros como máscara de gás, câmera, luvas e trajes especiais podem ser obtidos via missões ou exploração.",
+  "resumo_original": "Rarest secret items you can pick up around the map or get from special missions.",
+  "passos": [
+   "Fique atento a missões especiais e áreas de exploração para coletar itens únicos.",
+   "Alguns itens, como o colar explosivo, estão ligados a missões específicas (ex: Caçada em Hyde Island)."
+  ],
+  "locais": [
+   {
+    "nome": "Hyde Island",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Local da missão da caçada onde se obtém o colar explosivo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O autor lista vários itens (luvas, máscara de gás, câmera, colar de Hyde Island, máscaras cirúrgicas, capacete militar, macacão vermelho, máscara de senador, máscara de esqui, máscara de luchador, camisa do Tony Montana), mas não explica como obter cada um individualmente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KpKqbOFSKvg",
+    "autor": "Unknown Player",
+    "titulo": "GTA 6: Secret Items With HIDDEN Features! Gloves, Gas Mask, Camera, Neck Collar & Free Food",
+    "video_id": "KpKqbOFSKvg",
+    "imagem": "https://i.ytimg.com/vi/KpKqbOFSKvg/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-28T04:06:52+00:00",
+  "atualizado": "2026-12-28T04:06:52+00:00",
+  "status": "retido"
+ },
+ {
   "id": "farm-glitch-de-dinheiro-infinito-no-cachorro-quente",
   "titulo": "Glitch de Dinheiro Infinito no Cachorro-Quente",
   "categoria": "farm",
@@ -2516,111 +4415,6 @@
   "status": "confirmado"
  },
  {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Realize um roubo ao banco antes da missão da história liberando acesso através de um glitch de colisão com caminhonete.",
-  "resumo_original": "Rob Sinfrontera National Bank before the Chapter 3 Cartel Heist in GTA 6 using a pickup truck wall breach glitch.",
-  "passos": [
-   "Obtenha uma caminhonete (pickup truck).",
-   "Vá até a entrada secreta do banco Sinfrontera.",
-   "Use o veículo para realizar o glitch de atravessar a parede (wall breach) e entrar no banco.",
-   "Localize os quatro cofres e as gavetas de dinheiro.",
-   "Acesse o cofre do piso subterrâneo.",
-   "Saia do local com as bolsas de dinheiro."
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Leonida",
-    "detalhe": "Banco principal mencionado para o roubo."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Nicole_Park",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Nicole Park",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Missions in Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vXAgBDTAMyw",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 – You Can Do The Cartel Heist Early",
-    "video_id": "vXAgBDTAMyw",
-    "imagem": "https://i.ytimg.com/vi/vXAgBDTAMyw/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-27T17:46:57+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-coleta-no-grassrivers-visitor-center",
-  "titulo": "Coleta no Grassrivers Visitor Center",
-  "categoria": "heist",
-  "regiao": "Grassrivers",
-  "resumo": "Uma missão de coleta que termina em emboscada policial e disputa com policiais corruptos.",
-  "resumo_original": "Jason and Lucia retrieve a bag from the Grassrivers Visitor Center, but are ambushed by police officers.",
-  "passos": [
-   "Ir até o centro de visitantes",
-   "Recuperar a bolsa alvo",
-   "Escapar da emboscada de Aldo Méndez"
-  ],
-  "locais": [
-   {
-    "nome": "Grassrivers Visitor Center",
-    "onde": "Grassrivers",
-    "detalhe": "Local da emboscada"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Capítulo 1",
-  "ganho": 10000,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-27T17:46:57+00:00",
-  "status": "retido"
- },
- {
   "id": "heist-assalto-ao-aeroporto-internacional",
   "titulo": "Assalto ao Aeroporto Internacional",
   "categoria": "heist",
@@ -3727,109 +5521,6 @@
   "status": "retido"
  },
  {
-  "id": "gun-black-eagle-import-m306-tmr-rifle",
-  "titulo": "Black Eagle Import M306 TMR Rifle",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Rifle de precisão silenciado localizado em um armazém.",
-  "resumo_original": "Black Eagle Import M306 TMR (silenced marksman rifle): in the Black Eagle warehouse in Balsero.",
-  "passos": [
-   "Vá até o armazém da Black Eagle em Balsero.",
-   "Localize o espaço atrás das caixas.",
-   "Utilize a personagem Lucia para passar pela abertura."
-  ],
-  "locais": [
-   {
-    "nome": "Armazém da Black Eagle",
-    "onde": "Balsero",
-    "detalhe": "Próximo à loja Ammu-Nation."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "O vídeo se apresenta como guia de GTA 6, mas o conteúdo pode ser mod ou clickbait, dado que o jogo ainda não foi lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kSByFdB_KQ8",
-    "autor": "100% Guides",
-    "titulo": "GTA 6 10 Unique Weapon Locations (Legendary Weapon Variants)",
-    "video_id": "kSByFdB_KQ8",
-    "imagem": "https://i.ytimg.com/vi/kSByFdB_KQ8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=B68Nfjm8Tjk",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - MUST HAVE Black Eagle Rifle Location!",
-    "video_id": "B68Nfjm8Tjk",
-    "imagem": "https://i.ytimg.com/vi/B68Nfjm8Tjk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=-3sXgmXlubI",
-    "autor": "Caspahz",
-    "titulo": "The BEST Silenced Weapons in GTA 6 (Legendary Locations)",
-    "video_id": "-3sXgmXlubI",
-    "imagem": "https://i.ytimg.com/vi/-3sXgmXlubI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=MeqaTaCGIHs",
-    "autor": "TheGigaDad",
-    "titulo": "The BEST Guns in GTA 6 You'll ACTUALLY Use! (Locations & Best Builds)",
-    "video_id": "MeqaTaCGIHs",
-    "imagem": "https://i.ytimg.com/vi/MeqaTaCGIHs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
-    "autor": "KhrazeGaming",
-    "titulo": "The Best WEAPONS You Need To Get in GTA 6 ",
-    "video_id": "2px8YpdTxzI",
-    "imagem": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
-    "video_id": "jUkemUjH-08",
-    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=TiUPfp10yYs",
-    "autor": "Wasted Five Stars",
-    "titulo": "GTA 6 silenced weapons: 5 secret locations (gold rifle, M306, sniper) #shorts",
-    "video_id": "TiUPfp10yYs",
-    "imagem": "https://i.ytimg.com/vi/TiUPfp10yYs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=os_ThdI1J1Q",
-    "autor": "NextFuelGaming",
-    "titulo": "GTA 6 FREE Tactical Rifle Location! 😱 Black Eagle M306 TMR | Hidden Loot #2",
-    "video_id": "os_ThdI1J1Q",
-    "imagem": "https://i.ytimg.com/vi/os_ThdI1J1Q/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T05:04:54+00:00",
-  "atualizado": "2026-12-27T17:41:40+00:00",
-  "status": "confirmado"
- },
- {
   "id": "heist-roubo-a-cofres-robbing-vaults",
   "titulo": "Roubo a Cofres (Robbing Vaults)",
   "categoria": "heist",
@@ -4101,43 +5792,6 @@
   "criado": "2026-11-25T20:44:57+00:00",
   "atualizado": "2026-12-27T17:41:19+00:00",
   "status": "aguardando"
- },
- {
-  "id": "col-cartoes-de-flamingo-de-vice-city",
-  "titulo": "Cartões de Flamingo de Vice City",
-  "categoria": "col",
-  "regiao": "Vice City",
-  "resumo": "Colecionável composto por 24 cartões de flamingo espalhados pela cidade de Vice City.",
-  "resumo_original": "All 24 Vice City Flamingos Card Locations",
-  "passos": [
-   "Explore a região de Vice City para localizar os 24 cartões."
-  ],
-  "locais": [
-   {
-    "nome": "Vice City",
-    "onde": "Vice City",
-    "detalhe": "Localização geral dos 24 cartões."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo fornecido é apenas um título e não contém imagens ou demonstração da localização dos colecionáveis, apesar de se autodenominar um guia.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=hHDl42yRx3Q",
-    "autor": "RTX Ultra",
-    "titulo": "GTA 6 - All 24 Vice City Flamingos Card Locations (Collectibles Guide)",
-    "video_id": "hHDl42yRx3Q",
-    "imagem": "https://i.ytimg.com/vi/hHDl42yRx3Q/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-27T17:41:14+00:00",
-  "atualizado": "2026-12-27T17:41:14+00:00",
-  "status": "retido"
  },
  {
   "id": "col-carta-colecionavel-randolph-topolski",
@@ -4713,78 +6367,6 @@
   "criado": "2026-12-27T03:47:35+00:00",
   "atualizado": "2026-12-27T03:47:35+00:00",
   "status": "retido"
- },
- {
-  "id": "gun-kingfishers-w-22",
-  "titulo": "Kingfishers W-22",
-  "categoria": "gun",
-  "regiao": "Leonida Keys",
-  "resumo": "Rifle de precisão silenciado para abates à distância.",
-  "resumo_original": "The Kingfishers W-22 is a silenced small game rifle built for quiet shots from a distance.",
-  "passos": [
-   "Vá até as cabanas de pesca em Wetman Bay (noroeste de Key Lento).",
-   "Utilize um barco para se aproximar.",
-   "Entre sorrateiramente na cabana maior.",
-   "Encontre a maleta sobre o balcão da cozinha."
-  ],
-  "locais": [
-   {
-    "nome": "Fishing Shacks",
-    "onde": "Wetman Bay",
-    "detalhe": "Cabana grande sobre a água."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "Conteúdo especulativo sem prova visual de localização ou método de obtenção.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=GxoUusz9Js4",
-    "autor": "Spawn Szn",
-    "titulo": "3 Secret Guns You Can Get Early in GTA 6 (Locations) #GTA6 #shorts",
-    "video_id": "GxoUusz9Js4",
-    "imagem": "https://i.ytimg.com/vi/GxoUusz9Js4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
-    "video_id": "jUkemUjH-08",
-    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=TiUPfp10yYs",
-    "autor": "Wasted Five Stars",
-    "titulo": "GTA 6 silenced weapons: 5 secret locations (gold rifle, M306, sniper) #shorts",
-    "video_id": "TiUPfp10yYs",
-    "imagem": "https://i.ytimg.com/vi/TiUPfp10yYs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=IWqvTQmacg8",
-    "autor": "House of GTA 6",
-    "titulo": "Three SILENCED Weapons you NEED in #GTA6 😈🤫",
-    "video_id": "IWqvTQmacg8",
-    "imagem": "https://i.ytimg.com/vi/IWqvTQmacg8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T00:47:19+00:00",
-  "atualizado": "2026-12-27T03:47:16+00:00",
-  "status": "confirmado"
  },
  {
   "id": "gun-scrapper-vf5c",
@@ -5667,228 +7249,6 @@
   "criado": "2026-12-26T23:17:41+00:00",
   "atualizado": "2026-12-26T23:17:41+00:00",
   "status": "retido"
- },
- {
-  "id": "gun-assassin-nipper-38",
-  "titulo": "Assassin Nipper .38",
-  "categoria": "gun",
-  "regiao": "Leonida Keys",
-  "resumo": "Pistola com silenciador localizada dentro de uma escotilha em um barco naufragado.",
-  "resumo_original": "Assassin Nipper .38 – suppressed pistol, in the deck hatch of a wrecked boat on a small island in the Permit Keys",
-  "passos": [
-   "Vá até uma pequena ilha na região de Permit Keys.",
-   "Localize o barco naufragado.",
-   "Abra a escotilha no convés para pegar a arma."
-  ],
-  "locais": [
-   {
-    "nome": "Barco naufragado",
-    "onde": "Permit Keys",
-    "detalhe": "Dentro da escotilha do convés"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "Conteúdo especulativo/sensacionalista.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=WH8IfSdpB0w",
-    "autor": "Vexies",
-    "titulo": "15 Secret Weapons NOBODY Told Me About (GTA 6)",
-    "video_id": "WH8IfSdpB0w",
-    "imagem": "https://i.ytimg.com/vi/WH8IfSdpB0w/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kSByFdB_KQ8",
-    "autor": "100% Guides",
-    "titulo": "GTA 6 10 Unique Weapon Locations (Legendary Weapon Variants)",
-    "video_id": "kSByFdB_KQ8",
-    "imagem": "https://i.ytimg.com/vi/kSByFdB_KQ8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=VxM4Zhb1cVk",
-    "autor": "TagBackTV",
-    "titulo": "GTA 6 - Best Legendary Weapons To Get Early",
-    "video_id": "VxM4Zhb1cVk",
-    "imagem": "https://i.ytimg.com/vi/VxM4Zhb1cVk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-    "autor": "GameCraft",
-    "titulo": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-    "video_id": "QVT66Ule-qs",
-    "imagem": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=GxoUusz9Js4",
-    "autor": "Spawn Szn",
-    "titulo": "3 Secret Guns You Can Get Early in GTA 6 (Locations) #GTA6 #shorts",
-    "video_id": "GxoUusz9Js4",
-    "imagem": "https://i.ytimg.com/vi/GxoUusz9Js4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=3WmCL-0CoJI",
-    "autor": "NyxVice",
-    "titulo": "HOW TO GET 3 BEST WEAPONS IN GTA 6 (AND WHERE TO FIND THEM) - PART 3",
-    "video_id": "3WmCL-0CoJI",
-    "imagem": "https://i.ytimg.com/vi/3WmCL-0CoJI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=NP02EJWbOn8",
-    "autor": "Legacy Gaming",
-    "titulo": "10 Secret Weapons You NEED To Find in GTA 6 (Legendary Guide)",
-    "video_id": "NP02EJWbOn8",
-    "imagem": "https://i.ytimg.com/vi/NP02EJWbOn8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=VpoJELcX5_E",
-    "autor": "Aiming4Gaming",
-    "titulo": "13 Secret Weapon Locations You NEED To Find In GTA 6!",
-    "video_id": "VpoJELcX5_E",
-    "imagem": "https://i.ytimg.com/vi/VpoJELcX5_E/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - ALL Legendary SILENCED Weapons & How To Get Them FREE!",
-    "video_id": "jUkemUjH-08",
-    "imagem": "https://i.ytimg.com/vi/jUkemUjH-08/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=TiUPfp10yYs",
-    "autor": "Wasted Five Stars",
-    "titulo": "GTA 6 silenced weapons: 5 secret locations (gold rifle, M306, sniper) #shorts",
-    "video_id": "TiUPfp10yYs",
-    "imagem": "https://i.ytimg.com/vi/TiUPfp10yYs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=C0yuMPOCzSI",
-    "autor": "ViceVerse HQ",
-    "titulo": "GTA 6 How to Get 5 Secret FREE Weapons — All Locations in Chapter 1",
-    "video_id": "C0yuMPOCzSI",
-    "imagem": "https://i.ytimg.com/vi/C0yuMPOCzSI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=dEj_LisOSP8",
-    "autor": "Leonida Actu",
-    "titulo": "GTA 6: 2 Legendary Guns You Can Get Free (Exact Locations)",
-    "video_id": "dEj_LisOSP8",
-    "imagem": "https://i.ytimg.com/vi/dEj_LisOSP8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T02:59:06+00:00",
-  "atualizado": "2026-12-26T23:17:28+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-smuggler-gorse-425",
-  "titulo": "Smuggler Gorse 425",
-  "categoria": "gun",
-  "regiao": "Leonida Keys",
-  "resumo": "Espingarda encontrada no chão próximo a um barco encalhado na ilha mais ao norte.",
-  "resumo_original": "Smuggler Gorse 425 – shotgun, on the ground next to a beached boat on the northernmost island of the Permit Keys",
-  "passos": [
-   "Vá até a ilha mais ao norte de Permit Keys.",
-   "Procure pelo barco encalhado.",
-   "Pegue a arma que está no chão ao lado dele."
-  ],
-  "locais": [
-   {
-    "nome": "Barco encalhado",
-    "onde": "Permit Keys",
-    "detalhe": "Ilha mais ao norte, no chão ao lado do barco"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "Conteúdo especulativo/sensacionalista.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=WH8IfSdpB0w",
-    "autor": "Vexies",
-    "titulo": "15 Secret Weapons NOBODY Told Me About (GTA 6)",
-    "video_id": "WH8IfSdpB0w",
-    "imagem": "https://i.ytimg.com/vi/WH8IfSdpB0w/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kSByFdB_KQ8",
-    "autor": "100% Guides",
-    "titulo": "GTA 6 10 Unique Weapon Locations (Legendary Weapon Variants)",
-    "video_id": "kSByFdB_KQ8",
-    "imagem": "https://i.ytimg.com/vi/kSByFdB_KQ8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=GxoUusz9Js4",
-    "autor": "Spawn Szn",
-    "titulo": "3 Secret Guns You Can Get Early in GTA 6 (Locations) #GTA6 #shorts",
-    "video_id": "GxoUusz9Js4",
-    "imagem": "https://i.ytimg.com/vi/GxoUusz9Js4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=NP02EJWbOn8",
-    "autor": "Legacy Gaming",
-    "titulo": "10 Secret Weapons You NEED To Find in GTA 6 (Legendary Guide)",
-    "video_id": "NP02EJWbOn8",
-    "imagem": "https://i.ytimg.com/vi/NP02EJWbOn8/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=VpoJELcX5_E",
-    "autor": "Aiming4Gaming",
-    "titulo": "13 Secret Weapon Locations You NEED To Find In GTA 6!",
-    "video_id": "VpoJELcX5_E",
-    "imagem": "https://i.ytimg.com/vi/VpoJELcX5_E/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=r4QPNRrwjKI",
-    "autor": "Boss Bulletin",
-    "titulo": "Where to Find Legendary Weapons in GTA 6",
-    "video_id": "r4QPNRrwjKI",
-    "imagem": "https://i.ytimg.com/vi/r4QPNRrwjKI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=C0yuMPOCzSI",
-    "autor": "ViceVerse HQ",
-    "titulo": "GTA 6 How to Get 5 Secret FREE Weapons — All Locations in Chapter 1",
-    "video_id": "C0yuMPOCzSI",
-    "imagem": "https://i.ytimg.com/vi/C0yuMPOCzSI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=dEj_LisOSP8",
-    "autor": "Leonida Actu",
-    "titulo": "GTA 6: 2 Legendary Guns You Can Get Free (Exact Locations)",
-    "video_id": "dEj_LisOSP8",
-    "imagem": "https://i.ytimg.com/vi/dEj_LisOSP8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-23T02:59:06+00:00",
-  "atualizado": "2026-12-26T23:17:28+00:00",
-  "status": "confirmado"
  },
  {
   "id": "gun-island-poacher-ff50",
@@ -20989,44 +22349,6 @@
   "status": "retido"
  },
  {
-  "id": "car-flower-powered-rancher",
-  "titulo": "Flower Powered Rancher",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Rancher customizado com tema floral.",
-  "resumo_original": "Flower Powered Rancher.",
-  "passos": [
-   "Vá até o reservatório de Kalaga.",
-   "Salve o jogo antes de chegar para garantir o spawn do veículo."
-  ],
-  "locais": [
-   {
-    "nome": "Kalaga Reservoir",
-    "onde": "Kalaga Reservoir",
-    "detalhe": "Localização específica conforme capítulo do vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo se refere a um jogo (GTA 6) que ainda não foi lançado; trata-se de especulação ou modding.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=eIpdN6sg57Q",
-    "autor": "Zancudo",
-    "titulo": "EVERY SUPER Rare Off-Road Truck in GTA 6... (Exact Locations)",
-    "video_id": "eIpdN6sg57Q",
-    "imagem": "https://i.ytimg.com/vi/eIpdN6sg57Q/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-23T04:26:30+00:00",
-  "atualizado": "2026-12-23T04:26:30+00:00",
-  "status": "retido"
- },
- {
   "id": "car-gunrunner-kamacho",
   "titulo": "Gunrunner Kamacho",
   "categoria": "car",
@@ -24461,68 +25783,6 @@
   "criado": "2026-12-22T00:34:03+00:00",
   "atualizado": "2026-12-22T00:34:03+00:00",
   "status": "retido"
- },
- {
-  "id": "farm-glitch-de-duplicacao-de-bolsa",
-  "titulo": "Glitch de Duplicação de Bolsa",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método utilizando uma escada para duplicar o valor dos itens contidos na bolsa do personagem.",
-  "resumo_original": "O glitch da bolsa dessa vez está ainda mais fácil! Usando uma simples escada, você pode duplicar o valor dos itens da sua bolsa sem precisar dos dois personagens.",
-  "passos": [
-   "Localize uma escada encostada em uma parede.",
-   "Interaja com a escada para realizar a ação de subida enquanto porta a bolsa."
-  ],
-  "locais": [
-   {
-    "nome": "Escada genérica",
-    "onde": "Qualquer local com escada vertical instalada em paredes",
-    "detalhe": "O vídeo mostra a personagem subindo em uma escada instalada em uma parede azul."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Rápido",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata-se de um conteúdo sensacionalista de clickbait sobre um jogo que ainda não foi lançado. Não há evidências reais no conteúdo sobre a existência desse glitch no GTA VI.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=46QIVMRc1yE",
-    "autor": "Obese Giraffe",
-    "titulo": "The Easiest GTA 6 MONEY GLITCH",
-    "video_id": "46QIVMRc1yE",
-    "imagem": "https://i.ytimg.com/vi/46QIVMRc1yE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=6SxqJEZJBNk",
-    "autor": "Guedes Games",
-    "titulo": "NÃO ERRE MAIS O GLITCH DA BOLSA!! NOVO MÉTODO GTA 6",
-    "video_id": "6SxqJEZJBNk",
-    "imagem": "https://i.ytimg.com/vi/6SxqJEZJBNk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=xpu9Led-cWY",
-    "autor": "Louerre",
-    "titulo": "Esse é o Glitch de Dinheiro Mais Fácil do GTA 6!",
-    "video_id": "xpu9Led-cWY",
-    "imagem": "https://i.ytimg.com/vi/xpu9Led-cWY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jD70zX2a59w",
-    "autor": "Droid Utilidades ",
-    "titulo": "1 MILHÃO EM 10 MINUTOS NO GTA 6 - NOVO GLITCH ATUALIZADO. DUPLICAÇÃO DE BOLSAS.",
-    "video_id": "jD70zX2a59w",
-    "imagem": "https://i.ytimg.com/vi/jD70zX2a59w/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-19T20:19:41+00:00",
-  "atualizado": "2026-12-22T00:33:59+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-carro-de-corrida",
@@ -31757,59 +33017,6 @@
   "criado": "2026-12-20T08:32:24+00:00",
   "atualizado": "2026-12-20T08:32:24+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de grande escala planejado pela equipe de Kordell Grant no aeroporto.",
-  "resumo_original": "VCIA Takedown",
-  "passos": [
-   "Investigar a equipe de Kordell no Ajax Gym",
-   "Infiltrar-se na organização através de treinamento",
-   "Realizar o roubo de carro-forte para ganhar confiança",
-   "Executar a invasão ao aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Aeroporto Internacional de Vice City",
-    "onde": "Vice City",
-    "detalhe": "Local do assalto final da missão VCIA Takedown."
-   },
-   {
-    "nome": "Ajax Gym",
-    "onde": "Vice City",
-    "detalhe": "Base de operações e treinamento da equipe."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-20T04:30:50+00:00",
-  "status": "retido"
  },
  {
   "id": "heist-recuperacao-no-grassrivers-visitor-center",
@@ -49251,43 +50458,6 @@
   ],
   "criado": "2026-12-14T05:36:31+00:00",
   "atualizado": "2026-12-14T05:36:31+00:00",
-  "status": "retido"
- },
- {
-  "id": "col-colecionaveis-em-key-lento",
-  "titulo": "Colecionáveis em Key Lento",
-  "categoria": "col",
-  "regiao": "Leonida Keys",
-  "resumo": "Guia para localizar diversos itens colecionáveis na região de Key Lento.",
-  "resumo_original": "Collect all the collectible cards, waink locations, basketball goal locations, books and magazines in Key Lento.",
-  "passos": [
-   "Explore a área de Key Lento para encontrar os itens."
-  ],
-  "locais": [
-   {
-    "nome": "Key Lento",
-    "onde": "Leonida Keys",
-    "detalhe": "Mapa da região com marcadores de colecionáveis"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um mapa genérico de marcadores. Não há detalhamento específico de cada item, apenas a indicação visual de que existem cartões, locais 'waink', cestas de basquete, livros e revistas na área.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=7pWzBISF93k",
-    "autor": "KingTom",
-    "titulo": "Key Lento GTA 6 Collectibles Locations!",
-    "video_id": "7pWzBISF93k",
-    "imagem": "https://i.ytimg.com/vi/7pWzBISF93k/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-14T05:36:27+00:00",
-  "atualizado": "2026-12-14T05:36:27+00:00",
   "status": "retido"
  },
  {
@@ -86796,43 +87966,6 @@
   "status": "aguardando"
  },
  {
-  "id": "gun-black-eagle-import-kalinga-50-cal",
-  "titulo": "Black Eagle Import Kalinga .50 Cal",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Arma lendária localizada no jogo.",
-  "resumo_original": "Black Eagle Import Kalinga .50 Cal",
-  "passos": [
-   "Localize a arma no mapa conforme indicado pelo guia."
-  ],
-  "locais": [
-   {
-    "nome": "Local de spawn da Black Eagle",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo não mostra a localização real no mapa, apenas cita os nomes das armas. Não há prova visual da existência dessas armas no jogo oficial.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8T84MoOrd5c",
-    "autor": "FlayHQ",
-    "titulo": "3 SECRET Legendary Gun Locations in GTA 6!",
-    "video_id": "8T84MoOrd5c",
-    "imagem": "https://i.ytimg.com/vi/8T84MoOrd5c/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T04:57:10+00:00",
-  "atualizado": "2026-11-29T04:57:10+00:00",
-  "status": "retido"
- },
- {
   "id": "col-pecas-do-67-sirius-transgressor",
   "titulo": "Peças do '67 Sirius Transgressor",
   "categoria": "col",
@@ -92848,45 +93981,6 @@
   ],
   "criado": "2026-11-26T12:59:08+00:00",
   "atualizado": "2026-11-26T12:59:08+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-a-propriedade-de-giorgio-gallo",
-  "titulo": "Assalto à Propriedade de Giorgio Gallo",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Assalto final a um prédio de luxo para recuperar informações sobre a conspiração.",
-  "resumo_original": "Jason and Lucia launch an assault on Giorgio's high-rise property and attempt to recover the information needed to expose the conspiracy.",
-  "passos": [
-   "Localize o prédio de luxo de Giorgio Gallo.",
-   "Lance o ataque contra a propriedade.",
-   "Recupere as provas para expor a conspiração."
-  ],
-  "locais": [
-   {
-    "nome": "Propriedade de Giorgio Gallo",
-    "onde": "Vice City",
-    "detalhe": "Prédio de luxo (high-rise)."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Indeterminado",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-26T08:59:09+00:00",
-  "atualizado": "2026-11-26T08:59:09+00:00",
   "status": "retido"
  },
  {
@@ -100136,44 +101230,6 @@
   ],
   "criado": "2026-11-24T00:47:28+00:00",
   "atualizado": "2026-11-24T00:47:28+00:00",
-  "status": "retido"
- },
- {
-  "id": "gun-submetralhadora-crabshack-vf5-e-dinheiro",
-  "titulo": "Submetralhadora Crabshack VF5 e Dinheiro",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Local secreto com um easter egg de caranguejo gigante que recompensa o jogador com uma arma personalizada e dinheiro.",
-  "resumo_original": "This secret location features a giant crab Easter egg, a hidden puzzle and some fantastic rewards, including the unique Crabshack VF5 weapon.",
-  "passos": [
-   "Vá até o local do easter egg do caranguejo gigante.",
-   "Resolva o quebra-cabeça escondido no local."
-  ],
-  "locais": [
-   {
-    "nome": "Local do easter egg do caranguejo gigante",
-    "onde": "",
-    "detalhe": "Contém uma arma exclusiva e $10.000."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 10000,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo fornecido é apenas um clipe curto de 15 segundos que não mostra o mapa, a localização exata, a resolução do puzzle ou a prova visual da coleta do item; o conteúdo é meramente promocional.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=IS0J07IqTAs",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 - Secret Easter Egg SMG & $10,000 You Can Get for FREE!",
-    "video_id": "IS0J07IqTAs",
-    "imagem": "https://i.ytimg.com/vi/IS0J07IqTAs/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T00:47:24+00:00",
-  "atualizado": "2026-11-24T00:47:24+00:00",
   "status": "retido"
  },
  {
