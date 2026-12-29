@@ -1,5 +1,1020 @@
 [
  {
+  "id": "heist-roubo-ao-delights",
+  "titulo": "Roubo ao Delights",
+  "categoria": "heist",
+  "regiao": "Port Gellhorn",
+  "resumo": "Planeje e execute o assalto ao clube de strip-tease Delights, de propriedade de Frankie Delight, com a ajuda de Vicki.",
+  "resumo_original": "Vicki proposes a plan to rob her employer, Frankie Delight.",
+  "passos": [
+   "Vá até o clube Delights.",
+   "Lúcia entra pela entrada principal e Jason encontra uma rota alternativa.",
+   "Distraia o público (opcional: participando da performance com os dançarinos) ou anuncie o roubo atirando no teto.",
+   "Roube o dinheiro do cofre no escritório.",
+   "Fuja dos seguranças e despiste os motociclistas do clube."
+  ],
+  "locais": [
+   {
+    "nome": "Delights",
+    "onde": "Port Gellhorn",
+    "detalhe": "Clube de strip-tease, local do assalto."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Vicki_(GTA_VI)",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Vicki (GTA VI)",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-27T04:58:38+00:00",
+  "atualizado": "2026-12-29T12:17:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-vapid-dominator-de-vicki",
+  "titulo": "Vapid Dominator de Vicki",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo utilizado por Vicki durante a missão Girls' Trip.",
+  "resumo_original": "Vicki's vehicle featured during the Girls' Trip mission.",
+  "passos": [
+   "Localize o veículo durante a progressão da história no Capítulo 2."
+  ],
+  "locais": [
+   {
+    "nome": "Starlet Motel",
+    "onde": "Kelly County",
+    "detalhe": "Estacionado próximo ao quarto 10"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Capítulo 2",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Vicki_(GTA_VI)",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Vicki (GTA VI)",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-15T01:09:11+00:00",
+  "atualizado": "2026-12-29T12:17:32+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-the-cartel-heist-roubo-ao-banco-sinfrontera",
+  "titulo": "The Cartel Heist (Roubo ao Banco Sinfrontera)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Roubo de grande escala ao Sinfrontera National Bank liderado por Raul Bautista. O sucesso depende da coleta de 10 fardos de dinheiro dentro do cofre.",
+  "resumo_original": "The Cartel Heist becomes available after completing Hidden Charges and the remaining main storyline missions of Chapter 3.",
+  "passos": [
+   "Encontre Raul em Stockyard e siga para as torres de celular em Vice City.",
+   "Detone os explosivos nas torres para cortar a comunicação.",
+   "Infiltre-se no banco, neutralize o segurança e controle o saguão.",
+   "Intimide Lex para desativar o sistema de segurança e abrir o cofre.",
+   "Colete os 10 fardos de dinheiro e fuja antes que a polícia responda."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Vice City",
+    "detalhe": "Local do roubo e do cofre principal."
+   },
+   {
+    "nome": "Stockyard",
+    "onde": "Vice City",
+    "detalhe": "Local da sala de planejamento do Raul."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "11 minutos de janela de ação",
+  "ganho": 150000,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/The_Cartel_Heist",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "The Cartel Heist",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-29T12:17:26+00:00",
+  "atualizado": "2026-12-29T12:17:26+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-suite-no-y-hotel",
+  "titulo": "Suíte no Y Hotel",
+  "categoria": "farm",
+  "regiao": "Vice City",
+  "resumo": "Alojamento concedido a Jason e Lucia após a conclusão do roubo ao banco.",
+  "resumo_original": "Access to a suite at the Y Hotel.",
+  "passos": [
+   "Complete a missão 'The Cartel Heist'."
+  ],
+  "locais": [
+   {
+    "nome": "Y Hotel",
+    "onde": "Vice City",
+    "detalhe": "Local da suíte de descanso após o Capítulo 3."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/The_Cartel_Heist",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "The Cartel Heist",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-29T12:17:26+00:00",
+  "atualizado": "2026-12-29T12:17:26+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-benefactor-schutzen",
+  "titulo": "Benefactor Schutzen",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo raro localizado em uma mansão secreta. Deve ser coletado apenas a partir do capítulo 4 para evitar que desapareça.",
+  "resumo_original": "O carro mais raro do GTA 6 tá escondido numa mansão que quase ninguém conhece. Cuidado: se pegar antes do capítulo 4, ele pode sumir!",
+  "passos": [
+   "Aguarde até chegar ao capítulo 4 da história para evitar o desaparecimento do veículo.",
+   "Localize a mansão onde o carro está guardado."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão misteriosa",
+    "onde": "",
+    "detalhe": "Localização exata não revelada na fonte."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de clickbait genérico. Não mostra gameplays reais do GTA 6, apenas imagens estáticas, e não fornece as localizações reais dos veículos mencionados.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tkQPBXqLnMQ",
+    "autor": "GTA 6 Clips",
+    "titulo": "3 RARE SECRET CARS! ALL HIDDEN LOCATIONS in GTA 6! #gta6",
+    "video_id": "tkQPBXqLnMQ",
+    "imagem": "https://i.ytimg.com/vi/tkQPBXqLnMQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JRmlh_gG4KA",
+    "autor": "Dubru Play",
+    "titulo": "O carro mais raro do GTA 6! 😱🚗",
+    "video_id": "JRmlh_gG4KA",
+    "imagem": "https://i.ytimg.com/vi/JRmlh_gG4KA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-18T20:26:03+00:00",
+  "atualizado": "2026-12-29T12:17:19+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-modo-foco-cores-e-significados",
+  "titulo": "Modo Foco: Cores e Significados",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "O 'Modo Foco' no GTA 6 utiliza 7 cores distintas para identificar elementos no ambiente, como policiais, câmeras, dinheiro e itens valiosos, servindo como guia durante roubos.",
+  "resumo_original": "GTA 6 Focus mode has seven colors, and each one tells you something about what's in the room.",
+  "passos": [
+   "Utilize o Modo Foco para escanear o ambiente antes de prosseguir.",
+   "Observe a cor do destaque para identificar ameaças (como policiais ou câmeras) ou recompensas (dinheiro e loot).",
+   "Evite portas ou áreas indicadas com cores de alerta."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e especulativo, tratando de mecânicas de jogo ('Modo Foco') que não foram confirmadas oficialmente pela Rockstar Games. As cores e seus significados reais não foram detalhados na fonte.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pYN6y1SSpHU",
+    "autor": "Vice City Mula",
+    "titulo": "GTA 6 Focus Mode Colors: What Each One Means",
+    "video_id": "pYN6y1SSpHU",
+    "imagem": "https://i.ytimg.com/vi/pYN6y1SSpHU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:17:15+00:00",
+  "atualizado": "2026-12-29T12:17:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-cartel-recompensa-80-impaler",
+  "titulo": "Assalto ao Cartel: Recompensa '80 Impaler",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Ao falhar no assalto ao Cartel, você pode liberar o veículo '80 Impaler com nitro ao deixar Felipe ir embora.",
+  "resumo_original": "Leave 1 of the 10 cash stacks in the Cartel Heist vault and Felipe never shows up... let him go and get his '80 Impaler with nitrous.",
+  "passos": [
+   "No assalto ao cofre do Cartel, deixe 1 das 10 pilhas de dinheiro para trás.",
+   "Felipe não aparecerá.",
+   "Escolha deixar Felipe ir embora."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um possível segredo ou mecânica de missão sem demonstração visual clara do método.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ubsDPccAQJ0",
+    "autor": "TheGTALobby",
+    "titulo": "Why You Should FAIL the Cartel Heist in GTA 6",
+    "video_id": "ubsDPccAQJ0",
+    "imagem": "https://i.ytimg.com/vi/ubsDPccAQJ0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:17:08+00:00",
+  "atualizado": "2026-12-29T12:17:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-cartel-ganho-de-dinheiro",
+  "titulo": "Assalto ao Cartel: Ganho de Dinheiro",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "É possível obter $20.000 ao falhar no assalto ao Cartel deixando pilhas de dinheiro para trás.",
+  "resumo_original": "That unlocks \"Bad Driver!\" in Chapter 4: take $20,000, or let him go and get his '80 Impaler with nitrous.",
+  "passos": [
+   "No assalto ao cofre do Cartel, deixe 1 das 10 pilhas de dinheiro para trás.",
+   "Felipe não aparecerá.",
+   "Escolha coletar os $20.000."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 20000,
+  "spoiler": true,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um possível segredo ou mecânica de missão sem demonstração visual clara do método.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ubsDPccAQJ0",
+    "autor": "TheGTALobby",
+    "titulo": "Why You Should FAIL the Cartel Heist in GTA 6",
+    "video_id": "ubsDPccAQJ0",
+    "imagem": "https://i.ytimg.com/vi/ubsDPccAQJ0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:17:08+00:00",
+  "atualizado": "2026-12-29T12:17:08+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-a-joalheria-stealth",
+  "titulo": "Roubo à Joalheria (Stealth)",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Método para realizar o assalto a uma joalheria sem ser detectado pelos seguranças.",
+  "resumo_original": "How to pull off the perfect stealth jewellery store heist.",
+  "passos": [
+   "Aborde os seguranças com a arma em punho para rendê-los.",
+   "Utilize mecânicas de furtividade para evitar a detecção.",
+   "Garanta uma fuga limpa após coletar os itens."
+  ],
+  "locais": [
+   {
+    "nome": "Joalheria",
+    "onde": "Desconhecido",
+    "detalhe": "Local do assalto exibido no vídeo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "media",
+  "alerta": "O vídeo é um conteúdo curto (Shorts) que demonstra uma mecânica de rendição, mas não especifica a localização exata do estabelecimento no mapa de Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gkVe9n_AQ-g",
+    "autor": "Arekkz Gaming",
+    "titulo": "GTA 6 How to Pull Off a PERFECT Stealth Heist!",
+    "video_id": "gkVe9n_AQ-g",
+    "imagem": "https://i.ytimg.com/vi/gkVe9n_AQ-g/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Ri1bfJidQ4g",
+    "autor": "Jaycerr",
+    "titulo": "New PERFECT Jewelry Heist Guide (Pro Stealth) 🤯👀 | GTA 6",
+    "video_id": "Ri1bfJidQ4g",
+    "imagem": "https://i.ytimg.com/vi/Ri1bfJidQ4g/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T04:30:34+00:00",
+  "atualizado": "2026-12-29T12:17:02+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "col-local-de-saque-secreto-em-cemiterio",
+  "titulo": "Local de saque secreto em cemitério",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um ponto de saque escondido localizado em um cemitério, frequentemente ignorado pelos jogadores.",
+  "resumo_original": "A secret graveyard loot spot that you could have walked past countless times.",
+  "passos": [
+   "Explore a área do cemitério em Leonida destacada no vídeo para encontrar saques escondidos."
+  ],
+  "locais": [
+   {
+    "nome": "Cemitério",
+    "onde": "Leonida",
+    "detalhe": "Localização não especificada no vídeo, apenas identificado como cemitério."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Desconhecido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo especulativo/clickbait que não demonstra visualmente a localização exata ou o conteúdo do saque no jogo real, servindo apenas como anúncio.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=t4yFMLkBKxM",
+    "autor": "Mr ZEUS OK",
+    "titulo": "You KEEP Walking Past This SECRET Graveyard Loot Spot in GTA 6!",
+    "video_id": "t4yFMLkBKxM",
+    "imagem": "https://i.ytimg.com/vi/t4yFMLkBKxM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:16:58+00:00",
+  "atualizado": "2026-12-29T12:16:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-local-secreto-da-dupla",
+  "titulo": "Local secreto da dupla",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Um local secreto que exige a presença de Jason e Lucia para ser acessado.",
+  "resumo_original": "Secret location that you need to go to as both Jason and Lucia.",
+  "passos": [
+   "Vá até o local com Jason e Lucia simultaneamente para não perder o conteúdo."
+  ],
+  "locais": [
+   {
+    "nome": "Local secreto",
+    "onde": "",
+    "detalhe": "Local não especificado no vídeo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é vago, não mostra a localização real no mapa nem o que é o segredo, servindo apenas como um teaser.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=E83Bu0070y4",
+    "autor": "Kiron Gaming",
+    "titulo": "Secret location in GTA 6 in  you will totally miss #gta6 #gta #gaming #gtavi #gtaonline #ps5gameplay",
+    "video_id": "E83Bu0070y4",
+    "imagem": "https://i.ytimg.com/vi/E83Bu0070y4/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:16:54+00:00",
+  "atualizado": "2026-12-29T12:16:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-arma-lendaria-dourada",
+  "titulo": "Arma Lendária Dourada",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma arma única e lendária com acabamento em ouro.",
+  "resumo_original": "Arma lendária dourada e única",
+  "passos": [
+   "Assista ao vídeo para descobrir a localização da arma."
+  ],
+  "locais": [
+   {
+    "nome": "Não especificado",
+    "onde": "",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é especulativo e não fornece dados verificáveis sobre a existência ou localização do item no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=sRBKLeI4dV8",
+    "autor": "Olv",
+    "titulo": "CARRO + RELOGIO + ARM4 DE OURO - GTA 6",
+    "video_id": "sRBKLeI4dV8",
+    "imagem": "https://i.ytimg.com/vi/sRBKLeI4dV8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=COkCLva2XF8",
+    "autor": "Scriptehh",
+    "titulo": "GTA 6 Legendary Weapons Locations (10 Free Gold Guns)",
+    "video_id": "COkCLva2XF8",
+    "imagem": "https://i.ytimg.com/vi/COkCLva2XF8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-17T00:34:57+00:00",
+  "atualizado": "2026-12-29T12:16:50+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "farm-money-glitch-em-gta-6",
+  "titulo": "Money Glitch em GTA 6",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo alega um método para ganhar milhões rapidamente, mas não apresenta nenhuma prova ou explicação.",
+  "resumo_original": "How to Make MILLIONS in Minutes in GTA 6 (GTA 6 NEW Money Glitch)",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é sensacionalista, utiliza clickbait e não fornece nenhum método, localização ou explicação sobre como o suposto glitch funciona.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0arsOkvwY5c",
+    "autor": "Wizzite",
+    "titulo": "How to Make MILLIONS in Minutes in GTA 6 (GTA 6 NEW Money Glitch)",
+    "video_id": "0arsOkvwY5c",
+    "imagem": "https://i.ytimg.com/vi/0arsOkvwY5c/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:16:43+00:00",
+  "atualizado": "2026-12-29T12:16:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-raro-de-94-000",
+  "titulo": "Carro raro de $94.000",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Localização de um carro raro valioso no GTA 6.",
+  "resumo_original": "$94000 rare car secret location in gta 6",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Secret Location",
+    "onde": "",
+    "detalhe": "O vídeo não mostra a localização real ou o método de obtenção, apenas utiliza uma imagem editada com a frase 'Secret Location'."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 94000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico ou clickbait; não apresenta gameplay, mapa ou provas reais da existência do veículo, tratando-se apenas de uma imagem estática editada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yAf_86VZk7Q",
+    "autor": "RathX ⓥ",
+    "titulo": "$94000 rare car secret location in gta 6 #gta6 #gtavi",
+    "video_id": "yAf_86VZk7Q",
+    "imagem": "https://i.ytimg.com/vi/yAf_86VZk7Q/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:16:39+00:00",
+  "atualizado": "2026-12-29T12:16:39+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-carro-dourado-secreto",
+  "titulo": "Carro Dourado Secreto",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um veículo na cor dourada escondido dentro de uma garagem em GTA 6.",
+  "resumo_original": "Secret golden car hidden in GTA 6.",
+  "passos": [
+   "Vá até o local indicado no mapa dentro do vídeo para encontrar a garagem."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem secreta",
+    "onde": "Desconhecido",
+    "detalhe": "O vídeo não especifica a localização geográfica no mapa de Leonida, apenas mostra um ponto no minimapa interno."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é clickbait comum em redes sociais. Não há evidências reais de que este conteúdo faça parte do GTA 6, tratando-se provavelmente de uma edição ou mod de outro jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_Lo-bF3j0AU",
+    "autor": "CasuGamez",
+    "titulo": "You Missed This HIDDEN Golden Car in GTA 6… #gta6 #shorts #gaming",
+    "video_id": "_Lo-bF3j0AU",
+    "imagem": "https://i.ytimg.com/vi/_Lo-bF3j0AU/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:15:32+00:00",
+  "atualizado": "2026-12-29T12:15:32+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-gauntlet-do-celeiro-vermelho",
+  "titulo": "Gauntlet do Celeiro Vermelho",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Gauntlet escondido dentro de um celeiro vermelho para restauração.",
+  "resumo_original": "The Gauntlet in the Red Barn",
+  "passos": [
+   "Localize o celeiro vermelho no mapa",
+   "Entre no celeiro para encontrar o veículo",
+   "Restaure o carro"
+  ],
+  "locais": [
+   {
+    "nome": "Celeiro Vermelho",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Dentro do celeiro"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um compilado de especulações e conteúdo gerado por IA/clickbait sobre GTA 6; não há evidências reais de que esses carros ou sistemas de restauração existam no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=P1ccnwo3BvM",
+    "autor": "JoltzGTA",
+    "titulo": "25 HIDDEN Cars You Can Restore and KEEP in GTA 6!",
+    "video_id": "P1ccnwo3BvM",
+    "imagem": "https://i.ytimg.com/vi/P1ccnwo3BvM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:15:20+00:00",
+  "atualizado": "2026-12-29T12:15:20+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-corvette-no-container",
+  "titulo": "Corvette no Container",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um Corvette abandonado dentro de um container de carga.",
+  "resumo_original": "The Corvette in the Container",
+  "passos": [
+   "Encontre o container de carga",
+   "Acesse o interior para localizar o veículo",
+   "Restaure o carro"
+  ],
+  "locais": [
+   {
+    "nome": "Container de carga",
+    "onde": "Mapa de Leonida",
+    "detalhe": "Dentro do container"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um compilado de especulações e conteúdo gerado por IA/clickbait sobre GTA 6; não há evidências reais de que esses carros ou sistemas de restauração existam no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=P1ccnwo3BvM",
+    "autor": "JoltzGTA",
+    "titulo": "25 HIDDEN Cars You Can Restore and KEEP in GTA 6!",
+    "video_id": "P1ccnwo3BvM",
+    "imagem": "https://i.ytimg.com/vi/P1ccnwo3BvM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:15:20+00:00",
+  "atualizado": "2026-12-29T12:15:20+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-dinka-85-blista-flx-pwrd",
+  "titulo": "Dinka '85 Blista 'FLX PWRD'",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Uma variante rara do Blista para roubar.",
+  "resumo_original": "Dinka '85 Blista 'FLX PWRD' - a house on Vinewood Beach, by Waning Sands",
+  "passos": [
+   "Vá até a casa em Vinewood Beach, perto de Waning Sands.",
+   "Caso não encontre de primeira, retorne ao local novamente."
+  ],
+  "locais": [
+   {
+    "nome": "Vinewood Beach",
+    "onde": "Perto de Waning Sands",
+    "detalhe": "Uma casa na região."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O nome das regiões citadas (Vinewood Beach) não corresponde ao estado de Leonida, sugerindo conteúdo falso ou incorreto sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iqUjGEjyDKI",
+    "autor": "Cerkons",
+    "titulo": "GTA 6 Rare Car Locations: 5 More Secret Variants!",
+    "video_id": "iqUjGEjyDKI",
+    "imagem": "https://i.ytimg.com/vi/iqUjGEjyDKI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:15:15+00:00",
+  "atualizado": "2026-12-29T12:15:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-tempesta-rally",
+  "titulo": "Pegassi Tempesta (Rally)",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Versão rally do Pegassi Tempesta localizada em lojas no Stockyard.",
+  "resumo_original": "Pegassi Tempesta, rally setup - the shops in Stockyard (key cloner needed)",
+  "passos": [
+   "Vá até as lojas em Stockyard.",
+   "Utilize um 'key cloner' para abrir.",
+   "Retorne ao local caso o carro não apareça na primeira tentativa."
+  ],
+  "locais": [
+   {
+    "nome": "Stockyard",
+    "onde": "Nas lojas",
+    "detalhe": "Requer item de acesso."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A localização citada não pertence ao mapa confirmado de Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iqUjGEjyDKI",
+    "autor": "Cerkons",
+    "titulo": "GTA 6 Rare Car Locations: 5 More Secret Variants!",
+    "video_id": "iqUjGEjyDKI",
+    "imagem": "https://i.ytimg.com/vi/iqUjGEjyDKI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:15:15+00:00",
+  "atualizado": "2026-12-29T12:15:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-buckingham-diamond-jubilee-2rich4u",
+  "titulo": "Buckingham Diamond Jubilee '2RICH4U'",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Veículo luxuoso em uma garagem bloqueada na mansão de Leaf Links.",
+  "resumo_original": "Buckingham Diamond Jubilee '2RICH4U' - blocked garage at the Leaf Links mansion",
+  "passos": [
+   "Vá até a mansão em Leaf Links.",
+   "Procure pela garagem bloqueada.",
+   "Tente novamente caso o veículo não spawne."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Leaf Links",
+    "onde": "Garagem bloqueada",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Embora o vídeo cite Leaf Links, o conteúdo é incerto devido à natureza especulativa da fonte.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iqUjGEjyDKI",
+    "autor": "Cerkons",
+    "titulo": "GTA 6 Rare Car Locations: 5 More Secret Variants!",
+    "video_id": "iqUjGEjyDKI",
+    "imagem": "https://i.ytimg.com/vi/iqUjGEjyDKI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:15:15+00:00",
+  "atualizado": "2026-12-29T12:15:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-furia-2hot4u",
+  "titulo": "Pegassi Furia '2HOT4U'",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro esportivo localizado próximo às garagens da mansão em Leaf Links.",
+  "resumo_original": "Pegassi Furia '2HOT4U' - by the garages on the right of the same mansion",
+  "passos": [
+   "Dirija-se à mansão em Leaf Links.",
+   "Procure o carro perto das garagens no lado direito.",
+   "Retorne ao local se o veículo não estiver presente."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Leaf Links",
+    "onde": "Lado direito da mansão",
+    "detalhe": "Próximo às garagens."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A veracidade da localização não pode ser confirmada.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iqUjGEjyDKI",
+    "autor": "Cerkons",
+    "titulo": "GTA 6 Rare Car Locations: 5 More Secret Variants!",
+    "video_id": "iqUjGEjyDKI",
+    "imagem": "https://i.ytimg.com/vi/iqUjGEjyDKI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:15:15+00:00",
+  "atualizado": "2026-12-29T12:15:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-pegassi-vitello-2fst4u",
+  "titulo": "Pegassi Vitello '2FST4U'",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro raro localizado no lado esquerdo da mansão de Leaf Links.",
+  "resumo_original": "Pegassi Vitello '2FST4U' - on the left side of the mansion",
+  "passos": [
+   "Vá até a mansão em Leaf Links.",
+   "Verifique o lado esquerdo da propriedade.",
+   "Volte depois caso o carro não apareça."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão em Leaf Links",
+    "onde": "Lado esquerdo da mansão",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação não verificada sobre o jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iqUjGEjyDKI",
+    "autor": "Cerkons",
+    "titulo": "GTA 6 Rare Car Locations: 5 More Secret Variants!",
+    "video_id": "iqUjGEjyDKI",
+    "imagem": "https://i.ytimg.com/vi/iqUjGEjyDKI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T12:15:15+00:00",
+  "atualizado": "2026-12-29T12:15:15+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-cartoes-delights-dancers",
+  "titulo": "Colecionáveis: Cartões Delights Dancers",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 18 cartas colecionáveis da coleção 'Delights Dancers' espalhadas pelo estado de Leonida.",
+  "resumo_original": "GTA 6 features 480 Collectible Cards across 18 sets scattered throughout Leonida.",
+  "passos": [
+   "Explore o mapa de Leonida para encontrar as 18 cartas específicas do conjunto Delights Dancers.",
+   "Armazene as cartas em seu esconderijo ou venda-as individualmente ou como conjunto completo em Casas de Penhores (Pawn Shops).",
+   "O valor de venda depende da cor e da raridade de cada carta."
+  ],
+  "locais": [
+   {
+    "nome": "Leonida",
+    "onde": "Estado de Leonida",
+    "detalhe": "As 18 cartas do conjunto estão espalhadas por diversas localidades do estado."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iGVrRx1XUOE",
+    "autor": "HarryNinetyFour",
+    "titulo": "GTA 6 - Delights Dancers - All Collectible Cards Locations Guide",
+    "video_id": "iGVrRx1XUOE",
+    "imagem": "https://i.ytimg.com/vi/iGVrRx1XUOE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2tvTfhodrcY",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 18 Delights Dancers Card Locations (Collectibles Guide)",
+    "video_id": "2tvTfhodrcY",
+    "imagem": "https://i.ytimg.com/vi/2tvTfhodrcY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3hQM9ZGVj-U",
+    "autor": "Let's Play Droid",
+    "titulo": "GTA 6 - All 18 Delights Dancers Card Locations (Collectibles Guide)",
+    "video_id": "3hQM9ZGVj-U",
+    "imagem": "https://i.ytimg.com/vi/3hQM9ZGVj-U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-25T00:49:41+00:00",
+  "atualizado": "2026-12-29T12:15:10+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-cartoes-colecionaveis-vice-city-manatees",
+  "titulo": "Cartões Colecionáveis Vice City Manatees",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Coleção composta por 24 cartões temáticos dos Vice City Manatees espalhados pelo mapa.",
+  "resumo_original": "All 24 Vice City Manatees card locations",
+  "passos": [
+   "Explore o mapa de Vice City para localizar os 24 itens colecionáveis."
+  ],
+  "locais": [
+   {
+    "nome": "Vice City",
+    "onde": "Mapa de Vice City",
+    "detalhe": "24 localizações espalhadas pela cidade, conforme indicado no mapa do vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma especulação ou conteúdo baseado em rumores/clickbait, já que o GTA 6 ainda não foi lançado e não existem dados oficiais sobre colecionáveis ou um sistema de cartões no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=frbzvOsLkH8",
+    "autor": "T Ferg",
+    "titulo": "GTA 6 All 24 Vice City Manatees Card Locations",
+    "video_id": "frbzvOsLkH8",
+    "imagem": "https://i.ytimg.com/vi/frbzvOsLkH8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T11:55:05+00:00",
+  "atualizado": "2026-12-29T11:55:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-desafios-de-voo-de-faca-knife-flights",
+  "titulo": "Desafios de Voo de Faca (Knife Flights)",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Complete 40 desafios de voo de faca espalhados pelo mapa para progredir rumo aos 100% de conclusão do jogo.",
+  "resumo_original": "Complete all 40 Knife Flights Challenges needed for 100% completion in Grand Theft Auto VI.",
+  "passos": [
+   "Obtenha uma aeronave adequada (recomenda-se o Mallard).",
+   "Voe lateralmente (voo de faca) através dos espaços estreitos indicados nos locais listados.",
+   "Conclua os 40 pontos espalhados por Peacock Bay, Tequesta, Downtown, Bayside, Ocean Beach e Washington Beach."
+  ],
+  "locais": [
+   {
+    "nome": "Vários locais",
+    "onde": "Vice City",
+    "detalhe": "Inclui Peacock Bay, Tequesta, Downtown, Bayside, Ocean Beach e Washington Beach."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WVtMtZd5qZM",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 40 Knife Flights Challenges (Activities Guide)",
+    "video_id": "WVtMtZd5qZM",
+    "imagem": "https://i.ytimg.com/vi/WVtMtZd5qZM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T11:55:01+00:00",
+  "atualizado": "2026-12-29T11:55:01+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-black-dragon-mallard",
+  "titulo": "Black Dragon Mallard",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Avião especial com pintura exclusiva que serve como recompensa por completar todos os desafios de voo de faca.",
+  "resumo_original": "Unlock the Black Dragon Mallard standout vehicle with a unique livery.",
+  "passos": [
+   "Complete todos os 40 desafios de 'Knife Flight' no mapa."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WVtMtZd5qZM",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 40 Knife Flights Challenges (Activities Guide)",
+    "video_id": "WVtMtZd5qZM",
+    "imagem": "https://i.ytimg.com/vi/WVtMtZd5qZM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T11:55:01+00:00",
+  "atualizado": "2026-12-29T11:55:01+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "farm-aplicativo-bancario-buckme",
   "titulo": "Aplicativo Bancário BuckMe",
   "categoria": "farm",
@@ -14969,92 +15984,6 @@
   "criado": "2026-12-25T21:02:48+00:00",
   "atualizado": "2026-12-25T21:02:48+00:00",
   "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-delights",
-  "titulo": "Roubo ao Delights",
-  "categoria": "heist",
-  "regiao": "Port Gellhorn",
-  "resumo": "Planeje e execute o assalto ao clube de strip-tease Delights, de propriedade de Frankie Delight, com a ajuda de Vicki.",
-  "resumo_original": "Vicki proposes a plan to rob her employer, Frankie Delight.",
-  "passos": [
-   "Vá até o clube Delights.",
-   "Lúcia entra pela entrada principal e Jason encontra uma rota alternativa.",
-   "Distraia o público (opcional: participando da performance com os dançarinos) ou anuncie o roubo atirando no teto.",
-   "Roube o dinheiro do cofre no escritório.",
-   "Fuja dos seguranças e despiste os motociclistas do clube."
-  ],
-  "locais": [
-   {
-    "nome": "Delights",
-    "onde": "Port Gellhorn",
-    "detalhe": "Clube de strip-tease, local do assalto."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Vicki_(GTA_VI)",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Vicki (GTA VI)",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-27T04:58:38+00:00",
-  "atualizado": "2026-12-25T15:48:01+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-vapid-dominator-de-vicki",
-  "titulo": "Vapid Dominator de Vicki",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo utilizado por Vicki durante a missão Girls' Trip.",
-  "resumo_original": "Vicki's vehicle featured during the Girls' Trip mission.",
-  "passos": [
-   "Localize o veículo durante a progressão da história no Capítulo 2."
-  ],
-  "locais": [
-   {
-    "nome": "Starlet Motel",
-    "onde": "Kelly County",
-    "detalhe": "Estacionado próximo ao quarto 10"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Capítulo 2",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Vicki_(GTA_VI)",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Vicki (GTA VI)",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-15T01:09:11+00:00",
-  "atualizado": "2026-12-25T15:48:01+00:00",
-  "status": "confirmado"
  },
  {
   "id": "heist-esconderijo-contra-nivel-de-procura-6-estrelas",
@@ -35435,45 +36364,6 @@
   "status": "retido"
  },
  {
-  "id": "heist-roubo-a-joalheria-stealth",
-  "titulo": "Roubo à Joalheria (Stealth)",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Método para realizar o assalto a uma joalheria sem ser detectado pelos seguranças.",
-  "resumo_original": "How to pull off the perfect stealth jewellery store heist.",
-  "passos": [
-   "Aborde os seguranças com a arma em punho para rendê-los.",
-   "Utilize mecânicas de furtividade para evitar a detecção.",
-   "Garanta uma fuga limpa após coletar os itens."
-  ],
-  "locais": [
-   {
-    "nome": "Joalheria",
-    "onde": "Desconhecido",
-    "detalhe": "Local do assalto exibido no vídeo."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "media",
-  "alerta": "O vídeo é um conteúdo curto (Shorts) que demonstra uma mecânica de rendição, mas não especifica a localização exata do estabelecimento no mapa de Leonida.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=gkVe9n_AQ-g",
-    "autor": "Arekkz Gaming",
-    "titulo": "GTA 6 How to Pull Off a PERFECT Stealth Heist!",
-    "video_id": "gkVe9n_AQ-g",
-    "imagem": "https://i.ytimg.com/vi/gkVe9n_AQ-g/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-20T04:30:34+00:00",
-  "atualizado": "2026-12-20T04:30:34+00:00",
-  "status": "aguardando"
- },
- {
   "id": "col-loot-escondido-na-loja-de-tatuagem",
   "titulo": "Loot Escondido na Loja de Tatuagem",
   "categoria": "col",
@@ -39927,43 +40817,6 @@
    }
   ],
   "criado": "2026-12-01T17:45:31+00:00",
-  "atualizado": "2026-12-18T20:26:03+00:00",
-  "status": "retido"
- },
- {
-  "id": "car-benefactor-schutzen",
-  "titulo": "Benefactor Schutzen",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo raro e secreto disponível para adicionar à sua coleção.",
-  "resumo_original": "Rare secret car available for your collection.",
-  "passos": [
-   "Localize o veículo no mapa conforme as informações de GTA 6."
-  ],
-  "locais": [
-   {
-    "nome": "Local desconhecido",
-    "onde": "Leonida",
-    "detalhe": "A localização exata não é especificada no vídeo."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo de clickbait genérico. Não mostra gameplays reais do GTA 6, apenas imagens estáticas, e não fornece as localizações reais dos veículos mencionados.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tkQPBXqLnMQ",
-    "autor": "GTA 6 Clips",
-    "titulo": "3 RARE SECRET CARS! ALL HIDDEN LOCATIONS in GTA 6! #gta6",
-    "video_id": "tkQPBXqLnMQ",
-    "imagem": "https://i.ytimg.com/vi/tkQPBXqLnMQ/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-18T20:26:03+00:00",
   "atualizado": "2026-12-18T20:26:03+00:00",
   "status": "retido"
  },
@@ -44886,43 +45739,6 @@
   "spoiler": false,
   "confianca": "baixa",
   "alerta": "O vídeo é um conteúdo genérico de clickbait; não há informações concretas, nomes reais de veículos ou localizações precisas na descrição fornecida.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=sRBKLeI4dV8",
-    "autor": "Olv",
-    "titulo": "CARRO + RELOGIO + ARM4 DE OURO - GTA 6",
-    "video_id": "sRBKLeI4dV8",
-    "imagem": "https://i.ytimg.com/vi/sRBKLeI4dV8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-17T00:34:57+00:00",
-  "atualizado": "2026-12-17T00:34:57+00:00",
-  "status": "retido"
- },
- {
-  "id": "gun-arma-lendaria-dourada",
-  "titulo": "Arma Lendária Dourada",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Uma arma única e lendária com acabamento em ouro.",
-  "resumo_original": "Arma lendária dourada e única",
-  "passos": [
-   "Assista ao vídeo para descobrir a localização da arma."
-  ],
-  "locais": [
-   {
-    "nome": "Não especificado",
-    "onde": "",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O conteúdo é especulativo e não fornece dados verificáveis sobre a existência ou localização do item no jogo.",
   "fontes": [
    {
     "tipo": "YouTube",
@@ -75523,53 +76339,6 @@
   ],
   "criado": "2026-11-28T04:52:17+00:00",
   "atualizado": "2026-12-05T00:58:00+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "col-colecionaveis-cartoes-delights-dancers",
-  "titulo": "Colecionáveis: Cartões Delights Dancers",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Existem 18 cartas colecionáveis da coleção 'Delights Dancers' espalhadas pelo estado de Leonida.",
-  "resumo_original": "GTA 6 features 480 Collectible Cards across 18 sets scattered throughout Leonida.",
-  "passos": [
-   "Explore o mapa de Leonida para encontrar as 18 cartas específicas do conjunto Delights Dancers.",
-   "Armazene as cartas em seu esconderijo ou venda-as individualmente ou como conjunto completo em Casas de Penhores (Pawn Shops).",
-   "O valor de venda depende da cor e da raridade de cada carta."
-  ],
-  "locais": [
-   {
-    "nome": "Leonida",
-    "onde": "Estado de Leonida",
-    "detalhe": "As 18 cartas do conjunto estão espalhadas por diversas localidades do estado."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=iGVrRx1XUOE",
-    "autor": "HarryNinetyFour",
-    "titulo": "GTA 6 - Delights Dancers - All Collectible Cards Locations Guide",
-    "video_id": "iGVrRx1XUOE",
-    "imagem": "https://i.ytimg.com/vi/iGVrRx1XUOE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=2tvTfhodrcY",
-    "autor": "GTA Series Videos",
-    "titulo": "GTA 6 - All 18 Delights Dancers Card Locations (Collectibles Guide)",
-    "video_id": "2tvTfhodrcY",
-    "imagem": "https://i.ytimg.com/vi/2tvTfhodrcY/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-25T00:49:41+00:00",
-  "atualizado": "2026-12-05T00:57:52+00:00",
   "status": "confirmado"
  },
  {
