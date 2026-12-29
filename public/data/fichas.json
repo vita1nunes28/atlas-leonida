@@ -1,5 +1,1303 @@
 [
  {
+  "id": "farm-aplicativo-bancario-buckme",
+  "titulo": "Aplicativo Bancário BuckMe",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Ferramenta digital no celular para gerenciar finanças pessoais e poupança conjunta entre Jason e Lucia.",
+  "resumo_original": "BuckMe is a digital banking and payment application featured in Grand Theft Auto VI.",
+  "passos": [
+   "Acesse o aplicativo pelo celular no jogo.",
+   "Use o 'ATM Finder' no app para localizar caixas eletrônicos e depositar dinheiro vivo na conta corrente.",
+   "Transfira fundos para a 'Family Savings' usando a opção 'Buck Yourself'."
+  ],
+  "locais": [
+   {
+    "nome": "Agência Fleeca",
+    "onde": "Key Lento",
+    "detalhe": "Local onde Jason e Lucia abrem a conta inicialmente."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Disponível a partir do Capítulo 1",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/BuckMe",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "BuckMe",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-12T09:12:51+00:00",
+  "atualizado": "2026-12-29T02:45:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-poupanca-familiar-family-savings",
+  "titulo": "Poupança Familiar (Family Savings)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Conta compartilhada para poupança que pode influenciar o desenrolar da trama e interações entre os protagonistas.",
+  "resumo_original": "Family Savings is a joint account allowing Jason and Lucia to contribute money toward their shared future.",
+  "passos": [
+   "Abra o app BuckMe.",
+   "Selecione a opção 'Buck Yourself' para depositar fundos.",
+   "Atingir metas de poupança libera bônus de juros."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "Ao longo da história",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "O dinheiro depositado na Family Savings é permanentemente bloqueado e não pode ser sacado ou gasto.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/BuckMe",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "BuckMe",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-26T16:58:39+00:00",
+  "atualizado": "2026-12-29T02:45:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-bravado-bogan",
+  "titulo": "Bravado Bogan",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um sedan de quatro portas inspirado no Chrysler Sebring, comumente encontrado em áreas mais pobres de Leonida.",
+  "resumo_original": "The Bravado Bogan is a four-door sedan that appears in Grand Theft Auto VI.",
+  "passos": [
+   "Explore áreas de menor poder aquisitivo em Leonida para encontrar o veículo circulando ou estacionado."
+  ],
+  "locais": [
+   {
+    "nome": "Hank's Waffles",
+    "onde": "Port Gellhorn",
+    "detalhe": "Visto estacionado no estacionamento do restaurante."
+   },
+   {
+    "nome": "Schlott Construction",
+    "onde": "Port Gellhorn",
+    "detalhe": "Visto estacionado do outro lado da rua do restaurante."
+   },
+   {
+    "nome": "Watson Bay",
+    "onde": "Grassrivers",
+    "detalhe": "Pode ser visto estacionado em capturas de tela oficiais."
+   },
+   {
+    "nome": "Mount Kalaga National Park",
+    "onde": "Mount Kalaga",
+    "detalhe": "A parte traseira do veículo aparece em capturas de tela oficiais."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Bogan",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Bogan",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-29T02:45:56+00:00",
+  "atualizado": "2026-12-29T02:45:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-exploit-de-dinheiro-infinito",
+  "titulo": "Exploit de Dinheiro Infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método de duplicação de dinheiro e farm utilizando um veículo de carga para acumular valores rapidamente.",
+  "resumo_original": "New infinite money glitch and money farming methods.",
+  "passos": [
+   "Siga as instruções de localização de farm fornecidas no vídeo.",
+   "Execute os passos de duplicação conforme demonstrado no tutorial de glitch.",
+   "Utilize a carga no veículo para realizar o farm de valores."
+  ],
+  "locais": [
+   {
+    "nome": "Local de Farm de Dinheiro",
+    "onde": "Não especificado no texto",
+    "detalhe": "Referenciado nos timestamps 00:34 e 04:31 do vídeo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Rápido",
+  "ganho": 970999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de 'clickbait' sobre glitches de dinheiro. O GTA 6 ainda não foi lançado, tornando impossível a existência de tais métodos ou localizações no momento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nTVYbZxz0XU",
+    "autor": "DPJ",
+    "titulo": "GTA 6 *NEW* BEST INFINITE MONEY GLITCHES! (Best Money Methods After Latest Patch)",
+    "video_id": "nTVYbZxz0XU",
+    "imagem": "https://i.ytimg.com/vi/nTVYbZxz0XU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Tk7VuAzLf8A",
+    "autor": "Musty Sky",
+    "titulo": "*UNLIMITED* GTA 6 FAST MONEY GLITCH - Super Simple & EASY! *UPDATED* (NEW)",
+    "video_id": "Tk7VuAzLf8A",
+    "imagem": "https://i.ytimg.com/vi/Tk7VuAzLf8A/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lOD17lclK0Y",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / El método DEFINITIVO para DINERO FACIL en GTA VI",
+    "video_id": "lOD17lclK0Y",
+    "imagem": "https://i.ytimg.com/vi/lOD17lclK0Y/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eV0_EWQnve8",
+    "autor": "enava",
+    "titulo": "Asi puedes ganar dinero infinito en Gta VI facilmente 😮‍💨🔥📍#gta #gtavi #gta6",
+    "video_id": "eV0_EWQnve8",
+    "imagem": "https://i.ytimg.com/vi/eV0_EWQnve8/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=83UJ9es-p2Q",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / 1 MILLON en 3 MINUTOS (No Bait) GTA VI",
+    "video_id": "83UJ9es-p2Q",
+    "imagem": "https://i.ytimg.com/vi/83UJ9es-p2Q/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5IuG7i92XcM",
+    "autor": "VEENDETTA",
+    "titulo": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / Hasta 1 MILLON en 3 MIN. SOLO GTA VI",
+    "video_id": "5IuG7i92XcM",
+    "imagem": "https://i.ytimg.com/vi/5IuG7i92XcM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-16T16:25:40+00:00",
+  "atualizado": "2026-12-29T02:45:53+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-escada",
+  "titulo": "Glitch de Dinheiro (Escada)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para vender itens repetidamente ao NPC Yasmani sem perder a bolsa de transporte.",
+  "resumo_original": "O Melhor Glitch de Dinheiro do GTA 6 Ficou Ainda Melhor!",
+  "passos": [
+   "Utilize a escada na localização específica para realizar o glitch.",
+   "Realize a venda dos itens para o personagem Yasmani de forma otimizada."
+  ],
+  "locais": [
+   {
+    "nome": "Local do Glitch da Escada",
+    "onde": "Desconhecido",
+    "detalhe": "O vídeo mostra a personagem subindo uma escada em uma parede externa."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e não exibe o mapa completo, apenas cenas cortadas da personagem em uma escada. Não há confirmação de que o método funcione ou que o jogo contenha esses mecanismos específicos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=YUz0As1bYOQ",
+    "autor": "Louerre",
+    "titulo": "O Melhor Glitch de Dinheiro do GTA 6 Ficou Ainda Melhor!",
+    "video_id": "YUz0As1bYOQ",
+    "imagem": "https://i.ytimg.com/vi/YUz0As1bYOQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:45:46+00:00",
+  "atualizado": "2026-12-29T02:45:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-suposto-glitch-de-dinheiro-do-yasmani",
+  "titulo": "Suposto Glitch de Dinheiro do Yasmani",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo alega um método de glitch para obter $9.000.000,00 associado a um personagem ou local chamado Yasmani.",
+  "resumo_original": "NOVO GLITCH DO YASMANI COM 100% DE ACERTO $9.000.000,00",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 9000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo caça-cliques (clickbait) que não apresenta nenhuma demonstração de gameplay, passos ou prova do suposto glitch no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kSV_zCmnss0",
+    "autor": "Games Bone Br",
+    "titulo": "GTA 6 INSANO COMO FAZER MELHOR GLITCH DE DINHEIRO PARA POBRES E RICOS",
+    "video_id": "kSV_zCmnss0",
+    "imagem": "https://i.ytimg.com/vi/kSV_zCmnss0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:45:42+00:00",
+  "atualizado": "2026-12-29T02:45:42+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-banco-fleeca-agencia-vcia",
+  "titulo": "Assalto ao Banco Fleeca (Agência VCIA)",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Guia para realizar um assalto não letal ao banco Fleeca (agência VCIA) de forma rápida e completa.",
+  "resumo_original": "Step-by-step guide to pulling off a perfect, non-lethal heist in one go at the Fleeca Bank, VCIA branch.",
+  "passos": [
+   "Siga a rota otimizada para acessar o cofre, o cofre secundário e os caixas registradores.",
+   "Mantenha a abordagem não letal para evitar confrontos desnecessários.",
+   "Execute a fuga limpa."
+  ],
+  "locais": [
+   {
+    "nome": "Fleeca Bank",
+    "onde": "Agência VCIA",
+    "detalhe": "Local do assalto"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de GTA V editadas/modificadas para simular o GTA 6. Não há evidências de que esta mecânica ou localização existam no jogo real.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PMQAaKkHpxQ",
+    "autor": "1-UP Gaming",
+    "titulo": "How to Perfectly Rob The Hardest Fleeca Bank in GTA 6 (VCIA)  #gta6 #gtavi #grandtheftauto6",
+    "video_id": "PMQAaKkHpxQ",
+    "imagem": "https://i.ytimg.com/vi/PMQAaKkHpxQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:45:33+00:00",
+  "atualizado": "2026-12-29T02:45:33+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-esconderijo-em-mansao-de-luxo",
+  "titulo": "Esconderijo em Mansão de Luxo",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Localização secreta de loot escondida em uma propriedade de luxo, frequentemente ignorada pelos jogadores.",
+  "resumo_original": "Unusual hidden spot at a luxury mansion, uncovering a location you won't want to miss.",
+  "passos": [
+   "Explore a área externa de mansões de luxo",
+   "Procure por locais atípicos ou discretos que costumam passar despercebidos"
+  ],
+  "locais": [
+   {
+    "nome": "Mansão de Luxo",
+    "onde": "Ambiente externo de mansões",
+    "detalhe": "Local com a presença de um tigre em uma jaula, conforme ilustrado na miniatura"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é altamente sensacionalista e não apresenta imagens concretas de gameplay, localizações específicas no mapa ou métodos de coleta no texto fornecido.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6fBLq3jdNsE",
+    "autor": "Mr ZEUS OK",
+    "titulo": "You KEEP Sprinting Past the BEST SECRET Loot Spots in GTA 6!",
+    "video_id": "6fBLq3jdNsE",
+    "imagem": "https://i.ytimg.com/vi/6fBLq3jdNsE/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:45:29+00:00",
+  "atualizado": "2026-12-29T02:45:29+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-scorpio-nipper-38",
+  "titulo": "Scorpio Nipper .38",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola semiautomática inspirada na Bersa Thunder 380, identificada como \"Nipper 38\".",
+  "resumo_original": "A Bersa Thunder 380-inspired pistol, known as Scorpio Nipper .38.",
+  "passos": [
+   "Esta arma é utilizada por Lucia em artes promocionais e vídeos do site oficial."
+  ],
+  "locais": [
+   {
+    "nome": "Desconhecido",
+    "onde": "Não especificado",
+    "detalhe": "Visto na mão de Lucia em materiais promocionais."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Bersa_Thunder_380-inspired_pistol",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Unnamed GTA VI Bersa Thunder 380-inspired pistol",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1KmzF4NVDM0",
+    "autor": "GhillieMaster",
+    "titulo": "What is The BEST Pistol in GTA 6? (In Depth Guide)",
+    "video_id": "1KmzF4NVDM0",
+    "imagem": "https://i.ytimg.com/vi/1KmzF4NVDM0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T03:00:06+00:00",
+  "atualizado": "2026-12-29T02:45:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-girardi-es9",
+  "titulo": "Girardi ES9",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma pistola baseada na Beretta 92FS. Possui uma variante especial gravada disponível para o personagem Jason.",
+  "resumo_original": "A Beretta 92FS-inspired pistol. The Girardi ES9 is a pistol in Grand Theft Auto VI.",
+  "passos": [
+   "Obtenha a edição Ultimate do jogo para acessar a variante especial gravada para Jason."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Beretta_92FS-inspired_pistol",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Unnamed GTA VI Beretta 92FS-inspired pistol",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1KmzF4NVDM0",
+    "autor": "GhillieMaster",
+    "titulo": "What is The BEST Pistol in GTA 6? (In Depth Guide)",
+    "video_id": "1KmzF4NVDM0",
+    "imagem": "https://i.ytimg.com/vi/1KmzF4NVDM0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T03:00:01+00:00",
+  "atualizado": "2026-12-29T02:45:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-klose-k17",
+  "titulo": "Klose K17",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Uma pistola disponível em GTA VI, com uma variante especial exclusiva para a personagem Lucia.",
+  "resumo_original": "Special variant of the Klose K17 pistol for Lucia.",
+  "passos": [
+   "Obtenha a edição Ultimate do jogo para acessar a variante especial para Lucia."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Beretta_92FS-inspired_pistol",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Unnamed GTA VI Beretta 92FS-inspired pistol",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1KmzF4NVDM0",
+    "autor": "GhillieMaster",
+    "titulo": "What is The BEST Pistol in GTA 6? (In Depth Guide)",
+    "video_id": "1KmzF4NVDM0",
+    "imagem": "https://i.ytimg.com/vi/1KmzF4NVDM0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-23T03:00:01+00:00",
+  "atualizado": "2026-12-29T02:45:25+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-klose-k17-mcd",
+  "titulo": "Klose K17 MCD",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola listada como opção no jogo, marcada com uma barra amarela indicando performance intermediária.",
+  "resumo_original": "Pistol listed in the game, marked with a yellow bar.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo especulativo/cliquebait sobre GTA 6, utilizando nomes de armas fictícios em uma montagem gráfica, já que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1KmzF4NVDM0",
+    "autor": "GhillieMaster",
+    "titulo": "What is The BEST Pistol in GTA 6? (In Depth Guide)",
+    "video_id": "1KmzF4NVDM0",
+    "imagem": "https://i.ytimg.com/vi/1KmzF4NVDM0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:45:25+00:00",
+  "atualizado": "2026-12-29T02:45:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-schlamm-drx",
+  "titulo": "Schlamm DRX",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola listada como opção no jogo, marcada com uma barra amarela indicando performance intermediária.",
+  "resumo_original": "Pistol listed in the game, marked with a yellow bar.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo especulativo/cliquebait sobre GTA 6, utilizando nomes de armas fictícios em uma montagem gráfica, já que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1KmzF4NVDM0",
+    "autor": "GhillieMaster",
+    "titulo": "What is The BEST Pistol in GTA 6? (In Depth Guide)",
+    "video_id": "1KmzF4NVDM0",
+    "imagem": "https://i.ytimg.com/vi/1KmzF4NVDM0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:45:25+00:00",
+  "atualizado": "2026-12-29T02:45:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-duke-1922",
+  "titulo": "Duke 1922",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola listada como opção no jogo, marcada com um check verde indicando recomendação.",
+  "resumo_original": "Pistol listed in the game, marked with a green check.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo especulativo/cliquebait sobre GTA 6, utilizando nomes de armas fictícios em uma montagem gráfica, já que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1KmzF4NVDM0",
+    "autor": "GhillieMaster",
+    "titulo": "What is The BEST Pistol in GTA 6? (In Depth Guide)",
+    "video_id": "1KmzF4NVDM0",
+    "imagem": "https://i.ytimg.com/vi/1KmzF4NVDM0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:45:25+00:00",
+  "atualizado": "2026-12-29T02:45:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-kalinga-50",
+  "titulo": "Kalinga .50",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Pistola listada como opção no jogo, marcada com um check verde indicando recomendação.",
+  "resumo_original": "Pistol listed in the game, marked with a green check.",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um conteúdo especulativo/cliquebait sobre GTA 6, utilizando nomes de armas fictícios em uma montagem gráfica, já que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1KmzF4NVDM0",
+    "autor": "GhillieMaster",
+    "titulo": "What is The BEST Pistol in GTA 6? (In Depth Guide)",
+    "video_id": "1KmzF4NVDM0",
+    "imagem": "https://i.ytimg.com/vi/1KmzF4NVDM0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:45:25+00:00",
+  "atualizado": "2026-12-29T02:45:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-scrapper-vf5c-smg",
+  "titulo": "Scrapper VF5C SMG",
+  "categoria": "gun",
+  "regiao": "Port Gellhorn",
+  "resumo": "Submetralhadora Scrapper VF5C encontrada em Port Gellhorn.",
+  "resumo_original": "Unique Weapon Location #5: Scrapper VF5C SMG",
+  "passos": [
+   "Vá até a localização indicada no mapa para o item #5."
+  ],
+  "locais": [
+   {
+    "nome": "Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": "Localização #5"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "2:27",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jvICRj-mDP0",
+    "autor": "AdamHartGaming",
+    "titulo": "GTA 6 Port Gellhorn: Every Unique Weapon Location (Free Gold Guns)",
+    "video_id": "jvICRj-mDP0",
+    "imagem": "https://i.ytimg.com/vi/jvICRj-mDP0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7Dq1EbcBCXI",
+    "autor": "Jpup",
+    "titulo": "GTA 6 SECRET SCRAPPER SMG LEGENDARY WEAPON #gta6 #eastereggs #gta6news #secrets #guide",
+    "video_id": "7Dq1EbcBCXI",
+    "imagem": "https://i.ytimg.com/vi/7Dq1EbcBCXI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T16:24:57+00:00",
+  "atualizado": "2026-12-29T02:45:20+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-lancador-de-foguetes-e-smg-conspiracist-type-9",
+  "titulo": "Lançador de Foguetes e SMG Conspiracist Type 9",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Encontre um Lançador de Foguetes e uma SMG Conspiracist Type 9 gratuitamente em um bunker escondido abaixo de um trailer.",
+  "resumo_original": "Get TWO FREE weapons in GTA 6 at the same hidden location! Discover the Rocket Launcher and Conspiracist Type 9 SMG inside a secret underground bunker beneath a trailer in Balsero.",
+  "passos": [
+   "Vá até a região de Balsero.",
+   "Localize o trailer mencionado.",
+   "Encontre a entrada para o bunker subterrâneo abaixo do trailer."
+  ],
+  "locais": [
+   {
+    "nome": "Bunker secreto",
+    "onde": "Balsero",
+    "detalhe": "Localizado sob um trailer"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado. O vídeo trata-se de especulação ou material de fãs/clickbait, já que não é possível coletar itens dentro do jogo no momento.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=C986VZGW3j8",
+    "autor": "NextFuelGaming",
+    "titulo": "GTA 6 FREE Rocket Launcher & Conspiracist Type 9 SMG Location! 🔥 | Hidden Loot Episode 6",
+    "video_id": "C986VZGW3j8",
+    "imagem": "https://i.ytimg.com/vi/C986VZGW3j8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:45:16+00:00",
+  "atualizado": "2026-12-29T02:45:16+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-duplicacao-de-dinheiro-com-hot-dog",
+  "titulo": "Duplicação de Dinheiro com Hot Dog",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Exploit para duplicar dinheiro utilizando a bolsa de suprimentos (stash bag) e dois hot dogs.",
+  "resumo_original": "Stash bag duplication glitch using two hot dogs to double your money.",
+  "passos": [
+   "Vá até Emerald Springs.",
+   "Compre dois hot dogs.",
+   "Posicione-se no local indicado.",
+   "Execute o procedimento de duplicação para dobrar o valor da bolsa de suprimentos."
+  ],
+  "locais": [
+   {
+    "nome": "Emerald Springs",
+    "onde": "Região de Leonida",
+    "detalhe": "Local exato do vendedor de hot dog e ponto do glitch"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "5 minutos",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de um 'glitch' ou 'exploit' de duplicação, técnica frequentemente corrigida pela desenvolvedora. A veracidade do conteúdo é duvidosa por se tratar de um vídeo de clickbait sobre um jogo ainda não lançado oficialmente.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jlTKs7wze8U",
+    "autor": "Mon Facts",
+    "titulo": "*NEW* GTA 6 Money Glitch: HOT DOG Stash Bag Duplication AFTER PATCH (Solo Infinite Money)",
+    "video_id": "jlTKs7wze8U",
+    "imagem": "https://i.ytimg.com/vi/jlTKs7wze8U/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:45:12+00:00",
+  "atualizado": "2026-12-29T02:45:12+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-glitch-de-dinheiro-infinito-stash-bag",
+  "titulo": "Glitch de Dinheiro Infinito (Stash Bag)",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método para duplicar bolsas de dinheiro saqueadas e lucrar rapidamente.",
+  "resumo_original": "Unlimited money glitch involving looting and duplicating cash bags.",
+  "passos": [
+   "Vá até o armazém Apollo Aggregates e saqueie as bolsas de dinheiro.",
+   "Coloque as bolsas no seu veículo.",
+   "Salve o jogo e recarregue o save para que o loot reapareça.",
+   "Venda os itens no Brian's Lockup e colete o dinheiro na caixa de correio do Jason."
+  ],
+  "locais": [
+   {
+    "nome": "Armazém Apollo Aggregates",
+    "onde": "Mapa Geral",
+    "detalhe": "Local de coleta das bolsas de dinheiro"
+   },
+   {
+    "nome": "Brian's Lockup",
+    "onde": "Mapa Geral",
+    "detalhe": "Local de venda dos itens saquados"
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Minutos",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um material sensacionalista que utiliza imagens de um jogo que ainda não foi lançado (GTA 6), tratando-se de conteúdo especulativo ou fake.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kryAseu3Rgk",
+    "autor": "Bosco Play",
+    "titulo": "NOVO GLITCH DA BOLSA de DINHEIRO INFINITO no GTA 6",
+    "video_id": "kryAseu3Rgk",
+    "imagem": "https://i.ytimg.com/vi/kryAseu3Rgk/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pelgJuJSknM",
+    "autor": "Bubs",
+    "titulo": "UNSEEN *NEW* 600K/MIN! BETTER INFINITE GTA 6 MONEY GLITCH TO USE! 100% SUCCESS RATE! GTA 6 GLITCHES!",
+    "video_id": "pelgJuJSknM",
+    "imagem": "https://i.ytimg.com/vi/pelgJuJSknM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=t8boPyWOkoI",
+    "autor": "Fateh2r Gaming",
+    "titulo": "NEW GTA 6 Money Glitch After Update 1.003.001 #gta6 #grandtheftauto6 #shorts",
+    "video_id": "t8boPyWOkoI",
+    "imagem": "https://i.ytimg.com/vi/t8boPyWOkoI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lJoWoBqBWmg",
+    "autor": "MrDalekJD",
+    "titulo": "*NEW* GTA 6 UNLIMITED MONEY BAG GLITCH: INFINITE FARM $1,000,000 IN MINUTES!!",
+    "video_id": "lJoWoBqBWmg",
+    "imagem": "https://i.ytimg.com/vi/lJoWoBqBWmg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8umHpVod-SU",
+    "autor": "Stripess",
+    "titulo": "GTA 6 UNLIMITED MONEY GLITCH NEW STASH BAG METHOD💰 #gta6 #gta6shorts #gtavi #gta6moneyglitch #shorts",
+    "video_id": "8umHpVod-SU",
+    "imagem": "https://i.ytimg.com/vi/8umHpVod-SU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v2GjL7k_0hI",
+    "autor": "OiAvogadro",
+    "titulo": "NEW GTA 6 Money Glitch - $1,000,000 in SECONDS! (No Ladder or Hot Dog Needed)",
+    "video_id": "v2GjL7k_0hI",
+    "imagem": "https://i.ytimg.com/vi/v2GjL7k_0hI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-10T05:33:41+00:00",
+  "atualizado": "2026-12-29T02:45:08+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-spiderweb-coquette",
+  "titulo": "Spiderweb Coquette",
+  "categoria": "car",
+  "regiao": "Leonida Keys",
+  "resumo": "Carro raro localizado em Dolphin Drive. Requer o código 092319 para acesso a partir do capítulo 3.",
+  "resumo_original": "Spiderweb Coquette: Dolphin Drive, Key Lento. Code 092319, register it from chapter 3 ($8,750).",
+  "passos": [
+   "Vá até Dolphin Drive, em Key Lento.",
+   "Utilize o código 092319 para abrir.",
+   "Registre o veículo a partir do capítulo 3."
+  ],
+  "locais": [
+   {
+    "nome": "Dolphin Drive",
+    "onde": "Key Lento",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "A partir do capítulo 3",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo de especulação sobre GTA 6; não há confirmação oficial de que esses veículos ou mecânicas existam no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Md8R3FjpLP0",
+    "autor": "WBSantosBR",
+    "titulo": "7 CARROS RAROS GRÁTIS escondidos no GTA 6 + códigos secretos 🚗🔐 #gta6 #shorts",
+    "video_id": "Md8R3FjpLP0",
+    "imagem": "https://i.ytimg.com/vi/Md8R3FjpLP0/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v4XGQov9Hus",
+    "autor": "6Stars",
+    "titulo": "Top 5 Rarest Cars in GTA 6 (and Where to Find Them) #gta6",
+    "video_id": "v4XGQov9Hus",
+    "imagem": "https://i.ytimg.com/vi/v4XGQov9Hus/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-26T17:15:55+00:00",
+  "atualizado": "2026-12-29T02:45:05+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-comet-s2",
+  "titulo": "Comet S2",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Carro do chefe das corridas de rua em Ocean Beach. Requer estratégia com parceiro e explosivos no capítulo 3.",
+  "resumo_original": "Comet S2: the boss's car at the Ocean Beach street races, chapter 3 ($31,250). Bring your partner, a stash bag and a sticky bomb. It can take a few tries, so save first.",
+  "passos": [
+   "Vá até as corridas de rua em Ocean Beach no capítulo 3.",
+   "Prepare-se com um parceiro, uma bolsa de saque e uma bomba adesiva.",
+   "Roube o carro do chefe durante o evento.",
+   "Salve o jogo antes, pois pode exigir várias tentativas."
+  ],
+  "locais": [
+   {
+    "nome": "Ocean Beach",
+    "onde": "Vice City",
+    "detalhe": "Corridas de rua"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Capítulo 3",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata de um jogo que ainda não foi lançado. A informação é especulativa e sem comprovação visual real do gameplay de GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=lrNZ8xV_whE",
+    "autor": "Galoni Joga",
+    "titulo": "COMO PEGAR OS MELHORES CARROS SEM RASTREADOR em GTA 6! (SEM GLITCH)",
+    "video_id": "lrNZ8xV_whE",
+    "imagem": "https://i.ytimg.com/vi/lrNZ8xV_whE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v4XGQov9Hus",
+    "autor": "6Stars",
+    "titulo": "Top 5 Rarest Cars in GTA 6 (and Where to Find Them) #gta6",
+    "video_id": "v4XGQov9Hus",
+    "imagem": "https://i.ytimg.com/vi/v4XGQov9Hus/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-20T20:34:29+00:00",
+  "atualizado": "2026-12-29T02:45:05+00:00",
+  "status": "aguardando"
+ },
+ {
+  "id": "car-tsunami-zorrusso",
+  "titulo": "Tsunami Zorrusso",
+  "categoria": "car",
+  "regiao": "Grassrivers",
+  "resumo": "Carro de luxo em uma garagem de mansão. Requer Key Cloner e está disponível a partir do capítulo 4.",
+  "resumo_original": "Tsunami Zorrusso: mansion garage in Peacock Estates. Key Cloner needed, register it from chapter 4 ($87,400).",
+  "passos": [
+   "Localize a garagem da mansão em Peacock Estates.",
+   "Use um Key Cloner para abrir.",
+   "Registre o veículo a partir do capítulo 4."
+  ],
+  "locais": [
+   {
+    "nome": "Garagem da mansão",
+    "onde": "Peacock Estates",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "A partir do capítulo 4",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo especulativo sobre GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
+    "autor": "BreeZe GTA",
+    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
+    "video_id": "d8OdY-z8y_Q",
+    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ddrqR6Zn-7M",
+    "autor": "Maverick ",
+    "titulo": "4 Hidden GTA 6 Locations for Secret Cars & Weapons! #gta6 #shorts",
+    "video_id": "ddrqR6Zn-7M",
+    "imagem": "https://i.ytimg.com/vi/ddrqR6Zn-7M/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WH6vDjo-wpc",
+    "autor": "Digital Car Addict",
+    "titulo": "GTA 6 - All BULLETPROOF Cars & Locations!",
+    "video_id": "WH6vDjo-wpc",
+    "imagem": "https://i.ytimg.com/vi/WH6vDjo-wpc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v4XGQov9Hus",
+    "autor": "6Stars",
+    "titulo": "Top 5 Rarest Cars in GTA 6 (and Where to Find Them) #gta6",
+    "video_id": "v4XGQov9Hus",
+    "imagem": "https://i.ytimg.com/vi/v4XGQov9Hus/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-07T00:43:38+00:00",
+  "atualizado": "2026-12-29T02:45:05+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-gold-rush-tempesta",
+  "titulo": "Gold Rush Tempesta",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo exclusivo localizado em Crimson Palms. Requer um Key Cloner e registro a partir do capítulo 4.",
+  "resumo_original": "Gold Rush Tempesta: Crimson Palms condos, Washington Beach. Up the ramp, left under the building. Key Cloner needed, register it from chapter 4 ($38,750).",
+  "passos": [
+   "Vá até os condomínios de Crimson Palms em Washington Beach.",
+   "Suba a rampa e siga à esquerda sob o prédio.",
+   "Utilize um Key Cloner para acessar.",
+   "Registre o veículo a partir do capítulo 4."
+  ],
+  "locais": [
+   {
+    "nome": "Condomínios de Crimson Palms",
+    "onde": "Washington Beach",
+    "detalhe": "Suba a rampa, à esquerda sob o prédio."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "A partir do capítulo 4",
+  "ganho": 38750,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informações sobre conteúdo de GTA 6 são altamente especulativas ou baseadas em mods/fan-fiction, dado que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v4XGQov9Hus",
+    "autor": "6Stars",
+    "titulo": "Top 5 Rarest Cars in GTA 6 (and Where to Find Them) #gta6",
+    "video_id": "v4XGQov9Hus",
+    "imagem": "https://i.ytimg.com/vi/v4XGQov9Hus/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:45:05+00:00",
+  "atualizado": "2026-12-29T02:45:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-ghosts-exposed-parkland",
+  "titulo": "Ghosts Exposed Parkland",
+  "categoria": "car",
+  "regiao": "Grassrivers",
+  "resumo": "Veículo destravado localizado em Fortuna Street, disponível a partir do capítulo 2.",
+  "resumo_original": "Ghosts Exposed Parkland: Fortuna Street, Capri. Unlocked, no tracker, from chapter 2 ($10,500).",
+  "passos": [
+   "Vá até a rua Fortuna em Capri.",
+   "O veículo está destravado e sem rastreador, pronto para ser levado a partir do capítulo 2."
+  ],
+  "locais": [
+   {
+    "nome": "Fortuna Street",
+    "onde": "Capri",
+    "detalhe": ""
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "A partir do capítulo 2",
+  "ganho": 10500,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informações sobre conteúdo de GTA 6 são altamente especulativas ou baseadas em mods/fan-fiction, dado que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v4XGQov9Hus",
+    "autor": "6Stars",
+    "titulo": "Top 5 Rarest Cars in GTA 6 (and Where to Find Them) #gta6",
+    "video_id": "v4XGQov9Hus",
+    "imagem": "https://i.ytimg.com/vi/v4XGQov9Hus/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:45:05+00:00",
+  "atualizado": "2026-12-29T02:45:05+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-carta-colecionavel-jada-watts-thirst-trap-thursdays",
+  "titulo": "Carta Colecionável Jada Watts (Thirst Trap Thursdays)",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma carta colecionável que pode ser encontrada durante a exploração no jogo.",
+  "resumo_original": "Jada Watts Thirst Trap Thursdays collectible card.",
+  "passos": [
+   "Explore o ambiente do jogo para localizar a carta."
+  ],
+  "locais": [
+   {
+    "nome": "Carta Colecionável",
+    "onde": "Desconhecido",
+    "detalhe": "A fonte não especifica a localização exata no mapa, apenas mostra o item sendo coletado pelo jogador."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo mostra a coleta do item, mas não provê informações visuais ou descritivas sobre a localização geográfica específica dentro do mapa de Leonida.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qMlbMjIyuOo",
+    "autor": "Red Icem",
+    "titulo": "Jada Watts Collectible Card Location! 👀 Thirst Trap Thursdays #gta6 #gta #card #famous",
+    "video_id": "qMlbMjIyuOo",
+    "imagem": "https://i.ytimg.com/vi/qMlbMjIyuOo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:44:58+00:00",
+  "atualizado": "2026-12-29T02:44:58+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-loot-do-complexo-de-frogswater",
+  "titulo": "Loot do Complexo de Frogswater",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Localização com diversos itens valiosos incluindo dinheiro e colecionáveis.",
+  "resumo_original": "Hidden compound in Frogswater packed with loot.",
+  "passos": [
+   "Suba sobre os fardos de feno para acessar a área.",
+   "Abra o cofre para coletar $5.000.",
+   "Colete os cogumelos avaliados em mais de $7.000.",
+   "Procure pelo contêiner de coleta para obter dinheiro extra e um cartão colecionável raro.",
+   "Verifique atrás dos três galpões no local."
+  ],
+  "locais": [
+   {
+    "nome": "Complexo de Frogswater",
+    "onde": "Frogswater",
+    "detalhe": "Área com fardos de feno, galpões e contêineres."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 12000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é especulativo, pois o GTA 6 ainda não foi lançado. As imagens parecem ser manipulações ou mods de jogos anteriores da série.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gYYFi2vFmyI",
+    "autor": "GlitchRush",
+    "titulo": "GTA 6 Frogswater Compound Loot Guide! $12K+ CASH & Rare Collectible! 💰👀 #gta6 #gtavi #vicecity",
+    "video_id": "gYYFi2vFmyI",
+    "imagem": "https://i.ytimg.com/vi/gYYFi2vFmyI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:44:54+00:00",
+  "atualizado": "2026-12-29T02:44:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-veiculo-red-dominator",
+  "titulo": "Veículo Red Dominator",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro esportivo modelo Dominator na cor vermelha encontrado estacionado no complexo.",
+  "resumo_original": "Red Dominator parked outside.",
+  "passos": [
+   "Procure pelo veículo estacionado na área externa do complexo de Frogswater."
+  ],
+  "locais": [
+   {
+    "nome": "Complexo de Frogswater",
+    "onde": "Frogswater",
+    "detalhe": "Estacionado na área externa."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "imediato",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo é especulativo, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gYYFi2vFmyI",
+    "autor": "GlitchRush",
+    "titulo": "GTA 6 Frogswater Compound Loot Guide! $12K+ CASH & Rare Collectible! 💰👀 #gta6 #gtavi #vicecity",
+    "video_id": "gYYFi2vFmyI",
+    "imagem": "https://i.ytimg.com/vi/gYYFi2vFmyI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:44:54+00:00",
+  "atualizado": "2026-12-29T02:44:54+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-deposito-do-transportador-de-leonida",
+  "titulo": "Depósito do Transportador de Leonida",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Local de saque contendo dinheiro e um relógio de luxo. Requer código de cofre.",
+  "resumo_original": "Leonida Carrier Warehouse containing cash and a luxury watch with a safe code.",
+  "passos": [
+   "Vá até o depósito ao sul de Balsero",
+   "Use o código 9256 para abrir o cofre"
+  ],
+  "locais": [
+   {
+    "nome": "Leonida Carrier Warehouse",
+    "onde": "Sul de Balsero",
+    "detalhe": "Local onde o cofre está escondido"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado, tornando as informações sobre locais e códigos especulativas.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7o5UCKEnYaM",
+    "autor": "ViceWanted",
+    "titulo": "3 Secret GTA 6 Spots Hiding $1,000,000+ Free Loot 💰",
+    "video_id": "7o5UCKEnYaM",
+    "imagem": "https://i.ytimg.com/vi/7o5UCKEnYaM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:44:49+00:00",
+  "atualizado": "2026-12-29T02:44:49+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-garagem-de-south-ocean-beach",
+  "titulo": "Garagem de South Ocean Beach",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Local de um item de alto valor (carta Maleek Rivers) guardado em um cofre.",
+  "resumo_original": "South Ocean Beach Garage containing the Maleek Rivers card in a safe.",
+  "passos": [
+   "Localize a garagem em South Ocean Beach",
+   "Use o código 02605 para abrir o cofre"
+  ],
+  "locais": [
+   {
+    "nome": "South Ocean Beach Garage",
+    "onde": "Ocean Beach",
+    "detalhe": "Garagem com cofre de segurança"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 1000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Conteúdo baseado em especulação sobre um jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7o5UCKEnYaM",
+    "autor": "ViceWanted",
+    "titulo": "3 Secret GTA 6 Spots Hiding $1,000,000+ Free Loot 💰",
+    "video_id": "7o5UCKEnYaM",
+    "imagem": "https://i.ytimg.com/vi/7o5UCKEnYaM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:44:49+00:00",
+  "atualizado": "2026-12-29T02:44:49+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-garagem-do-laboratorio-em-ocean-beach",
+  "titulo": "Garagem do Laboratório em Ocean Beach",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Ponto com dinheiro, arma personalizada e veículo raro.",
+  "resumo_original": "Ocean Beach Lab Garage featuring $25k, a custom pistol, and a rare car.",
+  "passos": [
+   "Explore a garagem do laboratório em Ocean Beach",
+   "Colete os $25.000, a pistola com mira red-dot e o carro raro"
+  ],
+  "locais": [
+   {
+    "nome": "Ocean Beach Lab Garage",
+    "onde": "Ocean Beach",
+    "detalhe": "Garagem contendo loot variado"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "rápido",
+  "ganho": 25000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Informação não verificável, visto que o jogo ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7o5UCKEnYaM",
+    "autor": "ViceWanted",
+    "titulo": "3 Secret GTA 6 Spots Hiding $1,000,000+ Free Loot 💰",
+    "video_id": "7o5UCKEnYaM",
+    "imagem": "https://i.ytimg.com/vi/7o5UCKEnYaM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:44:49+00:00",
+  "atualizado": "2026-12-29T02:44:49+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-saque-de-100-mil-em-mansao",
+  "titulo": "Saque de $100 mil em Mansão",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Possibilidade de encontrar $100.000 ao realizar invasão em uma mansão de luxo.",
+  "resumo_original": "Hidden $100K+ Loot in GTA 6!",
+  "passos": [
+   "Localize a mansão de luxo mostrada na imagem.",
+   "Realize a invasão na residência para coletar o valor."
+  ],
+  "locais": [
+   {
+    "nome": "Mansão de luxo",
+    "onde": "Não especificado",
+    "detalhe": "Conforme visto na imagem do vídeo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Desconhecido",
+  "ganho": 100000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é sensacionalista e especulativo, utilizando uma imagem genérica de mansão sem fornecer a localização exata ou evidências concretas de jogabilidade no GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=A5-OTVgHeIc",
+    "autor": "Nocode GTA",
+    "titulo": "Hidden $100K+ Loot in GTA 6! 🪎🤑  #gta6 #gta #gtavi",
+    "video_id": "A5-OTVgHeIc",
+    "imagem": "https://i.ytimg.com/vi/A5-OTVgHeIc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-29T02:44:44+00:00",
+  "atualizado": "2026-12-29T02:44:44+00:00",
+  "status": "retido"
+ },
+ {
   "id": "car-sistema-de-rastreamento-de-veiculos",
   "titulo": "Sistema de Rastreamento de Veículos",
   "categoria": "car",
@@ -128,69 +1426,6 @@
   ],
   "criado": "2026-12-28T18:24:38+00:00",
   "atualizado": "2026-12-28T18:24:38+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "farm-exploit-de-dinheiro-infinito",
-  "titulo": "Exploit de Dinheiro Infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método de duplicação de dinheiro e farm utilizando um veículo de carga para acumular valores rapidamente.",
-  "resumo_original": "New infinite money glitch and money farming methods.",
-  "passos": [
-   "Siga as instruções de localização de farm fornecidas no vídeo.",
-   "Execute os passos de duplicação conforme demonstrado no tutorial de glitch.",
-   "Utilize a carga no veículo para realizar o farm de valores."
-  ],
-  "locais": [
-   {
-    "nome": "Local de Farm de Dinheiro",
-    "onde": "Não especificado no texto",
-    "detalhe": "Referenciado nos timestamps 00:34 e 04:31 do vídeo."
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "Rápido",
-  "ganho": 970999,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo genérico de 'clickbait' sobre glitches de dinheiro. O GTA 6 ainda não foi lançado, tornando impossível a existência de tais métodos ou localizações no momento.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=nTVYbZxz0XU",
-    "autor": "DPJ",
-    "titulo": "GTA 6 *NEW* BEST INFINITE MONEY GLITCHES! (Best Money Methods After Latest Patch)",
-    "video_id": "nTVYbZxz0XU",
-    "imagem": "https://i.ytimg.com/vi/nTVYbZxz0XU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Tk7VuAzLf8A",
-    "autor": "Musty Sky",
-    "titulo": "*UNLIMITED* GTA 6 FAST MONEY GLITCH - Super Simple & EASY! *UPDATED* (NEW)",
-    "video_id": "Tk7VuAzLf8A",
-    "imagem": "https://i.ytimg.com/vi/Tk7VuAzLf8A/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=lOD17lclK0Y",
-    "autor": "VEENDETTA",
-    "titulo": "NUEVO GLITCH de DINERO INFINITO en GTA 6 / El método DEFINITIVO para DINERO FACIL en GTA VI",
-    "video_id": "lOD17lclK0Y",
-    "imagem": "https://i.ytimg.com/vi/lOD17lclK0Y/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=eV0_EWQnve8",
-    "autor": "enava",
-    "titulo": "Asi puedes ganar dinero infinito en Gta VI facilmente 😮‍💨🔥📍#gta #gtavi #gta6",
-    "video_id": "eV0_EWQnve8",
-    "imagem": "https://i.ytimg.com/vi/eV0_EWQnve8/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-16T16:25:40+00:00",
-  "atualizado": "2026-12-28T18:24:34+00:00",
   "status": "confirmado"
  },
  {
@@ -9782,44 +11017,6 @@
   "criado": "2026-11-29T20:49:29+00:00",
   "atualizado": "2026-12-26T17:15:55+00:00",
   "status": "aguardando"
- },
- {
-  "id": "car-spiderweb-coquette",
-  "titulo": "Spiderweb Coquette",
-  "categoria": "car",
-  "regiao": "Leonida Keys",
-  "resumo": "Carro raro desbloqueável via código.",
-  "resumo_original": "Spiderweb Coquette — Key Lento (Dolphin Drive) — código 092319",
-  "passos": [
-   "Vá até Dolphin Drive em Key Lento",
-   "Insira o código 092319"
-  ],
-  "locais": [
-   {
-    "nome": "Key Lento",
-    "onde": "Dolphin Drive",
-    "detalhe": ""
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo de especulação sobre GTA 6; não há confirmação oficial de que esses veículos ou mecânicas existam no jogo.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Md8R3FjpLP0",
-    "autor": "WBSantosBR",
-    "titulo": "7 CARROS RAROS GRÁTIS escondidos no GTA 6 + códigos secretos 🚗🔐 #gta6 #shorts",
-    "video_id": "Md8R3FjpLP0",
-    "imagem": "https://i.ytimg.com/vi/Md8R3FjpLP0/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-26T17:15:55+00:00",
-  "atualizado": "2026-12-26T17:15:55+00:00",
-  "status": "retido"
  },
  {
   "id": "car-applesauce-bobcat",
@@ -31836,35 +33033,6 @@
   "status": "confirmado"
  },
  {
-  "id": "car-comet-s2",
-  "titulo": "Comet S2",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Veículo raro que pode ser obtido sem o sistema de rastreador.",
-  "resumo_original": "COMET S2",
-  "passos": [],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata de um jogo que ainda não foi lançado. A informação é especulativa e sem comprovação visual real do gameplay de GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=lrNZ8xV_whE",
-    "autor": "Galoni Joga",
-    "titulo": "COMO PEGAR OS MELHORES CARROS SEM RASTREADOR em GTA 6! (SEM GLITCH)",
-    "video_id": "lrNZ8xV_whE",
-    "imagem": "https://i.ytimg.com/vi/lrNZ8xV_whE/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-20T20:34:29+00:00",
-  "atualizado": "2026-12-20T20:34:29+00:00",
-  "status": "retido"
- },
- {
   "id": "car-growler-vespa-dourado",
   "titulo": "Growler Vespa Dourado",
   "categoria": "car",
@@ -36459,43 +37627,6 @@
   "status": "confirmado"
  },
  {
-  "id": "gun-scrapper-vf5c-smg",
-  "titulo": "Scrapper VF5C SMG",
-  "categoria": "gun",
-  "regiao": "Port Gellhorn",
-  "resumo": "Submetralhadora Scrapper VF5C encontrada em Port Gellhorn.",
-  "resumo_original": "Unique Weapon Location #5: Scrapper VF5C SMG",
-  "passos": [
-   "Vá até a localização indicada no mapa para o item #5."
-  ],
-  "locais": [
-   {
-    "nome": "Port Gellhorn",
-    "onde": "Port Gellhorn",
-    "detalhe": "Localização #5"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "2:27",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=jvICRj-mDP0",
-    "autor": "AdamHartGaming",
-    "titulo": "GTA 6 Port Gellhorn: Every Unique Weapon Location (Free Gold Guns)",
-    "video_id": "jvICRj-mDP0",
-    "imagem": "https://i.ytimg.com/vi/jvICRj-mDP0/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-19T16:24:57+00:00",
-  "atualizado": "2026-12-19T16:24:57+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-kolt-associates-vatra-smg",
   "titulo": "Kolt & Associates Vatra SMG",
   "categoria": "gun",
@@ -37246,83 +38377,6 @@
   "criado": "2026-12-13T20:45:22+00:00",
   "atualizado": "2026-12-19T08:30:05+00:00",
   "status": "aguardando"
- },
- {
-  "id": "farm-glitch-de-dinheiro-infinito-stash-bag",
-  "titulo": "Glitch de Dinheiro Infinito (Stash Bag)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método para duplicar bolsas de dinheiro saqueadas e lucrar rapidamente.",
-  "resumo_original": "Unlimited money glitch involving looting and duplicating cash bags.",
-  "passos": [
-   "Vá até o armazém Apollo Aggregates e saqueie as bolsas de dinheiro.",
-   "Coloque as bolsas no seu veículo.",
-   "Salve o jogo e recarregue o save para que o loot reapareça.",
-   "Venda os itens no Brian's Lockup e colete o dinheiro na caixa de correio do Jason."
-  ],
-  "locais": [
-   {
-    "nome": "Armazém Apollo Aggregates",
-    "onde": "Mapa Geral",
-    "detalhe": "Local de coleta das bolsas de dinheiro"
-   },
-   {
-    "nome": "Brian's Lockup",
-    "onde": "Mapa Geral",
-    "detalhe": "Local de venda dos itens saquados"
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Minutos",
-  "ganho": 999999,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um material sensacionalista que utiliza imagens de um jogo que ainda não foi lançado (GTA 6), tratando-se de conteúdo especulativo ou fake.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=kryAseu3Rgk",
-    "autor": "Bosco Play",
-    "titulo": "NOVO GLITCH DA BOLSA de DINHEIRO INFINITO no GTA 6",
-    "video_id": "kryAseu3Rgk",
-    "imagem": "https://i.ytimg.com/vi/kryAseu3Rgk/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=pelgJuJSknM",
-    "autor": "Bubs",
-    "titulo": "UNSEEN *NEW* 600K/MIN! BETTER INFINITE GTA 6 MONEY GLITCH TO USE! 100% SUCCESS RATE! GTA 6 GLITCHES!",
-    "video_id": "pelgJuJSknM",
-    "imagem": "https://i.ytimg.com/vi/pelgJuJSknM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=t8boPyWOkoI",
-    "autor": "Fateh2r Gaming",
-    "titulo": "NEW GTA 6 Money Glitch After Update 1.003.001 #gta6 #grandtheftauto6 #shorts",
-    "video_id": "t8boPyWOkoI",
-    "imagem": "https://i.ytimg.com/vi/t8boPyWOkoI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=lJoWoBqBWmg",
-    "autor": "MrDalekJD",
-    "titulo": "*NEW* GTA 6 UNLIMITED MONEY BAG GLITCH: INFINITE FARM $1,000,000 IN MINUTES!!",
-    "video_id": "lJoWoBqBWmg",
-    "imagem": "https://i.ytimg.com/vi/lJoWoBqBWmg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=8umHpVod-SU",
-    "autor": "Stripess",
-    "titulo": "GTA 6 UNLIMITED MONEY GLITCH NEW STASH BAG METHOD💰 #gta6 #gta6shorts #gtavi #gta6moneyglitch #shorts",
-    "video_id": "8umHpVod-SU",
-    "imagem": "https://i.ytimg.com/vi/8umHpVod-SU/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-10T05:33:41+00:00",
-  "atualizado": "2026-12-19T08:30:02+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-locais-de-loot-sem-combate",
@@ -55251,45 +56305,6 @@
   "status": "retido"
  },
  {
-  "id": "farm-aplicativo-bancario-buckme",
-  "titulo": "Aplicativo Bancário BuckMe",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Ferramenta digital no celular para gerenciar finanças pessoais e poupança conjunta entre Jason e Lucia.",
-  "resumo_original": "BuckMe is a digital banking and payment application featured in Grand Theft Auto VI.",
-  "passos": [
-   "Acesse o aplicativo pelo celular no jogo.",
-   "Use o 'ATM Finder' no app para localizar caixas eletrônicos e depositar dinheiro vivo na conta corrente.",
-   "Transfira fundos para a 'Family Savings' usando a opção 'Buck Yourself'."
-  ],
-  "locais": [
-   {
-    "nome": "Agência Fleeca",
-    "onde": "Key Lento",
-    "detalhe": "Local onde Jason e Lucia abrem a conta inicialmente."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Disponível a partir do Capítulo 1",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/BuckMe",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "BuckMe",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-12T09:12:51+00:00",
-  "atualizado": "2026-12-12T20:55:17+00:00",
-  "status": "retido"
- },
- {
   "id": "farm-farm-de-mercadorias",
   "titulo": "Farm de mercadorias",
   "categoria": "farm",
@@ -56188,59 +57203,6 @@
   "status": "retido"
  },
  {
-  "id": "car-tsunami-zorrusso",
-  "titulo": "Tsunami Zorrusso",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Carro raro classificado como Street Racer.",
-  "resumo_original": "Tsunami Zorrusso",
-  "passos": [
-   "Localize o veículo no ponto indicado aos 5:04."
-  ],
-  "locais": [
-   {
-    "nome": "Tsunami Zorrusso",
-    "onde": "",
-    "detalhe": "Localização aos 5:04 do vídeo"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "Conteúdo especulativo sobre GTA 6.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=d8OdY-z8y_Q",
-    "autor": "BreeZe GTA",
-    "titulo": "GTA 6: All 17 Unique STREET RACER Vehicle Locations (Rare Standout Cars)",
-    "video_id": "d8OdY-z8y_Q",
-    "imagem": "https://i.ytimg.com/vi/d8OdY-z8y_Q/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ddrqR6Zn-7M",
-    "autor": "Maverick ",
-    "titulo": "4 Hidden GTA 6 Locations for Secret Cars & Weapons! #gta6 #shorts",
-    "video_id": "ddrqR6Zn-7M",
-    "imagem": "https://i.ytimg.com/vi/ddrqR6Zn-7M/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=WH6vDjo-wpc",
-    "autor": "Digital Car Addict",
-    "titulo": "GTA 6 - All BULLETPROOF Cars & Locations!",
-    "video_id": "WH6vDjo-wpc",
-    "imagem": "https://i.ytimg.com/vi/WH6vDjo-wpc/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-07T00:43:38+00:00",
-  "atualizado": "2026-12-12T16:56:11+00:00",
-  "status": "confirmado"
- },
- {
   "id": "car-windsor",
   "titulo": "Windsor",
   "categoria": "car",
@@ -56844,39 +57806,6 @@
   ],
   "criado": "2026-12-12T12:55:51+00:00",
   "atualizado": "2026-12-12T12:55:51+00:00",
-  "status": "retido"
- },
- {
-  "id": "farm-poupanca-familiar-family-savings",
-  "titulo": "Poupança Familiar (Family Savings)",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Conta compartilhada para poupança que pode influenciar o desenrolar da trama e interações entre os protagonistas.",
-  "resumo_original": "Family Savings is a joint account allowing Jason and Lucia to contribute money toward their shared future.",
-  "passos": [
-   "Abra o app BuckMe.",
-   "Selecione a opção 'Buck Yourself' para depositar fundos.",
-   "Atingir metas de poupança libera bônus de juros."
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "Ao longo da história",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "O dinheiro depositado na Family Savings é permanentemente bloqueado e não pode ser sacado ou gasto.",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/BuckMe",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "BuckMe",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-26T16:58:39+00:00",
-  "atualizado": "2026-12-12T09:12:51+00:00",
   "status": "retido"
  },
  {
@@ -106124,105 +107053,6 @@
   ],
   "criado": "2026-11-23T03:00:15+00:00",
   "atualizado": "2026-11-23T03:00:15+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-scorpio-nipper-38",
-  "titulo": "Scorpio Nipper .38",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Pistola semiautomática inspirada na Bersa Thunder 380, identificada como \"Nipper 38\".",
-  "resumo_original": "A Bersa Thunder 380-inspired pistol, known as Scorpio Nipper .38.",
-  "passos": [
-   "Esta arma é utilizada por Lucia em artes promocionais e vídeos do site oficial."
-  ],
-  "locais": [
-   {
-    "nome": "Desconhecido",
-    "onde": "Não especificado",
-    "detalhe": "Visto na mão de Lucia em materiais promocionais."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Bersa_Thunder_380-inspired_pistol",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Unnamed GTA VI Bersa Thunder 380-inspired pistol",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T03:00:06+00:00",
-  "atualizado": "2026-11-23T03:00:06+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-girardi-es9",
-  "titulo": "Girardi ES9",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Uma pistola baseada na Beretta 92FS. Possui uma variante especial gravada disponível para o personagem Jason.",
-  "resumo_original": "A Beretta 92FS-inspired pistol. The Girardi ES9 is a pistol in Grand Theft Auto VI.",
-  "passos": [
-   "Obtenha a edição Ultimate do jogo para acessar a variante especial gravada para Jason."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Beretta_92FS-inspired_pistol",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Unnamed GTA VI Beretta 92FS-inspired pistol",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T03:00:01+00:00",
-  "atualizado": "2026-11-23T03:00:01+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "gun-klose-k17",
-  "titulo": "Klose K17",
-  "categoria": "gun",
-  "regiao": "",
-  "resumo": "Uma pistola disponível em GTA VI, com uma variante especial exclusiva para a personagem Lucia.",
-  "resumo_original": "Special variant of the Klose K17 pistol for Lucia.",
-  "passos": [
-   "Obtenha a edição Ultimate do jogo para acessar a variante especial para Lucia."
-  ],
-  "locais": [],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Beretta_92FS-inspired_pistol",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Unnamed GTA VI Beretta 92FS-inspired pistol",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-23T03:00:01+00:00",
-  "atualizado": "2026-11-23T03:00:01+00:00",
   "status": "confirmado"
  },
  {
