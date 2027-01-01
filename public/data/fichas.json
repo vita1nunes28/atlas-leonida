@@ -1,5 +1,792 @@
 [
  {
+  "id": "gun-polymere-pistol",
+  "titulo": "Polymere Pistol",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Arma de fogo utilizada pelo personagem Boobie Ike.",
+  "resumo_original": "Polymer Pistol",
+  "passos": [],
+  "locais": [
+   {
+    "nome": "Jack of Hearts",
+    "onde": "Crosstown, Vice City",
+    "detalhe": "Propriedade de Boobie Ike"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Boobie_Ike",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Boobie Ike",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2027-01-01T12:03:59+00:00",
+  "atualizado": "2027-01-01T12:03:59+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-invasao-a-operacoes-dos-guardia-brothers",
+  "titulo": "Invasão a Operações dos Guardia Brothers",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Roubo de mercadorias em operações criminosas controladas pela gangue.",
+  "resumo_original": "The Guardia Brothers have three operations in Vice City which can be raided for a variety of goods.",
+  "passos": [
+   "Localize uma das três operações criminosas da gangue em Vice City.",
+   "Realize a invasão e o roubo das mercadorias mantidas no local."
+  ],
+  "locais": [
+   {
+    "nome": "Operações dos Guardia Brothers",
+    "onde": "Vice City",
+    "detalhe": "Existem três locais distintos de operações que podem ser invadidos."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "As localizações exatas das três operações não foram especificadas na fonte.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Guardia_Brothers",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Guardia Brothers",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-26T23:18:28+00:00",
+  "atualizado": "2027-01-01T12:03:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "gun-armamento-da-gangue-guardia-brothers",
+  "titulo": "Armamento da gangue Guardia Brothers",
+  "categoria": "gun",
+  "regiao": "Vice City",
+  "resumo": "Lista de armas utilizadas pela gangue Guardia Brothers em Vice City.",
+  "resumo_original": "Weapons ES18 ES9 FRA VF5",
+  "passos": [
+   "Enfrente membros da gangue Guardia Brothers para obter seus equipamentos.",
+   "Busque pelos modelos ES18, ES9, FRA e VF5 em posse da facção."
+  ],
+  "locais": [
+   {
+    "nome": "Little Cuba",
+    "onde": "Vice City",
+    "detalhe": "Base de operações da gangue."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Guardia_Brothers",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Guardia Brothers",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-26T23:18:28+00:00",
+  "atualizado": "2027-01-01T12:03:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-veiculo-schafter",
+  "titulo": "Veículo: Schafter",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo utilizado pela gangue Guardia Brothers em Vice City.",
+  "resumo_original": "Vehicles Schafter",
+  "passos": [
+   "Procure por veículos circulando sob controle da gangue Guardia Brothers em Vice City."
+  ],
+  "locais": [
+   {
+    "nome": "Little Cuba",
+    "onde": "Vice City",
+    "detalhe": "Área de patrulha dos Guardia Brothers"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Guardia_Brothers",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Guardia Brothers",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2027-01-01T12:03:56+00:00",
+  "atualizado": "2027-01-01T12:03:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-veiculo-chino",
+  "titulo": "Veículo: Chino",
+  "categoria": "car",
+  "regiao": "Vice City",
+  "resumo": "Veículo utilizado pela gangue Guardia Brothers em Vice City.",
+  "resumo_original": "Vehicles Chino",
+  "passos": [
+   "Procure por veículos circulando sob controle da gangue Guardia Brothers em Vice City."
+  ],
+  "locais": [
+   {
+    "nome": "Little Cuba",
+    "onde": "Vice City",
+    "detalhe": "Área de patrulha dos Guardia Brothers"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Guardia_Brothers",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Guardia Brothers",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2027-01-01T12:03:56+00:00",
+  "atualizado": "2027-01-01T12:03:56+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "heist-esconderijo-no-bunker-iaa",
+  "titulo": "Esconderijo no Bunker IAA",
+  "categoria": "heist",
+  "regiao": "Grassrivers",
+  "resumo": "Possível método para perder um nível de procurado de 6 estrelas escondendo-se no bunker.",
+  "resumo_original": "Remaining inside the facility may allow the pursuit to expire in circumstances where an ordinary hiding place would not.",
+  "passos": [
+   "Cometa crimes graves para atingir 6 estrelas",
+   "Dirija até o bunker subterrâneo da IAA em Grassrivers",
+   "Permaneça dentro do local até a perseguição expirar"
+  ],
+  "locais": [
+   {
+    "nome": "IAA Black Site bunker",
+    "onde": "Grassrivers",
+    "detalhe": "Bunker subterrâneo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "A fonte cita que o método foi relatado por jogadores, mas não garante confiabilidade total em todas as versões do jogo.",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Wanted_Level_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Wanted Level in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2027-01-01T12:03:52+00:00",
+  "atualizado": "2027-01-01T12:03:52+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-sinfrontera-national-bank",
+  "titulo": "Roubo ao Sinfrontera National Bank",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Realize um roubo ao banco antes da missão da história liberando acesso através de um glitch de colisão com caminhonete.",
+  "resumo_original": "Rob Sinfrontera National Bank before the Chapter 3 Cartel Heist in GTA 6 using a pickup truck wall breach glitch.",
+  "passos": [
+   "Obtenha uma caminhonete (pickup truck).",
+   "Vá até a entrada secreta do banco Sinfrontera.",
+   "Use o veículo para realizar o glitch de atravessar a parede (wall breach) e entrar no banco.",
+   "Localize os quatro cofres e as gavetas de dinheiro.",
+   "Acesse o cofre do piso subterrâneo.",
+   "Saia do local com as bolsas de dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Sinfrontera National Bank",
+    "onde": "Leonida",
+    "detalhe": "Banco principal mencionado para o roubo."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Nicole_Park",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Nicole Park",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Missions in Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vXAgBDTAMyw",
+    "autor": "LunarGaming",
+    "titulo": "GTA 6 – You Can Do The Cartel Heist Early",
+    "video_id": "vXAgBDTAMyw",
+    "imagem": "https://i.ytimg.com/vi/vXAgBDTAMyw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2027-01-01T12:03:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
+  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Um roubo de grande escala planejado pela equipe de Kordell Grant no aeroporto.",
+  "resumo_original": "VCIA Takedown",
+  "passos": [
+   "Investigar a equipe de Kordell no Ajax Gym",
+   "Infiltrar-se na organização através de treinamento",
+   "Realizar o roubo de carro-forte para ganhar confiança",
+   "Executar a invasão ao aeroporto"
+  ],
+  "locais": [
+   {
+    "nome": "Aeroporto Internacional de Vice City",
+    "onde": "Vice City",
+    "detalhe": "Local do assalto final da missão VCIA Takedown."
+   },
+   {
+    "nome": "Ajax Gym",
+    "onde": "Vice City",
+    "detalhe": "Base de operações e treinamento da equipe."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Capítulo 4",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   },
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Kordell Grant",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-24T20:47:47+00:00",
+  "atualizado": "2027-01-01T12:03:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-assalto-a-propriedade-de-giorgio-gallo",
+  "titulo": "Assalto à Propriedade de Giorgio Gallo",
+  "categoria": "heist",
+  "regiao": "Vice City",
+  "resumo": "Assalto final a um prédio de luxo para recuperar informações sobre a conspiração.",
+  "resumo_original": "Jason and Lucia launch an assault on Giorgio's high-rise property and attempt to recover the information needed to expose the conspiracy.",
+  "passos": [
+   "Localize o prédio de luxo de Giorgio Gallo.",
+   "Lance o ataque contra a propriedade.",
+   "Recupere as provas para expor a conspiração."
+  ],
+  "locais": [
+   {
+    "nome": "Propriedade de Giorgio Gallo",
+    "onde": "Vice City",
+    "detalhe": "Prédio de luxo (high-rise)."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Indeterminado",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-11-26T08:59:09+00:00",
+  "atualizado": "2027-01-01T12:03:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "heist-roubo-ao-delights-cabaret",
+  "titulo": "Roubo ao Delights Cabaret",
+  "categoria": "heist",
+  "regiao": "",
+  "resumo": "Jason e Lucia auxiliam a dançarina Vicki a assaltar o clube Delights Cabaret enquanto estão escondidos em Port Gellhorn.",
+  "resumo_original": "The pair begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
+  "passos": [
+   "Conheça Vicki no Delights Cabaret",
+   "Realize roubos menores pela região de Kelly County",
+   "Auxilie Vicki no assalto ao clube"
+  ],
+  "locais": [
+   {
+    "nome": "Delights Cabaret",
+    "onde": "Port Gellhorn, Kelly County",
+    "detalhe": "Clube onde Vicki trabalha como dançarina"
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": true,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "Wiki da comunidade",
+    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
+    "autor": "GTA Wiki (CC BY-SA)",
+    "titulo": "Grand Theft Auto VI",
+    "video_id": null,
+    "imagem": null
+   }
+  ],
+  "criado": "2026-12-28T04:13:51+00:00",
+  "atualizado": "2027-01-01T12:03:46+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-bug-de-dinheiro-infinito-com-barco",
+  "titulo": "Bug de dinheiro infinito com barco",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Vídeo sensacionalista alegando um bug para ganhar 10 milhões em 5 minutos utilizando um barco.",
+  "resumo_original": "Bug de Dinheiro INFINITO Mais FÁCIL do GTA 6: 10 MILHÕES em 5 Minutos!",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "5 minutos",
+  "ganho": 10000000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo do vídeo é puramente especulativo e sensacionalista (clickbait). Não há demonstração real do método, apenas imagens genéricas de dinheiro em um barco, sendo comum em canais de desinformação sobre o jogo ainda não lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GyULBdJCoVA",
+    "autor": "Dubru Play",
+    "titulo": "O Bug de Dinheiro INFINITO Mais FÁCIL do GTA 6: 10 MILHÕES em 5 Minutos! 💰",
+    "video_id": "GyULBdJCoVA",
+    "imagem": "https://i.ytimg.com/vi/GyULBdJCoVA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T12:03:43+00:00",
+  "atualizado": "2027-01-01T12:03:43+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-dica-de-dinheiro-rapido",
+  "titulo": "Dica de dinheiro rápido",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo promete um método para ganhar $100.000 em 3 minutos, porém o conteúdo visual não mostra nenhum gameplay ou explicação do processo.",
+  "resumo_original": "COMO CONSEGUIR 100K EM 3 MINUTOS NO GTA 6!",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "3 minutos",
+  "ganho": 100000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo genérico de redes sociais (clickbait) que utiliza uma imagem de um personagem (aparentemente um mod ou montagem) e não apresenta nenhuma prova real, método ou localização para o ganho prometido.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=t8GHTxPykcw",
+    "autor": "LENLI GTA",
+    "titulo": "COMO CONSEGUIR 100K EM 3 MINUTOS NO GTA 6!",
+    "video_id": "t8GHTxPykcw",
+    "imagem": "https://i.ytimg.com/vi/t8GHTxPykcw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T12:03:35+00:00",
+  "atualizado": "2027-01-01T12:03:35+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-localizacao-do-seafoam-picador",
+  "titulo": "Localização do Seafoam Picador",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "O vídeo alega mostrar a localização de um carro raro, o Seafoam Picador, no GTA 6.",
+  "resumo_original": "Rare Seafoam Picador Location (GTA 6 Secret Cars)",
+  "passos": [
+   "Vá até a localização indicada no mapa presente na imagem."
+  ],
+  "locais": [
+   {
+    "nome": "Local do Carro",
+    "onde": "Mapa mostrado no vídeo",
+    "detalhe": "Ponto de destino marcado no mapa."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza clickbait comum de canais de GTA 5, aplicando rótulos de GTA 6 em conteúdo que não condiz com o jogo atual, possivelmente sendo material de GTA 5 ou montagem enganosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ak03IDRI2JA",
+    "autor": "Venemie",
+    "titulo": "Grand Theft Auto 6 | Rare Seafoam Picador Location (GTA 6 Secret Cars)",
+    "video_id": "ak03IDRI2JA",
+    "imagem": "https://i.ytimg.com/vi/ak03IDRI2JA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T12:03:25+00:00",
+  "atualizado": "2027-01-01T12:03:25+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-ponto-de-sniper-em-esconderijos-de-gangues",
+  "titulo": "Ponto de Sniper em Esconderijos de Gangues",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Utilize uma escada externa em uma estrutura elevada para obter uma linha de visão privilegiada sobre escondeijos de gangues.",
+  "resumo_original": "This SECRET Sniper Spot Makes GANG Hideouts EASY in GTA 6!",
+  "passos": [
+   "Localize a estrutura metálica com escada exposta ao ar livre.",
+   "Suba até o topo da estrutura.",
+   "Utilize o rifle de precisão a partir da posição elevada para eliminar alvos nos esconderijos."
+  ],
+  "locais": [
+   {
+    "nome": "Estrutura metálica de observação",
+    "onde": "Não especificado",
+    "detalhe": "Estrutura vertical com escada de metal exposta, visível no vídeo."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "curto",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo não mostra o mapa, as coordenadas exatas ou o nome da região, dificultando a localização precisa do ponto de observação no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-dtcplQZngc",
+    "autor": "Next Level Games",
+    "titulo": "This SECRET Sniper Spot Makes GANG Hideouts EASY in GTA 6! #gta6 #shorts",
+    "video_id": "-dtcplQZngc",
+    "imagem": "https://i.ytimg.com/vi/-dtcplQZngc/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T12:03:21+00:00",
+  "atualizado": "2027-01-01T12:03:21+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-easter-egg-tartarugas-ninja-e-carta-the-ratster",
+  "titulo": "Easter Egg: Tartarugas Ninja e Carta \"The Ratster\"",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Encontre quatro tartarugas e uma carta colecionável \"The Ratster\" em um esgoto próximo ao Lago Tallaloko.",
+  "resumo_original": "Ninja Turtles easter egg and The Ratster hidden card location.",
+  "passos": [
+   "Vá até o local após as 22h.",
+   "Siga o rastro de água verde brilhante até o dreno de esgoto.",
+   "Localize as quatro tartarugas ao lado de duas caixas de pizza.",
+   "Use o aplicativo WAiNK no seu celular para escanear a parede (Intriguing Substance).",
+   "Suba as escadas próximas até encontrar uma cadeira azul.",
+   "Colete a carta \"The Ratster\" (Legends of Ratface)."
+  ],
+  "locais": [
+   {
+    "nome": "Dreno de esgoto",
+    "onde": "Sul do Lago Tallaloko, Norte de Millport",
+    "detalhe": "East Lummox County"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "Noturno (após 22h)",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo possui características de 'clickbait' comum em redes sociais e não apresenta filmagem real do jogo, apenas edições genéricas. A existência desse easter egg não foi confirmada por gameplay oficial.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Av9QUSb7qLM",
+    "autor": "SOLOMALIK GAMING",
+    "titulo": "GTA 6 Ninja Turtles Easter Egg + Hidden Card Location! | Easter Eggs 9 #gta6",
+    "video_id": "Av9QUSb7qLM",
+    "imagem": "https://i.ytimg.com/vi/Av9QUSb7qLM/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T12:03:18+00:00",
+  "atualizado": "2027-01-01T12:03:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-entrada-subterranea-misteriosa",
+  "titulo": "Entrada subterrânea misteriosa",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Uma entrada circular de concreto que leva a um complexo subterrâneo com escadas.",
+  "resumo_original": "A circular concrete underground entrance with stairs.",
+  "passos": [
+   "Localize a estrutura circular no mapa"
+  ],
+  "locais": [
+   {
+    "nome": "Entrada subterrânea",
+    "onde": "",
+    "detalhe": "Estrutura de concreto em área gramada"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou modificação de jogo (mod), não havendo confirmação de que este local exista no jogo oficial GTA VI.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kiUo7v4YnHk",
+    "autor": "MKP Studios",
+    "titulo": "GTA 6 HIDDEN SECRET LOCATIONS! (SCARY GRAND THEFT AUTO 6)",
+    "video_id": "kiUo7v4YnHk",
+    "imagem": "https://i.ytimg.com/vi/kiUo7v4YnHk/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T12:03:14+00:00",
+  "atualizado": "2027-01-01T12:03:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-comet-s2-hard-top-raro",
+  "titulo": "Comet S2 Hard Top (Raro)",
+  "categoria": "car",
+  "regiao": "Port Gellhorn",
+  "resumo": "Uma variante rara do Comet S2 com teto rígido removível, encontrada através de eventos de corrida.",
+  "resumo_original": "A rare hardtop version of the Comet S2 found by unlocking racing events.",
+  "passos": [
+   "Vá até a pista de corrida de Port Gellhorn.",
+   "Desbloqueie os eventos de corrida de supercarros.",
+   "Encontre um Comet S2 com o teto abaixado.",
+   "Suba no veículo e pressione Triângulo para entrar.",
+   "Use o menu de interação do veículo para fechar o teto rígido."
+  ],
+  "locais": [
+   {
+    "nome": "Pista de corrida de Port Gellhorn",
+    "onde": "Port Gellhorn",
+    "detalhe": "Local de desbloqueio dos eventos de corrida."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo descreve uma descoberta de um criador de conteúdo sem confirmação oficial da Rockstar Games, podendo ser especulativo ou erro de interpretação de mecânicas de jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=boDweCgG87g",
+    "autor": "TTG",
+    "titulo": "GTA 6 Didn't EXPECT US TO FIND THIS RARE COMET S2 HARD TOP!",
+    "video_id": "boDweCgG87g",
+    "imagem": "https://i.ytimg.com/vi/boDweCgG87g/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T12:03:10+00:00",
+  "atualizado": "2027-01-01T12:03:10+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-geographies-of-trash-tvs",
+  "titulo": "Colecionáveis: Geographies of Trash (TVs)",
+  "categoria": "col",
+  "regiao": "Vice City",
+  "resumo": "Encontre e escaneie 8 televisões pintadas espalhadas por Leonida como parte da coleção Ahol Street Art.",
+  "resumo_original": "Looking for all 8 Geographies of Trash - TV locations in GTA 6?",
+  "passos": [
+   "Vá até o local indicado de cada TV.",
+   "Aproxime-se da televisão pintada.",
+   "Abra o celular no jogo e utilize o aplicativo WAiNK para escanear a arte."
+  ],
+  "locais": [
+   {
+    "nome": "TV 170",
+    "onde": "Washington Beach",
+    "detalhe": "Em um beco próximo a uma lixeira, entre o Ring of Fire Chili House e o complexo de apartamentos azul na Portside Ln."
+   },
+   {
+    "nome": "TV 458",
+    "onde": "Ocean Beach",
+    "detalhe": "Ao lado de uma lixeira em um beco adjacente ao prédio Hobbs Milford na Thompson Ct."
+   },
+   {
+    "nome": "TV 240",
+    "onde": "Ocean Beach",
+    "detalhe": "Na área de lixo e elétrica próxima à calçada, entre a Prestige Firearms e o Leonida National Bank na Barlow St."
+   },
+   {
+    "nome": "TV 121",
+    "onde": "Washington Beach",
+    "detalhe": "Ao lado de pilhas de lixo e um prédio de manutenção atrás da loja Caliber Watches & Jewelry na Oleander Blvd."
+   },
+   {
+    "nome": "TV 367",
+    "onde": "Decor District",
+    "detalhe": "Sob o beiral da entrada de um prédio preto e azul-petróleo na Crockett Ter, na borda oeste do distrito."
+   },
+   {
+    "nome": "TV 317",
+    "onde": "La Perle",
+    "detalhe": "Na calçada, ao lado de uma pilha de TVs velhas na frente da Best Priced Electrical Supplies na Del Rio Blvd."
+   },
+   {
+    "nome": "TV 355",
+    "onde": "Bayside",
+    "detalhe": "No canto externo de um prédio abandonado na esquina da Rialto Cswy com a Mirimar Dr."
+   },
+   {
+    "nome": "TV 422",
+    "onde": "Tequesta",
+    "detalhe": "Ao lado de uma lixeira perto da entrada lateral do prédio da Pleonex Real Estate & Brokerage na SW 5th St."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "A coleta individual destas 8 TVs não concede recompensa própria, mas faz parte da meta total de 112 itens da Ahol Street Art para desbloquear o veículo Ahol Blista.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zgx5x3cwnFI",
+    "autor": "Vixens Games",
+    "titulo": "GTA 6 - All 8 TV Locations (Geographies of Trash) | FAST & EASY GUIDE",
+    "video_id": "zgx5x3cwnFI",
+    "imagem": "https://i.ytimg.com/vi/zgx5x3cwnFI/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T12:03:07+00:00",
+  "atualizado": "2027-01-01T12:03:07+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-trofeu-you-wainker",
+  "titulo": "Troféu You WAiNKer!",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Colecionável obrigatório para conquistar o troféu de bronze 'You WAiNKer!', exigindo a interação em 100 dos 108 locais de WAiNK espalhados pelo estado.",
+  "resumo_original": "WAiNK it at 100 locations to earn the You WAiNKer! trophy.",
+  "passos": [
+   "Visite os locais marcados como WAiNK (incluindo marcos, curiosidades, esculturas, tags 'No Flusher' e outdoors 'Peewee').",
+   "Interaja com 100 desses locais para desbloquear a conquista."
+  ],
+  "locais": [
+   {
+    "nome": "Mapa completo",
+    "onde": "Estado de Leonida",
+    "detalhe": "Compreende 108 locais listados na rota do vídeo, abrangendo desde as Keys até Vice City e Mount Kalaga."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "40 minutos (em vídeo acelerado)",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1LAqqivfwNQ",
+    "autor": "SuperAlfie64",
+    "titulo": "GTA 6 – All 108 WAiNK Locations (Fastest Route) | You WAiNKer! Trophy Guide",
+    "video_id": "1LAqqivfwNQ",
+    "imagem": "https://i.ytimg.com/vi/1LAqqivfwNQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T12:03:02+00:00",
+  "atualizado": "2027-01-01T12:03:02+00:00",
+  "status": "confirmado"
+ },
+ {
   "id": "heist-exploit-de-dinheiro-em-cofre-de-banco",
   "titulo": "Exploit de Dinheiro em Cofre de Banco",
   "categoria": "heist",
@@ -8902,44 +9689,6 @@
   "status": "confirmado"
  },
  {
-  "id": "heist-invasao-a-operacoes-dos-guardia-brothers",
-  "titulo": "Invasão a Operações dos Guardia Brothers",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Roubo de mercadorias em operações criminosas controladas pela gangue.",
-  "resumo_original": "The Guardia Brothers have three operations in Vice City which can be raided for a variety of goods.",
-  "passos": [
-   "Localize uma das três operações criminosas da gangue em Vice City.",
-   "Realize a invasão e o roubo das mercadorias mantidas no local."
-  ],
-  "locais": [
-   {
-    "nome": "Operações dos Guardia Brothers",
-    "onde": "Vice City",
-    "detalhe": "Existem três locais distintos de operações que podem ser invadidos."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "As localizações exatas das três operações não foram especificadas na fonte.",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Guardia_Brothers",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Guardia Brothers",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-26T23:18:28+00:00",
-  "atualizado": "2026-12-30T11:46:40+00:00",
-  "status": "confirmado"
- },
- {
   "id": "gun-armamento-da-gangue-guardia-brothers-es18-es9-fra-vf5",
   "titulo": "Armamento da gangue Guardia Brothers (ES18, ES9, FRA, VF5)",
   "categoria": "gun",
@@ -8976,72 +9725,6 @@
   "criado": "2026-12-30T11:46:40+00:00",
   "atualizado": "2026-12-30T11:46:40+00:00",
   "status": "confirmado"
- },
- {
-  "id": "heist-roubo-ao-sinfrontera-national-bank",
-  "titulo": "Roubo ao Sinfrontera National Bank",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Realize um roubo ao banco antes da missão da história liberando acesso através de um glitch de colisão com caminhonete.",
-  "resumo_original": "Rob Sinfrontera National Bank before the Chapter 3 Cartel Heist in GTA 6 using a pickup truck wall breach glitch.",
-  "passos": [
-   "Obtenha uma caminhonete (pickup truck).",
-   "Vá até a entrada secreta do banco Sinfrontera.",
-   "Use o veículo para realizar o glitch de atravessar a parede (wall breach) e entrar no banco.",
-   "Localize os quatro cofres e as gavetas de dinheiro.",
-   "Acesse o cofre do piso subterrâneo.",
-   "Saia do local com as bolsas de dinheiro."
-  ],
-  "locais": [
-   {
-    "nome": "Sinfrontera National Bank",
-    "onde": "Leonida",
-    "detalhe": "Banco principal mencionado para o roubo."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Nicole_Park",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Nicole Park",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Missions_in_Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Missions in Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vXAgBDTAMyw",
-    "autor": "LunarGaming",
-    "titulo": "GTA 6 – You Can Do The Cartel Heist Early",
-    "video_id": "vXAgBDTAMyw",
-    "imagem": "https://i.ytimg.com/vi/vXAgBDTAMyw/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-30T11:46:36+00:00",
-  "status": "retido"
  },
  {
   "id": "farm-glitch-de-dinero-infinito",
@@ -14495,137 +15178,6 @@
    }
   ],
   "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-28T04:13:51+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-ao-aeroporto-internacional-de-vice-city",
-  "titulo": "Assalto ao Aeroporto Internacional de Vice City",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Um roubo de grande escala planejado pela equipe de Kordell Grant no aeroporto.",
-  "resumo_original": "VCIA Takedown",
-  "passos": [
-   "Investigar a equipe de Kordell no Ajax Gym",
-   "Infiltrar-se na organização através de treinamento",
-   "Realizar o roubo de carro-forte para ganhar confiança",
-   "Executar a invasão ao aeroporto"
-  ],
-  "locais": [
-   {
-    "nome": "Aeroporto Internacional de Vice City",
-    "onde": "Vice City",
-    "detalhe": "Local do assalto final da missão VCIA Takedown."
-   },
-   {
-    "nome": "Ajax Gym",
-    "onde": "Vice City",
-    "detalhe": "Base de operações e treinamento da equipe."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Capítulo 4",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   },
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Kordell_Grant",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Kordell Grant",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-24T20:47:47+00:00",
-  "atualizado": "2026-12-28T04:13:51+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-assalto-a-propriedade-de-giorgio-gallo",
-  "titulo": "Assalto à Propriedade de Giorgio Gallo",
-  "categoria": "heist",
-  "regiao": "Vice City",
-  "resumo": "Assalto final a um prédio de luxo para recuperar informações sobre a conspiração.",
-  "resumo_original": "Jason and Lucia launch an assault on Giorgio's high-rise property and attempt to recover the information needed to expose the conspiracy.",
-  "passos": [
-   "Localize o prédio de luxo de Giorgio Gallo.",
-   "Lance o ataque contra a propriedade.",
-   "Recupere as provas para expor a conspiração."
-  ],
-  "locais": [
-   {
-    "nome": "Propriedade de Giorgio Gallo",
-    "onde": "Vice City",
-    "detalhe": "Prédio de luxo (high-rise)."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "Indeterminado",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-11-26T08:59:09+00:00",
-  "atualizado": "2026-12-28T04:13:51+00:00",
-  "status": "retido"
- },
- {
-  "id": "heist-roubo-ao-delights-cabaret",
-  "titulo": "Roubo ao Delights Cabaret",
-  "categoria": "heist",
-  "regiao": "",
-  "resumo": "Jason e Lucia auxiliam a dançarina Vicki a assaltar o clube Delights Cabaret enquanto estão escondidos em Port Gellhorn.",
-  "resumo_original": "The pair begin carrying out robberies across Kelly County, eventually helping Vicki rob Delights.",
-  "passos": [
-   "Conheça Vicki no Delights Cabaret",
-   "Realize roubos menores pela região de Kelly County",
-   "Auxilie Vicki no assalto ao clube"
-  ],
-  "locais": [
-   {
-    "nome": "Delights Cabaret",
-    "onde": "Port Gellhorn, Kelly County",
-    "detalhe": "Clube onde Vicki trabalha como dançarina"
-   }
-  ],
-  "dificuldade": 2,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": true,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_VI",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Grand Theft Auto VI",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-28T04:13:51+00:00",
   "atualizado": "2026-12-28T04:13:51+00:00",
   "status": "retido"
  },
@@ -20554,44 +21106,6 @@
   "criado": "2026-12-27T03:45:42+00:00",
   "atualizado": "2026-12-27T03:45:42+00:00",
   "status": "retido"
- },
- {
-  "id": "gun-armamento-da-gangue-guardia-brothers",
-  "titulo": "Armamento da gangue Guardia Brothers",
-  "categoria": "gun",
-  "regiao": "Vice City",
-  "resumo": "Lista de armas utilizadas pela gangue Guardia Brothers em Vice City.",
-  "resumo_original": "Weapons ES18 ES9 FRA VF5",
-  "passos": [
-   "Enfrente membros da gangue Guardia Brothers para obter seus equipamentos.",
-   "Busque pelos modelos ES18, ES9, FRA e VF5 em posse da facção."
-  ],
-  "locais": [
-   {
-    "nome": "Little Cuba",
-    "onde": "Vice City",
-    "detalhe": "Base de operações da gangue."
-   }
-  ],
-  "dificuldade": 3,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "Wiki da comunidade",
-    "url": "https://gta.fandom.com/wiki/Guardia_Brothers",
-    "autor": "GTA Wiki (CC BY-SA)",
-    "titulo": "Guardia Brothers",
-    "video_id": null,
-    "imagem": null
-   }
-  ],
-  "criado": "2026-12-26T23:18:28+00:00",
-  "atualizado": "2026-12-26T23:18:28+00:00",
-  "status": "confirmado"
  },
  {
   "id": "farm-5-formas-de-dinheiro-rapido",
