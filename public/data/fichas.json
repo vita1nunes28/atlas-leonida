@@ -1,5 +1,692 @@
 [
  {
+  "id": "farm-bug-de-dinheiro-infinito",
+  "titulo": "Bug de dinheiro infinito",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Método de duplicação de bolsas de mercadoria utilizando um galpão e uma van para acumular grandes quantias.",
+  "resumo_original": "Método de duplicação de dinheiro no GTA 6 que permite acumular mais de 1,4 milhão de dólares.",
+  "passos": [
+   "Vá até o galpão indicado no mapa.",
+   "Obtenha duas bolsas iniciais.",
+   "Utilize o comando de duplicação para multiplicar as bolsas.",
+   "Armazene 10 bolsas na van e transporte duas com o personagem.",
+   "Faça os itens reaparecerem trocando de personagem.",
+   "Leve o total de 12 bolsas até o contato Tyrone para vender."
+  ],
+  "locais": [
+   {
+    "nome": "Galpão de mercadorias",
+    "onde": "",
+    "detalhe": "Localização específica mencionada no vídeo nos capítulos 00:16."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "A definir",
+  "ganho": 999999,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um conteúdo sensacionalista (clickbait) que não apresenta demonstração real do método ou das localizações, tratando-se apenas de especulação ou publicidade enganosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s_KhgCmCWgM",
+    "autor": "Braun GTA 6",
+    "titulo": "BUG DE DINHEIRO FÁCIL NO GTA 6! FAÇA ENQUANTO AINDA DÁ!",
+    "video_id": "s_KhgCmCWgM",
+    "imagem": "https://i.ytimg.com/vi/s_KhgCmCWgM/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BhtYj8YXkuY",
+    "autor": "VibeWithViceCity",
+    "titulo": "NEW INFINITE MONEY GLITCH TO MAKE A MILLION EVERY MINUTE IN GTA 6! 😲 💸 #gta6 #shorts",
+    "video_id": "BhtYj8YXkuY",
+    "imagem": "https://i.ytimg.com/vi/BhtYj8YXkuY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OV55zYCUZyY",
+    "autor": "ApelaoGamer BR 329",
+    "titulo": "*ATUALIZADO* COMO FAZER O NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6 - GANHE MILHÕES FÁCIL!",
+    "video_id": "OV55zYCUZyY",
+    "imagem": "https://i.ytimg.com/vi/OV55zYCUZyY/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qH3Gl3SmJAU",
+    "autor": "Jay Dunna ",
+    "titulo": "UPDATED INFINITE MONEY GLITCH in GTA 6",
+    "video_id": "qH3Gl3SmJAU",
+    "imagem": "https://i.ytimg.com/vi/qH3Gl3SmJAU/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VS_MbEQCfpw",
+    "autor": "Ears",
+    "titulo": "*AFTER PATCH* WORKING GTA 6 UNLIMITED MONEY GLITCH! (GTA 6 How To Make Money Fast PS5/XBOX)",
+    "video_id": "VS_MbEQCfpw",
+    "imagem": "https://i.ytimg.com/vi/VS_MbEQCfpw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=JssSlh8cOPE",
+    "autor": "AnderLyneGames",
+    "titulo": "O MELHOR GLITCH DE DINHEIRO INFINITO NO GTA 6 FUNCIONANDO APÓS A ATUALIZAÇÃO APROVEITE AGORA!",
+    "video_id": "JssSlh8cOPE",
+    "imagem": "https://i.ytimg.com/vi/JssSlh8cOPE/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zLB6VQgoofA",
+    "autor": "Max Vianna",
+    "titulo": "DINHEIRO INFINITO! $1.425.000 FÁCIL E RAPIDO (ATUALIZADO) - GTA 6",
+    "video_id": "zLB6VQgoofA",
+    "imagem": "https://i.ytimg.com/vi/zLB6VQgoofA/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6dHp828GRfs",
+    "autor": "RaidAway",
+    "titulo": "*WORKING* GTA 6 UNLIMITED MONEY GLITCH AFTER PATCH! (New $1,000,000 Glitch)",
+    "video_id": "6dHp828GRfs",
+    "imagem": "https://i.ytimg.com/vi/6dHp828GRfs/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TTmOvzqaC0E",
+    "autor": "Crazy's",
+    "titulo": "COMO GANHAR DINHEIRO INFINITO NO GTA 6 BUG DINHEIRO",
+    "video_id": "TTmOvzqaC0E",
+    "imagem": "https://i.ytimg.com/vi/TTmOvzqaC0E/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OiFaNssctf4",
+    "autor": "Games Bone Br",
+    "titulo": "GTA 6 NOVO E MELHOR GLITCH DE DINHEIRO INFINITO FUNCIONANDO PARA XBOXSERIES E PS5",
+    "video_id": "OiFaNssctf4",
+    "imagem": "https://i.ytimg.com/vi/OiFaNssctf4/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mYpLazmdnZI",
+    "autor": "Garcia Gamer ",
+    "titulo": "GTA 6 - NOVO BUG DE DINHEIRO INFINITO ATUALIZADO",
+    "video_id": "mYpLazmdnZI",
+    "imagem": "https://i.ytimg.com/vi/mYpLazmdnZI/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SRHJwPHyd7s",
+    "autor": "Obese Giraffe",
+    "titulo": "FAST GTA 6 MONEY GLITCH - NEW Easier Method I Just Found!",
+    "video_id": "SRHJwPHyd7s",
+    "imagem": "https://i.ytimg.com/vi/SRHJwPHyd7s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1jVZYf7SgrQ",
+    "autor": "Renato Rosk",
+    "titulo": "NUNCA PASSE DE 400 MIL NO GLITCH DO GTA 6! Dinheiro Infinito (Como Fazer) #gta6 #gtavi #gtavicecity",
+    "video_id": "1jVZYf7SgrQ",
+    "imagem": "https://i.ytimg.com/vi/1jVZYf7SgrQ/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WPHCN4-RdwQ",
+    "autor": "Artioli Garage",
+    "titulo": "NOVO Glitch de Dinheiro INFINITO no GTA 6!",
+    "video_id": "WPHCN4-RdwQ",
+    "imagem": "https://i.ytimg.com/vi/WPHCN4-RdwQ/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-11-29T16:38:51+00:00",
+  "atualizado": "2027-01-01T21:55:22+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "car-caminhonete-com-caveira",
+  "titulo": "Caminhonete com Caveira",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Um veículo bizarro que transporta um caixão na caçamba e possui uma caveira com olhos vermelhos que acendem durante a noite.",
+  "resumo_original": "Uma caminhonete bizarra com um caixão atrás e uma caveira que acende os olhos em vermelho à noite.",
+  "passos": [
+   "Procure pela caminhonete no mapa do jogo.",
+   "Espere o horário noturno para visualizar o efeito dos olhos da caveira acendendo."
+  ],
+  "locais": [
+   {
+    "nome": "Caminhonete misteriosa",
+    "onde": "",
+    "detalhe": "Veículo com caixão na parte traseira e uma caveira."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza imagens de um mod ou demonstração não oficial, já que o GTA 6 ainda não foi lançado. Não há confirmação de que este veículo ou segredo pertença ao jogo final.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2iU-CoU3L4A",
+    "autor": "Yami Bruno",
+    "titulo": "ESSA CAMINHONETE ESCONDE UM SEGREDO NO GTA 6! 💀",
+    "video_id": "2iU-CoU3L4A",
+    "imagem": "https://i.ytimg.com/vi/2iU-CoU3L4A/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T21:55:18+00:00",
+  "atualizado": "2027-01-01T21:55:18+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-truffade-andrew-node-s-thrax",
+  "titulo": "Truffade Andrew Node's Thrax",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Carro obtido através da atividade 'No Flusher' em Starfish Island.",
+  "resumo_original": "Truffade Andrew Node's Thrax (Atividade No Flusher • Esconderijo 8554013 • Starfish Island)",
+  "passos": [
+   "Complete a atividade 'No Flusher'",
+   "Acesse o esconderijo 8554013"
+  ],
+  "locais": [
+   {
+    "nome": "Starfish Island",
+    "onde": "Starfish Island",
+    "detalhe": "Local do esconderijo"
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
+    "autor": "Le Sparks",
+    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
+    "video_id": "oIotknMNxLc",
+    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6LEaIQu4C2s",
+    "autor": "KillãoBR",
+    "titulo": "5 CARROS RAROS DE GRAÇA que o GTA 6 ESCONDE de você! (+ BÔNUS)",
+    "video_id": "6LEaIQu4C2s",
+    "imagem": "https://i.ytimg.com/vi/6LEaIQu4C2s/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xaa2DersHAw",
+    "autor": "viceverso",
+    "titulo": "​ACHEI O CARRO DO PAUL WALKER E MAIS 3 RAROS NO GTA 6! 😱🔥 #gta #gta6 #gtav #jogos #gtaonline #gtarp",
+    "video_id": "xaa2DersHAw",
+    "imagem": "https://i.ytimg.com/vi/xaa2DersHAw/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_ULELgjt1Js",
+    "autor": "Ogygia Vlogs",
+    "titulo": "Nobody Knows This GTA 6 Location! RARE CAR Truffade Andrew Node's Thrax 2026 | Ogygia Vlogs🇺🇸",
+    "video_id": "_ULELgjt1Js",
+    "imagem": "https://i.ytimg.com/vi/_ULELgjt1Js/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-02T21:50:37+00:00",
+  "atualizado": "2027-01-01T21:55:14+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "farm-loot-de-100-000",
+  "titulo": "Loot de $100.000",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Suposto saque secreto de 100 mil dólares localizado no mesmo local do carro raro.",
+  "resumo_original": "Supposed secret loot of $100,000 located in the same spot as the rare car.",
+  "passos": [
+   "Localize o ponto secreto mencionado no vídeo para coletar o valor."
+  ],
+  "locais": [
+   {
+    "nome": "Localização secreta",
+    "onde": "",
+    "detalhe": "Local não especificado no conteúdo fornecido."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 100000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "Trata-se de especulação de conteúdo sensacionalista sem evidências de gameplay real ou mecânica confirmada no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_ULELgjt1Js",
+    "autor": "Ogygia Vlogs",
+    "titulo": "Nobody Knows This GTA 6 Location! RARE CAR Truffade Andrew Node's Thrax 2026 | Ogygia Vlogs🇺🇸",
+    "video_id": "_ULELgjt1Js",
+    "imagem": "https://i.ytimg.com/vi/_ULELgjt1Js/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T21:55:14+00:00",
+  "atualizado": "2027-01-01T21:55:14+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-de-assalto-assault-rifles",
+  "titulo": "Armas de Assalto (Assault Rifles)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Lista de fuzis de assalto testados e classificados como as melhores opções de combate no jogo.",
+  "resumo_original": "Best assault rifles to use in GTA 6.",
+  "passos": [
+   "Utilize o Kozlov KZ-59 para combate",
+   "Teste o Kozlov Hind",
+   "Experimente o Duke 556",
+   "Equipe o Hillinger Heathen",
+   "Utilize o ADB FRA",
+   "Experimente o Vom Feuer VF-G1"
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é uma especulação ou análise baseada em materiais de pré-lançamento ou conteúdo modificado, já que GTA 6 ainda não foi lançado para testes públicos.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=H4h0WqDj6Xs",
+    "autor": "Bentekkers",
+    "titulo": "I Tested Every Assault Rifle in GTA 6 - These Are The Best",
+    "video_id": "H4h0WqDj6Xs",
+    "imagem": "https://i.ytimg.com/vi/H4h0WqDj6Xs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T21:55:11+00:00",
+  "atualizado": "2027-01-01T21:55:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-variantes-de-armas-unicas-e-locais-secretos",
+  "titulo": "Variantes de Armas Únicas e Locais Secretos",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Locais de armas prontas para uso que possuem acessórios e camuflagens exclusivas.",
+  "resumo_original": "Best unique AR variants and secret locations.",
+  "passos": [
+   "Explore o mapa para encontrar variantes únicas de fuzis de assalto",
+   "Colete armas com acessórios e camuflagens pré-instaladas"
+  ],
+  "locais": [],
+  "dificuldade": 3,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo sobre 'locais secretos' não é verificado, pois o jogo não está disponível.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=H4h0WqDj6Xs",
+    "autor": "Bentekkers",
+    "titulo": "I Tested Every Assault Rifle in GTA 6 - These Are The Best",
+    "video_id": "H4h0WqDj6Xs",
+    "imagem": "https://i.ytimg.com/vi/H4h0WqDj6Xs/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T21:55:11+00:00",
+  "atualizado": "2027-01-01T21:55:11+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-golden-vf-g1-la-polilla-negra",
+  "titulo": "Golden VF-G1 (La Polilla Negra)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Rifle de assalto dourado escondido, também conhecido como La Polilla Negra.",
+  "resumo_original": "Golden VF-G1 Assault Rifle, also known as La Polilla Negra.",
+  "passos": [
+   "Vá até o safehouse em Watson Bay para encontrar a arma."
+  ],
+  "locais": [
+   {
+    "nome": "Safehouse de Watson Bay",
+    "onde": "Watson Bay",
+    "detalhe": "Local de esconderijo da arma."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O jogo GTA 6 ainda não foi lançado. O vídeo trata-se de especulação ou material criado por fãs, não representando conteúdo real do jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Up0qVsf5sC0",
+    "autor": "Azazel's Gaming Realm",
+    "titulo": "GTA 6 FREE Golden VF-G1 Assault Rifle & Cash Location!",
+    "video_id": "Up0qVsf5sC0",
+    "imagem": "https://i.ytimg.com/vi/Up0qVsf5sC0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T21:55:07+00:00",
+  "atualizado": "2027-01-01T21:55:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-dinheiro-extra-em-watson-bay",
+  "titulo": "Dinheiro Extra em Watson Bay",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "Coleta de bônus em dinheiro encontrada no mesmo local da arma.",
+  "resumo_original": "Collect some bonus cash while you're there.",
+  "passos": [
+   "Explore o local do safehouse em Watson Bay para encontrar o dinheiro."
+  ],
+  "locais": [
+   {
+    "nome": "Safehouse de Watson Bay",
+    "onde": "Watson Bay",
+    "detalhe": "Local de coleta de bônus em dinheiro."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo se baseia em conteúdo não oficial, visto que o GTA 6 ainda não foi lançado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Up0qVsf5sC0",
+    "autor": "Azazel's Gaming Realm",
+    "titulo": "GTA 6 FREE Golden VF-G1 Assault Rifle & Cash Location!",
+    "video_id": "Up0qVsf5sC0",
+    "imagem": "https://i.ytimg.com/vi/Up0qVsf5sC0/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T21:55:07+00:00",
+  "atualizado": "2027-01-01T21:55:07+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-escondidas-lista-geral",
+  "titulo": "Armas Escondidas (Lista Geral)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "O vídeo lista 25 armas supostamente escondidas em GTA 6, incluindo pistolas, espingardas, rifles e facas espalhadas pelo mapa.",
+  "resumo_original": "25 hidden guns in GTA 6.",
+  "passos": [
+   "O vídeo sugere a busca em locais como árvores, trailers, barcos naufragados, pântanos e locais subaquáticos conforme os marcos de tempo indicados."
+  ],
+  "locais": [
+   {
+    "nome": "Diversos",
+    "onde": "Mundo aberto",
+    "detalhe": "Locais específicos citados incluem: árvore, bunker sob trailer, motel com tigre, barco espião, iate, caverna subaquática, tanque antigo, lamaçal, cabana no pântano e contêiner trancado."
+   }
+  ],
+  "dificuldade": 3,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo utiliza clickbait comum sobre jogos ainda não lançados ou compilados de mods/conceitos, não oferecendo prova concreta da localização dessas armas dentro do código final ou versão oficial do GTA 6.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=O9F_iDjl9x8",
+    "autor": "JoltzGTA",
+    "titulo": "25 HIDDEN Guns In GTA 6!",
+    "video_id": "O9F_iDjl9x8",
+    "imagem": "https://i.ytimg.com/vi/O9F_iDjl9x8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T21:55:03+00:00",
+  "atualizado": "2027-01-01T21:55:03+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "gun-armas-lendarias-variantes",
+  "titulo": "Armas Lendárias (Variantes)",
+  "categoria": "gun",
+  "regiao": "",
+  "resumo": "Existem 130 variantes de armas lendárias escondidas pelo mapa que oferecem melhor desempenho que as versões padrão.",
+  "resumo_original": "There are 130 legendary variants in the game.",
+  "passos": [
+   "Assista ao vídeo para localizar as 20 melhores armas lendárias apresentadas pelo criador."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo clássico de 'clickbait'. O jogo GTA 6 ainda não foi lançado para o público e o conteúdo é especulativo ou falso, não existindo tais armas no estado atual de desenvolvimento conhecido.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kckk6RvBFh8",
+    "autor": "MrDalekJD",
+    "titulo": "GTA 6: 20 BEST SECRET Legendary Weapons You NEED To Get! (ALL Locations)",
+    "video_id": "kckk6RvBFh8",
+    "imagem": "https://i.ytimg.com/vi/kckk6RvBFh8/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T21:54:59+00:00",
+  "atualizado": "2027-01-01T21:54:59+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "farm-metodos-de-ganho-de-dinheiro-em-inicio-de-jogo",
+  "titulo": "Métodos de Ganho de Dinheiro em Início de Jogo",
+  "categoria": "farm",
+  "regiao": "",
+  "resumo": "O vídeo promete métodos para ganhar dinheiro no início do jogo, porém não apresenta nenhuma localização, mecânica ou passo a passo concreto.",
+  "resumo_original": "2 legit, super easy early-game money methods that can make you $20,000+",
+  "passos": [],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "poucos minutos",
+  "ganho": 20000,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O conteúdo do vídeo é classificado como 'clickbait'. Não há demonstração real de jogabilidade (gameplay) ou instruções sobre como executar os métodos mencionados, tratando-se apenas de especulação ou publicidade enganosa.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7_bngZCW9Oo",
+    "autor": "Musty Sky",
+    "titulo": "*UNSEEN* GTA 6 FASTEST MONEY GLITCH! - Simple & Quick NEW! (2X Best Glitches)",
+    "video_id": "7_bngZCW9Oo",
+    "imagem": "https://i.ytimg.com/vi/7_bngZCW9Oo/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T21:54:56+00:00",
+  "atualizado": "2027-01-01T21:54:56+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "car-glitch-do-bugatti-thrax",
+  "titulo": "Glitch do Bugatti Thrax",
+  "categoria": "car",
+  "regiao": "",
+  "resumo": "Vídeo alega o retorno de um glitch para obter o veículo Bugatti Thrax em GTA 6.",
+  "resumo_original": "This BUGATTI THRAX Glitch Is BACK! Get One of GTA 6's Rarest Cars!",
+  "passos": [
+   "O vídeo é uma peça promocional de canal e não apresenta o método ou a localização do glitch."
+  ],
+  "locais": [],
+  "dificuldade": 1,
+  "tempo": "",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo trata-se de conteúdo sensacionalista (clickbait) e não demonstra qualquer evidência visual ou tutorial prático sobre o glitch citado.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8xemISXdMDw",
+    "autor": "XAN",
+    "titulo": "This BUGATTI THRAX Glitch Is BACK! Get One of GTA 6's Rarest Cars!",
+    "video_id": "8xemISXdMDw",
+    "imagem": "https://i.ytimg.com/vi/8xemISXdMDw/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T21:54:53+00:00",
+  "atualizado": "2027-01-01T21:54:53+00:00",
+  "status": "retido"
+ },
+ {
+  "id": "col-colecionaveis-cartas-the-legends-of-ratface",
+  "titulo": "Colecionáveis: Cartas The Legends of Ratface",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Conjunto de 36 cartas colecionáveis espalhadas por Leonida para completar o set \"The Legends of Ratface\".",
+  "resumo_original": "Find all 36 The Legends of Ratface Collectible Cards in Grand Theft Auto VI and complete the set.",
+  "passos": [
+   "Explore o mapa de Leonida para encontrar as 36 cartas do conjunto.",
+   "Armazene as cartas encontradas em seu esconderijo (safehouse).",
+   "Venda cartas individuais ou conjuntos completos em Casas de Penhores (Pawn Shops)."
+  ],
+  "locais": [],
+  "dificuldade": 2,
+  "tempo": "Variável",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Hmc8LxEfgvg",
+    "autor": "Rockstar Mag'",
+    "titulo": "[COLLECTIBLES] GTA 6 - LES 36 CARTES THE LEGENDS OF RATFACE",
+    "video_id": "Hmc8LxEfgvg",
+    "imagem": "https://i.ytimg.com/vi/Hmc8LxEfgvg/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tOhhIfLxwco",
+    "autor": "GTA Series Videos",
+    "titulo": "GTA 6 - All 36 The Legends of Ratface Card Locations (Collectibles Guide)",
+    "video_id": "tOhhIfLxwco",
+    "imagem": "https://i.ytimg.com/vi/tOhhIfLxwco/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vVJRd-14wII",
+    "autor": "GTA VidsGoViral",
+    "titulo": "GTA 6 - All 36 The Legends of Ratface Card Locations (Collectibles Guide)  #fyp #viral #shorts",
+    "video_id": "vVJRd-14wII",
+    "imagem": "https://i.ytimg.com/vi/vVJRd-14wII/hqdefault.jpg"
+   },
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1NFOCayuE9M",
+    "autor": "GTA VidsGoViral",
+    "titulo": "GTA 6 - All 36 The Legends of Ratface Card Locations (Collectibles Guide)  #fyp #viral #shorts",
+    "video_id": "1NFOCayuE9M",
+    "imagem": "https://i.ytimg.com/vi/1NFOCayuE9M/hqdefault.jpg"
+   }
+  ],
+  "criado": "2026-12-19T04:29:36+00:00",
+  "atualizado": "2027-01-01T21:54:50+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-cartoes-colecionaveis-em-north-vice-city",
+  "titulo": "Cartões Colecionáveis em North Vice City",
+  "categoria": "col",
+  "regiao": "",
+  "resumo": "Existem 69 cartões colecionáveis espalhados pela região norte de Vice City, parte de um total de 480 cartões no jogo.",
+  "resumo_original": "69 collectible cards across North Vice City, i've split the city into two halves and used the river as the split",
+  "passos": [
+   "Acesse os locais indicados na linha do tempo do vídeo para coletar cada um dos 69 cartões disponíveis em North Vice City."
+  ],
+  "locais": [
+   {
+    "nome": "North Vice City",
+    "onde": "North Vice City",
+    "detalhe": "Os locais exatos de cada um dos 69 cartões estão demarcados pelos timestamps no vídeo."
+   }
+  ],
+  "dificuldade": 1,
+  "tempo": "31 minutos",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "alta",
+  "alerta": "",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uENnwqmKwno",
+    "autor": "Skull Busters",
+    "titulo": "GTA 6 Collectible Cards North Vice City - North Vice City Collectible Cards Grand Theft Auto 6",
+    "video_id": "uENnwqmKwno",
+    "imagem": "https://i.ytimg.com/vi/uENnwqmKwno/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T21:54:46+00:00",
+  "atualizado": "2027-01-01T21:54:46+00:00",
+  "status": "confirmado"
+ },
+ {
+  "id": "col-missao-de-kirk-busca-pelos-efigies-de-arvore",
+  "titulo": "Missão de Kirk: Busca pelos Efígies de Árvore",
+  "categoria": "col",
+  "regiao": "Grassrivers",
+  "resumo": "Localize e inspecione três efígies de árvore misteriosas no pântano para concluir a missão de Kirk e avançar na linha de missões 'Estranhos e Doidos'.",
+  "resumo_original": "Find and inspect 3 Tree Effigies to complete Kirk's 'Search for Tree Effigies' mission.",
+  "passos": [
+   "Vá até a região de Pelican Valley.",
+   "Localize as 3 efígies penduradas em árvores pelo pântano.",
+   "Aproxime-se e inspecione cada uma das efígies.",
+   "Siga as instruções da missão para encontrar o Sr. Mangrove."
+  ],
+  "locais": [
+   {
+    "nome": "Pelican Valley",
+    "onde": "Região do pântano",
+    "detalhe": "As 3 efígies estão espalhadas pela área do pântano de Pelican Valley."
+   }
+  ],
+  "dificuldade": 2,
+  "tempo": "Rápido",
+  "ganho": 0,
+  "spoiler": false,
+  "confianca": "baixa",
+  "alerta": "O vídeo é um exemplo de clickbait comum sobre GTA 6; não existem informações oficiais ou evidências de jogabilidade confirmando a existência desta missão, região ('Pelican Valley') ou do personagem 'Kirk' no jogo.",
+  "fontes": [
+   {
+    "tipo": "YouTube",
+    "url": "https://www.youtube.com/watch?v=coShAeI0zOA",
+    "autor": "Goody",
+    "titulo": "GTA 6 – All 3 Tree Effigy Locations | Kirk Quest Guide",
+    "video_id": "coShAeI0zOA",
+    "imagem": "https://i.ytimg.com/vi/coShAeI0zOA/hqdefault.jpg"
+   }
+  ],
+  "criado": "2027-01-01T21:54:43+00:00",
+  "atualizado": "2027-01-01T21:54:43+00:00",
+  "status": "retido"
+ },
+ {
   "id": "gun-polymere-pistol",
   "titulo": "Polymere Pistol",
   "categoria": "gun",
@@ -872,144 +1559,6 @@
   ],
   "criado": "2026-12-26T23:18:20+00:00",
   "atualizado": "2027-01-01T01:06:44+00:00",
-  "status": "confirmado"
- },
- {
-  "id": "farm-bug-de-dinheiro-infinito",
-  "titulo": "Bug de dinheiro infinito",
-  "categoria": "farm",
-  "regiao": "",
-  "resumo": "Método de duplicação de bolsas de mercadoria utilizando um galpão e uma van para acumular grandes quantias.",
-  "resumo_original": "Método de duplicação de dinheiro no GTA 6 que permite acumular mais de 1,4 milhão de dólares.",
-  "passos": [
-   "Vá até o galpão indicado no mapa.",
-   "Obtenha duas bolsas iniciais.",
-   "Utilize o comando de duplicação para multiplicar as bolsas.",
-   "Armazene 10 bolsas na van e transporte duas com o personagem.",
-   "Faça os itens reaparecerem trocando de personagem.",
-   "Leve o total de 12 bolsas até o contato Tyrone para vender."
-  ],
-  "locais": [
-   {
-    "nome": "Galpão de mercadorias",
-    "onde": "",
-    "detalhe": "Localização específica mencionada no vídeo nos capítulos 00:16."
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "A definir",
-  "ganho": 999999,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo é um conteúdo sensacionalista (clickbait) que não apresenta demonstração real do método ou das localizações, tratando-se apenas de especulação ou publicidade enganosa.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=s_KhgCmCWgM",
-    "autor": "Braun GTA 6",
-    "titulo": "BUG DE DINHEIRO FÁCIL NO GTA 6! FAÇA ENQUANTO AINDA DÁ!",
-    "video_id": "s_KhgCmCWgM",
-    "imagem": "https://i.ytimg.com/vi/s_KhgCmCWgM/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=BhtYj8YXkuY",
-    "autor": "VibeWithViceCity",
-    "titulo": "NEW INFINITE MONEY GLITCH TO MAKE A MILLION EVERY MINUTE IN GTA 6! 😲 💸 #gta6 #shorts",
-    "video_id": "BhtYj8YXkuY",
-    "imagem": "https://i.ytimg.com/vi/BhtYj8YXkuY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=OV55zYCUZyY",
-    "autor": "ApelaoGamer BR 329",
-    "titulo": "*ATUALIZADO* COMO FAZER O NOVO GLITCH DE DINHEIRO INFINITO NO GTA 6 - GANHE MILHÕES FÁCIL!",
-    "video_id": "OV55zYCUZyY",
-    "imagem": "https://i.ytimg.com/vi/OV55zYCUZyY/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=qH3Gl3SmJAU",
-    "autor": "Jay Dunna ",
-    "titulo": "UPDATED INFINITE MONEY GLITCH in GTA 6",
-    "video_id": "qH3Gl3SmJAU",
-    "imagem": "https://i.ytimg.com/vi/qH3Gl3SmJAU/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=VS_MbEQCfpw",
-    "autor": "Ears",
-    "titulo": "*AFTER PATCH* WORKING GTA 6 UNLIMITED MONEY GLITCH! (GTA 6 How To Make Money Fast PS5/XBOX)",
-    "video_id": "VS_MbEQCfpw",
-    "imagem": "https://i.ytimg.com/vi/VS_MbEQCfpw/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=JssSlh8cOPE",
-    "autor": "AnderLyneGames",
-    "titulo": "O MELHOR GLITCH DE DINHEIRO INFINITO NO GTA 6 FUNCIONANDO APÓS A ATUALIZAÇÃO APROVEITE AGORA!",
-    "video_id": "JssSlh8cOPE",
-    "imagem": "https://i.ytimg.com/vi/JssSlh8cOPE/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=zLB6VQgoofA",
-    "autor": "Max Vianna",
-    "titulo": "DINHEIRO INFINITO! $1.425.000 FÁCIL E RAPIDO (ATUALIZADO) - GTA 6",
-    "video_id": "zLB6VQgoofA",
-    "imagem": "https://i.ytimg.com/vi/zLB6VQgoofA/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=6dHp828GRfs",
-    "autor": "RaidAway",
-    "titulo": "*WORKING* GTA 6 UNLIMITED MONEY GLITCH AFTER PATCH! (New $1,000,000 Glitch)",
-    "video_id": "6dHp828GRfs",
-    "imagem": "https://i.ytimg.com/vi/6dHp828GRfs/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=TTmOvzqaC0E",
-    "autor": "Crazy's",
-    "titulo": "COMO GANHAR DINHEIRO INFINITO NO GTA 6 BUG DINHEIRO",
-    "video_id": "TTmOvzqaC0E",
-    "imagem": "https://i.ytimg.com/vi/TTmOvzqaC0E/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=OiFaNssctf4",
-    "autor": "Games Bone Br",
-    "titulo": "GTA 6 NOVO E MELHOR GLITCH DE DINHEIRO INFINITO FUNCIONANDO PARA XBOXSERIES E PS5",
-    "video_id": "OiFaNssctf4",
-    "imagem": "https://i.ytimg.com/vi/OiFaNssctf4/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=mYpLazmdnZI",
-    "autor": "Garcia Gamer ",
-    "titulo": "GTA 6 - NOVO BUG DE DINHEIRO INFINITO ATUALIZADO",
-    "video_id": "mYpLazmdnZI",
-    "imagem": "https://i.ytimg.com/vi/mYpLazmdnZI/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=SRHJwPHyd7s",
-    "autor": "Obese Giraffe",
-    "titulo": "FAST GTA 6 MONEY GLITCH - NEW Easier Method I Just Found!",
-    "video_id": "SRHJwPHyd7s",
-    "imagem": "https://i.ytimg.com/vi/SRHJwPHyd7s/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=1jVZYf7SgrQ",
-    "autor": "Renato Rosk",
-    "titulo": "NUNCA PASSE DE 400 MIL NO GLITCH DO GTA 6! Dinheiro Infinito (Como Fazer) #gta6 #gtavi #gtavicecity",
-    "video_id": "1jVZYf7SgrQ",
-    "imagem": "https://i.ytimg.com/vi/1jVZYf7SgrQ/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-11-29T16:38:51+00:00",
-  "atualizado": "2027-01-01T01:06:41+00:00",
   "status": "confirmado"
  },
  {
@@ -6880,55 +7429,6 @@
   "criado": "2026-12-31T11:50:17+00:00",
   "atualizado": "2026-12-31T11:50:17+00:00",
   "status": "retido"
- },
- {
-  "id": "col-colecionaveis-cartas-the-legends-of-ratface",
-  "titulo": "Colecionáveis: Cartas The Legends of Ratface",
-  "categoria": "col",
-  "regiao": "",
-  "resumo": "Conjunto de 36 cartas colecionáveis espalhadas por Leonida para completar o set \"The Legends of Ratface\".",
-  "resumo_original": "Find all 36 The Legends of Ratface Collectible Cards in Grand Theft Auto VI and complete the set.",
-  "passos": [
-   "Explore o mapa de Leonida para encontrar as 36 cartas do conjunto.",
-   "Armazene as cartas encontradas em seu esconderijo (safehouse).",
-   "Venda cartas individuais ou conjuntos completos em Casas de Penhores (Pawn Shops)."
-  ],
-  "locais": [],
-  "dificuldade": 2,
-  "tempo": "Variável",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "alta",
-  "alerta": "",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=Hmc8LxEfgvg",
-    "autor": "Rockstar Mag'",
-    "titulo": "[COLLECTIBLES] GTA 6 - LES 36 CARTES THE LEGENDS OF RATFACE",
-    "video_id": "Hmc8LxEfgvg",
-    "imagem": "https://i.ytimg.com/vi/Hmc8LxEfgvg/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=tOhhIfLxwco",
-    "autor": "GTA Series Videos",
-    "titulo": "GTA 6 - All 36 The Legends of Ratface Card Locations (Collectibles Guide)",
-    "video_id": "tOhhIfLxwco",
-    "imagem": "https://i.ytimg.com/vi/tOhhIfLxwco/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=vVJRd-14wII",
-    "autor": "GTA VidsGoViral",
-    "titulo": "GTA 6 - All 36 The Legends of Ratface Card Locations (Collectibles Guide)  #fyp #viral #shorts",
-    "video_id": "vVJRd-14wII",
-    "imagem": "https://i.ytimg.com/vi/vVJRd-14wII/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-19T04:29:36+00:00",
-  "atualizado": "2026-12-31T11:50:12+00:00",
-  "status": "confirmado"
  },
  {
   "id": "col-vice-city-narco-cards",
@@ -63886,60 +64386,6 @@
   "criado": "2026-12-13T09:35:32+00:00",
   "atualizado": "2026-12-13T09:35:32+00:00",
   "status": "retido"
- },
- {
-  "id": "car-truffade-andrew-node-s-thrax",
-  "titulo": "Truffade Andrew Node's Thrax",
-  "categoria": "car",
-  "regiao": "",
-  "resumo": "Carro obtido através da atividade 'No Flusher' em Starfish Island.",
-  "resumo_original": "Truffade Andrew Node's Thrax (Atividade No Flusher • Esconderijo 8554013 • Starfish Island)",
-  "passos": [
-   "Complete a atividade 'No Flusher'",
-   "Acesse o esconderijo 8554013"
-  ],
-  "locais": [
-   {
-    "nome": "Starfish Island",
-    "onde": "Starfish Island",
-    "detalhe": "Local do esconderijo"
-   }
-  ],
-  "dificuldade": 1,
-  "tempo": "",
-  "ganho": 0,
-  "spoiler": false,
-  "confianca": "baixa",
-  "alerta": "O vídeo trata-se de especulação ou clickbait, pois o GTA 6 ainda não foi lançado.",
-  "fontes": [
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=oIotknMNxLc",
-    "autor": "Le Sparks",
-    "titulo": "16 CARROS RAROS SEM RASTREADOR PRA PEGAR CEDO NO GTA 6 | GUIA DAS LOCALIZAÇÕES E EASTER EGGS",
-    "video_id": "oIotknMNxLc",
-    "imagem": "https://i.ytimg.com/vi/oIotknMNxLc/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=6LEaIQu4C2s",
-    "autor": "KillãoBR",
-    "titulo": "5 CARROS RAROS DE GRAÇA que o GTA 6 ESCONDE de você! (+ BÔNUS)",
-    "video_id": "6LEaIQu4C2s",
-    "imagem": "https://i.ytimg.com/vi/6LEaIQu4C2s/hqdefault.jpg"
-   },
-   {
-    "tipo": "YouTube",
-    "url": "https://www.youtube.com/watch?v=xaa2DersHAw",
-    "autor": "viceverso",
-    "titulo": "​ACHEI O CARRO DO PAUL WALKER E MAIS 3 RAROS NO GTA 6! 😱🔥 #gta #gta6 #gtav #jogos #gtaonline #gtarp",
-    "video_id": "xaa2DersHAw",
-    "imagem": "https://i.ytimg.com/vi/xaa2DersHAw/hqdefault.jpg"
-   }
-  ],
-  "criado": "2026-12-02T21:50:37+00:00",
-  "atualizado": "2026-12-13T09:35:27+00:00",
-  "status": "confirmado"
  },
  {
   "id": "car-progen-purple-drank-emerus",
